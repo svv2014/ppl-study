@@ -12,7 +12,8 @@ Rules (see `docs/EXAM-READINESS-REVIEW-2026-12.md`):
   document) and explains the answer. Distractors are plausible but clearly wrong.
 - A question ships only after an independent fact-check against the cited source. Anything
   that could not be confirmed goes to `docs/question-bank-human-check.md`, not into the bank.
-- Checked by `web-app/scripts/validate-question-bank.mjs` (part of `npm test`).
+- Checked by `web-app/scripts/validate-question-bank.mjs` (part of `npm test`), and for copied
+  source wording by `scripts/check-source-overlap.py` (no run of 12+ words from any source).
 
 File format (YAML):
 
