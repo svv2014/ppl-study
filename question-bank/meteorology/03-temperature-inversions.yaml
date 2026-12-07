@@ -82,7 +82,7 @@ questions:
       C: "An inversion, typically associated with stable air"
       D: "An isothermal layer"
     answer: C
-    explanation: "Temperature rising with height is an inversion. Air cooled from below in this way is stable, which suppresses vertical motion."
+    explanation: "Temperature that increases with height is an inversion (4°C at 1 000 ft rising to 8°C at 3 500 ft). The lapse rate directly measures stability. In an inversion a lifted parcel quickly becomes colder than the air around it and sinks back, so the layer is very stable and suppresses vertical motion."
     source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Temperature Structure of the Atmosphere; Stability)"
   - id: MTQ-0043
     area: "Temperature, lapse rates, inversions"
