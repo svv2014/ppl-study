@@ -157,3 +157,20 @@ Effort: S < 1 h, M 1–3 h, L > 3 h. "Now" = done in this round.
 | 23 | Drop the "Narration Script / Lesson number" boilerplate from lesson pages | S | no (shared file format with the iPhone app; needs a coordinated change) |
 | 24 | PPL-A practice quiz lists CPL, helicopter and night lessons too | S | no |
 | 25 | Main JS bundle is 1.9 MB (all lessons eagerly bundled) | M | no |
+
+## Outcome of this round (2026-12-06)
+
+- All 69 PPL-A and radio lessons were corrected question by question, with their visuals
+  (schema check 102/102; iPhone importer finds no content errors, its bundled JSON just needs
+  a re-import).
+- **Narration withheld for 66 lessons** whose recording now contradicts the corrected text
+  (AL-001…018, 10 NAV, 13 MET, 10 GK, ROC-001…009; list in `web-app/src/lib/lesson-loader.ts`).
+  The lesson page says the narration is being re-recorded; playlists skip them. Still playing:
+  NAV-002/004/006/009, MET-013, GK-001/005/009/013, plus the other tracks. Re-recording them
+  (Kokoro TTS + R2, `scripts/generate-lesson-audio.sh`) brings the site back to audio-first;
+  remove each id from `AUDIO_OUTDATED` as its file is replaced.
+- Items left for a human check, from the fact-checkers: MEF and 30′ grid on current VNCs;
+  a few kept rules of thumb (120 ft DA per °C, TAS +2%/1,000 ft, 6 lb/USG); tailplane-stall
+  recovery wording (no Canadian source found); Super Heavy "(S)" letter; Oshawa used as a
+  tower + ground example; Standard 625 Appendix B wording; current ISED radio-licence policy
+  for international flights; CPL/ATPL hours removed from AL-012 pending a check.
