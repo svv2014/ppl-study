@@ -97,7 +97,7 @@ questions:
       C: "They occur only with strong synoptic winds"
       D: "They blow from land to water during the afternoon"
     answer: A
-    explanation: "At night the land cools and a land breeze flows from the land out over the water; it is generally not as strong as the sea breeze, though it can be gusty. Both occur only under light wind conditions."
+    explanation: "At night the land cools and the breeze blows from land out to the water. This land breeze is usually weaker than the sea breeze, though it may be gusty. Both happen only when the overall wind is light."
     source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Sea and Land Breezes)"
   - id: MTQ-0125
     area: "Wind"

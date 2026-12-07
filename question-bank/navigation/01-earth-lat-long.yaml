@@ -166,7 +166,7 @@ questions:
       C: "WGS-84"
       D: "NAD 83 CSRS only, never WGS-84"
     answer: C
-    explanation: "The TC AIM states that geographic coordinates are determined using the World Geodetic System 1984 (WGS-84) datum."
+    explanation: "The TC AIM says geographic coordinates in Canada are based on the WGS-84 datum (World Geodetic System 1984)."
     source: "TC AIM GEN 1.4.2"
   - id: NVQ-0015
     area: "Earth, latitude/longitude, great circles and rhumb lines"

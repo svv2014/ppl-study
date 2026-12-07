@@ -32,7 +32,7 @@ questions:
       A: "Only an FSS"
       B: "Only a flight information centre"
       C: "Only a control tower"
-      D: "A responsible person, an air traffic services unit or a community aerodrome radio station"
+      D: "A responsible person, an ATS unit, or a community aerodrome radio station (CARS)"
     answer: D
     explanation: "A flight itinerary may be left with a responsible person, an ATS unit or a CARS. A flight plan must be filed with an ATS unit or a CARS."
     source: "CAR 602.75(1), (2)"
@@ -151,7 +151,7 @@ questions:
     choices:
       A: "As the flying time of the first leg only"
       B: "As the total flying time, excluding the stop"
-      C: "As the total time to the final destination, including the duration of the stop"
+      C: "As the total time to the final destination, with the stop time included"
       D: "As separate times in the remarks only"
     answer: C
     explanation: "With intermediate stops, the EET is the total time to the final destination including stop durations, with each stop shown in the route as name, duration, name (e.g., CYXU 0045 CYXU)."

@@ -10,7 +10,7 @@ questions:
       C: "Ahead of a warm front when rain falls into cooler air"
       D: "On cloudy, windy nights over open water"
     answer: B
-    explanation: "Radiation fog forms over land usually under clear skies and light winds, typically after midnight, peaking early in the morning as the ground radiates heat away and cools the air above it."
+    explanation: "Radiation fog forms over land, usually with clear skies and light wind, most often after midnight and at its worst in the early morning, as the ground loses heat and cools the air next to it."
     source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Radiation Fog)"
   - id: MTQ-0097
     area: "Fog, haze, smoke, visibility"
@@ -34,12 +34,12 @@ questions:
       C: "No, radiation fog requires the dew point to exceed the temperature"
       D: "Yes, if an abundance of condensation nuclei is present"
     answer: D
-    explanation: "The LAKP notes that with an abundance of condensation nuclei, radiation fog may develop before the temperature-dew point spread reaches zero."
+    explanation: "The LAKP notes that when there are plenty of condensation nuclei, radiation fog can form even before the temperature and dew point meet."
     source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Radiation Fog)"
   - id: MTQ-0099
     area: "Fog, haze, smoke, visibility"
     lesson: MET-004
-    prompt: "Fog that forms when warm, moist air moves across a snow, ice or cold water surface is:"
+    prompt: "Warm, moist air drifts over snow, ice or cold water and fog forms. This fog is called:"
     choices:
       A: "Radiation fog"
       B: "Advection fog"

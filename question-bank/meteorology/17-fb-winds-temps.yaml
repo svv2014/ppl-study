@@ -97,7 +97,7 @@ questions:
       C: "Four times a day instead of two"
       D: "Twice a day instead of four"
     answer: C
-    explanation: "Differences between FD and FB include four issues per day for the FB instead of two for the FD, changes to the period of use and header formats."
+    explanation: "Among the differences between FD and FB: the FB is issued four times a day rather than twice, and the periods of use and the header format have changed."
     source: "TC AIM MET 1.3.7"
   - id: MTQ-0337
     area: "FB winds and temperatures aloft"

@@ -34,7 +34,7 @@ questions:
       C: "How much latent heat is released"
       D: "How cold the stratosphere is"
     answer: C
-    explanation: "Most weather comes from converting water vapour back to liquid or solid, and the severity of the weather is often a measure of how much latent heat is released in the process."
+    explanation: "Most weather comes from water vapour turning back into liquid or ice, and how severe the weather gets often depends on how much latent heat that change releases."
     source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Heat Transfer and Water Vapour)"
   - id: MTQ-0054
     area: "Moisture, dew point, latent heat, stability"
@@ -46,7 +46,7 @@ questions:
       C: "It depends only on pressure, not temperature"
       D: "The amount is the same at all temperatures"
     answer: B
-    explanation: "The warmer the air, the more water vapour it can contain. Air holding its maximum amount for its temperature is saturated."
+    explanation: "Warm air can hold more water vapour than cold air. Air that holds the most it can at its temperature is saturated."
     source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Heat Transfer and Water Vapour)"
   - id: MTQ-0055
     area: "Moisture, dew point, latent heat, stability"
@@ -70,7 +70,7 @@ questions:
       C: "The water vapour present is the maximum possible at the existing temperature"
       D: "The dew point is higher than the temperature"
     answer: C
-    explanation: "Air is saturated when the actual water vapour present is the maximum possible at the existing temperature."
+    explanation: "Air is saturated when it holds as much water vapour as it can at its current temperature."
     source: "NAV CANADA LAKP British Columbia, Glossary (saturation)"
   - id: MTQ-0057
     area: "Moisture, dew point, latent heat, stability"

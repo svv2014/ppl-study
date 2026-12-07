@@ -5,12 +5,12 @@ questions:
     lesson: MET-002
     prompt: "The term 'lapse rate' refers to:"
     choices:
-      A: "The rate of change of an atmospheric variable, usually temperature, with height"
+      A: "How much an atmospheric variable, normally temperature, changes with height"
       B: "The rate at which dew point changes during the day"
       C: "The rate at which a front moves"
       D: "The rate at which pressure changes along the ground"
     answer: A
-    explanation: "Lapse rate is the rate of change of an atmospheric variable, usually temperature, with height."
+    explanation: "Lapse rate is how much an atmospheric variable (normally temperature) changes as height changes."
     source: "NAV CANADA LAKP British Columbia, Glossary (lapse rate)"
   - id: MTQ-0037
     area: "Temperature, lapse rates, inversions"
@@ -106,7 +106,7 @@ questions:
       C: "In fall and winter, due to cold outbreaks and strong radiational cooling"
       D: "Only when a cold front is passing"
     answer: C
-    explanation: "Low-level inversions are common in most areas during the fall and winter because of very cold outbreaks and strong radiational cooling."
+    explanation: "In fall and winter, very cold outbreaks and strong radiational cooling make low-level inversions common in most areas."
     source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Cold Weather Operations)"
   - id: MTQ-0045
     area: "Temperature, lapse rates, inversions"

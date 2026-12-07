@@ -178,7 +178,7 @@ questions:
       C: "Degrees grid only"
       D: "Degrees compass"
     answer: A
-    explanation: "In the NDA, runway heading is given in degrees true, and true track is used to determine cruising altitude."
+    explanation: "In the NDA, runway headings are published in degrees true, and the cruising altitude is chosen from the true track."
     source: "TC AIM RAC 2.2.1"
   - id: NVQ-0086
     area: "Magnetism, variation, deviation and compass errors"

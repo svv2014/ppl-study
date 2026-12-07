@@ -20,7 +20,7 @@ questions:
       C: "Its use could adversely affect the operation of the aircraft or its systems or equipment"
       D: "The device has a lithium battery"
     answer: C
-    explanation: "CAR 602.08(1) prohibits the operator from permitting PED use where it could adversely affect the operation of the aircraft or the functioning of its systems or equipment."
+    explanation: "CAR 602.08(1) bars the operator from allowing a PED to be used if it could harm the operation of the aircraft or the working of its systems or equipment."
     source: "CAR 602.08(1)"
   - id: NVQ-0308
     area: "Electronic flight bags and portable electronic devices"

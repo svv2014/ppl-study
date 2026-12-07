@@ -44,7 +44,7 @@ questions:
       A: "Before take-off"
       B: "On passing 3,000 ft AGL"
       C: "On passing 18,000 ft ASL"
-      D: "Before reaching the flight level at which the flight is to be conducted"
+      D: "Before the aircraft reaches the flight level planned for the flight"
     answer: D
     explanation: "In the SPR the aerodrome setting (or elevation) is used for take-off, and 29.92 in. Hg (1013.2 mb) is set before reaching the cruising flight level."
     source: "CAR 602.36(1)(a), (b)"
@@ -212,7 +212,7 @@ questions:
       A: "On entering the hold"
       B: "At the start of the approach briefing"
       C: "Before commencing any descent"
-      D: "Immediately before descending below the lowest flight level at which the holding procedure is conducted"
+      D: "Just before descending below the lowest flight level used in the holding procedure"
     answer: D
     explanation: "In the SPR, the aerodrome setting is normally set before starting descent to land, but if a hold is flown it is set immediately before descending below the lowest holding flight level."
     source: "CAR 602.36(2)"

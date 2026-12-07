@@ -7,7 +7,7 @@ questions:
     choices:
       A: "A weather warning for thunderstorms"
       B: "A permanent amendment to the Canada Flight Supplement"
-      C: "A notice concerning the establishment, condition or change of an aeronautical facility, service, procedure or hazard, the timely knowledge of which is essential to flight operations"
+      C: "A notice about a new, changed or unserviceable aeronautical facility, service or procedure, or a hazard, that pilots need to know about in time for flight operations"
       D: "An advisory on runway friction only"
     answer: C
     explanation: "A NOTAM gives timely information on facilities, services, procedures or hazards, normally of a temporary or short-duration nature, or significant changes made at short notice."

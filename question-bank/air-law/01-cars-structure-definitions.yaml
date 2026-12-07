@@ -31,10 +31,10 @@ questions:
     choices:
       A: "sunset and sunrise"
       B: "30 minutes after sunset and 30 minutes before sunrise"
-      C: "the end of evening civil twilight and the beginning of morning civil twilight"
+      C: "from the end of evening civil twilight until morning civil twilight begins"
       D: "one hour after sunset and one hour before sunrise"
     answer: C
-    explanation: "Canadian night is defined by civil twilight, not by sunset or by a fixed number of minutes. Day is the time between the beginning of morning civil twilight and the end of evening civil twilight."
+    explanation: "Canada ties night to civil twilight, not to sunset or a set number of minutes. Day runs from the start of morning civil twilight to the end of evening civil twilight; night is everything outside that window."
     source: "CAR 101.01(1) 'night', 'day or daylight'"
   - id: ALQ-0004
     area: "CARs structure and definitions"
@@ -58,7 +58,7 @@ questions:
       C: "A slip to a landing with full rudder"
       D: "A power-on stall entered from straight and level flight"
     answer: B
-    explanation: "An aerobatic manoeuvre is one where a change in attitude results in a bank angle greater than 60 degrees, an abnormal attitude or an abnormal acceleration not incidental to normal flying. A 45-degree steep turn does not meet that threshold."
+    explanation: "A manoeuvre counts as aerobatic when a deliberate change of attitude takes the aircraft past 60 degrees of bank, into an abnormal attitude or into abnormal acceleration that normal flying would not involve. A 45-degree steep turn stays under that limit."
     source: "CAR 101.01(1) 'aerobatic manoeuvre'"
   - id: ALQ-0006
     area: "CARs structure and definitions"
@@ -78,7 +78,7 @@ questions:
       A: "Any aerodrome that is listed in the Canada Flight Supplement"
       B: "Any aerodrome with a control tower in operation"
       C: "Any aerodrome with at least one hard-surfaced runway"
-      D: "An aerodrome in respect of which an airport certificate issued under Subpart 2 of Part III is in force"
+      D: "An aerodrome that holds an airport certificate, issued under Subpart 2 of Part III, that is currently in force"
     answer: D
     explanation: "An airport is a certified aerodrome. Being listed in the CFS makes an aerodrome registered, not certified, and an aerodrome with an operating tower is a controlled aerodrome."
     source: "CAR 101.01(1) 'airport', 'registered aerodrome', 'controlled aerodrome'"

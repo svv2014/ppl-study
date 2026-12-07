@@ -31,7 +31,7 @@ questions:
       C: "Yes, if the aircraft is under 2,250 kg"
       D: "No; damage limited to propellers, tires and similar items does not count as accident damage"
     answer: D
-    explanation: "Accident damage must adversely affect structural strength, performance or flight characteristics and normally require major repair. Damage limited to propellers, wing tips, antennae, tires, brakes, fairings or small dents is excluded."
+    explanation: "To be an accident, the damage must weaken the structure or degrade performance or handling enough that a major repair would normally be needed. Damage only to a propeller, wing tip, antenna, tire, brake or fairing, or small dents, does not count."
     source: "TC AIM GEN 3.3.1(b)"
   - id: ALQ-0284
     area: "TSB occurrence reporting"

@@ -154,5 +154,5 @@ questions:
       C: "The US Aviation Digital Data Service (ADDS) at aviationweather.gov"
       D: "The NAV CANADA CFPS"
     answer: C
-    explanation: "Pilots operating near the border should note that US METAR, SPECI and TAF must be obtained through ADDS at aviationweather.gov."
+    explanation: "Near the border, pilots need to know that US METAR, SPECI and TAF come from ADDS at aviationweather.gov."
     source: "TC AIM MET 1.1.3"

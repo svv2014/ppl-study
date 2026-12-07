@@ -70,7 +70,7 @@ questions:
       C: "Are most frequent just before dawn"
       D: "Form long lines ahead of cold fronts"
     answer: A
-    explanation: "Heating-driven air mass thunderstorms tend to be isolated, reach maximum strength in the late afternoon, are seldom violent and usually dissipate quickly after sunset."
+    explanation: "Air mass thunderstorms caused by surface heating are usually scattered, strongest in the late afternoon, rarely violent, and they tend to die out soon after sunset."
     source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Types of Thunderstorms)"
   - id: MTQ-0215
     area: "Thunderstorms and other hazards"
@@ -82,7 +82,7 @@ questions:
       C: "At least 400 ft"
       D: "At least 10 000 ft"
     answer: A
-    explanation: "Clear the top of a known or suspected severe thunderstorm by at least 1 000 ft for each 10 kt of wind at the cloud top: 40 kt ÷ 10 × 1 000 = 4 000 ft."
+    explanation: "Over a known or suspected severe thunderstorm, keep at least 1 000 ft above the top for every 10 kt of wind at that level: 40 kt ÷ 10 × 1 000 = 4 000 ft."
     source: "TC AIM AIR 2.7.2"
   - id: MTQ-0216
     area: "Thunderstorms and other hazards"
@@ -94,7 +94,7 @@ questions:
       C: "10 NM"
       D: "2 NM"
     answer: A
-    explanation: "Avoid by at least 20 NM any thunderstorm identified as severe or giving intense radar returns, including the anvil. Severe turbulence may extend up to 20 NM from severe storms."
+    explanation: "Stay at least 20 NM away from any thunderstorm that is reported as severe or shows intense radar returns, and that includes its anvil. Severe turbulence can reach out as far as 20 NM from such a storm."
     source: "TC AIM AIR 2.7.1, AIR 2.7.2"
   - id: MTQ-0217
     area: "Thunderstorms and other hazards"
@@ -226,7 +226,7 @@ questions:
       C: "The aircraft appearing to roll"
       D: "The ground appearing much closer than it is because of strong shadows"
     answer: A
-    explanation: "Flat light removes shadows and contrast; the reflected light can give pilots the illusion of flying level when ascending or descending."
+    explanation: "Flat light wipes out shadows and contrast, and the reflected light can make a climb or descent feel like level flight."
     source: "TC AIM AIR 2.12.7"
   - id: MTQ-0228
     area: "Thunderstorms and other hazards"
@@ -247,10 +247,10 @@ questions:
     choices:
       A: "Yes; turbulence only occurs inside the echoes"
       B: "Yes, because radar shows turbulence directly and none is shown"
-      C: "No; no path between strong echoes separated by 40 NM or less can be considered free of severe turbulence"
+      C: "No; when strong echoes are 40 NM apart or closer, no path between them can be assumed free of severe turbulence"
       D: "Yes, if the pilot stays at least 5 NM from each echo"
     answer: C
-    explanation: "The TC AIM states that no flight path through strong or very strong echoes separated by 40 NM or less can be considered free of severe turbulence. Weather radar detects precipitation, not turbulence."
+    explanation: "The TC AIM warns that a path between strong or very strong echoes that are 40 NM or less apart cannot be assumed to be free of severe turbulence. Weather radar sees precipitation, not turbulence."
     source: "TC AIM AIR 2.7.1; TC AIM MET 1.3.9.1"
   - id: MTQ-0230
     area: "Thunderstorms and other hazards"

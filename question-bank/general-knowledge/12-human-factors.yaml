@@ -3,7 +3,7 @@ questions:
   - id: GKQ-0277
     area: "Human factors"
     lesson: GK-015
-    prompt: "Under CAR 602.03, no person shall act as a crew member of an aircraft within how many hours after consuming an alcoholic beverage?"
+    prompt: "CAR 602.03 bars a person from acting as a crew member for a set number of hours after drinking alcohol. How many hours?"
     choices:
       A: "8 hours"
       B: "24 hours"
@@ -262,7 +262,7 @@ questions:
       C: "The skin of the fingers"
       D: "The lungs"
     answer: B
-    explanation: "The TC AIM says the retina is more sensitive to hypoxia than any part of the body, so pilots flying at night are advised to use oxygen, if available, from the ground up."
+    explanation: "The TC AIM notes that the retina is more sensitive to hypoxia than any other part of the body, so it advises pilots flying at night to use oxygen from the ground up when it is available."
     source: "TC AIM AIR 3.5"
   - id: GKQ-0299
     area: "Human factors"

@@ -234,7 +234,7 @@ questions:
     prompt: "After landing at a controlled airport, when is the aircraft considered clear of the runway?"
     choices:
       A: "When its main wheels leave the runway surface"
-      B: "When all parts of the aircraft are past the taxi holding position line, or 200 ft from the runway edge where there is no line"
+      B: "When every part of the aircraft has crossed the taxi holding position line, or is 200 ft from the runway edge if no line is painted"
       C: "When it reaches the apron"
       D: "When the pilot reports 'clear'"
     answer: B
@@ -295,10 +295,10 @@ questions:
     choices:
       A: "Any landing on a closed runway"
       B: "Any aircraft that lands long and overruns"
-      C: "Any occurrence at an aerodrome involving the incorrect presence of an aircraft, vehicle or person on the protected area of a surface designated for take-off and landing"
+      C: "Any event at an aerodrome where an aircraft, vehicle or person is wrongly present on the protected area of a surface used for take-off and landing"
       D: "Taxiing on a taxiway without a clearance"
     answer: C
-    explanation: "A runway incursion is the incorrect presence of an aircraft, vehicle or person on the protected area of a surface designated for landing and take-off."
+    explanation: "A runway incursion is any case of an aircraft, vehicle or person being where it should not be on the protected area of a surface meant for take-off and landing."
     source: "TC AIM GEN 5.1 'runway incursion'"
   - id: ALQ-0231
     area: "ATC clearances, signals and procedures"
@@ -320,7 +320,7 @@ questions:
       A: "The pilot is declaring an emergency and gets priority"
       B: "The aircraft is below the CAR 602.88 reserve"
       C: "The pilot requests a direct routing"
-      D: "The flight is committed to land at a specific aerodrome and no further delay can be accepted; it is not an emergency"
+      D: "The flight must land at one particular aerodrome and cannot accept any more delay; it is not an emergency"
     answer: D
     explanation: "Minimum fuel is an advisory that an emergency is possible if there is undue delay; it does not give traffic priority. A fuel emergency is declared with 'MAYDAY MAYDAY MAYDAY FUEL'."
     source: "TC AIM RAC 1.7.3"

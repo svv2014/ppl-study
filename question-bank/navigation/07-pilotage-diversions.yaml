@@ -238,7 +238,7 @@ questions:
       C: "118.0 MHz"
       D: "121.5 MHz"
     answer: D
-    explanation: "The TC AIM says that, when beyond reception of an ATS facility, a pilot should broadcast on 121.5 MHz or 126.7 MHz, or both, for help from other pilots; control towers and FSSs also monitor 121.5 MHz during their hours. 122.75 and 123.2 MHz are not emergency frequencies."
+    explanation: "The TC AIM says that a pilot out of range of any ATS facility should call on 121.5 MHz, 126.7 MHz or both to get help from other pilots; towers and FSSs also listen on 121.5 MHz during their hours of operation. 122.75 and 123.2 MHz are not emergency frequencies."
     source: "TC AIM COM 1.4.2(d); TC AIM SAR 3.5"
   - id: NVQ-0191
     area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
@@ -406,7 +406,7 @@ questions:
       C: "An approved IFR navigation system"
       D: "A replacement for the magnetic compass"
     answer: B
-    explanation: "The TC AIM advises using VFR GNSS receivers only to supplement map reading in visual conditions, not as a replacement for current charts; current charts should be the primary reference for avoiding alert areas."
+    explanation: "The TC AIM advises treating a VFR GNSS receiver as an aid to map reading in visual conditions, not a substitute for current charts; the charts stay the main reference for keeping clear of alert areas."
     source: "TC AIM COM 5.11(f), (h)"
   - id: NVQ-0205
     area: "Pilotage, 1-in-60 rule, diversions and lost procedures"

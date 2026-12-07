@@ -130,7 +130,7 @@ questions:
       C: "200 KIAS"
       D: "100 KIAS"
     answer: D
-    explanation: "The TC AIM says SAE/ISO Type II fluids should be used on aircraft with rotation speeds above 100 KIAS, since they may not flow off in time at lower speeds. Any fluid must be approved by the aircraft manufacturer."
+    explanation: "The TC AIM says SAE/ISO Type II fluids are meant for aircraft that rotate above 100 KIAS, because at lower speeds the fluid may not shear off in time. Whatever fluid is used must be approved by the aircraft manufacturer."
     source: "TC AIM AIR 2.12.2"
   - id: GKQ-0248
     area: "Flight operations"

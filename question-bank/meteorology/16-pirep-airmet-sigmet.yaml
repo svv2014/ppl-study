@@ -113,7 +113,7 @@ questions:
       C: "It remains valid until the next day at 0000Z"
       D: "An AIRMET does not cancel itself; a cancellation message (CNL) must be issued"
     answer: D
-    explanation: "An AIRMET does not cancel itself automatically at the end of its validity period; a cancellation AIRMET with CNL must be issued. It is also cancelled if the phenomenon ends, worsens to SIGMET level or is included in a new GFA."
+    explanation: "An AIRMET does not expire on its own when its validity period ends; a cancelling AIRMET marked CNL has to be issued. It is also cancelled when the hazard ends, becomes bad enough for a SIGMET, or is covered in a new GFA."
     source: "TC AIM MET 5.13"
   - id: MTQ-0323
     area: "PIREP, AIRMET, SIGMET"

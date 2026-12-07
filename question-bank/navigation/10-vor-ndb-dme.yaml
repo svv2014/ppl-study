@@ -94,7 +94,7 @@ questions:
       C: "A voice recording of the station name only"
       D: "A continuous tone"
     answer: A
-    explanation: "VORs are identified by a three-letter location indicator keyed in Morse code at regular intervals."
+    explanation: "A VOR identifies itself with a three-letter location indicator sent in Morse code at regular intervals."
     source: "TC AIM COM 4.5(c)"
   - id: NVQ-0254
     area: "VOR, NDB/ADF and DME"

@@ -125,7 +125,7 @@ questions:
     area: "Radio theory and propagation"
     prompt: "Industry Canada testing found that handheld electronic calculators can interfere with ADF equipment in the 200–450 kHz range when within about:"
     choices:
-      A: "5 ft of the loop or sense antenna or lead-in cable"
+      A: "5 ft of the loop antenna, sense antenna or lead-in cable"
       B: "50 ft of the antenna"
       C: "1 inch of the antenna"
       D: "Any distance in the cabin"

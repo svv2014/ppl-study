@@ -94,7 +94,7 @@ questions:
     choices:
       A: "For taxiing and the initial take-off roll only"
       B: "For landing rollout only"
-      C: "It is not available for taxiing, the initial take-off roll or the landing rollout"
+      C: "It may not be used for taxiing, for the start of the take-off run or for the landing roll"
       D: "For all operations, as it is part of the declared landing distance"
     answer: C
     explanation: "Yellow chevrons mark a stopway (or blast pad); the area is not available for taxiing, the start of a take-off run or a landing rollout."
@@ -235,7 +235,7 @@ questions:
     area: "Aerodromes, markings, signs and lighting"
     prompt: "You have just exited the runway onto a taxiway whose centreline lights alternate green and yellow. What does that tell you?"
     choices:
-      A: "You have not yet passed the edge of the ILS critical/sensitive area or the runway-holding position, whichever is farther from the runway"
+      A: "You have not yet crossed the runway-holding position or the edge of the ILS critical/sensitive area, whichever lies farther from the runway"
       B: "You have reached the apron"
       C: "The taxiway is closed beyond this point"
       D: "You are on a high-speed exit cleared for 60 kt"

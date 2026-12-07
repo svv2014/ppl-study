@@ -34,7 +34,7 @@ questions:
       C: "At least 1,000 ft above the circuit"
       D: "At 2,000 ft AGL exactly"
     answer: B
-    explanation: "The crossover should be at least 500 ft above the highest circuit altitude in use, with descent made on the non-active side or well clear of the circuit."
+    explanation: "Cross over at least 500 ft above the highest circuit altitude being used, then descend either on the non-active side or well away from the circuit."
     source: "TC AIM RAC 4.5.2"
   - id: ALQ-0184
     area: "Aerodrome operations, circuits, MF and ATF"
@@ -65,12 +65,12 @@ questions:
     lesson: AL-006
     prompt: "A pilot doing continuous circuits at an uncontrolled aerodrome should begin the crosswind turn:"
     choices:
-      A: "beyond the departure end of the runway and within 300 ft of circuit altitude"
+      A: "past the departure end of the runway, once within 300 ft of circuit altitude"
       B: "at 500 ft AGL wherever the aircraft is"
       C: "immediately after lift-off"
       D: "only after reaching circuit altitude"
     answer: A
-    explanation: "The AIM recommends turning crosswind beyond the departure end of the runway and within 300 ft of circuit altitude, reaching circuit altitude before joining downwind."
+    explanation: "The AIM recommends making the crosswind turn past the departure end of the runway, once within 300 ft of circuit altitude, and being at circuit altitude before joining downwind."
     source: "TC AIM RAC 4.5.2"
   - id: ALQ-0187
     area: "Aerodrome operations, circuits, MF and ATF"
@@ -190,7 +190,7 @@ questions:
       C: "122.75 MHz"
       D: "The nearest tower frequency"
     answer: A
-    explanation: "VFR pilots en route in uncontrolled airspace (or VFR on an airway) should continuously monitor 126.7 MHz and broadcast position and intentions when practicable."
+    explanation: "A VFR pilot en route in uncontrolled airspace, or flying VFR on an airway, should keep a listening watch on 126.7 MHz and report position and intentions when practical."
     source: "TC AIM RAC 5.1, 4.5.6"
   - id: ALQ-0197
     area: "Aerodrome operations, circuits, MF and ATF"
@@ -258,7 +258,7 @@ questions:
     prompt: "Before taking off from or landing at any aerodrome, what must the pilot-in-command be satisfied of under CAR 602.96(2)?"
     choices:
       A: "That a flight plan has been filed"
-      B: "That there is no likelihood of collision with another aircraft or vehicle and that the aerodrome is suitable for the intended operation"
+      B: "That a collision with another aircraft or vehicle is unlikely and that the aerodrome suits the planned operation"
       C: "That the tower has issued a clearance"
       D: "That the windsock shows less than 10 kt"
     answer: B

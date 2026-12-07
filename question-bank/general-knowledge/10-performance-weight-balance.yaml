@@ -178,7 +178,7 @@ questions:
       C: "The CRFI is at least 0.4"
       D: "Nothing about whether runway conditions are acceptable"
     answer: D
-    explanation: "The TC AIM states that the absence of an RSC NOTAM in no way indicates that runway conditions are acceptable for operations. The pilot must seek current information."
+    explanation: "The TC AIM warns that having no RSC NOTAM does not mean the runway is fit for operations. The pilot must look for current information."
     source: "TC AIM AIR 1.6.5"
   - id: GKQ-0217
     area: "Performance and weight and balance"

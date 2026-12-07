@@ -70,7 +70,7 @@ questions:
       C: "Only directly in the core"
       D: "Only on the high-pressure (south) side"
     answer: B
-    explanation: "Jets stronger than 110 kt have significant turbulence in the sloping tropopause above the core, in the jet stream front below it and on the low-pressure side, normally the north side."
+    explanation: "With jets over 110 kt, expect significant turbulence above the core where the tropopause slopes, in the jet stream front under the core, and on the low-pressure side, which is usually the north side."
     source: "TC AIM AIR 2.10"
   - id: MTQ-0172
     area: "Turbulence, wind shear, mountain wave"
@@ -114,7 +114,7 @@ questions:
     prompt: "The intensity of mechanical turbulence over rough terrain depends on:"
     choices:
       A: "Only the amount of cloud"
-      B: "Wind speed, the roughness of the obstruction and the stability of the air"
+      B: "How strong the wind is, how rough the obstacle is and how stable the air is"
       C: "Only the temperature"
       D: "Only the time of day"
     answer: B
@@ -130,7 +130,7 @@ questions:
       C: "The shear zone has dissipated"
       D: "Absence of turbulence does not mean there is no wind shear"
     answer: D
-    explanation: "Turbulence results from wind shear, but not all shear zones are turbulent, so the absence of turbulence does not imply the absence of shear."
+    explanation: "Wind shear causes turbulence, but some shear zones are smooth. Not feeling turbulence does not mean there is no shear."
     source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (The Relationship Between Wind Shear and Turbulence)"
   - id: MTQ-0177
     area: "Turbulence, wind shear, mountain wave"
@@ -185,12 +185,12 @@ questions:
     lesson: MET-012
     prompt: "A pilot of a light aircraft without a flight management system encounters wind shear on final approach. The PIREP should state:"
     choices:
-      A: "The loss or gain of airspeed and the altitude at which it was encountered"
+      A: "The airspeed lost or gained and the altitude where it happened"
       B: "Only the aircraft registration"
       C: "The vertical speed at touchdown"
       D: "The wind velocity above and below the shear layer from the FMS"
     answer: A
-    explanation: "Pilots without FMS wind data should report wind shear by stating the loss or gain of airspeed and the altitude at which it was met; failing that, its general effect on the aircraft."
+    explanation: "A pilot without FMS wind data should report wind shear by giving the airspeed lost or gained and the altitude where it happened; if that is not possible, describe its general effect on the aircraft."
     source: "TC AIM MET 2.3"
   - id: MTQ-0182
     area: "Turbulence, wind shear, mountain wave"

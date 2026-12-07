@@ -22,7 +22,7 @@ questions:
       C: "180° or more with a speed below 3 kt"
       D: "60° or more but less than 180°, with a mean speed above 3 kt"
     answer: D
-    explanation: "The variation group is used when the direction varies by 60° or more and less than 180° and the mean speed exceeds 3 kt. VRB is used for speeds under 3 kt, or when variation is 180° or more."
+    explanation: "The variation group is added when the wind direction swings through at least 60° but less than 180° and the mean speed is more than 3 kt. VRB is used when the speed is below 3 kt, or when the swing is 180° or more."
     source: "TC AIM MET 8.2(b)"
   - id: MTQ-0246
     area: "METAR/SPECI decoding"
@@ -125,12 +125,12 @@ questions:
     lesson: MET-005
     prompt: "When is RVR included in a Canadian METAR?"
     choices:
-      A: "When prevailing visibility is 1 SM or less and/or the RVR is 6 000 ft or less"
+      A: "When prevailing visibility is no more than 1 SM, or the RVR is 6 000 ft or lower"
       B: "Whenever visibility is less than 3 SM"
       C: "Only at night"
       D: "Only when the pilot requests it"
     answer: A
-    explanation: "RVR is included if the prevailing visibility is 1 SM or less and/or the RVR is 6 000 ft or less."
+    explanation: "RVR is reported when the prevailing visibility is no more than 1 SM, or when the RVR itself is 6 000 ft or lower."
     source: "TC AIM MET 8.2, MET 1.1.5"
   - id: MTQ-0255
     area: "METAR/SPECI decoding"
@@ -214,7 +214,7 @@ questions:
       C: "No; remarks are in tenths, not oktas"
       D: "No; remark amounts can exceed 8 oktas when a higher layer is seen through transparencies in a lower one"
     answer: D
-    explanation: "Remarks give the type and amount of each layer in oktas; the total may exceed 8 if a higher layer is observed through transparencies in a lower layer."
+    explanation: "Remarks list each layer's type and amount in oktas. The amounts can add up to more than 8 when a higher layer can be seen through gaps in a lower one."
     source: "NAV CANADA Aviation Weather Services Guide (METAR Decode - remarks); TC AIM MET 8.2"
   - id: MTQ-0262
     area: "METAR/SPECI decoding"
@@ -310,7 +310,7 @@ questions:
       C: "Wind shear on all runways"
       D: "Calm wind"
     answer: A
-    explanation: "If wind information is missing, five forward slashes are placed in the wind field. Calm is 00000KT."
+    explanation: "Missing wind is shown as five slashes (/////) in the wind group. Calm is reported as 00000KT."
     source: "TC AIM MET 8.4.4 (Table 8.3)"
   - id: MTQ-0270
     area: "METAR/SPECI decoding"
@@ -322,7 +322,7 @@ questions:
       C: "The wind is strong along runway 06"
       D: "Wind shear is forecast within 5 NM of the airport"
     answer: A
-    explanation: "The wind shear group reports low-level wind shear within 1 500 ft AGL along the take-off or approach path of the designated runway; WS ALL RWY covers all runways."
+    explanation: "The wind shear group reports low-level wind shear within 1 500 ft AGL on the take-off or approach path of the named runway; WS ALL RWY means every runway."
     source: "TC AIM MET 8.2"
   - id: MTQ-0271
     area: "METAR/SPECI decoding"

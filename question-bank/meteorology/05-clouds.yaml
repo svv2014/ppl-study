@@ -106,7 +106,7 @@ questions:
       C: "A warm front approaching"
       D: "A strong downdraft just to the lee of the mountaintop"
     answer: D
-    explanation: "The waterfall effect of a cap cloud is caused by subsidence and often signifies a strong downdraft just to the lee of the summit."
+    explanation: "When a cap cloud seems to pour down the lee slope like a waterfall, that is subsidence, and it often points to a strong downdraft just downwind of the summit."
     source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Clouds Associated with Lee Waves)"
   - id: MTQ-0085
     area: "Clouds: types, formation, lifting"
@@ -154,7 +154,7 @@ questions:
       C: "There is a strong inversion at the cloud top with no moisture"
       D: "A thunderstorm is developing below"
     answer: A
-    explanation: "A glory is only visible when there are liquid water droplets in the cloud. If the temperature at cloud level is below freezing, icing will occur in that cloud."
+    explanation: "You can only see a glory when the cloud contains liquid water droplets. If the cloud is colder than freezing, those droplets are supercooled and the cloud will produce icing."
     source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (The Glory: A Warning Sign for Aircraft Icing)"
   - id: MTQ-0089
     area: "Clouds: types, formation, lifting"

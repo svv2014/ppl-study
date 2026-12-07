@@ -238,7 +238,7 @@ questions:
       C: "At the -10°C level"
       D: "Between 0°C and -15°C"
     answer: A
-    explanation: "To avoid the most critical icing, penetrate at an altitude below the freezing level or above the level of -15°C."
+    explanation: "To stay out of the worst icing, go through at an altitude that is either below the freezing level or colder than -15°C."
     source: "TC AIM AIR 2.7.2"
   - id: MTQ-0208
     area: "Icing, freezing rain, frost"
@@ -250,5 +250,5 @@ questions:
       C: "2°C higher than with AVGAS"
       D: "20°C higher than with AVGAS"
     answer: D
-    explanation: "Because MOGAS is more volatile, it is more prone to carburetor icing; in severe cases ice may form at OATs up to 20°C higher than with AVGAS."
+    explanation: "MOGAS is more volatile, so carburetor icing is more likely with it; in bad cases ice can form at outside air temperatures as much as 20°C warmer than with AVGAS."
     source: "TC AIM AIR 2.3"

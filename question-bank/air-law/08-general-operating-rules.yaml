@@ -46,7 +46,7 @@ questions:
       C: "Whichever has the other on its right"
       D: "Both turn left"
     answer: B
-    explanation: "A power-driven aircraft gives way to an aircraft seen to be towing gliders or other objects or carrying a slung load."
+    explanation: "A power-driven aircraft must give way to an aircraft that it can see is towing a glider or another object, or that is carrying a slung load."
     source: "CAR 602.19(2)(d)"
   - id: ALQ-0160
     area: "General operating rules"

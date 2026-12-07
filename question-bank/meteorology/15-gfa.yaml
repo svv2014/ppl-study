@@ -34,7 +34,7 @@ questions:
       C: "In the comments box of the final (12-hour) clouds and weather chart, covering a further 12 hours"
       D: "On the icing chart, covering 24 hours"
     answer: C
-    explanation: "An IFR outlook for an additional 12-hour period is included in the comments box of the final clouds and weather chart."
+    explanation: "The comments box on the last clouds and weather chart gives an IFR outlook covering a further 12 hours."
     source: "TC AIM MET 4.2, MET 4.9"
   - id: MTQ-0298
     area: "Graphic Area Forecast (GFA)"
@@ -106,7 +106,7 @@ questions:
       C: "10 kt"
       D: "30 kt"
     answer: A
-    explanation: "Forecast surface winds with a sustained speed of at least 20 kt are shown by barbs; weaker winds may be shown at the forecaster's discretion when strong gusts are expected to cause moderate mechanical turbulence."
+    explanation: "Barbs show forecast surface winds with a sustained speed of 20 kt or more. Lighter winds may also be drawn, at the forecaster's discretion, when strong gusts are expected to produce moderate mechanical turbulence."
     source: "TC AIM MET 4.11"
   - id: MTQ-0304
     area: "Graphic Area Forecast (GFA)"
@@ -183,7 +183,7 @@ questions:
   - id: MTQ-0310
     area: "Graphic Area Forecast (GFA)"
     lesson: MET-007
-    prompt: "The GFA comments box contains the standard phrase 'CB TCU AND ACC IMPLY SIG TURB AND ICE. CB IMPLIES L LVL WS'. A pilot should therefore assume that wherever CB are forecast:"
+    prompt: "In the GFA comments box, the standard wording says CB TCU AND ACC IMPLY SIG TURB AND ICE, and adds that CB implies low-level wind shear. Wherever CB is forecast, a pilot should assume that:"
     choices:
       A: "Turbulence and icing will be shown separately on the icing chart"
       B: "Significant turbulence, icing and low-level wind shear are implied even if not separately shown"

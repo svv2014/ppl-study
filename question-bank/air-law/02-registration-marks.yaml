@@ -124,7 +124,7 @@ questions:
       C: "6 months after the day on which it was reserved"
       D: "5 years after the day on which it was reserved"
     answer: A
-    explanation: "A reservation of a registration mark expires 12 months after the day the mark was reserved; an issued mark is likewise cancelled if the aircraft is not registered in Canada within 12 months."
+    explanation: "A reserved registration mark lapses 12 months after the reservation date. A mark that has been issued is also cancelled if the aircraft has not been registered in Canada within 12 months."
     source: "CAR 202.02(2), (3)"
   - id: ALQ-0022
     area: "Aircraft registration and marks"
@@ -154,7 +154,7 @@ questions:
     choices:
       A: "When the owner holds the bill of sale, regardless of who operates it"
       B: "When the owner is the pilot-in-command on most flights"
-      C: "When the owner has complete responsibility for the operation and maintenance of the aircraft"
+      C: "When the owner is fully responsible for both operating and maintaining the aircraft"
       D: "When the aircraft is based at an aerodrome the owner operates"
     answer: C
     explanation: "CAR 202.35(3) ties legal custody and control to complete responsibility for operation and maintenance, which is why a lease can move registration to the lessee."

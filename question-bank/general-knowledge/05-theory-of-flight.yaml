@@ -315,7 +315,7 @@ questions:
   - id: GKQ-0112
     area: "Theory of flight"
     lesson: GK-012
-    prompt: "Frost with the roughness of medium or coarse sandpaper on the leading edge and upper surface of a wing can, according to test data in the TC AIM:"
+    prompt: "According to test data in the TC AIM, frost as rough as medium or coarse sandpaper on a wing's leading edge and upper surface can:"
     choices:
       A: "Reduce lift by about 3% with no change in drag"
       B: "Reduce drag, because frost is smoother than paint"

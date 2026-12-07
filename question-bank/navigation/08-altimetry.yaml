@@ -135,7 +135,7 @@ questions:
   - id: NVQ-0218
     area: "Altimetry: pressure and density altitude, altimeter errors"
     lesson: "NAV-012"
-    prompt: "A pilot flies from an area of high pressure to an area of low pressure without resetting the altimeter. The altimeter will:"
+    prompt: "A pilot flies out of a high-pressure area into a low-pressure area and does not reset the altimeter. The altimeter will:"
     choices:
       A: "Read higher than the actual altitude"
       B: "Read lower than the actual altitude"

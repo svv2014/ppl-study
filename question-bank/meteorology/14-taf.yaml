@@ -66,11 +66,11 @@ questions:
     prompt: "A TAF wind group reads 22015G28KT. When is the G (gust) value added in a TAF?"
     choices:
       A: "When gusts exceed the mean by 5 kt or more"
-      B: "When the maximum gust is forecast to exceed the mean speed by 10 kt or more"
+      B: "When the peak gust is expected to be 10 kt or more above the mean speed"
       C: "Whenever the mean wind is above 15 kt"
       D: "Only when thunderstorms are forecast"
     answer: B
-    explanation: "In a TAF, G and the gust speed are added if the maximum gust is forecast to exceed the mean speed by 10 kt or more. (The METAR observation threshold is 5 kt.)"
+    explanation: "A TAF adds G and a gust speed when the peak gust is expected to be 10 kt or more above the mean speed. (In a METAR the observed threshold is 5 kt.)"
     source: "TC AIM MET 7.3"
   - id: MTQ-0279
     area: "TAF"
@@ -147,14 +147,14 @@ questions:
   - id: MTQ-0285
     area: "TAF"
     lesson: MET-006
-    prompt: "A TAF reads: VRB03KT 1/4SM -RA FG BKN003 OVC007 BECMG 3012/3014 4SM -DZ BR OVC007. What is the forecast wind after 1400Z?"
+    prompt: "A TAF reads: VRB03KT 1/2SM -RA FG BKN004 OVC008 BECMG 0612/0614 3SM -DZ BR OVC008. What is the forecast wind after 1400Z?"
     choices:
       A: "Unknown; the TAF is incomplete"
       B: "Whatever the latest METAR shows"
       C: "Variable at 3 kt, unchanged because wind is not mentioned after BECMG"
       D: "Calm, because no wind is given"
     answer: C
-    explanation: "Any element not indicated in the BECMG group remains as in the previous period. Here only visibility, weather and sky change; the BKN003 layer no longer exists after 1400Z."
+    explanation: "Any element not indicated in the BECMG group remains as in the previous period. Here only visibility, weather and sky change; the BKN004 layer no longer exists after 1400Z."
     source: "TC AIM MET 7.3"
   - id: MTQ-0286
     area: "TAF"

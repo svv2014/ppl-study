@@ -75,7 +75,7 @@ questions:
   - id: ALQ-0057
     area: "Licensing, medical and recency"
     lesson: AL-012
-    prompt: "To exercise the privileges of a PPL, a pilot must have acted as pilot-in-command or co-pilot of an aircraft within the preceding:"
+    prompt: "To use the privileges of a PPL, a pilot must have flown as pilot-in-command or co-pilot at some time in the preceding:"
     choices:
       A: "5 years"
       B: "2 years"
@@ -154,7 +154,7 @@ questions:
       C: "No; the take-offs and landings must be in the same category and class as the aircraft flown (or an approved simulator of that category and class)"
       D: "No, because helicopter landings are only valid for 90 days"
     answer: C
-    explanation: "Passenger recency must be in the same category and class as the aircraft, or in a Level B, C or D full-flight simulator of that category and class. A helicopter is a different category from an aeroplane."
+    explanation: "The take-offs and landings for passenger recency must be done in an aircraft of the same category and class, or in a Level B, C or D full-flight simulator representing that category and class. A helicopter is not the same category as an aeroplane."
     source: "CAR 401.05(2)(b)(i)"
   - id: ALQ-0064
     area: "Licensing, medical and recency"

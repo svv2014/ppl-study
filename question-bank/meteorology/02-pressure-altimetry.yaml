@@ -22,7 +22,7 @@ questions:
       C: "4 hPa, from a reference value of 1 000 hPa"
       D: "2 hPa, from a reference value of 1 013 hPa"
     answer: C
-    explanation: "Isobars are drawn at 4 hPa intervals from a reference value of 1 000 hPa (for example 996, 1 000, 1 004)."
+    explanation: "Isobars are spaced every 4 hPa, counted from 1 000 hPa (so 996, 1 000, 1 004 and so on)."
     source: "TC AIM MET 4.11; NAV CANADA Aviation Weather Services Guide (Surface Analysis Chart)"
   - id: MTQ-0020
     area: "Pressure, isobars, highs and lows, altimetry errors"
@@ -46,7 +46,7 @@ questions:
       C: "Roughly parallel to the isobars, clockwise around highs and counter-clockwise around lows"
       D: "Straight across the isobars from high to low pressure"
     answer: C
-    explanation: "The TC AIM states that winds at 2 000 ft AGL blow roughly parallel to the isobars, clockwise around highs and counter-clockwise around lows."
+    explanation: "The TC AIM says that at 2 000 ft AGL the wind runs nearly parallel to the isobars, turning clockwise around highs and counter-clockwise around lows."
     source: "TC AIM MET 10.0"
   - id: MTQ-0022
     area: "Pressure, isobars, highs and lows, altimetry errors"
@@ -154,7 +154,7 @@ questions:
       C: "1 000 ft"
       D: "3 000 ft"
     answer: D
-    explanation: "The pressure drop in a mountain wave combined with non-standard temperatures may result in an altimeter over-reading by as much as 3 000 ft, so ground clearance near ridges can be much less than indicated."
+    explanation: "Lower pressure in a mountain wave, together with non-standard temperature, can make the altimeter read up to 3 000 ft too high, so the real clearance over a ridge can be far less than indicated."
     source: "TC AIM AIR 1.5.8"
   - id: MTQ-0031
     area: "Pressure, isobars, highs and lows, altimetry errors"

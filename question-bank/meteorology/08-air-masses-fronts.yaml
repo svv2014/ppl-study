@@ -22,7 +22,7 @@ questions:
       C: "Tropical oceans"
       D: "Large desert areas"
     answer: B
-    explanation: "Source regions are large areas of uniform surface: ice or snow covered polar regions, cold northern oceans, tropical oceans or large deserts. A valley is far too small and varied."
+    explanation: "Air masses form over very large, uniform surfaces such as polar ice or snow, cold northern oceans, tropical oceans or big deserts. A valley is much too small and varied."
     source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Air Masses)"
   - id: MTQ-0143
     area: "Air masses, fronts, depressions, troughs and ridges"
@@ -58,7 +58,7 @@ questions:
       C: "The leading edge of advancing cold air"
       D: "The trailing edge of retreating cold air, which is being replaced by warm air"
     answer: D
-    explanation: "At a warm front the cold air is retreating and being replaced by warm air; the front is the trailing edge of the cold air."
+    explanation: "At a warm front, warm air moves in to replace cold air that is pulling back; the front marks the back edge of the cold air."
     source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Fronts)"
   - id: MTQ-0146
     area: "Air masses, fronts, depressions, troughs and ridges"
@@ -94,7 +94,7 @@ questions:
       C: "The speed of the jet stream above it"
       D: "The motion of the cold air nearly perpendicular to the front"
     answer: D
-    explanation: "Frontal movement depends on the motion of the cold air nearly perpendicular to the front, at the surface and aloft. The motion of the warm air does not affect it; winds parallel to the front make it slow or quasi-stationary."
+    explanation: "How a front moves depends on how the cold air moves across it (the component roughly at right angles to the front), both at the surface and aloft. The warm air's motion does not decide it, and winds blowing along the front leave it slow-moving or quasi-stationary."
     source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Fronts)"
   - id: MTQ-0149
     area: "Air masses, fronts, depressions, troughs and ridges"
@@ -154,7 +154,7 @@ questions:
       C: "The steady precipitation to end, followed by a slow reduction in cloud cover"
       D: "A line of thunderstorms"
     answer: C
-    explanation: "Passage of a shallow front such as a warm front is usually marked by the end of the steady precipitation followed by a slow reduction in cloud. Rapid, dramatic improvement is typical behind cold fronts."
+    explanation: "After a shallow front such as a warm front passes, the steady precipitation usually stops and the cloud then clears slowly. Fast, sharp improvement is more typical behind a cold front."
     source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Frontal Weather)"
   - id: MTQ-0154
     area: "Air masses, fronts, depressions, troughs and ridges"
@@ -190,7 +190,7 @@ questions:
       C: "50 to 300 miles ahead of a fast-moving cold front"
       D: "Only over mountain ranges at night"
     answer: C
-    explanation: "Squall lines are most often found 50 to 300 miles ahead of a fast-moving cold front, but can also form in troughs, convergence zones, along mountain ranges and along sea breeze fronts."
+    explanation: "Squall lines usually form 50 to 300 miles in front of a fast-moving cold front, but they can also develop in troughs, convergence zones, along mountain ranges and along sea breeze fronts."
     source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Squall Line Thunderstorms)"
   - id: MTQ-0157
     area: "Air masses, fronts, depressions, troughs and ridges"
@@ -214,7 +214,7 @@ questions:
       C: "Two highs merge"
       D: "A warm front overtakes a stationary front"
     answer: B
-    explanation: "The cold air behind the cold front is colder and denser than the cool air ahead of the warm front, so it undercuts both, forcing the warm sector aloft; the low is then at maximum intensity."
+    explanation: "Behind the cold front the air is colder and denser than the cool air in front of the warm front, so it pushes under both and lifts the warm sector off the ground; at this stage the low is at its strongest."
     source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Frontal Waves and Occlusions)"
   - id: MTQ-0159
     area: "Air masses, fronts, depressions, troughs and ridges"

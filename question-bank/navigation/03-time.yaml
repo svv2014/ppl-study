@@ -112,14 +112,14 @@ questions:
     source: "TC AIM GEN 1.5.3"
   - id: NVQ-0061
     area: "Time: UTC, time zones, sunrise and sunset"
-    prompt: "Morning civil twilight begins when the centre of the sun's disc is how far below the horizon?"
+    prompt: "How far below the horizon is the centre of the sun's disc when morning civil twilight begins?"
     choices:
       A: "12°"
       B: "18°"
       C: "6°"
       D: "3°"
     answer: C
-    explanation: "Civil twilight begins in the morning when the centre of the sun is 6° below the horizon and ends at sunrise. 12° and 18° define nautical and astronomical twilight."
+    explanation: "Morning civil twilight starts when the sun's centre is 6° below the horizon and lasts until sunrise. Nautical twilight uses 12° and astronomical twilight uses 18°."
     source: "TC AIM GEN 1.5.2"
   - id: NVQ-0062
     area: "Time: UTC, time zones, sunrise and sunset"
@@ -138,10 +138,10 @@ questions:
     choices:
       A: "The time between sunset and sunrise"
       B: "One hour after sunset to one hour before sunrise"
-      C: "The time between the end of evening civil twilight and the beginning of morning civil twilight"
+      C: "From the end of evening civil twilight until morning civil twilight begins"
       D: "The time when the sun is more than 18° below the horizon"
     answer: C
-    explanation: "CAR 101.01 defines night as the period between the end of evening civil twilight and the beginning of morning civil twilight, so night starts roughly 25 minutes after sunset, not at sunset."
+    explanation: "Under CAR 101.01, night lasts from the end of evening civil twilight until morning civil twilight begins, so night starts about 25 minutes after sunset, not at sunset."
     source: "CAR 101.01"
   - id: NVQ-0064
     area: "Time: UTC, time zones, sunrise and sunset"
