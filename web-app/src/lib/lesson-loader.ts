@@ -39,8 +39,6 @@ const RERECORD_NOTE =
 const AUDIO_OUTDATED: string[] = [
   // Re-recording in progress after the 2026-12-06 corrections; remove ids as each new file
   // is published (docs/audio-standards.md, "Re-recording after a content correction").
-  'MET-001', 'MET-002', 'MET-003', 'MET-004', 'MET-005', 'MET-006', 'MET-007', 'MET-008',
-  'MET-009', 'MET-010', 'MET-011', 'MET-012', 'MET-014',
   'ROC-001', 'ROC-002', 'ROC-003', 'ROC-004', 'ROC-005', 'ROC-006', 'ROC-007', 'ROC-008',
   'ROC-009',
 ];

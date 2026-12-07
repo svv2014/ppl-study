@@ -6,7 +6,7 @@ slug: taf-decoding
 title: "TAF Decoding"
 duration_min: 20
 status: complete
-audio: https://media.suprun.workers.dev/ppl/lessons/meteorology/006-taf-decoding.m4a
+audio: https://media.suprun.workers.dev/ppl/lessons/meteorology/006-taf-decoding.m4a?v=2
 visual: /visuals/met006-taf-decoding.html
 sources:
   - TP 12880E Chapter 8
