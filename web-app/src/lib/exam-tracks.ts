@@ -98,7 +98,9 @@ export const EXAM_TRACKS: ExamTrack[] = [
     heroHeadingAccent: 'PPL written',
     heroSubtitle: 'Structured lessons covering PSTAR and the full Transport Canada syllabus. Audio-first, exam-weighted.',
     credibilityTag: 'Covers PSTAR & PPL written exam',
-    lessonFilter: () => true,
+    // The four PPAER subjects only; CPL, helicopter, night and radio have their own tracks.
+    lessonFilter: (l) =>
+      l.topic === 'air-law' || l.topic === 'navigation' || l.topic === 'meteorology' || l.topic === 'general-knowledge',
     playlistTopics: ['air-law', 'navigation', 'meteorology', 'general-knowledge'] as const,
     playlistHeading: 'Study Playlist',
   },

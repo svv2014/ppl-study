@@ -626,6 +626,8 @@ function FinalExamContent({ seedValue }: { seedValue?: number }) {
   // ---- Results phase ----
   if (phase === 'results' && examResult) {
     const missed = examResult.perQuestion.filter((pq) => !pq.isCorrect);
+    const choiceText = (questionId: string, key: string) =>
+      questions.find((q) => q.id === questionId)?.choices[key] ?? '';
 
     return (
       <Container id="main-content" tabIndex={-1} maxWidth="md" sx={{ py: 4 }}>
@@ -701,17 +703,25 @@ function FinalExamContent({ seedValue }: { seedValue?: number }) {
                   <Typography variant="body2" sx={{ mb: 0.5 }}>
                     {pq.prompt}
                   </Typography>
-                  <Typography variant="caption" color="text.secondary" sx={{ display: 'block', mb: 1 }}>
-                    Your answer: {pq.userAnswer || '(none)'} · Correct: {pq.correctAnswer}
+                  <Typography variant="caption" color="text.secondary" sx={{ display: 'block', mb: 0.5 }}>
+                    Your answer: {pq.userAnswer ? `${pq.userAnswer}. ${choiceText(pq.questionId, pq.userAnswer)}` : '(none)'}
                   </Typography>
-                  <Button
-                    component={RouterLink}
-                    to={`/lessons/${pq.lessonTopic}/${pq.lessonSlug}`}
-                    size="small"
-                    variant="outlined"
-                  >
-                    Review Lesson
-                  </Button>
+                  <Typography variant="body2" color="success.main" sx={{ mb: 0.5 }}>
+                    Correct: {pq.correctAnswer}. {choiceText(pq.questionId, pq.correctAnswer)}
+                  </Typography>
+                  <Typography variant="body2" color="text.secondary" sx={{ mb: 1 }}>
+                    {pq.explanation}
+                  </Typography>
+                  {pq.lessonSlug && (
+                    <Button
+                      component={RouterLink}
+                      to={`/lessons/${pq.lessonTopic}/${pq.lessonSlug}`}
+                      size="small"
+                      variant="outlined"
+                    >
+                      Review Lesson
+                    </Button>
+                  )}
                 </Box>
               ))}
             </Box>

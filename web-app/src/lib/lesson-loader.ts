@@ -120,6 +120,20 @@ export function getAllLessons(): Lesson[] {
   return _cache;
 }
 
+/**
+ * The lesson body as a learner should read it. The files open with a production header
+ * ("# Lesson AL-003 …", Section / Lesson number / Estimated time / Source, then
+ * "## Narration Script") that the audio tooling needs but that reads as boilerplate on the
+ * page, and close with "*End of Lesson …*". Both are dropped for display only; the files
+ * are unchanged (the narration script and the iPhone importer rely on them).
+ */
+export function displayBody(body: string): string {
+  return body
+    .replace(/^# Lesson [^\n]*\n[\s\S]*?^## Narration Script[ \t]*\n/m, '')
+    .replace(/\n\*End of Lesson[^\n]*\*\s*$/, '\n')
+    .trimStart();
+}
+
 export function getLessonBySlug(topic: string, slug: string): Lesson | undefined {
   return getAllLessons().find((l) => l.topic === topic && l.slug === slug);
 }

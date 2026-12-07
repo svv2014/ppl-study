@@ -13,7 +13,7 @@ import type { LessonScore } from '../components/LessonCompleteScreen';
 import LessonPrevNext from '../components/LessonPrevNext';
 import LessonProgressBar from '../components/LessonProgressBar';
 import SourceList from '../components/SourceList';
-import { getLessonBySlug, getAdjacentLessons, getLessonsByTopic } from '../lib/lesson-loader';
+import { getLessonBySlug, getAdjacentLessons, getLessonsByTopic, displayBody } from '../lib/lesson-loader';
 import { useProgress } from '../lib/progress';
 import { recordCheckin } from '../lib/checkins';
 import { useExamTrack } from '../context/ExamTrackContext';
@@ -242,7 +242,7 @@ export default function LessonDetail() {
       <Divider sx={{ mb: 3 }} />
 
       <Box sx={{ '& ul, & ol': { pl: 3 } }}>
-        <Markdown options={mdOptions}>{lesson.body}</Markdown>
+        <Markdown options={mdOptions}>{displayBody(lesson.body)}</Markdown>
       </Box>
 
       <SourceList sources={lesson.sources} />

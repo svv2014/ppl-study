@@ -35,10 +35,11 @@ function renderAccentedHeading(heading: string, accent: string) {
 }
 
 const TOPIC_CONFIG = [
-  { key: 'air-law' as const, code: 'AL', label: 'Air Law', weight: 0.30 },
-  { key: 'navigation' as const, code: 'NAV', label: 'Navigation', weight: 0.25 },
-  { key: 'meteorology' as const, code: 'MET', label: 'Meteorology', weight: 0.25 },
-  { key: 'general-knowledge' as const, code: 'GK', label: 'General Knowledge', weight: 0.20 },
+  // Same split as the mock exam (TOPIC_WEIGHTS in lib/final-exam.ts).
+  { key: 'air-law' as const, code: 'AL', label: 'Air Law', weight: 0.20 },
+  { key: 'navigation' as const, code: 'NAV', label: 'Navigation', weight: 0.20 },
+  { key: 'meteorology' as const, code: 'MET', label: 'Meteorology', weight: 0.30 },
+  { key: 'general-knowledge' as const, code: 'GK', label: 'General Knowledge', weight: 0.30 },
 ];
 
 function SectionHead({ title, meta }: { title: string; meta: string }) {
@@ -212,7 +213,7 @@ export default function Home() {
         <CheckinHeatmap />
 
         {/* Topic Coverage */}
-        <SectionHead title="Topic Coverage · Study Weight" meta="60% needed in each" />
+        <SectionHead title="Topic Coverage · Exam Weight" meta="60% needed in each" />
         <TopicCoverageGrid stats={topicStats} />
 
         {/* SRS Review Queue */}

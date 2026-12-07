@@ -3,6 +3,7 @@ import { scoreQuiz } from './quiz';
 import { getAllLessons } from './lesson-loader';
 import { TOPIC_LABELS } from './curriculum';
 import { getTrack } from './exam-tracks';
+import { getBankQuestions, getAllLessonsById } from './exam-sources';
 
 export type { QuizResult } from './quiz';
 
@@ -49,16 +50,17 @@ export interface ExamResult {
 }
 
 /**
- * Share of the mock exam drawn from each subject. Transport Canada does not publish how the
- * 100 PPAER questions split across subjects (TP 12880, 6th ed., May 2025), so this is a study
- * split, not an official one. What TC does publish is the pass rule: 60% overall AND 60% in each
- * of the four subjects (see SUBJECT_PASS_PERCENT).
+ * Share of the mock exam drawn from each subject. TP 12880 (6th ed., May 2025) does not state
+ * how the 100 PPAER questions split, but it does publish the supplementary exam for each
+ * subject: Air Law 20, Navigation 20, Meteorology 30, General Knowledge 30 questions, which add
+ * up to the 100 of the main exam. The mock exam uses that split. The pass rule is 60% overall
+ * AND 60% in each subject (see SUBJECT_PASS_PERCENT).
  */
 export const TOPIC_WEIGHTS: Record<string, number> = {
-  'air-law': 30,
-  'navigation': 25,
-  'meteorology': 25,
-  'general-knowledge': 20,
+  'air-law': 20,
+  'navigation': 20,
+  'meteorology': 30,
+  'general-knowledge': 30,
 };
 
 export const PASS_PERCENT = 60;
@@ -134,6 +136,24 @@ export function buildExamPool(totalCount: number, seed?: number): ExamQuestion[]
         lessonTopic: lesson.topic,
       });
     }
+  }
+
+  // The practice bank (question-bank/<subject>/*.yaml). A bank question links to the lesson
+  // that teaches it when it names one, so "Review lesson" still works.
+  const lessonsById = getAllLessonsById();
+  for (const q of getBankQuestions()) {
+    if (!byTopic[q.subject]) byTopic[q.subject] = [];
+    const lesson = q.lesson ? lessonsById.get(q.lesson) : undefined;
+    byTopic[q.subject].push({
+      id: q.id,
+      prompt: q.prompt,
+      choices: q.choices,
+      answer: q.answer,
+      explanation: q.explanation,
+      lessonId: lesson?.id ?? '',
+      lessonSlug: lesson?.slug ?? '',
+      lessonTopic: q.subject,
+    });
   }
 
   const topics = Object.keys(TOPIC_WEIGHTS);
