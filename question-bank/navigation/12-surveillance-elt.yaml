@@ -1,0 +1,222 @@
+subject: navigation
+questions:
+  - id: NVQ-0286
+    area: "Transponder, ADS-B, radar, TCAS and ELT"
+    prompt: "Unless assigned another code, what transponder code should a VFR pilot select when flying at 9 500 ft ASL?"
+    choices:
+      A: "1400"
+      B: "1000"
+      C: "1200"
+      D: "2000"
+    answer: C
+    explanation: "VFR in low-level airspace uses Mode A code 1200 at or below 12 500 ft ASL and 1400 above 12 500 ft ASL. 1000 and 2000 are IFR codes."
+    source: "TC AIM COM 8.4"
+  - id: NVQ-0287
+    area: "Transponder, ADS-B, radar, TCAS and ELT"
+    prompt: "A VFR pilot climbs from 10 500 ft to 14 000 ft ASL with no assigned code. When should the code be changed from 1200 to 1400?"
+    choices:
+      A: "Before starting the climb"
+      B: "On leaving 12 500 ft ASL"
+      C: "On reaching 14 000 ft"
+      D: "It should not be changed"
+    answer: B
+    explanation: "When climbing above 12 500 ft, a VFR pilot keeps 1200 until departing 12 500 ft ASL, then selects 1400; descending, 1200 is selected on reaching 12 500 ft."
+    source: "TC AIM COM 8.4 (Note 1)"
+  - id: NVQ-0288
+    area: "Transponder, ADS-B, radar, TCAS and ELT"
+    prompt: "Unless directed otherwise by ATC, a transponder-equipped glider should squawk:"
+    choices:
+      A: "1202"
+      B: "1200"
+      C: "1000"
+      D: "7600"
+    answer: A
+    explanation: "Gliders with transponders should use Mode A code 1202 at all times, with Mode C if capable, unless ATC directs otherwise."
+    source: "TC AIM COM 8.4 (Note 2)"
+  - id: NVQ-0289
+    area: "Transponder, ADS-B, radar, TCAS and ELT"
+    prompt: "A pilot must change the transponder from code 1700 to code 7100. What is the correct technique?"
+    choices:
+      A: "Select STANDBY, then dial 7100"
+      B: "Change to 1100 first, then to 7100"
+      C: "Change to 7700 first, then to 7100"
+      D: "Turn the transponder off, dial 7100 and turn it back on"
+    answer: B
+    explanation: "To avoid triggering alarms, avoid passing through 7500, 7600 or 7700: go 1700 → 1100 → 7100. Selecting STANDBY while changing codes causes the target to be lost from the ATS display."
+    source: "TC AIM COM 8.1"
+  - id: NVQ-0290
+    area: "Transponder, ADS-B, radar, TCAS and ELT"
+    prompt: "When should the transponder normally be switched from STANDBY to ON (or NORMAL) for departure?"
+    choices:
+      A: "Before engine start"
+      B: "As late as practicable before takeoff, normally on entering the active runway"
+      C: "At the start of taxi"
+      D: "Only after reaching 1 000 ft AGL"
+    answer: B
+    explanation: "Pilots should squawk STANDBY while taxiing, select ON as late as practicable before takeoff (on entering the runway), and return to STANDBY or OFF after exiting the runway, unless MLAT procedures say otherwise."
+    source: "TC AIM COM 8.1"
+  - id: NVQ-0291
+    area: "Transponder, ADS-B, radar, TCAS and ELT"
+    prompt: "A pilot hears 'SQUAWK IDENT'. What should be done?"
+    choices:
+      A: "Change to code 7700"
+      B: "Read back the transponder code only"
+      C: "Press the IDENT button on the transponder"
+      D: "Select Mode C off"
+    answer: C
+    explanation: "SQUAWK IDENT means engage the identification feature. IDENT should be used only when requested by ATS."
+    source: "TC AIM COM 8.5"
+  - id: NVQ-0292
+    area: "Transponder, ADS-B, radar, TCAS and ELT"
+    prompt: "ATC compares the Mode C readout with the altitude a pilot reports. When is the readout considered invalid?"
+    choices:
+      A: "When the difference is more than 50 ft"
+      B: "When the difference is 300 ft or more"
+      C: "When the difference is more than 100 ft"
+      D: "Only when the difference exceeds 500 ft"
+    answer: B
+    explanation: "A readout is valid if it differs from the reported altitude by no more than 200 ft and invalid if the difference is 300 ft or more."
+    source: "TC AIM COM 8.5"
+  - id: NVQ-0293
+    area: "Transponder, ADS-B, radar, TCAS and ELT"
+    prompt: "Which airspace is transponder airspace under CAR 601.03?"
+    choices:
+      A: "All controlled airspace in Canada"
+      B: "All Class A, B and C airspace, and Class D or E airspace specified as transponder airspace"
+      C: "All airspace above 3 000 ft AGL"
+      D: "Class A airspace only"
+    answer: B
+    explanation: "Transponder airspace is all Class A, B and C airspace plus any Class D or E airspace so specified, including Class E from 10 000 to 12 500 ft ASL within radar coverage."
+    source: "TC AIM COM 8.2; CAR 601.03"
+  - id: NVQ-0294
+    area: "Transponder, ADS-B, radar, TCAS and ELT"
+    prompt: "An aircraft's transponder fails during a flight in airspace where one is mandatory, and no MEL applies. Under CAR 605.35, the pilot may:"
+    choices:
+      A: "Continue to the next aerodrome of intended landing, then complete the schedule or go for repair under an ATC clearance"
+      B: "Continue the entire planned itinerary without any clearance"
+      C: "Not continue; an immediate landing is required"
+      D: "Continue only if flying VFR at night"
+    answer: A
+    explanation: "CAR 605.35(2)(b) allows flight to the next aerodrome of intended landing and, after that, flight in accordance with an ATC clearance to complete the schedule or go to maintenance."
+    source: "CAR 605.35(2)(b); TC AIM COM 8.1"
+  - id: NVQ-0295
+    area: "Transponder, ADS-B, radar, TCAS and ELT"
+    prompt: "Which statement about primary surveillance radar (PSR) is correct?"
+    choices:
+      A: "It requires the aircraft to have a working transponder"
+      B: "It detects reflected energy and does not rely on information transmitted by the aircraft"
+      C: "It provides the aircraft's altitude automatically"
+      D: "It uses the aircraft's GNSS position"
+    answer: B
+    explanation: "PSR computes range and azimuth from reflected radio energy; it is passive with respect to the aircraft. SSR needs a transponder; ADS-B uses the aircraft's own position."
+    source: "TC AIM COM 7.1"
+  - id: NVQ-0296
+    area: "Transponder, ADS-B, radar, TCAS and ELT"
+    prompt: "Secondary surveillance radar (SSR) interrogates and receives replies on which frequencies?"
+    choices:
+      A: "Transmits on 1 090 MHz, receives on 1 030 MHz"
+      B: "Transmits on 1 030 MHz, receives on 1 090 MHz"
+      C: "Transmits and receives on 121.5 MHz"
+      D: "Transmits on 406 MHz, receives on 243 MHz"
+    answer: B
+    explanation: "SSR transmits interrogations on 1 030 MHz and receives transponder replies on 1 090 MHz."
+    source: "TC AIM COM 7.2(a)"
+  - id: NVQ-0297
+    area: "Transponder, ADS-B, radar, TCAS and ELT"
+    prompt: "Why is ADS-B called 'automatic' and 'dependent'?"
+    choices:
+      A: "It needs no interrogation, and it relies on the aircraft's avionics for its position"
+      B: "It is switched on automatically and depends on primary radar"
+      C: "It is automatic only above 12 500 ft and depends on ATC"
+      D: "It depends on the pilot pressing IDENT"
+    answer: A
+    explanation: "No external stimulus is needed (automatic), and it relies on the aircraft's own avionics to broadcast its parameters (dependent)."
+    source: "TC AIM COM 7.3"
+  - id: NVQ-0298
+    area: "Transponder, ADS-B, radar, TCAS and ELT"
+    prompt: "In Canada, ADS-B Out is transmitted from aircraft through:"
+    choices:
+      A: "The VHF communication radio"
+      B: "The ELT on 406 MHz"
+      C: "A Mode A transponder on 1 030 MHz"
+      D: "A Mode S transponder on 1 090 MHz extended squitter"
+    answer: D
+    explanation: "ADS-B messages are transmitted through the Mode S transponder on 1090 MHz extended squitter (1090ES), with antenna capability toward space-based receivers."
+    source: "TC AIM COM 7.3.1"
+  - id: NVQ-0299
+    area: "Transponder, ADS-B, radar, TCAS and ELT"
+    prompt: "An aircraft with only a Mode A transponder (no altitude reporting) approaches an airliner equipped with TCAS II. What will the airliner's TCAS show?"
+    choices:
+      A: "A traffic advisory only"
+      B: "A traffic advisory and a resolution advisory"
+      C: "A coordinated resolution advisory"
+      D: "Nothing; Mode A-only aircraft are not tracked by TCAS II"
+    answer: D
+    explanation: "TCAS II does not use Mode A interrogations, so aircraft with only Mode A transponders are invisible to it. Mode C or S is needed to be seen."
+    source: "TC AIM COM 9.1"
+  - id: NVQ-0300
+    area: "Transponder, ADS-B, radar, TCAS and ELT"
+    prompt: "In which direction can TCAS II resolution advisories be given?"
+    choices:
+      A: "Lateral only"
+      B: "Vertical and lateral"
+      C: "Neither; TCAS II gives traffic advisories only"
+      D: "Vertical only"
+    answer: D
+    explanation: "TCAS II provides vertical-plane RAs only; no TCAS equipment currently provides lateral RAs. TCAS I gives traffic advisories without RAs."
+    source: "TC AIM COM 9.1"
+  - id: NVQ-0301
+    area: "Transponder, ADS-B, radar, TCAS and ELT"
+    prompt: "Under CAR 605.38, most aircraft must be equipped with an ELT that transmits:"
+    choices:
+      A: "On 121.5 MHz only"
+      B: "On 243 MHz only"
+      C: "Simultaneously on 406 MHz and 121.5 MHz"
+      D: "On 406 MHz only"
+    answer: C
+    explanation: "CAR 605.38(1) requires one or more ELTs that transmit simultaneously on 406 MHz and 121.5 MHz. Since 2009, COSPAS-SARSAT satellites detect only 406 MHz; 121.5 MHz is used for homing."
+    source: "CAR 605.38(1); TC AIM SAR 3.1"
+  - id: NVQ-0302
+    area: "Transponder, ADS-B, radar, TCAS and ELT"
+    prompt: "When may an ELT operating only on 121.5/243 MHz be tested?"
+    choices:
+      A: "At any time, for up to 30 seconds"
+      B: "Only at the top of each local hour, for 1 minute"
+      C: "Never; such ELTs may not be tested"
+      D: "During the first 5 minutes of any UTC hour, for not more than 5 seconds"
+    answer: D
+    explanation: "Tests of 121.5/243 MHz ELTs are limited to the first 5 minutes of a UTC hour and no more than 5 seconds."
+    source: "TC AIM SAR 3.8.2"
+  - id: NVQ-0303
+    area: "Transponder, ADS-B, radar, TCAS and ELT"
+    prompt: "After each flight, what simple check should a pilot do to make sure the ELT has not been activated?"
+    choices:
+      A: "Listen briefly on 121.5 MHz"
+      B: "Check that the ELT switch is OFF"
+      C: "Call the JRCC"
+      D: "Remove the ELT battery"
+    answer: A
+    explanation: "Hearing a 121.5 MHz signal can reveal inadvertent activation, so pilots should monitor the frequency briefly after each flight; the switch is normally left in ARM."
+    source: "TC AIM SAR 3.1, 3.4"
+  - id: NVQ-0304
+    area: "Transponder, ADS-B, radar, TCAS and ELT"
+    prompt: "After a forced landing in a remote area, when should the ELT be switched to ON?"
+    choices:
+      A: "Only when the flight plan SAR time has passed"
+      B: "As soon as possible after the emergency, and left on until located and told to turn it off"
+      C: "Intermittently, to save battery power"
+      D: "Only when an aircraft is heard overhead"
+    answer: B
+    explanation: "In an emergency, do not delay activation until flight-planned times expire, and do not cycle the ELT off and on, which hampers homing."
+    source: "TC AIM SAR 3.5"
+  - id: NVQ-0305
+    area: "Transponder, ADS-B, radar, TCAS and ELT"
+    prompt: "A properly maintained ELT with serviceable batteries should transmit continuously for at least:"
+    choices:
+      A: "24 hours"
+      B: "4 hours"
+      C: "48 hours"
+      D: "7 days"
+    answer: A
+    explanation: "The TC AIM says properly maintained ELTs should operate for a minimum of 24 hours over a wide range of temperatures."
+    source: "TC AIM SAR 3.1"

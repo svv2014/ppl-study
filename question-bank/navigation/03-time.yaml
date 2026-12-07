@@ -1,0 +1,222 @@
+subject: navigation
+questions:
+  - id: NVQ-0051
+    area: "Time: UTC, time zones, sunrise and sunset"
+    prompt: "Which time system is used in Canadian aviation operations?"
+    choices:
+      A: "Local standard time of the departure aerodrome"
+      B: "Eastern time, used nationally by NAV CANADA"
+      C: "Coordinated Universal Time (UTC)"
+      D: "Local daylight time when in effect, otherwise UTC"
+    answer: C
+    explanation: "The TC AIM states that UTC (also called Zulu or 'Universal') is used in Canadian aviation operations, given to the nearest minute."
+    source: "TC AIM GEN 1.5"
+  - id: NVQ-0052
+    area: "Time: UTC, time zones, sunrise and sunset"
+    prompt: "When ATS gives a time check, it is given to the nearest:"
+    choices:
+      A: "Minute"
+      B: "5 seconds"
+      C: "30 seconds"
+      D: "15 seconds"
+    answer: D
+    explanation: "UTC is normally given to the nearest minute, but time checks are given to the nearest 15 seconds."
+    source: "TC AIM GEN 1.5"
+  - id: NVQ-0053
+    area: "Time: UTC, time zones, sunrise and sunset"
+    prompt: "In the aviation 24-hour clock, the day begins and ends at:"
+    choices:
+      A: "0000 and 2359"
+      B: "0001 and 2400"
+      C: "0100 and 2400"
+      D: "1200 and 1159"
+    answer: A
+    explanation: "The TC AIM states that the day begins at 0000 hours and ends at 2359 hours."
+    source: "TC AIM GEN 1.5"
+  - id: NVQ-0054
+    area: "Time: UTC, time zones, sunrise and sunset"
+    prompt: "A flight departs at 1830Z on a July day from an aerodrome on Eastern Daylight Time. What is the local departure time?"
+    choices:
+      A: "1330 EDT"
+      B: "1430 EDT"
+      C: "2230 EDT"
+      D: "1530 EDT"
+    answer: B
+    explanation: "Eastern time is UTC − 5, or UTC − 4 when daylight time applies. 1830 − 4 h = 1430 EDT. 1330 uses the standard-time offset in summer; 2230 adds instead of subtracting."
+    source: "TC AIM GEN 1.5.3, Table 1.2"
+  - id: NVQ-0055
+    area: "Time: UTC, time zones, sunrise and sunset"
+    prompt: "In January, a pilot in Winnipeg (Central Standard Time) receives a forecast valid from 0200Z. What is that in local time?"
+    choices:
+      A: "0800 CST the same day"
+      B: "2100 CST the previous day"
+      C: "2000 CST the previous day"
+      D: "0200 CST"
+    answer: C
+    explanation: "Central Standard Time is UTC − 6. 0200Z − 6 h = 2000 local on the previous calendar day. 2100 uses the daylight offset, which does not apply in January."
+    source: "TC AIM GEN 1.5.3, Table 1.2"
+  - id: NVQ-0056
+    area: "Time: UTC, time zones, sunrise and sunset"
+    prompt: "A pilot in Calgary plans to depart at 1545 local time in August (Mountain Daylight Time). What departure time in UTC should go on the flight plan?"
+    choices:
+      A: "2245Z"
+      B: "0945Z"
+      C: "2145Z"
+      D: "2045Z"
+    answer: C
+    explanation: "Mountain time is UTC − 7, or UTC − 6 in daylight time. Local + 6 h = 1545 + 6 = 2145Z. 2245Z uses the standard offset in summer; 0945Z subtracts instead of adding."
+    source: "TC AIM GEN 1.5.3, Table 1.2"
+  - id: NVQ-0057
+    area: "Time: UTC, time zones, sunrise and sunset"
+    prompt: "St. John's is on Newfoundland Standard Time in February. What is 0900 local in UTC?"
+    choices:
+      A: "1200Z"
+      B: "0530Z"
+      C: "1230Z"
+      D: "1130Z"
+    answer: C
+    explanation: "Newfoundland Standard Time is UTC − 3½ h, so UTC = local + 3½ h = 0900 + 0330 = 1230Z. 1130Z would use the daylight offset of 2½ h."
+    source: "TC AIM GEN 1.5.3, Table 1.2"
+  - id: NVQ-0058
+    area: "Time: UTC, time zones, sunrise and sunset"
+    prompt: "A December flight leaves Halifax (Atlantic Standard Time) at 1400 local and takes 2 h 40 min to reach Toronto (Eastern Standard Time). What is the local arrival time in Toronto?"
+    choices:
+      A: "1640 EST"
+      B: "1740 EST"
+      C: "2040 EST"
+      D: "1540 EST"
+    answer: D
+    explanation: "Departure 1400 AST = 1800Z (AST = UTC − 4). Arrival = 1800Z + 2:40 = 2040Z. EST = UTC − 5, so 2040Z = 1540 EST. 1640 forgets the time-zone change; 2040 is the UTC time."
+    source: "TC AIM GEN 1.5.3, Table 1.2; TP 1102 (Flight Training Manual)"
+  - id: NVQ-0059
+    area: "Time: UTC, time zones, sunrise and sunset"
+    prompt: "In Canada, daylight saving time begins and ends:"
+    choices:
+      A: "At 0000Z on the first Sunday in April and the last Sunday in October"
+      B: "At 0200 local on the last Sunday in March and the last Sunday in October"
+      C: "At 0200 local on the second Sunday in March and at 0200 local on the first Sunday in November"
+      D: "At 0100Z on March 1 and November 1"
+    answer: C
+    explanation: "The TC AIM gives daylight saving time from 02:00 local on the second Sunday in March to 02:00 local on the first Sunday in November. The last-Sunday dates are the European rule."
+    source: "TC AIM GEN 1.5.3"
+  - id: NVQ-0060
+    area: "Time: UTC, time zones, sunrise and sunset"
+    prompt: "How does the CFS show that an aerodrome observes daylight saving time?"
+    choices:
+      A: "With 'DST' in the aerodrome name"
+      B: "With a star beside the elevation"
+      C: "It does not; pilots must check a provincial website"
+      D: "With 'DT' or the symbol ‡ under the REF subheading"
+    answer: D
+    explanation: "Locations that observe daylight saving time are marked DT or ‡ in the CFS and CWAS aerodrome directory, under the REF (references) subheading."
+    source: "TC AIM GEN 1.5.3"
+  - id: NVQ-0061
+    area: "Time: UTC, time zones, sunrise and sunset"
+    prompt: "Morning civil twilight begins when the centre of the sun's disc is how far below the horizon?"
+    choices:
+      A: "12°"
+      B: "18°"
+      C: "6°"
+      D: "3°"
+    answer: C
+    explanation: "Civil twilight begins in the morning when the centre of the sun is 6° below the horizon and ends at sunrise. 12° and 18° define nautical and astronomical twilight."
+    source: "TC AIM GEN 1.5.2"
+  - id: NVQ-0062
+    area: "Time: UTC, time zones, sunrise and sunset"
+    prompt: "According to the TC AIM, evening civil twilight ends approximately how long after sunset?"
+    choices:
+      A: "10 minutes"
+      B: "45 minutes"
+      C: "25 minutes"
+      D: "60 minutes"
+    answer: C
+    explanation: "The TC AIM says evening civil twilight begins at sunset and ends about 25 minutes later, when the sun's centre is 6° below the horizon."
+    source: "TC AIM GEN 1.5.2"
+  - id: NVQ-0063
+    area: "Time: UTC, time zones, sunrise and sunset"
+    prompt: "Under the CARs, 'night' means:"
+    choices:
+      A: "The time between sunset and sunrise"
+      B: "One hour after sunset to one hour before sunrise"
+      C: "The time between the end of evening civil twilight and the beginning of morning civil twilight"
+      D: "The time when the sun is more than 18° below the horizon"
+    answer: C
+    explanation: "CAR 101.01 defines night as the period between the end of evening civil twilight and the beginning of morning civil twilight, so night starts roughly 25 minutes after sunset, not at sunset."
+    source: "CAR 101.01"
+  - id: NVQ-0064
+    area: "Time: UTC, time zones, sunrise and sunset"
+    prompt: "A twilight chart for the standard meridian of the Eastern zone (75°W) gives the end of evening civil twilight as 1712 EST. Your aerodrome is at 79°W. When does evening civil twilight end there?"
+    choices:
+      A: "1656 EST"
+      B: "1716 EST"
+      C: "1752 EST"
+      D: "1728 EST"
+    answer: D
+    explanation: "Add 4 minutes per degree west of the standard meridian. 79°W is 4° west of 75°W: 4 × 4 = 16 min; 1712 + 16 = 1728 EST. Subtracting (1656) applies only east of the meridian."
+    source: "TC AIM GEN 1.5.2"
+  - id: NVQ-0065
+    area: "Time: UTC, time zones, sunrise and sunset"
+    prompt: "The twilight chart for the Central standard meridian (90°W) gives the beginning of morning civil twilight as 0640 CST. What time does it begin at an aerodrome at 86°W?"
+    choices:
+      A: "0656 CST"
+      B: "0636 CST"
+      C: "0644 CST"
+      D: "0624 CST"
+    answer: D
+    explanation: "86°W is 4° east of 90°W. Subtract 4 minutes per degree east: 4 × 4 = 16 min; 0640 − 16 = 0624 CST. Adding gives 0656; using 1 minute per degree gives 0636."
+    source: "TC AIM GEN 1.5.2"
+  - id: NVQ-0066
+    area: "Time: UTC, time zones, sunrise and sunset"
+    prompt: "What is the standard meridian of the Atlantic time zone, used when correcting twilight chart times?"
+    choices:
+      A: "75°W"
+      B: "52.5°W"
+      C: "60°W"
+      D: "67.5°W"
+    answer: C
+    explanation: "The standard meridians given in the TC AIM are AST 60°W, EST 75°W, CST 90°W, MST 105°W and PST 120°W."
+    source: "TC AIM GEN 1.5.2"
+  - id: NVQ-0067
+    area: "Time: UTC, time zones, sunrise and sunset"
+    prompt: "Two places differ in longitude by 30°. What is the difference in their local mean time?"
+    choices:
+      A: "30 minutes"
+      B: "1 hour"
+      C: "2 hours"
+      D: "4 hours"
+    answer: C
+    explanation: "The earth turns 15° per hour (1° per 4 minutes). 30° × 4 min = 120 min = 2 hours."
+    source: "TC AIM GEN 1.5.2; TP 1102 (Flight Training Manual)"
+  - id: NVQ-0068
+    area: "Time: UTC, time zones, sunrise and sunset"
+    prompt: "A pilot in Ottawa in late November (Eastern Standard Time) wants to land by 2300 local. What is the latest landing time in UTC?"
+    choices:
+      A: "1800Z the same day"
+      B: "0300Z the next day"
+      C: "2300Z"
+      D: "0400Z the next day"
+    answer: D
+    explanation: "EST = UTC − 5, so UTC = 2300 + 5 h = 0400Z, which falls on the next UTC date. 0300Z uses the daylight offset, which no longer applies after the first Sunday in November."
+    source: "TC AIM GEN 1.5.3, Table 1.2"
+  - id: NVQ-0069
+    area: "Time: UTC, time zones, sunrise and sunset"
+    prompt: "An aircraft takes off at 1952Z and the planned flight time is 1 h 25 min. What is the ETA?"
+    choices:
+      A: "2077Z"
+      B: "2137Z"
+      C: "2112Z"
+      D: "2117Z"
+    answer: D
+    explanation: "1952 + 1:25: 52 + 25 = 77 min = 1 h 17 min, so 1952 + 1:25 = 2117Z. 2077 adds minutes as decimals and is not a valid time."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0070
+    area: "Time: UTC, time zones, sunrise and sunset"
+    prompt: "In July, a pilot at an aerodrome on Central time whose CFS entry shows no DT (it stays on UTC − 6 all year) phones a briefer in a city on Central Daylight Time (UTC − 5). If it is 1000 at the pilot's aerodrome, what time is it at the briefer's?"
+    choices:
+      A: "0900"
+      B: "1100"
+      C: "1000"
+      D: "1200"
+    answer: B
+    explanation: "1000 at UTC − 6 = 1600Z. The briefer's city on daylight time is UTC − 5, so 1600Z = 1100 local. Only locations marked DT in the CFS advance their clocks."
+    source: "TC AIM GEN 1.5.3, Table 1.2"

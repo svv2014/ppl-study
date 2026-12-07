@@ -1,0 +1,290 @@
+subject: navigation
+questions:
+  - id: NVQ-0206
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-012"
+    prompt: "Which conditions define the ICAO Standard Atmosphere at mean sea level?"
+    choices:
+      A: "29.92 in. Hg and 15°C"
+      B: "30.00 in. Hg and 0°C"
+      C: "29.92 in. Hg and 0°C"
+      D: "1013.2 in. Hg and 15°F"
+    answer: A
+    explanation: "The ICAO Standard Atmosphere has sea-level pressure 29.92 in. Hg (1013.2 mb) and temperature 15°C, decreasing 1.98°C per 1 000 ft."
+    source: "TC AIM AIR 1.5.2"
+  - id: NVQ-0207
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-012"
+    prompt: "In the ICAO Standard Atmosphere, temperature decreases with height at about:"
+    choices:
+      A: "3°C per 1 000 ft"
+      B: "1°C per 1 000 ft"
+      C: "5.4°C per 1 000 ft"
+      D: "2°C per 1 000 ft"
+    answer: D
+    explanation: "The standard lapse rate is 1.98°C per 1 000 ft (about 2°C) until −56.5°C is reached. 3°C per 1 000 ft is the dry adiabatic rate."
+    source: "TC AIM AIR 1.5.2"
+  - id: NVQ-0208
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-012"
+    prompt: "What is the ISA temperature at 5 000 ft?"
+    choices:
+      A: "15°C"
+      B: "About 5°C"
+      C: "About −5°C"
+      D: "About 10°C"
+    answer: B
+    explanation: "15°C − (5 × 1.98°C) = 15 − 9.9 ≈ 5°C."
+    source: "TC AIM AIR 1.5.2"
+  - id: NVQ-0209
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-012"
+    prompt: "Pressure altitude is the altitude indicated when the altimeter subscale is set to:"
+    choices:
+      A: "The current aerodrome altimeter setting"
+      B: "The aerodrome elevation"
+      C: "29.92 in. Hg"
+      D: "The forecast lowest sea-level pressure"
+    answer: C
+    explanation: "Pressure altitude is height in the standard atmosphere above the 29.92 in. Hg datum, read with 29.92 set on the subscale."
+    source: "TC AIM AIR 1.5.4, 1.5.5"
+  - id: NVQ-0210
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-012"
+    prompt: "An aerodrome is 1 200 ft ASL and the altimeter setting is 30.22 in. Hg. What is the pressure altitude?"
+    choices:
+      A: "1 500 ft"
+      B: "1 200 ft"
+      C: "900 ft"
+      D: "1 230 ft"
+    answer: C
+    explanation: "PA = elevation + (29.92 − setting) × 1 000 = 1 200 + (−0.30 × 1 000) = 900 ft. Higher-than-standard pressure lowers PA; 1 500 ft applies the correction with the wrong sign."
+    source: "TC AIM AIR 1.5.3"
+  - id: NVQ-0211
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-012"
+    prompt: "An aerodrome is 2 500 ft ASL and the altimeter setting is 29.62 in. Hg. What is the pressure altitude?"
+    choices:
+      A: "2 200 ft"
+      B: "2 500 ft"
+      C: "2 530 ft"
+      D: "2 800 ft"
+    answer: D
+    explanation: "PA = 2 500 + (29.92 − 29.62) × 1 000 = 2 500 + 300 = 2 800 ft. Lower-than-standard pressure raises PA."
+    source: "TC AIM AIR 1.5.3"
+  - id: NVQ-0213
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-013"
+    prompt: "Pressure altitude is 3 000 ft and OAT is +25°C. Using ISA lapse of 2°C per 1 000 ft and 120 ft per °C of deviation, what is the approximate density altitude?"
+    choices:
+      A: "3 000 ft"
+      B: "4 900 ft"
+      C: "1 100 ft"
+      D: "6 000 ft"
+    answer: B
+    explanation: "ISA at 3 000 ft = 15 − 6 = 9°C. Deviation = 25 − 9 = +16°C. DA ≈ 3 000 + 16 × 120 = 4 920 ≈ 4 900 ft. Subtracting the correction gives 1 100 ft."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0214
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-013"
+    prompt: "Aerodrome elevation 2 000 ft, altimeter setting 29.72 in. Hg, OAT +30°C. Using ISA lapse of 2°C per 1 000 ft and 120 ft per °C, what is the approximate density altitude?"
+    choices:
+      A: "2 200 ft"
+      B: "4 300 ft"
+      C: "6 800 ft"
+      D: "4 500 ft"
+    answer: D
+    explanation: "PA = 2 000 + (29.92 − 29.72) × 1 000 = 2 200 ft. ISA at 2 200 ft ≈ 15 − 4.4 = 10.6°C; deviation ≈ 19.4°C × 120 ≈ 2 330 ft; DA ≈ 4 530 ≈ 4 500 ft. 4 300 ft starts from elevation instead of pressure altitude."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0215
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-013"
+    prompt: "Which combination produces the highest density altitude?"
+    choices:
+      A: "Low elevation, low temperature, high pressure"
+      B: "High elevation, low temperature, high pressure"
+      C: "Low elevation, high temperature, high pressure"
+      D: "High elevation, high temperature, low pressure"
+    answer: D
+    explanation: "Density altitude rises with elevation, temperature and humidity, and with lower pressure. Each reduces air density."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0216
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-013"
+    prompt: "What is the effect of a high density altitude on aeroplane performance?"
+    choices:
+      A: "Shorter takeoff roll and better climb"
+      B: "Lower true airspeed for a given indicated airspeed"
+      C: "No effect on normally aspirated engines"
+      D: "Longer takeoff roll and reduced rate of climb"
+    answer: D
+    explanation: "Thin air reduces engine power, propeller thrust and wing lift, so the takeoff run is longer and climb poorer. TAS is higher, not lower, for a given IAS."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0217
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-012"
+    prompt: "An altimeter subscale error of 0.10 in. Hg corresponds to an altitude error of about:"
+    choices:
+      A: "10 ft"
+      B: "100 ft"
+      C: "1 000 ft"
+      D: "30 ft"
+    answer: B
+    explanation: "The TC AIM gives the displacement as about 1 000 ft of indicated altitude per 1 in. Hg of subscale error, so 0.10 in. Hg ≈ 100 ft."
+    source: "TC AIM AIR 1.5.3"
+  - id: NVQ-0218
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-012"
+    prompt: "A pilot flies from an area of high pressure to an area of low pressure without resetting the altimeter. The altimeter will:"
+    choices:
+      A: "Read higher than the actual altitude"
+      B: "Read lower than the actual altitude"
+      C: "Read correctly"
+      D: "Read correctly only above 18 000 ft"
+    answer: A
+    explanation: "The setting left on the subscale is now too high for the area, and a too-high subscale setting gives a too-high reading: the aircraft is lower than indicated."
+    source: "TC AIM AIR 1.5.3"
+  - id: NVQ-0219
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-012"
+    prompt: "A pilot has 30.12 in. Hg set, but the correct local setting is 29.82 in. Hg. The altimeter reads 4 500 ft. What is the approximate actual altitude ASL?"
+    choices:
+      A: "4 200 ft"
+      B: "4 800 ft"
+      C: "4 500 ft"
+      D: "4 470 ft"
+    answer: A
+    explanation: "The subscale is 0.30 in. too high, so the altimeter reads about 300 ft too high: 4 500 − 300 = 4 200 ft. 4 800 ft applies the error the wrong way."
+    source: "TC AIM AIR 1.5.3"
+  - id: NVQ-0220
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-012"
+    prompt: "A pilot departs with 30.05 in. Hg set and does not reset it. At the destination the setting is 29.65 in. Hg. Approaching at an indicated 3 000 ft, what is the approximate actual altitude?"
+    choices:
+      A: "3 400 ft ASL"
+      B: "3 000 ft ASL"
+      C: "2 960 ft ASL"
+      D: "2 600 ft ASL"
+    answer: D
+    explanation: "The subscale is 0.40 in. too high, so the altimeter over-reads by about 400 ft: 3 000 − 400 = 2 600 ft ASL. This is the dangerous case the TC AIM warns about."
+    source: "TC AIM AIR 1.5.3"
+  - id: NVQ-0221
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-012"
+    prompt: "On the ground, with the current aerodrome altimeter setting set, an altimeter shows 80 ft more than the known aerodrome elevation. What should be done?"
+    choices:
+      A: "Nothing; the tolerance is ±100 ft"
+      B: "Reset the subscale until the elevation is shown and fly"
+      C: "Have it checked by maintenance, as the error exceeds ±50 ft"
+      D: "Nothing; errors are normal on the ground"
+    answer: C
+    explanation: "The TC AIM says an altimeter with the current setting should not be in error by more than ±50 ft against known elevation; if it is, it should be checked by maintenance."
+    source: "TC AIM AIR 1.5.1"
+  - id: NVQ-0222
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-012"
+    prompt: "Air colder than standard affects the altimeter so that the aircraft is:"
+    choices:
+      A: "Higher than the altimeter indicates"
+      B: "At exactly the indicated altitude"
+      C: "Lower only when above 18 000 ft"
+      D: "Lower than the altimeter indicates"
+    answer: D
+    explanation: "Cold air is denser, so pressure levels are closer together; the altimeter over-reads. The TC AIM notes altimeters habitually over-read in winter with strong low-level inversions."
+    source: "TC AIM AIR 1.5.4"
+  - id: NVQ-0223
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-012"
+    prompt: "According to the TC AIM, the temperature error of an altimeter is approximately:"
+    choices:
+      A: "1% of altitude for every 1°C difference"
+      B: "4% of the height above the station for every 11°C the air column differs from standard"
+      C: "100 ft per 1°C difference"
+      D: "10% of altitude for every 10°C difference"
+    answer: B
+    explanation: "The error is about 4% of indicated altitude (above the reference) for every 11°C that the average air-column temperature differs from standard."
+    source: "TC AIM AIR 1.5.4"
+  - id: NVQ-0224
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-012"
+    prompt: "An aircraft indicates 6 000 ft with the local altimeter setting of an aerodrome 1 000 ft ASL. The air column is about 22°C colder than standard. Using the TC AIM rule, what is the approximate true altitude?"
+    choices:
+      A: "6 400 ft ASL"
+      B: "5 600 ft ASL"
+      C: "5 520 ft ASL"
+      D: "6 000 ft ASL"
+    answer: B
+    explanation: "The error applies only above the station: 5 000 ft × (2 × 4%) = 400 ft. In cold air the aircraft is lower: 6 000 − 400 = 5 600 ft. 5 520 ft wrongly applies 8% to the full 6 000 ft."
+    source: "TC AIM AIR 1.5.4"
+  - id: NVQ-0225
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-012"
+    prompt: "In winter with strong low-level inversions and marginal terrain clearance, the TC AIM advises increasing the altimeter error found using flight-level temperature by:"
+    choices:
+      A: "10%"
+      B: "50%"
+      C: "100%"
+      D: "25%"
+    answer: B
+    explanation: "The TC AIM recommends increasing the computed temperature error by 50% when ground separation is marginal in such conditions."
+    source: "TC AIM AIR 1.5.4"
+  - id: NVQ-0226
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-012"
+    prompt: "Within the altimeter setting region, which altimeter setting should be used en route?"
+    choices:
+      A: "29.92 in. Hg"
+      B: "The departure aerodrome setting for the whole flight"
+      C: "The current setting of the nearest station along the route (or nearest to the route if stations are more than 150 NM apart)"
+      D: "The destination aerodrome setting from takeoff"
+    answer: C
+    explanation: "En route in the altimeter setting region, the altimeter is set to the nearest station along the route or, where stations are more than 150 NM apart, the nearest station to the route."
+    source: "TC AIM RAC 2.10; CAR 602.35"
+  - id: NVQ-0227
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-012"
+    prompt: "Before takeoff in the altimeter setting region, if no altimeter setting is available for the aerodrome, the pilot shall set the altimeter to:"
+    choices:
+      A: "The aerodrome elevation"
+      B: "29.92 in. Hg"
+      C: "The setting from the last flight"
+      D: "The forecast setting for the destination"
+    answer: A
+    explanation: "The pilot sets the current aerodrome altimeter setting or, if it is not available, the aerodrome elevation."
+    source: "TC AIM RAC 2.10"
+  - id: NVQ-0228
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-012"
+    prompt: "The standard pressure region includes:"
+    choices:
+      A: "All airspace above 12 500 ft ASL"
+      B: "Only the Northern Domestic Airspace"
+      C: "All airspace at or above 18 000 ft ASL and low-level airspace outside the altimeter setting region"
+      D: "Only Class A airspace"
+    answer: C
+    explanation: "The standard pressure region is all airspace over Canada at or above 18 000 ft ASL plus low-level airspace outside the lateral limits of the altimeter setting region, where 29.92 is used."
+    source: "TC AIM RAC 2.11; CAR 602.36"
+  - id: NVQ-0229
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-012"
+    prompt: "An aircraft in the standard pressure region indicates 6 500 ft with 29.92 set. How is this level expressed?"
+    choices:
+      A: "6 500 ft ASL"
+      B: "FL 650"
+      C: "FL 6.5"
+      D: "FL 65"
+    answer: D
+    explanation: "With standard pressure set in the standard pressure region, height is expressed as a flight level in hundreds of feet: 6 500 ft indicated = FL 65."
+    source: "TC AIM RAC 2.11 (Note)"
+  - id: NVQ-0230
+    area: "Altimetry: pressure and density altitude, altimeter errors"
+    lesson: "NAV-012"
+    prompt: "Strong winds flowing through a mountain pass or around a peak tend to make an altimeter:"
+    choices:
+      A: "Under-read, because faster airflow raises pressure"
+      B: "Over-read, because the faster airflow lowers local pressure"
+      C: "Read correctly, as wind does not affect static pressure"
+      D: "Freeze at its last reading"
+    answer: B
+    explanation: "The TC AIM explains that winds deflected around peaks or through valleys speed up, locally decreasing pressure (Bernoulli), which increases the altimeter error so it reads higher than the true altitude."
+    source: "TC AIM AIR 1.5.6"

@@ -1,0 +1,57 @@
+subject: navigation
+questions:
+  - id: NVQ-0306
+    area: "Electronic flight bags and portable electronic devices"
+    prompt: "Under CAR 602.08, a passenger may use a portable electronic device on board an aircraft:"
+    choices:
+      A: "At any time, as long as it is in airplane mode"
+      B: "Only above 10 000 ft"
+      C: "Only when the aircraft is on the ground"
+      D: "Only with the permission of the aircraft's operator"
+    answer: D
+    explanation: "CAR 602.08(2) states that no person shall use a PED on board except with the permission of the operator of the aircraft."
+    source: "CAR 602.08(2)"
+  - id: NVQ-0307
+    area: "Electronic flight bags and portable electronic devices"
+    prompt: "Under CAR 602.08, the operator must not permit the use of a portable electronic device on board if:"
+    choices:
+      A: "The device was bought outside Canada"
+      B: "The flight is VFR"
+      C: "Its use could adversely affect the operation of the aircraft or its systems or equipment"
+      D: "The device has a lithium battery"
+    answer: C
+    explanation: "CAR 602.08(1) prohibits the operator from permitting PED use where it could adversely affect the operation of the aircraft or the functioning of its systems or equipment."
+    source: "CAR 602.08(1)"
+  - id: NVQ-0308
+    area: "Electronic flight bags and portable electronic devices"
+    prompt: "During which phases of flight does the TC AIM specifically caution against operating portable electronic devices because of possible interference with navigation equipment?"
+    choices:
+      A: "Cruise only"
+      B: "Taxi only"
+      C: "Only in cloud"
+      D: "Takeoff, approach and landing"
+    answer: D
+    explanation: "Because PED radiation can fall in the ILS, VOR and ADF bands, pilots are cautioned against allowing PED use during takeoff, approach and landing."
+    source: "TC AIM COM 4.4"
+  - id: NVQ-0309
+    area: "Electronic flight bags and portable electronic devices"
+    prompt: "Transport Canada's guidance on electronic flight bags (AC 700-020) treats a tablet used as a portable EFB as:"
+    choices:
+      A: "Installed avionics requiring a supplemental type certificate in every case"
+      B: "Equipment exempt from any interference concerns"
+      C: "A replacement for the aircraft's required instruments"
+      D: "A portable electronic device that must be secured or properly stowed for takeoff and landing"
+    answer: D
+    explanation: "AC 700-020 considers portable EFBs to be PEDs; they must be properly stowed for takeoff and landing or held in an acceptable mount, and should be shown not to adversely affect aircraft systems."
+    source: "TC AC 700-020 (Electronic Flight Bags), 2.3(n), 6.1(2)(b)"
+  - id: NVQ-0310
+    area: "Electronic flight bags and portable electronic devices"
+    prompt: "A pilot uses a tablet app instead of paper charts. Which statement reflects Transport Canada's EFB guidance?"
+    choices:
+      A: "Any data on the tablet is acceptable because apps update automatically"
+      B: "Electronic charts may be older than paper charts"
+      C: "The information used for operations must be current, and the operator remains responsible for its accuracy"
+      D: "Loss of the tablet need not be considered in planning"
+    answer: C
+    explanation: "AC 700-020 states that EFB information intended for operational use must be current and up to date, the operator remains responsible for accuracy, and loss of the EFB should be considered."
+    source: "TC AC 700-020 (Electronic Flight Bags), 3.0(1), 7.0(4), Appendix I"

@@ -1,0 +1,182 @@
+subject: navigation
+questions:
+  - id: NVQ-0271
+    area: "GNSS: RAIM, WAAS, databases and VFR use"
+    lesson: "NAV-011"
+    prompt: "How many satellites does a GPS receiver normally need to compute a three-dimensional position and resolve its clock error?"
+    choices:
+      A: "3"
+      B: "5"
+      C: "4"
+      D: "6"
+    answer: C
+    explanation: "A receiver normally needs four pseudoranges for a 3-D position plus receiver clock correction. Five are needed for RAIM and six for FDE."
+    source: "TC AIM COM 5.2.1, 5.3.1"
+  - id: NVQ-0272
+    area: "GNSS: RAIM, WAAS, databases and VFR use"
+    lesson: "NAV-011"
+    prompt: "What is the minimum number of satellites needed for receiver autonomous integrity monitoring (RAIM) to function, without baro-aiding?"
+    choices:
+      A: "4"
+      B: "6"
+      C: "3"
+      D: "5"
+    answer: D
+    explanation: "RAIM uses extra satellites to cross-check the solution: four for the position and a minimum of five for RAIM. Fault detection and exclusion needs six."
+    source: "TC AIM COM 5.3.1"
+  - id: NVQ-0273
+    area: "GNSS: RAIM, WAAS, databases and VFR use"
+    lesson: "NAV-011"
+    prompt: "What is baro-aiding in a GNSS receiver?"
+    choices:
+      A: "Using the aircraft's altitude encoder input to reduce the number of satellites needed for RAIM by one"
+      B: "Correcting the altimeter using GPS altitude"
+      C: "Using barometric pressure to predict satellite outages"
+      D: "Feeding the altimeter setting to the WAAS satellites"
+    answer: A
+    explanation: "Most TSO-C129a units accept altitude from the encoder; this baro-aiding reduces the satellites required by one, increasing RAIM availability."
+    source: "TC AIM COM 5.3.1"
+  - id: NVQ-0274
+    area: "GNSS: RAIM, WAAS, databases and VFR use"
+    lesson: "NAV-011"
+    prompt: "What are the RAIM alert limits for en route, terminal and non-precision approach phases?"
+    choices:
+      A: "5 NM, 2 NM and 1 NM"
+      B: "1 NM, 0.5 NM and 0.1 NM"
+      C: "4 NM, 2 NM and 0.5 NM"
+      D: "2 NM, 1 NM and 0.3 NM"
+    answer: D
+    explanation: "The applicable alert limits are 2 NM en route, 1 NM terminal and 0.3 NM for an NPA."
+    source: "TC AIM COM 5.3.1"
+  - id: NVQ-0275
+    area: "GNSS: RAIM, WAAS, databases and VFR use"
+    lesson: "NAV-011"
+    prompt: "An IFR-certified GNSS receiver gives a RAIM alert because there are not enough satellites with good geometry. Except in an emergency, the pilot must:"
+    choices:
+      A: "Discontinue using GNSS for IFR navigation"
+      B: "Continue, because the position is still displayed"
+      C: "Switch to a handheld GPS"
+      D: "Reset the receiver and continue the approach"
+    answer: A
+    explanation: "The receiver keeps providing a position but cannot guarantee integrity, so pilots must stop using GNSS for IFR navigation except in an emergency."
+    source: "TC AIM COM 5.3.1"
+  - id: NVQ-0276
+    area: "GNSS: RAIM, WAAS, databases and VFR use"
+    lesson: "NAV-011"
+    prompt: "The wide area augmentation system (WAAS) is an example of:"
+    choices:
+      A: "An aircraft-based augmentation system (ABAS)"
+      B: "A ground-based augmentation system (GBAS)"
+      C: "An inertial reference system"
+      D: "A satellite-based augmentation system (SBAS)"
+    answer: D
+    explanation: "WAAS is the FAA's SBAS, commissioned in 2003. RAIM and FDE are ABAS; GBAS sends corrections from a ground station at an airport."
+    source: "TC AIM COM 5.3.2"
+  - id: NVQ-0277
+    area: "GNSS: RAIM, WAAS, databases and VFR use"
+    lesson: "NAV-011"
+    prompt: "How do WAAS messages reach the aircraft's receiver?"
+    choices:
+      A: "They are sent by VHF data link from each airport"
+      B: "They are broadcast by geostationary satellites over the equator"
+      C: "They are stored in the database every 28 days"
+      D: "They are sent by DME ground stations"
+    answer: B
+    explanation: "SBAS master stations compute integrity and range corrections that are broadcast via GEO satellites in fixed orbit over the equator."
+    source: "TC AIM COM 5.3.2"
+  - id: NVQ-0278
+    area: "GNSS: RAIM, WAAS, databases and VFR use"
+    lesson: "NAV-011"
+    prompt: "Which of these errors is the most important one that SBAS range corrections address?"
+    choices:
+      A: "Magnetic variation"
+      B: "Slant range"
+      C: "Multipath from the aircraft's wings"
+      D: "Ionospheric delay"
+    answer: D
+    explanation: "Ionospheric delay varies with time of day and solar activity; SBAS models it from reference stations and also corrects ephemeris and clock errors."
+    source: "TC AIM COM 5.2.1, 5.3.2"
+  - id: NVQ-0279
+    area: "GNSS: RAIM, WAAS, databases and VFR use"
+    lesson: "NAV-011"
+    prompt: "Is a ground-based augmentation system (GBAS) available for use in Canada?"
+    choices:
+      A: "No, GBAS is not yet available in Canada"
+      B: "Yes, at all major airports"
+      C: "Yes, but only for VFR flights"
+      D: "Yes, it replaced WAAS in Canada"
+    answer: A
+    explanation: "The TC AIM states GBAS is not yet available in Canada."
+    source: "TC AIM COM 5.3.3"
+  - id: NVQ-0280
+    area: "GNSS: RAIM, WAAS, databases and VFR use"
+    lesson: "NAV-011"
+    prompt: "Why can a handheld VFR GPS not be used for IFR operations?"
+    choices:
+      A: "It cannot receive signals inside an aircraft"
+      B: "It cannot display ground speed"
+      C: "It does not support integrity monitoring or meet certification requirements"
+      D: "It works only south of 55°N"
+    answer: C
+    explanation: "Handheld and VFR receivers lack integrity monitoring and do not comply with other certification requirements, so they cannot be used for IFR."
+    source: "TC AIM COM 5.4, 5.11(a)"
+  - id: NVQ-0281
+    area: "GNSS: RAIM, WAAS, databases and VFR use"
+    lesson: "NAV-011"
+    prompt: "IFR GNSS avionics databases are normally updated on what cycle?"
+    choices:
+      A: "28 or 56 days"
+      B: "Every 7 days"
+      C: "Once a year"
+      D: "Only when the receiver is replaced"
+    answer: A
+    explanation: "IFR GNSS avionics need an updatable electronic database, normally on 28- or 56-day cycles."
+    source: "TC AIM COM 5.7"
+  - id: NVQ-0282
+    area: "GNSS: RAIM, WAAS, databases and VFR use"
+    lesson: "NAV-011"
+    prompt: "According to the TC AIM, how should a VFR pilot use a VFR GNSS receiver?"
+    choices:
+      A: "Only to supplement map reading in visual conditions, not to replace current charts"
+      B: "As the primary means of avoiding restricted areas"
+      C: "In place of charts if the database is current"
+      D: "Only for IFR approaches"
+    answer: A
+    explanation: "VFR GNSS receivers should only supplement map reading in visual conditions; current VFR charts, updated from NOTAMs, remain the primary reference for avoiding alert areas and similar airspace."
+    source: "TC AIM COM 5.11(f), (h)"
+  - id: NVQ-0283
+    area: "GNSS: RAIM, WAAS, databases and VFR use"
+    lesson: "NAV-011"
+    prompt: "A VFR GPS shows advisory and restricted areas on its moving map. Why should the pilot still rely on the current chart?"
+    choices:
+      A: "There is no standard for such depictions, so they may not be correct"
+      B: "The GPS shows them only in true degrees"
+      C: "The chart is updated every 28 days"
+      D: "GPS maps never show airspace"
+    answer: A
+    explanation: "Some VFR receivers display these areas, but there is no standard for such depictions, so the presentation may be wrong."
+    source: "TC AIM COM 5.11(h)"
+  - id: NVQ-0284
+    area: "GNSS: RAIM, WAAS, databases and VFR use"
+    lesson: "NAV-011"
+    prompt: "What risk does the TC AIM highlight for VFR pilots who navigate by GNSS in marginal weather?"
+    choices:
+      A: "The receiver will shut down in cloud"
+      B: "The risk of becoming lost is small, but the risk of controlled flight into terrain increases"
+      C: "RAIM will always fail below 1 000 ft"
+      D: "The compass will become unreliable"
+    answer: B
+    explanation: "GNSS makes getting lost unlikely, but pressing on in low visibility increases the risk of CFIT; pilots should resist flying into marginal weather."
+    source: "TC AIM COM 5.11(h)"
+  - id: NVQ-0285
+    area: "GNSS: RAIM, WAAS, databases and VFR use"
+    lesson: "NAV-011"
+    prompt: "Where should a handheld GNSS receiver and its cables be placed in the cockpit?"
+    choices:
+      A: "Anywhere, as long as the battery is charged"
+      B: "Carefully, to avoid electromagnetic interference and interference with aircraft controls"
+      C: "On top of the magnetic compass for the best view"
+      D: "Taped over the pitot-static instruments"
+    answer: B
+    explanation: "The TC AIM advises positioning handheld receivers and cables carefully to avoid EMI and to avoid interfering with aircraft controls."
+    source: "TC AIM COM 5.11(g)"

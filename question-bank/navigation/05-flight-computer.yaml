@@ -1,0 +1,482 @@
+subject: navigation
+questions:
+  - id: NVQ-0101
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-006"
+    prompt: "At a ground speed of 120 kt, how far will the aircraft travel in 45 minutes?"
+    choices:
+      A: "54 NM"
+      B: "160 NM"
+      C: "90 NM"
+      D: "120 NM"
+    answer: C
+    explanation: "Distance = GS × time = 120 × 45/60 = 90 NM. 54 NM treats 45 minutes as 0.45 h."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0102
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-006"
+    prompt: "How long will it take to fly 75 NM at a ground speed of 100 kt?"
+    choices:
+      A: "45 minutes"
+      B: "75 minutes"
+      C: "33 minutes"
+      D: "50 minutes"
+    answer: A
+    explanation: "Time = distance ÷ GS = 75 ÷ 100 = 0.75 h = 45 minutes. Reading 0.75 h as 75 minutes is the decimal-hours trap."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0103
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-006"
+    prompt: "An aircraft covers 84 NM in 42 minutes. What is its ground speed?"
+    choices:
+      A: "200 kt"
+      B: "84 kt"
+      C: "100 kt"
+      D: "120 kt"
+    answer: D
+    explanation: "GS = distance ÷ time = 84 ÷ (42/60) = 84 ÷ 0.7 = 120 kt. 200 kt divides 84 by 0.42."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0104
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-006"
+    prompt: "A leg is 126 NM and the planned ground speed is 108 kt. What is the time en route?"
+    choices:
+      A: "1 hour 17 minutes"
+      B: "1 hour 1 minute"
+      C: "1 hour 10 minutes"
+      D: "1 hour 24 minutes"
+    answer: C
+    explanation: "126 ÷ 108 = 1.1667 h = 1 h + 0.1667 × 60 = 1 h 10 min. 1 h 17 min reads the decimal .1667 h as 17 minutes."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0105
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-006"
+    prompt: "A flight-planning app shows a leg time of 1.3 hours. How long is that in hours and minutes?"
+    choices:
+      A: "1 hour 18 minutes"
+      B: "1 hour 30 minutes"
+      C: "1 hour 3 minutes"
+      D: "1 hour 13 minutes"
+    answer: A
+    explanation: "0.3 h × 60 = 18 minutes, so 1.3 h = 1 h 18 min. Reading the decimal directly as minutes gives 1 h 30 min or 1 h 3 min."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0106
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-006"
+    prompt: "Express 2 hours 24 minutes in decimal hours."
+    choices:
+      A: "2.24 h"
+      B: "2.6 h"
+      C: "2.04 h"
+      D: "2.4 h"
+    answer: D
+    explanation: "24 ÷ 60 = 0.4, so 2 h 24 min = 2.4 h. 2.24 h treats minutes as hundredths of an hour."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0107
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-006"
+    prompt: "An aircraft at 150 kt covers how many nautical miles per minute?"
+    choices:
+      A: "1.5 NM/min"
+      B: "2.0 NM/min"
+      C: "2.5 NM/min"
+      D: "3.0 NM/min"
+    answer: C
+    explanation: "150 ÷ 60 = 2.5 NM per minute."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0108
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-006"
+    prompt: "At a ground speed of 96 kt, how long will it take to reach a checkpoint 28 NM ahead?"
+    choices:
+      A: "29 minutes"
+      B: "17.5 minutes"
+      C: "16 minutes"
+      D: "27 minutes"
+    answer: B
+    explanation: "96 kt = 1.6 NM/min. 28 ÷ 1.6 = 17.5 min. 29 minutes divides 28 by 0.96 as though GS were in NM per minute."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0109
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-007"
+    prompt: "An aircraft burns 8.5 USG/h. How much fuel will it use in 2 hours 20 minutes?"
+    choices:
+      A: "18.7 USG"
+      B: "17.0 USG"
+      C: "21.3 USG"
+      D: "19.8 USG"
+    answer: D
+    explanation: "2 h 20 min = 2.333 h. 8.5 × 2.333 = 19.8 USG. 18.7 USG uses 2.2 h, the decimal-minutes error."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0110
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-007"
+    prompt: "An aeroplane has 38 USG of usable fuel and burns 9 USG/h. What is its endurance?"
+    choices:
+      A: "4 hours 22 minutes"
+      B: "3 hours 48 minutes"
+      C: "4 hours 13 minutes"
+      D: "4 hours 2 minutes"
+    answer: C
+    explanation: "38 ÷ 9 = 4.222 h; 0.222 × 60 = 13 min, so 4 h 13 min. 4 h 22 min reads .22 as minutes."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0111
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-007"
+    prompt: "A day VFR flight in an aeroplane is planned at 2 h 10 min with a fuel burn of 10 USG/h. What is the minimum fuel required by the CARs (ignore taxi and other allowances)?"
+    choices:
+      A: "21.7 USG"
+      B: "29.2 USG"
+      C: "31.7 USG"
+      D: "26.7 USG"
+    answer: D
+    explanation: "Trip fuel = 10 × 2.167 = 21.7 USG. Day VFR requires enough to reach destination plus 30 minutes at normal cruise: 21.7 + 5.0 = 26.7 USG. 29.2 USG uses the 45-minute night reserve."
+    source: "CAR 602.88(3)(a)(i)"
+  - id: NVQ-0112
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-007"
+    prompt: "A night VFR flight in an aeroplane is planned at 1 h 30 min with a fuel burn of 9 USG/h. What is the minimum fuel required by the CARs (ignore taxi and other allowances)?"
+    choices:
+      A: "18.0 USG"
+      B: "13.5 USG"
+      C: "22.5 USG"
+      D: "20.25 USG"
+    answer: D
+    explanation: "Trip fuel = 9 × 1.5 = 13.5 USG. Night VFR adds 45 minutes at normal cruise: 9 × 0.75 = 6.75 USG. Total 20.25 USG. 18.0 USG uses the 30-minute day reserve."
+    source: "CAR 602.88(3)(a)(ii)"
+  - id: NVQ-0113
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-007"
+    prompt: "In addition to the day or night VFR reserve, CAR 602.88 requires the fuel on board to provide for which of the following?"
+    choices:
+      A: "Taxiing, foreseeable delays and meteorological conditions"
+      B: "A 60-minute reserve for any flight over water"
+      C: "Flight to an alternate on every VFR flight"
+      D: "A fixed 10% contingency"
+    answer: A
+    explanation: "CAR 602.88(5) requires fuel for taxiing and foreseeable delays before takeoff, meteorological conditions, foreseeable routings and delays, and other foreseeable conditions that could delay landing."
+    source: "CAR 602.88(5)"
+  - id: NVQ-0114
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-007"
+    prompt: "Convert 40 US gallons to litres."
+    choices:
+      A: "182 L"
+      B: "151 L"
+      C: "10.6 L"
+      D: "88 L"
+    answer: B
+    explanation: "1 USG ≈ 3.785 L, so 40 × 3.785 ≈ 151 L. 182 L uses the imperial gallon (4.546 L); 10.6 divides instead of multiplying."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0115
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-007"
+    prompt: "An FBO pumps 100 L of avgas. About how many US gallons is that?"
+    choices:
+      A: "22.0 USG"
+      B: "378.5 USG"
+      C: "45.4 USG"
+      D: "26.4 USG"
+    answer: D
+    explanation: "100 ÷ 3.785 = 26.4 USG. 22.0 is the result in imperial gallons (100 ÷ 4.546); 378.5 multiplies instead of dividing."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0116
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-007"
+    prompt: "Using 6 lb per US gallon for avgas, what does 35 USG weigh?"
+    choices:
+      A: "175 lb"
+      B: "210 lb"
+      C: "252 lb"
+      D: "95 lb"
+    answer: B
+    explanation: "35 × 6 = 210 lb. 252 lb uses 7.2 lb/USG, close to the weight of jet fuel; 175 lb uses 5 lb/USG."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0117
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-007"
+    prompt: "Using 0.72 kg per litre for avgas, what is the weight of 120 L?"
+    choices:
+      A: "167 kg (about 367 lb)"
+      B: "86 kg (about 190 lb)"
+      C: "120 kg (about 265 lb)"
+      D: "54 kg (about 120 lb)"
+    answer: B
+    explanation: "120 × 0.72 = 86.4 kg; × 2.2 = 190 lb. 167 kg divides 120 by 0.72 instead of multiplying."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0118
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-006"
+    prompt: "A passenger's weight is given as 85 kg. What is it in pounds?"
+    choices:
+      A: "39 lb"
+      B: "170 lb"
+      C: "187 lb"
+      D: "212 lb"
+    answer: C
+    explanation: "1 kg ≈ 2.2 lb: 85 × 2.2 = 187 lb. 39 lb divides by 2.2 instead of multiplying."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0119
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-006"
+    prompt: "A route segment measures 150 km. How many nautical miles is that?"
+    choices:
+      A: "93 NM"
+      B: "278 NM"
+      C: "130 NM"
+      D: "81 NM"
+    answer: D
+    explanation: "1 NM = 1.852 km, so 150 ÷ 1.852 = 81 NM. 93 NM is the value in statute miles (150 ÷ 1.609)."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0120
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-006"
+    prompt: "A speed of 185 km/h is approximately:"
+    choices:
+      A: "115 kt"
+      B: "343 kt"
+      C: "185 kt"
+      D: "100 kt"
+    answer: D
+    explanation: "185 ÷ 1.852 = 99.9 ≈ 100 kt. 115 kt is 185 km/h expressed in mph."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0121
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-006"
+    prompt: "An older aircraft's airspeed indicator is marked in mph. A cruise speed of 115 mph is approximately:"
+    choices:
+      A: "132 kt"
+      B: "100 kt"
+      C: "115 kt"
+      D: "185 kt"
+    answer: B
+    explanation: "1 kt = 1.15 mph, so 115 ÷ 1.15 = 100 kt. Multiplying by 1.15 gives 132 kt, the reverse-conversion error."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0122
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-006"
+    prompt: "A mountain peak is listed as 3 000 m high. About how high is it in feet?"
+    choices:
+      A: "915 ft"
+      B: "3 000 ft"
+      C: "9 840 ft"
+      D: "6 600 ft"
+    answer: C
+    explanation: "1 m ≈ 3.28 ft: 3 000 × 3.28 ≈ 9 840 ft. 915 ft divides instead of multiplying."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0123
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-007"
+    prompt: "A POH gives fuel flow as 34 L/h. What is that in US gallons per hour?"
+    choices:
+      A: "9.0 USG/h"
+      B: "7.5 USG/h"
+      C: "128.7 USG/h"
+      D: "15.5 USG/h"
+    answer: A
+    explanation: "34 ÷ 3.785 = 8.98 ≈ 9.0 USG/h. 7.5 is the result in imperial gallons; 128.7 multiplies instead of dividing."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0124
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-007"
+    prompt: "How many US gallons are in one imperial gallon?"
+    choices:
+      A: "About 0.83 USG"
+      B: "Exactly 1 USG"
+      C: "About 1.2 USG"
+      D: "About 3.8 USG"
+    answer: C
+    explanation: "An imperial gallon is about 4.546 L and a US gallon about 3.785 L; 4.546 ÷ 3.785 ≈ 1.2."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0125
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-007"
+    prompt: "An aircraft used 21 USG in 2 hours 20 minutes. What was the average fuel consumption?"
+    choices:
+      A: "9.5 USG/h"
+      B: "9.0 USG/h"
+      C: "8.75 USG/h"
+      D: "10.5 USG/h"
+    answer: B
+    explanation: "21 ÷ 2.333 h = 9.0 USG/h. 9.5 USG/h divides by 2.2 h (minutes read as decimals); 10.5 divides by 2."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0126
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-007"
+    prompt: "An aircraft has 30 USG on board, burns 8 USG/h and the pilot keeps a 30-minute reserve. At a ground speed of 105 kt, how far can it fly before reaching the reserve?"
+    choices:
+      A: "394 NM"
+      B: "289 NM"
+      C: "315 NM"
+      D: "341 NM"
+    answer: D
+    explanation: "Reserve = 8 × 0.5 = 4 USG; usable for the trip = 26 USG → 26 ÷ 8 = 3.25 h; 3.25 × 105 = 341 NM. 394 NM ignores the reserve; 289 NM deducts a full hour."
+    source: "TP 1102 (Flight Training Manual); CAR 602.88(3)(a)(i)"
+  - id: NVQ-0127
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-007"
+    prompt: "An aeroplane was flown for 4 h 30 min and used 45 USG. What was the fuel consumption?"
+    choices:
+      A: "10.5 USG/h"
+      B: "10 USG/h"
+      C: "9.0 USG/h"
+      D: "11.25 USG/h"
+    answer: B
+    explanation: "45 ÷ 4.5 h = 10 USG/h. 10.5 divides by 4.3 (4 h 30 min read as 4.3 h); 11.25 divides by 4 h only."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0128
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-006"
+    prompt: "A pilot passes checkpoint A at 1412 and checkpoint B, 18 NM further on, at 1424. The destination is 54 NM beyond B. What is the revised ETA?"
+    choices:
+      A: "1448"
+      B: "1500"
+      C: "1506"
+      D: "1442"
+    answer: B
+    explanation: "18 NM in 12 min = 1.5 NM/min (90 kt). 54 ÷ 1.5 = 36 min; 1424 + 36 = 1500."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0129
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-006"
+    prompt: "An aircraft covers 37 NM in 19 minutes. What is its ground speed, to the nearest knot?"
+    choices:
+      A: "117 kt"
+      B: "195 kt"
+      C: "111 kt"
+      D: "125 kt"
+    answer: A
+    explanation: "37 ÷ 19 × 60 = 116.8 ≈ 117 kt. 195 kt divides 37 by 0.19 (minutes read as decimal hours); 111 kt rounds the time up to 20 minutes."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0130
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-006"
+    prompt: "A pilot must descend from 5 500 ft to 1 000 ft at 500 ft/min with a ground speed of 120 kt. How far from the destination should the descent start?"
+    choices:
+      A: "9 NM"
+      B: "36 NM"
+      C: "18 NM"
+      D: "11 NM"
+    answer: C
+    explanation: "Height to lose = 4 500 ft; time = 4 500 ÷ 500 = 9 min. At 120 kt (2 NM/min) the distance is 9 × 2 = 18 NM. 9 NM confuses minutes with miles."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0131
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-006"
+    prompt: "An aircraft climbs from 1 000 ft to 7 500 ft at an average 650 ft/min with an average ground speed of 90 kt. How far does it travel during the climb?"
+    choices:
+      A: "10 NM"
+      B: "15 NM"
+      C: "22.5 NM"
+      D: "17 NM"
+    answer: B
+    explanation: "Climb = 6 500 ft ÷ 650 = 10 min. 90 kt = 1.5 NM/min, so 10 × 1.5 = 15 NM. 17 NM uses 7 500 ft instead of the height gained."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0132
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-006"
+    prompt: "Express 1.75 hours in hours and minutes."
+    choices:
+      A: "1 h 45 min"
+      B: "1 h 75 min"
+      C: "1 h 07 min"
+      D: "1 h 57 min"
+    answer: A
+    explanation: "0.75 × 60 = 45 min, so 1.75 h = 1 h 45 min."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0133
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-006"
+    prompt: "A flight planning sheet asks for the distance in kilometres for a 60 NM leg. What is it?"
+    choices:
+      A: "97 km"
+      B: "32 km"
+      C: "111 km"
+      D: "69 km"
+    answer: C
+    explanation: "60 × 1.852 = 111 km. 97 km treats the 60 as statute miles (× 1.609); 69 is the value in statute miles."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0134
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-007"
+    prompt: "Using 6 lb/USG, about how much does 150 L of avgas weigh?"
+    choices:
+      A: "900 lb"
+      B: "330 lb"
+      C: "238 lb"
+      D: "198 lb"
+    answer: C
+    explanation: "150 L ÷ 3.785 = 39.6 USG; 39.6 × 6 = 238 lb. 900 lb multiplies the litres by 6 directly; 330 lb converts litres as if they were kilograms (150 × 2.2)."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0135
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-012"
+    prompt: "To find true airspeed (TAS) on a flight computer, the pilot sets calibrated airspeed against:"
+    choices:
+      A: "Indicated altitude and dew point"
+      B: "Pressure altitude and outside air temperature"
+      C: "Density altitude and ground speed"
+      D: "Field elevation and altimeter setting only"
+    answer: B
+    explanation: "The airspeed window of the computer aligns pressure altitude with the outside air temperature; CAS on the inner scale then reads TAS on the outer scale."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0136
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-012"
+    prompt: "Why is TAS normally higher than CAS at cruise altitude?"
+    choices:
+      A: "The pitot tube freezes at altitude"
+      B: "The air is less dense, so the aircraft must move faster through it to give the same dynamic pressure"
+      C: "Wind is stronger at altitude"
+      D: "Calibration error grows with height"
+    answer: B
+    explanation: "The airspeed indicator responds to dynamic pressure, which depends on air density. In thinner air a higher true speed is needed for the same reading."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0137
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-012"
+    prompt: "An aircraft cruises at 110 kt CAS at 6 000 ft pressure altitude with OAT +3°C (standard). What is the approximate TAS?"
+    choices:
+      A: "110 kt"
+      B: "120 kt"
+      C: "133 kt"
+      D: "101 kt"
+    answer: B
+    explanation: "TAS increases about 2% per 1 000 ft: 6 × 2% = 12%, giving about 123 kt; a flight computer with PA 6 000 ft and +3°C gives about 120 kt. 133 kt overstates the correction; 101 kt applies it in the wrong direction."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0138
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-012"
+    prompt: "Two flights are made at the same CAS and pressure altitude, one at OAT +25°C and one at OAT −5°C. Which is correct?"
+    choices:
+      A: "TAS is higher on the warmer day"
+      B: "TAS is higher on the colder day"
+      C: "TAS is the same because CAS and pressure altitude are the same"
+      D: "TAS depends only on altitude, not temperature"
+    answer: A
+    explanation: "Warmer air at the same pressure is less dense, so the same CAS corresponds to a higher TAS."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0139
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-012"
+    prompt: "Calibrated airspeed (CAS) is:"
+    choices:
+      A: "True airspeed corrected for wind"
+      B: "Indicated airspeed corrected for density"
+      C: "Ground speed corrected for temperature"
+      D: "Indicated airspeed corrected for instrument and position error"
+    answer: D
+    explanation: "CAS is IAS corrected for instrument and installation (position) error, usually from the POH calibration table. TAS is CAS corrected for density (altitude and temperature)."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0140
+    area: "Flight computer: time, speed, distance, fuel and conversions"
+    lesson: "NAV-006"
+    prompt: "The OAT is −10°C. What is that in degrees Fahrenheit?"
+    choices:
+      A: "−18°F"
+      B: "50°F"
+      C: "14°F"
+      D: "−23°F"
+    answer: C
+    explanation: "°F = °C × 9/5 + 32 = −18 + 32 = 14°F. −18°F omits the +32; −23°F uses the °F-to-°C formula backward."
+    source: "TP 1102 (Flight Training Manual)"

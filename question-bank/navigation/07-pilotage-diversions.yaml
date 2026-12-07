@@ -1,0 +1,422 @@
+subject: navigation
+questions:
+  - id: NVQ-0171
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-009"
+    prompt: "The 1-in-60 rule states that, for small angles, an error of 1° produces a displacement of about:"
+    choices:
+      A: "1 NM for every 6 NM travelled"
+      B: "60 ft for every NM travelled"
+      C: "6 NM for every 60 NM travelled"
+      D: "1 NM for every 60 NM travelled"
+    answer: D
+    explanation: "1° subtends about 1 NM at 60 NM (since sin 1° ≈ 1/60). 6 NM in 60 NM would be about 6°."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0172
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-009"
+    prompt: "After flying 40 NM from the last fix, a pilot finds the aircraft 4 NM right of the planned track. What is the track error?"
+    choices:
+      A: "4°"
+      B: "10°"
+      C: "3°"
+      D: "6°"
+    answer: D
+    explanation: "Track error = off-track distance ÷ distance flown × 60 = 4 ÷ 40 × 60 = 6°."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0173
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-009"
+    prompt: "An aircraft is 4 NM right of track after 40 NM, with 80 NM still to go to destination. By how much should the heading be changed to fly directly to destination?"
+    choices:
+      A: "6° left"
+      B: "3° left"
+      C: "9° left"
+      D: "12° left"
+    answer: C
+    explanation: "Track error = 4/40 × 60 = 6°; closing angle = 4/80 × 60 = 3°. Turn left by 6 + 3 = 9°. 6° only parallels the track; 12° would rejoin track after another 40 NM, short of destination."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0174
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-009"
+    prompt: "An aircraft is 3 NM left of track after 30 NM, with 45 NM to go. What heading change will take it directly to destination?"
+    choices:
+      A: "10° right"
+      B: "6° right"
+      C: "4° right"
+      D: "12° right"
+    answer: A
+    explanation: "Track error = 3/30 × 60 = 6°; closing angle = 3/45 × 60 = 4°. Turn right 6 + 4 = 10°."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0175
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-009"
+    prompt: "After 50 NM a pilot is 5 NM off track. What heading change will make the aircraft fly parallel to the planned track?"
+    choices:
+      A: "6° toward the track"
+      B: "5° toward the track"
+      C: "12° toward the track"
+      D: "6° away from the track"
+    answer: A
+    explanation: "Correcting by the track error alone (5/50 × 60 = 6°) cancels the drift and gives a track parallel to the planned one, still 5 NM off."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0176
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-009"
+    prompt: "A pilot is 2 NM off track after 20 NM and wants to regain the planned track after flying another 20 NM. What heading change is needed?"
+    choices:
+      A: "12° toward the track"
+      B: "6° toward the track"
+      C: "18° toward the track"
+      D: "3° toward the track"
+    answer: A
+    explanation: "Track error is 2/20 × 60 = 6°. Doubling it (6° to stop the drift plus 6° closing angle over the same distance) gives 12°; after rejoining, turn back by 6° to hold track."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0177
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-009"
+    prompt: "An eastbound aircraft planned on a true track of 090° has been flying a true heading of 085°. After 45 NM it is 3 NM north of track, with 60 NM to go. What true heading will take it to destination?"
+    choices:
+      A: "078°"
+      B: "092°"
+      C: "089°"
+      D: "100°"
+    answer: B
+    explanation: "North of an eastbound track is left of track, so turn right. Track error = 3/45 × 60 = 4°; closing angle = 3/60 × 60 = 3°; correction 7° right: 085 + 7 = 092°. 078° turns the wrong way."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0178
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-009"
+    prompt: "A pilot discovers a 5° track error after flying 36 NM. How far off track is the aircraft?"
+    choices:
+      A: "5 NM"
+      B: "7 NM"
+      C: "1.8 NM"
+      D: "3 NM"
+    answer: D
+    explanation: "Off-track distance = track error × distance ÷ 60 = 5 × 36 ÷ 60 = 3 NM."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0179
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-009"
+    prompt: "Closing angle is:"
+    choices:
+      A: "The angle between heading and track"
+      B: "The angle between the planned track and the track made good"
+      C: "The angle needed, from a track parallel to the planned one, to converge on destination"
+      D: "The angle between true and magnetic north"
+    answer: C
+    explanation: "The closing angle (off-track distance ÷ distance remaining × 60) is added to the track error. The angle between planned track and track made good is the track error."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0180
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-009"
+    prompt: "Which is the best choice of checkpoint for VFR pilotage?"
+    choices:
+      A: "A small farm pond among many similar ponds"
+      B: "A secondary road through featureless forest"
+      C: "A distinctive town where a railway crosses a large river"
+      D: "A transmission line with no nearby landmarks"
+    answer: C
+    explanation: "Good checkpoints are distinctive and hard to confuse, ideally combining features such as a town, a railway and a river. Small, repetitive features can easily be mistaken for one another."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0181
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-009"
+    prompt: "During normal map reading, the recommended technique is to:"
+    choices:
+      A: "Anticipate features from the map, then confirm them on the ground"
+      B: "Look for any feature on the ground, then try to find it on the map"
+      C: "Navigate only by heading and time, ignoring the ground"
+      D: "Keep the map folded with north always at the top regardless of heading"
+    answer: A
+    explanation: "When on track, read from map to ground: know what to expect and when, then confirm it. Ground-to-map reading is used when uncertain of position."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0182
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-009"
+    prompt: "Why do pilots usually hold the chart oriented to the direction of flight?"
+    choices:
+      A: "It is required by the CARs"
+      B: "Features on the chart then lie in the same relative position as on the ground"
+      C: "It removes the need to apply variation"
+      D: "It improves the accuracy of the compass"
+    answer: B
+    explanation: "Turning the chart so the track points ahead makes left and right on the chart match left and right outside, which makes identification easier."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0183
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-009"
+    prompt: "A long railway lies across the route just short of destination. Used deliberately, such a feature is valuable because it:"
+    choices:
+      A: "Gives a precise ground speed check only"
+      B: "Allows the pilot to stop timing"
+      C: "Acts as a catch (collecting) feature that the aircraft cannot miss"
+      D: "Eliminates the need for checkpoints"
+    answer: C
+    explanation: "A long line feature across the track will be crossed even with a track error, confirming progress and giving a reference from which to find the destination."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0184
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-009"
+    prompt: "A destination lies on a north-south river. The pilot deliberately aims a few miles north of it. What is the purpose?"
+    choices:
+      A: "It shortens the route"
+      B: "On reaching the river, the pilot knows to turn south to find the destination"
+      C: "It keeps the aircraft away from the destination's control zone"
+      D: "It allows the pilot to use a VOR"
+    answer: B
+    explanation: "This 'aim-off' technique removes doubt about which way to turn on reaching the line feature, which would exist if the pilot aimed straight at the destination and missed it slightly."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0185
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-009"
+    prompt: "Checkpoint A is passed 2 minutes later than planned. What is the most useful first conclusion?"
+    choices:
+      A: "The heading is wrong and must be changed"
+      B: "The compass has a large deviation"
+      C: "Ground speed is lower than planned, so later ETAs and fuel must be revised"
+      D: "The aircraft is lost"
+    answer: C
+    explanation: "Arriving late on track indicates a lower ground speed (stronger headwind). The pilot revises ETAs and checks fuel; being on track means the heading is fine."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0186
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-004"
+    prompt: "A dead-reckoning (DR) position is found from:"
+    choices:
+      A: "Two VOR radials only"
+      B: "The position of the sun"
+      C: "A GNSS waypoint"
+      D: "The last known position, heading, TAS or ground speed, wind and elapsed time"
+    answer: D
+    explanation: "DR works forward from a known position using heading, speed, wind and time. Positions from radio aids or GNSS are fixes, not DR."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0187
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-014"
+    prompt: "A pilot becomes uncertain of position. Which action is generally appropriate first?"
+    choices:
+      A: "Immediately turn back toward the departure aerodrome"
+      B: "Descend to read road signs"
+      C: "Turn off the transponder to save power"
+      D: "Keep flying the planned heading and note the time while checking the chart and DR position"
+    answer: D
+    explanation: "Holding heading and noting the time preserves the DR picture, so the pilot can work out where the aircraft is likely to be. Random turns and descents make things worse."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0188
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-014"
+    prompt: "When a pilot is uncertain of position, climbing (weather permitting) can help because:"
+    choices:
+      A: "It reduces fuel consumption to zero"
+      B: "It increases the range of line-of-sight VHF radio and the area of ground in view"
+      C: "It lets the compass settle"
+      D: "It increases the ground speed"
+    answer: B
+    explanation: "VHF radio reception is line-of-sight and improves with altitude (e.g. VOR reception is about 50 NM at 1 500 ft AGL and more higher up), and more ground is visible."
+    source: "TC AIM COM 4.5(b); TP 1102 (Flight Training Manual)"
+  - id: NVQ-0189
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-014"
+    prompt: "Which service may a flight service specialist provide to a VFR pilot who is lost?"
+    choices:
+      A: "An IFR clearance into cloud"
+      B: "Emergency assistance, which can include transfer to ATC for ATS surveillance assistance"
+      C: "Permission to fly below 500 ft AGL"
+      D: "Fuel delivery to the nearest airfield"
+    answer: B
+    explanation: "Emergency assistance service covers pilots who are lost or in adverse weather; at some locations, the pilot can be transferred to ATC for ATS surveillance service."
+    source: "TC AIM RAC 1.1.2.2"
+  - id: NVQ-0190
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-014"
+    prompt: "A VFR pilot is lost and cannot reach any ATS unit on the published frequencies. Which frequency should be tried for help?"
+    choices:
+      A: "122.75 MHz"
+      B: "123.2 MHz"
+      C: "118.0 MHz"
+      D: "121.5 MHz"
+    answer: D
+    explanation: "The TC AIM says that, when beyond reception of an ATS facility, a pilot should broadcast on 121.5 MHz or 126.7 MHz, or both, for help from other pilots; control towers and FSSs also monitor 121.5 MHz during their hours. 122.75 and 123.2 MHz are not emergency frequencies."
+    source: "TC AIM COM 1.4.2(d); TC AIM SAR 3.5"
+  - id: NVQ-0191
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-014"
+    prompt: "A lost pilot in an emergency cannot establish communication with ATC. What transponder code should be selected to alert ATC?"
+    choices:
+      A: "7600"
+      B: "7500"
+      C: "7700"
+      D: "1200"
+    answer: C
+    explanation: "Code 7700 indicates an emergency when unable to establish communication immediately. 7600 is for radio failure and 7500 for unlawful interference."
+    source: "TC AIM COM 8.6"
+  - id: NVQ-0192
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-014"
+    prompt: "A pilot decides to divert in flight. Which is the best first step?"
+    choices:
+      A: "Turn toward the alternate using an estimated heading, note the time, then refine track, distance, ETA and fuel"
+      B: "Circle until a full flight plan has been drawn on the chart"
+      C: "Climb to 12 500 ft before doing anything else"
+      D: "Continue to the original destination while calculating the diversion"
+    answer: A
+    explanation: "Turning promptly onto an estimated heading and noting the time keeps the aircraft heading the right way; the track, distance, ground speed, ETA and fuel are then worked out and corrected."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0193
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-014"
+    prompt: "A pilot diverts to an alternate 50 NM away. The ground speed is 100 kt and fuel burn 9 USG/h. How much fuel will the diversion use?"
+    choices:
+      A: "5.0 USG"
+      B: "9.0 USG"
+      C: "2.5 USG"
+      D: "4.5 USG"
+    answer: D
+    explanation: "Time = 50 ÷ 100 = 0.5 h = 30 min; fuel = 9 × 0.5 = 4.5 USG."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0194
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-014"
+    prompt: "Under CAR 602.88, before changing the destination aerodrome set out in the flight plan during flight, the pilot-in-command must ensure that:"
+    choices:
+      A: "The aircraft carries enough fuel to meet the reserve requirements for the new destination"
+      B: "ATC approves the new destination in writing"
+      C: "The new destination has a control tower"
+      D: "The new destination is within 25 NM"
+    answer: A
+    explanation: "CAR 602.88(2) prohibits changing the destination during flight unless the aircraft carries enough fuel to comply with the fuel requirements, such as destination plus 30 minutes for day VFR."
+    source: "CAR 602.88(2)"
+  - id: NVQ-0195
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-014"
+    prompt: "A pilot on a VFR flight plan diverts to a different destination. What does the CARs require?"
+    choices:
+      A: "Nothing, as long as the arrival report is filed"
+      B: "Obtain an ATC clearance before turning"
+      C: "Notify an ATS unit, community aerodrome radio station or responsible person of the change as soon as practicable"
+      D: "File a new flight plan after landing"
+    answer: C
+    explanation: "CAR 602.76(3) and (4) require a VFR pilot who changes route, duration or destination to notify ATS, a CARS or the responsible person as soon as practicable."
+    source: "CAR 602.76(3), (4)"
+  - id: NVQ-0196
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-014"
+    prompt: "A pilot on a VFR flight plan lands at an alternate and forgets to file an arrival report. With no SAR time specified, when will search action normally begin?"
+    choices:
+      A: "30 minutes after the last reported ETA"
+      B: "One hour after the last reported ETA"
+      C: "24 hours after the last reported ETA"
+      D: "At sunset"
+    answer: B
+    explanation: "Without a specified SAR time, an arrival report for a flight plan must be filed no later than one hour after the last reported ETA; after that, search action begins. 24 hours applies to a flight itinerary."
+    source: "CAR 602.77(1)(b); TC AIM SAR 3.5"
+  - id: NVQ-0197
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-004"
+    prompt: "A pilot planning a diversion estimates the track using the chart. To measure the true track of the new leg with a plotter, the protractor should be centred on:"
+    choices:
+      A: "A meridian near the middle of the leg"
+      B: "The nearest isogonic line"
+      C: "A parallel of latitude at the destination"
+      D: "The compass rose of the nearest VOR"
+    answer: A
+    explanation: "True direction is measured from a meridian; using one near mid-leg gives the average track on a Lambert chart. A VOR compass rose is aligned with magnetic north."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0198
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-009"
+    prompt: "A pilot on a 120 NM leg reaches the halfway point 6 NM left of track. What heading change is needed to arrive at destination?"
+    choices:
+      A: "12° right"
+      B: "6° right"
+      C: "9° right"
+      D: "3° right"
+    answer: A
+    explanation: "Track error = 6/60 × 60 = 6°; closing angle = 6/60 × 60 = 6°; total 12° right. At the halfway point, the total correction is simply twice the track error."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0199
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-014"
+    prompt: "On a VFR cross-country flight, when should a pilot decide to divert because of deteriorating weather ahead?"
+    choices:
+      A: "Only once in cloud"
+      B: "Early, while there is still good visual reference and room to turn"
+      C: "Only after reaching the destination's control zone"
+      D: "Never; VFR flights must continue to the filed destination"
+    answer: B
+    explanation: "Diverting early keeps the pilot in visual conditions with options open. Pressing on into worsening weather leads to inadvertent IMC and controlled flight into terrain."
+    source: "TC AIM COM 5.11(h); TP 1102 (Flight Training Manual)"
+  - id: NVQ-0200
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-009"
+    prompt: "A pilot measures the planned track from a checkpoint and finds the aircraft passing over a lake 2 NM to the right of track, 12 NM after the checkpoint. What is the track error?"
+    choices:
+      A: "10°"
+      B: "2°"
+      C: "6°"
+      D: "24°"
+    answer: A
+    explanation: "2 ÷ 12 × 60 = 10°. A short distance flown magnifies the angle, which is why errors are easiest to correct early."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0201
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-009"
+    prompt: "In poor visibility, which ground features are generally most reliable for pilotage?"
+    choices:
+      A: "Large line features such as major rivers, railways, highways and shorelines"
+      B: "Small isolated buildings"
+      C: "Field patterns"
+      D: "Colour of vegetation"
+    answer: A
+    explanation: "Large, continuous features are seen from further away and are hard to confuse; small features are easily missed or mistaken in poor visibility."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0202
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-008"
+    prompt: "A pilot planning a cross-country flight should draw lines on the chart marking distance or time from departure (for example every 10 NM). What is their main use?"
+    choices:
+      A: "They mark mandatory reporting points"
+      B: "They allow quick checks of progress and ground speed"
+      C: "They show where to change altimeter settings"
+      D: "They are required on VFR flight plans"
+    answer: B
+    explanation: "Distance or time marks along the track let the pilot compare actual and planned progress at a glance, revise ground speed and ETA, and spot problems early."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0203
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-009"
+    prompt: "While holding a constant heading, a pilot notices checkpoints passing consistently to the left of the aircraft. The aircraft is drifting:"
+    choices:
+      A: "Right of track, so the wind is from the left of the forecast or stronger than forecast"
+      B: "Left of track"
+      C: "On track but slower than planned"
+      D: "On track but faster than planned"
+    answer: A
+    explanation: "If track features pass to the left, the aircraft is to the right of them, so it is drifting right; more wind from the left than planned is the usual cause."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0204
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-011"
+    prompt: "A VFR pilot using a GNSS receiver should treat it as:"
+    choices:
+      A: "The primary and only means of navigation"
+      B: "A supplement to map reading, not a replacement for current charts"
+      C: "An approved IFR navigation system"
+      D: "A replacement for the magnetic compass"
+    answer: B
+    explanation: "The TC AIM advises using VFR GNSS receivers only to supplement map reading in visual conditions, not as a replacement for current charts; current charts should be the primary reference for avoiding alert areas."
+    source: "TC AIM COM 5.11(f), (h)"
+  - id: NVQ-0205
+    area: "Pilotage, 1-in-60 rule, diversions and lost procedures"
+    lesson: "NAV-009"
+    prompt: "Using the 1-in-60 rule, a pilot 3 NM off track after 20 NM changes heading by 9° toward the track. What will happen?"
+    choices:
+      A: "The aircraft will close on the track, regaining it before 20 NM more"
+      B: "The aircraft will fly parallel to the track"
+      C: "The aircraft will continue to diverge"
+      D: "The aircraft will regain track after exactly 60 NM"
+    answer: B
+    explanation: "Track error = 3/20 × 60 = 9°. A 9° correction only stops the divergence and gives a parallel track, 3 NM off. To close, the pilot needs more than the track error."
+    source: "TP 1102 (Flight Training Manual)"

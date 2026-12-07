@@ -1,0 +1,302 @@
+subject: navigation
+questions:
+  - id: NVQ-0026
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "What is the scale of a VFR Navigation Chart (VNC)?"
+    choices:
+      A: "1:500 000"
+      B: "1:250 000"
+      C: "1:1 000 000"
+      D: "1:50 000"
+    answer: A
+    explanation: "The VNC series gives complete coverage of Canada at 1:500 000. The VFR Terminal Area Chart (VTA) is 1:250 000."
+    source: "TC AIM MAP 2.5.1"
+  - id: NVQ-0027
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "What is the scale of a VFR Terminal Area Chart (VTA)?"
+    choices:
+      A: "1:500 000"
+      B: "1:100 000"
+      C: "1:1 000 000"
+      D: "1:250 000"
+    answer: D
+    explanation: "VTAs are published at 1:250 000 for busy terminal areas with complex airspace. 1:500 000 is the VNC scale."
+    source: "TC AIM MAP 2.5.2"
+  - id: NVQ-0028
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "For which of these cities is a VFR Terminal Area Chart (VTA) published?"
+    choices:
+      A: "Halifax"
+      B: "Québec City"
+      C: "Regina"
+      D: "Winnipeg"
+    answer: D
+    explanation: "VTAs are produced for Vancouver, Edmonton, Calgary, Winnipeg, Toronto, Ottawa and Montréal. Halifax, Québec City and Regina are covered by VNCs."
+    source: "TC AIM MAP 2.5.2"
+  - id: NVQ-0029
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "Compared with a VNC, a VTA is:"
+    choices:
+      A: "A smaller-scale chart showing a larger area in less detail"
+      B: "A larger-scale chart showing a smaller area in more detail"
+      C: "The same scale but with IFR airways added"
+      D: "A chart used only for planning, not for in-flight navigation"
+    answer: B
+    explanation: "At 1:250 000 a VTA is twice the scale of a 1:500 000 VNC, so it covers less ground with more detail. NAV CANADA asks pilots to use the VTA where one is available because the VNC carries less aeronautical information."
+    source: "TC AIM MAP 2.5.1, 2.5.2; NAV CANADA, How to Use NAV CANADA Aeronautical Information Products"
+  - id: NVQ-0030
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "On a 1:500 000 VNC, two towns are 8 cm apart. What is the distance between them?"
+    choices:
+      A: "About 40 NM"
+      B: "About 21.6 NM"
+      C: "About 10.8 NM"
+      D: "About 43.2 NM"
+    answer: B
+    explanation: "1 cm on a 1:500 000 chart = 500 000 cm = 5 km. 8 cm = 40 km; 40 ÷ 1.852 ≈ 21.6 NM. 40 NM forgets to convert from kilometres; 10.8 NM uses the VTA scale."
+    source: "TC AIM MAP 2.5.1; TP 1102 (Flight Training Manual)"
+  - id: NVQ-0031
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "On a 1:250 000 VTA, a measured distance of 10 cm represents:"
+    choices:
+      A: "50 km (about 27 NM)"
+      B: "25 km (about 13.5 NM)"
+      C: "2.5 km (about 1.35 NM)"
+      D: "25 NM"
+    answer: B
+    explanation: "1 cm on a 1:250 000 chart = 250 000 cm = 2.5 km, so 10 cm = 25 km ≈ 13.5 NM. 50 km would be the VNC scale."
+    source: "TC AIM MAP 2.5.2; TP 1102 (Flight Training Manual)"
+  - id: NVQ-0032
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "What map projection is used for the VNC series?"
+    choices:
+      A: "Mercator"
+      B: "Lambert conformal conic"
+      C: "Transverse Mercator"
+      D: "Polar stereographic"
+    answer: B
+    explanation: "VNCs are drawn on the Lambert conformal conic projection, as stated in each chart margin. On it a straight line closely approximates a great circle. Mercator charts are used mainly for marine navigation."
+    source: "VNC chart margin (projection note); TP 1102 (Flight Training Manual)"
+  - id: NVQ-0033
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "Which property makes the Lambert conformal conic projection well suited to VFR navigation?"
+    choices:
+      A: "Angles are shown correctly and scale is nearly constant over the chart"
+      B: "Rhumb lines are straight and meridians are parallel"
+      C: "All great circles appear as curves"
+      D: "Scale is exact only at the equator"
+    answer: A
+    explanation: "Lambert is conformal (angles correct) with nearly constant scale, and straight lines approximate great circles. Straight rhumb lines and parallel meridians are features of the Mercator projection."
+    source: "VNC chart margin (projection note); TP 1102 (Flight Training Manual)"
+  - id: NVQ-0034
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "The VNC series is designed for visual navigation at what altitudes?"
+    choices:
+      A: "At or below 18 000 ft ASL"
+      B: "At or below 12 500 ft above mean sea level"
+      C: "At or below 3 000 ft AGL only"
+      D: "Any altitude up to FL 600"
+    answer: B
+    explanation: "NAV CANADA states the VNC series satisfies visual navigation requirements for operations at or below 12 500 ft AMSL, at low to medium airspeeds."
+    source: "NAV CANADA, How to Use NAV CANADA Aeronautical Information Products (VNC)"
+  - id: NVQ-0035
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "Where on a VNC can a pilot find the date to which the topographical data are corrected and the effective date of the airspace amendments?"
+    choices:
+      A: "In the Canada Flight Supplement Planning section"
+      B: "Only in the AIP Canada GEN section"
+      C: "In the chart's legend of obstruction symbols"
+      D: "Under the chart title"
+    answer: D
+    explanation: "Each VNC and VTA shows, under the title, the edition date, the date to which topographical data are corrected and the effective date of airspace amendments."
+    source: "NAV CANADA, How to Use NAV CANADA Aeronautical Information Products (VNC, VTA)"
+  - id: NVQ-0036
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "A new obstacle is erected near a control zone. In what order does this information normally reach pilots?"
+    choices:
+      A: "Chart revision first, then the CFS, then a NOTAM"
+      B: "CFS first, then a NOTAM, then a chart revision"
+      C: "NOTAM or AIP Supplement, then the CFS, then a chart revision"
+      D: "Only by a new chart edition"
+    answer: C
+    explanation: "New information such as obstacles or revised control zones may first be advertised by NOTAM or AIP Supplement, then published in the CFS, and finally incorporated in a chart revision."
+    source: "NAV CANADA, How to Use NAV CANADA Aeronautical Information Products (VNC)"
+  - id: NVQ-0037
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "Why might some aeronautical information on a VNC be out of date even when the chart is the latest edition?"
+    choices:
+      A: "VNCs are reissued every 28 days and lag one cycle"
+      B: "VNCs never show airspace"
+      C: "VNC information is copied from foreign charts"
+      D: "VNCs are revised at long intervals of one, two or five years"
+    answer: D
+    explanation: "Because of the long update interval (one, two or five years), the latest VNC may not reflect recent changes; NOTAMs, AIP Supplements and the CFS fill the gap."
+    source: "NAV CANADA, How to Use NAV CANADA Aeronautical Information Products (VNC)"
+  - id: NVQ-0038
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "How often is the Canada Flight Supplement (CFS) updated?"
+    choices:
+      A: "Every 56 days"
+      B: "Every 28 days"
+      C: "Every year"
+      D: "Every 6 months"
+    answer: A
+    explanation: "The CFS is updated every 56 days, and its information is current only during the listed effective period. 28 days is a common avionics database cycle."
+    source: "NAV CANADA, How to Use NAV CANADA Aeronautical Information Products (CFS)"
+  - id: NVQ-0039
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "A pilot plans with a CFS whose effective period has just ended. Which is correct?"
+    choices:
+      A: "The CFS stays valid until the next VNC edition"
+      B: "A CFS is valid for one year from its printing date"
+      C: "Only the aerodrome sketches go out of date"
+      D: "The information may no longer be current; the new CFS, NOTAMs and AIP Supplements must be checked"
+    answer: D
+    explanation: "CFS information is current only during its effective period, and NOTAMs and AIP Supplements must be consulted to make sure the most current information is used."
+    source: "NAV CANADA, How to Use NAV CANADA Aeronautical Information Products (CFS)"
+  - id: NVQ-0040
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "Which publication contains the aerodrome/facility directory with runway data, fuel availability and aerodrome sketches for Canadian land aerodromes?"
+    choices:
+      A: "Canada Water Aerodrome Supplement"
+      B: "VFR Navigation Chart legend"
+      C: "Canada Flight Supplement"
+      D: "AIP Canada Supplement"
+    answer: C
+    explanation: "The CFS contains the aerodrome directory, current aerodrome status, facilities and services, and sketches. Water aerodromes are in the CWAS."
+    source: "TC AIM MAP 2.5.3; NAV CANADA, How to Use NAV CANADA Aeronautical Information Products (CFS)"
+  - id: NVQ-0041
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "A float pilot needs facility data for a water aerodrome shown on a VNC. Which publication should be used?"
+    choices:
+      A: "Canada Water Aerodrome Supplement (CWAS)"
+      B: "Canada Flight Supplement (CFS)"
+      C: "Canada Air Pilot (CAP)"
+      D: "Designated Airspace Handbook"
+    answer: A
+    explanation: "The CWAS has a directory of all water aerodromes shown on Canadian VFR charts. The CFS does not contain detailed water-aerodrome information."
+    source: "TC AIM MAP 2.5.4"
+  - id: NVQ-0042
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "Which section of the CFS would you consult for information on flight planning, airspace characteristics, chart updating and common frequency areas?"
+    choices:
+      A: "Aerodrome Directory"
+      B: "Emergency"
+      C: "Military"
+      D: "Planning"
+    answer: D
+    explanation: "NAV CANADA describes the CFS Planning section as covering flight planning, airspace characteristics, chart updating, flight restrictions and common frequency areas."
+    source: "NAV CANADA, How to Use NAV CANADA Aeronautical Information Products (CFS)"
+  - id: NVQ-0043
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "VFR Terminal Procedures Charts (VTPCs), which show VFR routes and checkpoints around busy aerodromes, are found in:"
+    choices:
+      A: "The VNC margin"
+      B: "The Canada Air Pilot only"
+      C: "The CFS and the CWAS"
+      D: "AIP Canada ENR"
+    answer: C
+    explanation: "VTPCs are contained in the CFS and CWAS and are published where the scale of a VNC or VTA is not enough to show the information clearly."
+    source: "NAV CANADA, How to Use NAV CANADA Aeronautical Information Products (VTPC)"
+  - id: NVQ-0044
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "Under CAR 602.60, for which kind of flight must the aircraft carry current aeronautical charts covering the route and any probable diversionary route?"
+    choices:
+      A: "Day VFR flight within 25 NM of the departure aerodrome only"
+      B: "Only commercial flights"
+      C: "Only flights in Class A airspace"
+      D: "Night VFR flight"
+    answer: D
+    explanation: "CAR 602.60(1)(b) requires the necessary current charts and publications for the route and any probable diversion when operating VFR OTT, night VFR or IFR."
+    source: "CAR 602.60(1)(b)"
+  - id: NVQ-0045
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "A pilot will fly VFR over-the-top using a GPS that depends on its database. Under CAR 602.60, what must be on board in addition to current charts?"
+    choices:
+      A: "A second GPS from a different manufacturer"
+      B: "A printout of the RAIM prediction"
+      C: "Current data covering the route and any probable diversionary route"
+      D: "Nothing further; the database may be of any age"
+    answer: C
+    explanation: "CAR 602.60(1)(d) requires current data covering the route and probable diversion when database-dependent navigation equipment is used in VFR OTT flight."
+    source: "CAR 602.60(1)(d)"
+  - id: NVQ-0046
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "Which statement about obstacles on a VTA is correct?"
+    choices:
+      A: "Generally only obstacles higher than 300 ft AGL, plus known lower structures considered hazards, are shown"
+      B: "Every obstacle of any height is shown"
+      C: "No obstacles are shown; they are in the CFS only"
+      D: "Only obstacles above 1 000 ft AGL are shown"
+    answer: A
+    explanation: "NAV CANADA notes that not all obstacles are shown on a VTA: generally those over 300 ft AGL, plus known lower structures considered obstacles to air navigation."
+    source: "NAV CANADA, How to Use NAV CANADA Aeronautical Information Products (VTA)"
+  - id: NVQ-0047
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "On a VNC, how are training and parachute-dropping areas shown?"
+    choices:
+      A: "By a symbol only; their boundaries are not shown"
+      B: "With full boundaries and altitude limits"
+      C: "They are not shown at all"
+      D: "Only in the chart margin as text"
+    answer: A
+    explanation: "NAV CANADA lists as a VNC limitation that training and parachute-dropping areas are identified with a symbol but their boundaries are not shown."
+    source: "NAV CANADA, How to Use NAV CANADA Aeronautical Information Products (VNC)"
+  - id: NVQ-0048
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "A Canadian VNC extends south across the border into the United States. How should that portion be used?"
+    choices:
+      A: "It is fully valid for U.S. flights"
+      B: "It is valid if a CFS is also carried"
+      C: "It should not be used for navigation or flight planning; use U.S. products"
+      D: "It is valid only for flights under 12 500 ft"
+    answer: C
+    explanation: "Information over the U.S. (including Alaska) on Canadian VFR charts is limited and should not be used for navigation or planning; the other country's products should be used."
+    source: "NAV CANADA, How to Use NAV CANADA Aeronautical Information Products (VNC)"
+  - id: NVQ-0049
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "Temporary information of long duration (three months or more) that contains extensive text or graphics is normally published as:"
+    choices:
+      A: "An AIP Canada Supplement"
+      B: "A CFS amendment only"
+      C: "A new VNC edition"
+      D: "An AIRAC chart bulletin printed on the VTA"
+    answer: A
+    explanation: "AIP Canada Supplements are used for long-duration temporary information with extensive text or graphics; a NOTAM may be issued first if notice is short."
+    source: "NAV CANADA, How to Use NAV CANADA Aeronautical Information Products (AIP Supplements); TC AIM MAP 2.2"
+  - id: NVQ-0050
+    area: "Charts, chart currency and the Canada Flight Supplement"
+    lesson: "NAV-001"
+    prompt: "Why should the 1:500 000 VNC not be relied on in low ceiling and visibility conditions?"
+    choices:
+      A: "It shows no terrain information"
+      B: "It is valid only in daylight"
+      C: "Its scale cannot show enough detail for very low-level navigation"
+      D: "It omits all aerodromes without a control tower"
+    answer: C
+    explanation: "NAV CANADA advises that because of its 1:500 000 scale, the VNC should not be used for flight in low ceiling and visibility; not all obstacles or landmarks can be shown."
+    source: "NAV CANADA, How to Use NAV CANADA Aeronautical Information Products (VNC)"

@@ -1,0 +1,362 @@
+subject: navigation
+questions:
+  - id: NVQ-0141
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "True course 090°, TAS 110 kt, wind 180°T at 20 kt. What true heading should be flown?"
+    choices:
+      A: "080°"
+      B: "100°"
+      C: "090°"
+      D: "110°"
+    answer: B
+    explanation: "The wind is from the right (south), so the heading is turned into it: WCA = asin(20 × sin 90° ÷ 110) ≈ 10.5°, heading ≈ 100°. 080° turns away from the wind."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0142
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "True course 090°, TAS 110 kt, wind 180°T at 20 kt. What is the ground speed?"
+    choices:
+      A: "130 kt"
+      B: "90 kt"
+      C: "110 kt"
+      D: "108 kt"
+    answer: D
+    explanation: "A direct crosswind gives almost no headwind component, but the crab angle costs a little: GS = 110 × cos 10.5° ≈ 108 kt. 90 and 130 kt treat the crosswind as a pure head- or tailwind."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0143
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "True course 360°, TAS 100 kt, wind 270°T at 25 kt. What are the true heading and ground speed?"
+    choices:
+      A: "014°, 97 kt"
+      B: "346°, 75 kt"
+      C: "346°, 97 kt"
+      D: "014°, 125 kt"
+    answer: C
+    explanation: "Wind from the left (west): turn left into it. WCA = asin(25/100) ≈ 14.5°, heading ≈ 346°. GS = 100 × cos 14.5° ≈ 97 kt."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0144
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "True course 270°, TAS 120 kt, wind 300°T at 30 kt. What is the approximate true heading?"
+    choices:
+      A: "263°"
+      B: "270°"
+      C: "277°"
+      D: "300°"
+    answer: C
+    explanation: "The wind is 30° to the right of the nose. Crosswind = 30 × sin 30° = 15 kt; WCA ≈ asin(15/120) ≈ 7°; heading 270 + 7 = 277°. 263° corrects the wrong way."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0145
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "True course 270°, TAS 120 kt, wind 300°T at 30 kt. What is the approximate ground speed?"
+    choices:
+      A: "90 kt"
+      B: "146 kt"
+      C: "93 kt"
+      D: "120 kt"
+    answer: C
+    explanation: "Headwind component ≈ 30 × cos 30° = 26 kt; with the 7° crab, GS = 120 × cos 7° − 26 ≈ 93 kt. 90 kt subtracts the full wind speed; 146 kt adds it."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0146
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "True course 180°, TAS 105 kt, wind 135°T at 20 kt. What are the true heading and ground speed?"
+    choices:
+      A: "172°, 90 kt"
+      B: "188°, 90 kt"
+      C: "172°, 120 kt"
+      D: "188°, 85 kt"
+    answer: A
+    explanation: "The wind is from the left front (southeast for a southbound aircraft), so the heading is turned left: WCA ≈ 8°, heading ≈ 172°. Headwind component ≈ 20 × cos 45° = 14 kt, giving GS ≈ 90 kt."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0147
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "True course 045°, TAS 95 kt, wind 360°T at 30 kt. What is the ground speed?"
+    choices:
+      A: "65 kt"
+      B: "116 kt"
+      C: "71 kt"
+      D: "95 kt"
+    answer: C
+    explanation: "Wind is 45° off the nose: headwind ≈ 21 kt, crosswind ≈ 21 kt, WCA ≈ 13°. GS = 95 × cos 13° − 21 ≈ 71 kt. 65 kt subtracts the full 30 kt."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0148
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "True course 135°, TAS 115 kt, wind 090°T at 25 kt. What true heading should be flown?"
+    choices:
+      A: "144°"
+      B: "126°"
+      C: "135°"
+      D: "110°"
+    answer: B
+    explanation: "Wind from 45° left of the nose: crosswind ≈ 25 × sin 45° ≈ 17.7 kt; WCA ≈ asin(17.7/115) ≈ 9°, so heading ≈ 126°. 144° corrects away from the wind."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0149
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "True course 315°, TAS 100 kt, wind 045°T at 20 kt. What are the true heading and ground speed?"
+    choices:
+      A: "327°, 98 kt"
+      B: "303°, 98 kt"
+      C: "327°, 80 kt"
+      D: "303°, 120 kt"
+    answer: A
+    explanation: "Wind 090° to the right of the course: WCA = asin(20/100) ≈ 11.5° right, heading ≈ 327°. GS = 100 × cos 11.5° ≈ 98 kt."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0150
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "True course 200°, TAS 100 kt, wind 250°T at 30 kt. What is the ground speed?"
+    choices:
+      A: "78 kt"
+      B: "70 kt"
+      C: "81 kt"
+      D: "119 kt"
+    answer: A
+    explanation: "Wind 50° right of the nose: headwind ≈ 30 × cos 50° ≈ 19 kt, crosswind ≈ 23 kt, WCA ≈ 13°. GS = 100 × cos 13° − 19 ≈ 78 kt. 81 kt ignores the crab-angle loss; 70 kt uses the full wind as headwind."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0151
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "True course 320°, TAS 130 kt, wind 020°T at 25 kt. What is the approximate true heading?"
+    choices:
+      A: "310°"
+      B: "320°"
+      C: "340°"
+      D: "330°"
+    answer: D
+    explanation: "Wind 60° right of the nose: crosswind ≈ 25 × sin 60° ≈ 21.7 kt; WCA ≈ asin(21.7/130) ≈ 9.6°; heading ≈ 330°."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0152
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "True course 110°, TAS 90 kt, wind 040°T at 18 kt. What are the true heading and ground speed?"
+    choices:
+      A: "099°, 82 kt"
+      B: "121°, 82 kt"
+      C: "099°, 72 kt"
+      D: "121°, 96 kt"
+    answer: A
+    explanation: "Wind 70° left of the nose: crosswind ≈ 16.9 kt, WCA ≈ 11° left, heading ≈ 099°. Headwind ≈ 18 × cos 70° ≈ 6 kt; GS = 90 × cos 11° − 6 ≈ 82 kt."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0153
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "True course 250°, TAS 115 kt, wind 290°T at 22 kt. The variation is 15°E. What magnetic heading should be flown?"
+    choices:
+      A: "272°"
+      B: "257°"
+      C: "242°"
+      D: "228°"
+    answer: C
+    explanation: "WCA ≈ asin(22 × sin 40° ÷ 115) ≈ 7° right, true heading ≈ 257°. Magnetic = 257 − 15 (east is least) = 242°. 272° adds the easterly variation."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0154
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "True course 030°, TAS 105 kt, wind 330°T at 24 kt. The variation is 10°W. What magnetic heading should be flown?"
+    choices:
+      A: "009°"
+      B: "029°"
+      C: "019°"
+      D: "051°"
+    answer: B
+    explanation: "Wind 60° left of the nose: WCA ≈ asin(24 × 0.866 ÷ 105) ≈ 11° left, true heading ≈ 019°. Magnetic = 019 + 10 (west is best) = 029°. 009° subtracts the westerly variation."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0155
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "An aircraft holds a true heading of 090° at TAS 110 kt with a wind of 360°T at 20 kt. What track does it make good?"
+    choices:
+      A: "About 080°"
+      B: "090°"
+      C: "About 100°"
+      D: "About 110°"
+    answer: C
+    explanation: "A north wind pushes the aircraft south, so the track is to the right of heading: drift ≈ atan(20 ÷ 110) ≈ 10°, track ≈ 100°. Ground speed is about 112 kt."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0156
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "An aircraft holds a true heading of 180° at TAS 100 kt with a wind of 270°T at 25 kt. Which describes the drift?"
+    choices:
+      A: "About 14° right, track about 194°"
+      B: "About 25° left, track about 155°"
+      C: "About 14° left, track about 166°"
+      D: "No drift, because the wind is abeam"
+    answer: C
+    explanation: "A west wind on a southbound aircraft pushes it east, which is to its left; drift ≈ atan(25/100) ≈ 14°, track ≈ 166°. A wind abeam produces the most drift, not none."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0157
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "Drift is the angle between:"
+    choices:
+      A: "True and magnetic north"
+      B: "Heading and track"
+      C: "Track required and track made good"
+      D: "Heading and wind direction"
+    answer: B
+    explanation: "Drift is the angle between where the nose points (heading) and the path over the ground (track). The angle between required and actual track is track error."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0158
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "When correcting for wind drift, the aircraft's heading should be turned:"
+    choices:
+      A: "Away from the wind"
+      B: "Into the wind"
+      C: "Toward the nearest cardinal heading"
+      D: "By the full wind speed in degrees"
+    answer: B
+    explanation: "The wind correction angle is always applied toward the side the wind comes from, so the crab offsets the drift."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0159
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "Using the rule of thumb, what is the maximum possible drift for an aircraft at TAS 120 kt in a 20 kt wind?"
+    choices:
+      A: "About 20°"
+      B: "About 6°"
+      C: "About 17°"
+      D: "About 10°"
+    answer: D
+    explanation: "Maximum drift ≈ wind speed ÷ TAS × 60 = 20 ÷ 120 × 60 = 10°, occurring when the wind is directly abeam."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0160
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "Runway 07 (070°M), wind 040°M at 20 kt. What are the crosswind and headwind components?"
+    choices:
+      A: "Crosswind 10 kt, headwind 17 kt"
+      B: "Crosswind 17 kt, headwind 10 kt"
+      C: "Crosswind 20 kt, headwind 0 kt"
+      D: "Crosswind 13 kt, headwind 13 kt"
+    answer: A
+    explanation: "Angle = 30°. Crosswind = 20 × sin 30° = 10 kt; headwind = 20 × cos 30° ≈ 17 kt. Swapping sine and cosine gives the reverse."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0161
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "Runway 29 (290°M), wind 250°M at 30 kt. What is the crosswind component?"
+    choices:
+      A: "About 19 kt"
+      B: "About 23 kt"
+      C: "About 30 kt"
+      D: "About 10 kt"
+    answer: A
+    explanation: "Angle = 40°. Crosswind = 30 × sin 40° ≈ 30 × 0.64 ≈ 19 kt. 23 kt is the headwind component (30 × cos 40°)."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0162
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "A pilot plans to take off on runway 36 with the wind 160°M at 10 kt. What component does the aircraft experience along the runway?"
+    choices:
+      A: "A headwind of about 9 kt"
+      B: "A tailwind of about 9 kt"
+      C: "A pure crosswind of 10 kt"
+      D: "A headwind of about 3 kt"
+    answer: B
+    explanation: "The wind is 160° off the runway heading, i.e. from behind: along-runway component = 10 × cos 160° ≈ −9.4 kt, a tailwind. A crosswind of only about 3.4 kt remains."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0163
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "Forecast upper winds used for the wind triangle are given in degrees true. Why is it important to solve the triangle with a true course?"
+    choices:
+      A: "True course is always the same as magnetic course in Canada"
+      B: "Both wind and course must use the same reference; variation is applied to the resulting heading afterward"
+      C: "Because the compass reads true in the SDA"
+      D: "Because ground speed depends on variation"
+    answer: B
+    explanation: "Wind direction away from landing and takeoff is in degrees true, so the triangle is solved with true course to give true heading; variation and deviation are then applied."
+    source: "TC AIM GEN 1.4.1, Table 1.1; TP 1102 (Flight Training Manual)"
+  - id: NVQ-0164
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "True course 160°, TAS 120 kt, wind 220°T at 28 kt. What is the approximate ground speed?"
+    choices:
+      A: "92 kt"
+      B: "134 kt"
+      C: "104 kt"
+      D: "120 kt"
+    answer: C
+    explanation: "Wind 60° right of the nose: headwind ≈ 28 × cos 60° = 14 kt; crosswind ≈ 24 kt, WCA ≈ 11.7°. GS = 120 × cos 11.7° − 14 ≈ 104 kt. 92 kt subtracts the whole 28 kt; 134 kt adds the headwind instead of subtracting it; 120 kt ignores the wind."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0165
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "A pilot flies a leg of 104 NM. With the wind, the ground speed is 78 kt instead of the planned TAS of 100 kt. How much longer will the leg take than if there were no wind?"
+    choices:
+      A: "About 22 minutes longer"
+      B: "About 13 minutes longer"
+      C: "No longer, because TAS is unchanged"
+      D: "About 18 minutes longer"
+    answer: D
+    explanation: "With wind: 104 ÷ 78 = 1.333 h = 80 min. Without wind: 104 ÷ 100 = 1.04 h = 62.4 min. Difference ≈ 18 min. Time en route must always use ground speed, not TAS."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0166
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "On a leg of 90 NM, a pilot computes the time using TAS 115 kt instead of the forecast ground speed of 95 kt. By how much is the ETA too early?"
+    choices:
+      A: "About 10 minutes"
+      B: "About 20 minutes"
+      C: "About 5 minutes"
+      D: "About 47 minutes"
+    answer: A
+    explanation: "With GS: 90 ÷ 95 = 56.8 min. With TAS: 90 ÷ 115 = 47.0 min. The error is about 10 minutes, which also understates fuel burn."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0167
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "An aircraft flies out with a 20 kt headwind and returns with a 20 kt tailwind at the same TAS. Compared with a no-wind day, the total time for the round trip will be:"
+    choices:
+      A: "Shorter"
+      B: "The same"
+      C: "Longer or shorter depending on the TAS"
+      D: "Longer"
+    answer: D
+    explanation: "More time is spent at the slower ground speed than at the faster one, so the round trip always takes longer in wind. Example: 100 NM each way at TAS 100 kt: 100/80 + 100/120 = 1.25 + 0.83 = 2.08 h versus 2.0 h."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0168
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "True course 075°, TAS 100 kt, wind 120°T at 15 kt. What are the true heading and ground speed?"
+    choices:
+      A: "069°, 89 kt"
+      B: "081°, 85 kt"
+      C: "081°, 89 kt"
+      D: "069°, 111 kt"
+    answer: C
+    explanation: "Wind 45° right of the nose: crosswind ≈ 10.6 kt, WCA ≈ 6° right, heading ≈ 081°. Headwind ≈ 10.6 kt; GS = 100 × cos 6° − 10.6 ≈ 89 kt."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0169
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "In flight, a pilot holding a true heading of 300° at TAS 120 kt finds the track made good is 314° and ground speed 108 kt. The wind is therefore from the:"
+    choices:
+      A: "Right of the nose, with a tailwind component"
+      B: "Right of the nose, with a headwind component"
+      C: "Left of the nose, with a headwind component"
+      D: "Left of the nose, with a tailwind component"
+    answer: C
+    explanation: "Track is to the right of heading (drift right), so the wind is from the left. Ground speed is below TAS, so there is a headwind component. (A wind of 240°T at 30 kt gives these values.)"
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0170
+    area: "Wind triangle: heading, drift, ground speed and wind correction"
+    lesson: "NAV-005"
+    prompt: "True course 200°, TAS 100 kt, wind 250°T at 30 kt. What true heading should be flown?"
+    choices:
+      A: "187°"
+      B: "200°"
+      C: "230°"
+      D: "213°"
+    answer: D
+    explanation: "Wind 50° right of the nose: crosswind ≈ 30 × sin 50° ≈ 23 kt; WCA ≈ asin(23/100) ≈ 13° right; heading ≈ 213°. 187° corrects away from the wind; 230° applies the full wind speed as degrees."
+    source: "TP 1102 (Flight Training Manual)"

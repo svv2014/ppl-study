@@ -1,0 +1,362 @@
+subject: navigation
+questions:
+  - id: NVQ-0071
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "Magnetic variation is the angle between:"
+    choices:
+      A: "Magnetic north and compass north"
+      B: "True heading and true track"
+      C: "True north and magnetic north"
+      D: "The aircraft's heading and its track over the ground"
+    answer: C
+    explanation: "Variation is the angular difference between true north and magnetic north at a given place. The difference between magnetic and compass north is deviation; heading versus track is drift."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0072
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "Compass deviation is caused by:"
+    choices:
+      A: "Magnetic fields within the aircraft itself"
+      B: "The angle between true and magnetic north"
+      C: "Wind drift"
+      D: "Dip of the earth's magnetic field near the poles"
+    answer: A
+    explanation: "Deviation comes from the aircraft's own magnetic fields (metal parts, electrical equipment) and varies with heading. It is recorded on the compass correction card."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0073
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "On a VNC, lines joining places of equal magnetic variation are called:"
+    choices:
+      A: "Agonic lines"
+      B: "Isogonic lines"
+      C: "Isobars"
+      D: "Isotherms"
+    answer: B
+    explanation: "Isogonic lines join points of equal variation. The agonic line is the particular isogonic line of zero variation."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0074
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "The agonic line is a line along which magnetic variation is:"
+    choices:
+      A: "Zero"
+      B: "At its maximum"
+      C: "Equal to the deviation"
+      D: "Exactly 10°"
+    answer: A
+    explanation: "The agonic line joins points where true and magnetic north lie in the same direction, so variation is zero."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0075
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "True track is 214° and the variation is 12°W. What is the magnetic track?"
+    choices:
+      A: "202°"
+      B: "214°"
+      C: "226°"
+      D: "238°"
+    answer: C
+    explanation: "West is best: add westerly variation going from true to magnetic. 214° + 12° = 226°M. Subtracting (202°) is the wrong-sign error."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0076
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "True track is 047° and the variation is 18°E. What is the magnetic track?"
+    choices:
+      A: "065°"
+      B: "047°"
+      C: "011°"
+      D: "029°"
+    answer: D
+    explanation: "East is least: subtract easterly variation going from true to magnetic. 047° − 18° = 029°M. Adding gives 065°, the wrong-sign error."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0077
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "A tower gives the wind as 310° magnetic. The variation is 14°W. What is the wind direction in degrees true?"
+    choices:
+      A: "324°T"
+      B: "310°T"
+      C: "284°T"
+      D: "296°T"
+    answer: D
+    explanation: "Going from magnetic back to true, reverse the rule: subtract westerly variation. 310° − 14° = 296°T. Adding (324°) applies the true-to-magnetic rule in the wrong direction."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0078
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "The magnetic heading is 355° and the variation is 9°E. What is the true heading?"
+    choices:
+      A: "346°"
+      B: "355°"
+      C: "004°"
+      D: "014°"
+    answer: C
+    explanation: "Magnetic to true: add easterly variation. 355° + 9° = 364° = 004°T. 346° subtracts, which would be correct only for true to magnetic."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0079
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "True heading 082°, variation 6°W, deviation 2°E. What is the compass heading?"
+    choices:
+      A: "086°"
+      B: "090°"
+      C: "078°"
+      D: "074°"
+    answer: A
+    explanation: "T 082° + 6°W = M 088°; M 088° − 2°E = C 086°. 090° adds the deviation instead of subtracting it; 078° reverses the variation."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0080
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "True heading 263°, variation 15°E, deviation 3°W. What is the compass heading?"
+    choices:
+      A: "245°"
+      B: "281°"
+      C: "275°"
+      D: "251°"
+    answer: D
+    explanation: "T 263° − 15°E = M 248°; M 248° + 3°W = C 251°. 245° subtracts the westerly deviation; 281° adds the easterly variation."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0081
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "Where would a pilot find the deviation to apply for a particular heading in a specific aircraft?"
+    choices:
+      A: "On the VNC, beside the isogonic lines"
+      B: "In the Canada Flight Supplement"
+      C: "On the compass correction card in the aircraft"
+      D: "In the METAR for the departure aerodrome"
+    answer: C
+    explanation: "Deviation differs between aircraft and headings and is recorded on the compass correction (deviation) card near the compass. The chart gives variation, not deviation."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0082
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "A pilot places a headset and a mobile phone on the glare shield next to the magnetic compass. What is the most likely effect?"
+    choices:
+      A: "Additional, unrecorded compass deviation"
+      B: "A change in magnetic variation"
+      C: "Increased acceleration error only on north and south headings"
+      D: "No effect, because the compass is shielded"
+    answer: A
+    explanation: "Magnetic and electrical items near the compass create extra deviation that is not on the correction card. Variation is a property of the location, not the cockpit."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0083
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "In the Southern Domestic Airspace, the VFR cruising altitude above 3 000 ft AGL is chosen according to the aircraft's:"
+    choices:
+      A: "True track"
+      B: "Magnetic heading"
+      C: "Magnetic track"
+      D: "Compass heading"
+    answer: C
+    explanation: "In the SDA the cruising altitude is based on magnetic track; in the NDA it is based on true track. Heading is never used because it includes the wind correction."
+    source: "TC AIM RAC 2.2.1, RAC 2.3.1; CAR 602.34"
+  - id: NVQ-0084
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "In the Northern Domestic Airspace, cruising altitudes are determined using true track instead of magnetic track because:"
+    choices:
+      A: "Magnetic variation is zero throughout the NDA"
+      B: "The horizontal component of the earth's magnetic field weakens near the magnetic North Pole, making compasses unreliable"
+      C: "There are no VORs in the NDA"
+      D: "True track is required for all flights above 12 500 ft"
+    answer: B
+    explanation: "The TC AIM explains that near the magnetic North Pole the horizontal component of the earth's field diminishes, affecting magnetic compass systems; true track is therefore used in the NDA."
+    source: "TC AIM RAC 2.2.1"
+  - id: NVQ-0085
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "In the Northern Domestic Airspace, runway headings are given in:"
+    choices:
+      A: "Degrees true"
+      B: "Degrees magnetic"
+      C: "Degrees grid only"
+      D: "Degrees compass"
+    answer: A
+    explanation: "In the NDA, runway heading is given in degrees true, and true track is used to determine cruising altitude."
+    source: "TC AIM RAC 2.2.1"
+  - id: NVQ-0086
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "A VFR pilot in the SDA plans a true track of 172° at more than 3 000 ft AGL. The variation is 14°W. Which cruising altitude is appropriate?"
+    choices:
+      A: "5 500 ft ASL"
+      B: "6 500 ft ASL"
+      C: "6 000 ft ASL"
+      D: "7 000 ft ASL"
+    answer: B
+    explanation: "Magnetic track = 172° + 14° = 186°M, which falls in 180°–359°: even thousands plus 500 ft for VFR. 6 500 ft fits. 5 500 ft would result from using the true track (172°) by mistake."
+    source: "TC AIM RAC 2.3.1, Table 2.1"
+  - id: NVQ-0087
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "A VFR pilot in the SDA plans a true track of 352° at more than 3 000 ft AGL. The variation is 16°E. Which cruising altitude is appropriate?"
+    choices:
+      A: "7 500 ft ASL"
+      B: "8 000 ft ASL"
+      C: "8 500 ft ASL"
+      D: "9 000 ft ASL"
+    answer: C
+    explanation: "Magnetic track = 352° − 16° = 336°M, in the 180°–359° band: even thousands plus 500 for VFR, so 8 500 ft. Adding the variation (368° = 008°M) would wrongly suggest an odd altitude like 7 500 ft."
+    source: "TC AIM RAC 2.3.1, Table 2.1"
+  - id: NVQ-0088
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "A VFR flight in the NDA has a true track of 095° and a magnetic track of 120°. Above 3 000 ft AGL, which cruising altitude is appropriate?"
+    choices:
+      A: "5 500 ft ASL"
+      B: "6 500 ft ASL"
+      C: "5 000 ft ASL"
+      D: "6 000 ft ASL"
+    answer: A
+    explanation: "In the NDA the cruising altitude is chosen by true track. 095°T is in 000°–179°: odd thousands plus 500 for VFR, so 5 500 ft. Even thousands without 500 are for IFR."
+    source: "TC AIM RAC 2.3.1, Table 2.1"
+  - id: NVQ-0089
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "Winds in a METAR or TAF are given in degrees true. Winds given by a tower or ATIS for takeoff and landing in the SDA are given in:"
+    choices:
+      A: "Degrees true"
+      B: "Degrees grid"
+      C: "Degrees compass"
+      D: "Degrees magnetic"
+    answer: D
+    explanation: "The TC AIM units table lists wind direction in degrees true except for landing and takeoff, which is in degrees magnetic (degrees true in the NDA)."
+    source: "TC AIM GEN 1.4.1, Table 1.1"
+  - id: NVQ-0090
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "A VOR radial in the Southern Domestic Airspace is:"
+    choices:
+      A: "A magnetic bearing from the VOR"
+      B: "A true bearing to the VOR"
+      C: "A magnetic bearing to the VOR"
+      D: "A grid bearing from the VOR"
+    answer: A
+    explanation: "A radial is a magnetic bearing from a VOR, TACAN or VORTAC, except for facilities in the NDA, which may be oriented on true or grid north."
+    source: "TC AIM GEN 5.1 (Definitions: radial)"
+  - id: NVQ-0091
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "Lightning striking an aircraft can affect the magnetic compass by:"
+    choices:
+      A: "Correcting existing deviation"
+      B: "Reversing the variation shown on the chart"
+      C: "Causing only a temporary error that disappears after one minute"
+      D: "Inducing a permanent error in it"
+    answer: D
+    explanation: "The TC AIM warns that lightning can puncture the skin, damage electronics, cause engine failure and induce permanent error in magnetic compasses."
+    source: "TC AIM AIR 2.7.1"
+  - id: NVQ-0092
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "In the northern hemisphere, an aircraft on an easterly heading accelerates. What does the magnetic compass indicate?"
+    choices:
+      A: "A turn toward south"
+      B: "No change in heading"
+      C: "A turn toward north"
+      D: "A turn toward west"
+    answer: C
+    explanation: "Acceleration error (ANDS: Accelerate North, Decelerate South) shows a false turn toward north when accelerating on an east or west heading in the northern hemisphere."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0093
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "In the northern hemisphere, an aircraft on a westerly heading slows down. The magnetic compass will indicate:"
+    choices:
+      A: "An apparent turn toward north"
+      B: "No error, since acceleration error occurs only on north and south headings"
+      C: "An apparent turn toward east only"
+      D: "An apparent turn toward south"
+    answer: D
+    explanation: "Deceleration on an east or west heading produces an apparent turn toward south (ANDS). Acceleration error is greatest on east and west headings and absent on north and south."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0094
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "On which headings is acceleration error of the magnetic compass greatest?"
+    choices:
+      A: "North and south"
+      B: "East and west"
+      C: "Northeast and southwest only"
+      D: "It is the same on all headings"
+    answer: B
+    explanation: "Acceleration error is greatest on east and west headings and nil on north and south headings. Turning error is the one that is greatest near north and south."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0095
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "In the northern hemisphere, using the magnetic compass to roll out of a turn onto a heading of north, the pilot should:"
+    choices:
+      A: "Roll out before the compass reaches north (undershoot)"
+      B: "Roll out after the compass passes north (overshoot)"
+      C: "Roll out exactly as the compass reads north"
+      D: "Roll out when the compass reads south"
+    answer: A
+    explanation: "Northerly turning error makes the compass lag when turning toward north, so the pilot rolls out early (UNOS: Undershoot North, Overshoot South)."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0096
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "In the northern hemisphere, turning onto a heading of south using the magnetic compass, the pilot should roll out:"
+    choices:
+      A: "Before the compass reaches south (undershoot)"
+      B: "Exactly when it reads south"
+      C: "On the reciprocal heading"
+      D: "After the compass passes south (overshoot)"
+    answer: D
+    explanation: "When turning toward south the compass leads the actual heading, so the pilot rolls out after it passes south (UNOS)."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0097
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "Compass acceleration and turning errors are caused mainly by:"
+    choices:
+      A: "Magnetic dip"
+      B: "Magnetic variation"
+      C: "Deviation from aircraft electrical equipment"
+      D: "Gyroscopic precession"
+    answer: A
+    explanation: "The magnetic field dips toward the earth at higher latitudes, and the dip acts on the compass card when it tilts or accelerates, producing these errors. Precession affects the heading indicator, not the magnetic compass."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0098
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "When should the heading indicator be aligned with the magnetic compass?"
+    choices:
+      A: "In straight-and-level, unaccelerated flight, and checked regularly"
+      B: "During any turn, when the compass is most active"
+      C: "Only once before engine start"
+      D: "While accelerating during the takeoff roll"
+    answer: A
+    explanation: "The compass is only reliable in steady straight-and-level flight, so the heading indicator is set then and rechecked because it precesses over time."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0099
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "Why are the isogonic values printed on an old chart a concern?"
+    choices:
+      A: "Magnetic variation changes slowly over the years as the magnetic pole moves"
+      B: "Variation changes with aircraft type"
+      C: "Variation is reset each 56-day cycle"
+      D: "Isogonic lines move with the seasons"
+    answer: A
+    explanation: "The magnetic north pole wanders, so variation at a given place changes slowly over time; a current chart shows the current value."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0100
+    area: "Magnetism, variation, deviation and compass errors"
+    lesson: "NAV-003"
+    prompt: "A pilot flies a compass heading of 120°. Deviation on that heading is 3°W and variation is 10°E. What is the true heading?"
+    choices:
+      A: "127°"
+      B: "133°"
+      C: "113°"
+      D: "107°"
+    answer: A
+    explanation: "Compass to magnetic: subtract westerly deviation, 120° − 3° = 117°M. Magnetic to true: add easterly variation, 117° + 10° = 127°T. Working the rules in the true-to-compass direction gives 133° or 113°."
+    source: "TP 1102 (Flight Training Manual)"

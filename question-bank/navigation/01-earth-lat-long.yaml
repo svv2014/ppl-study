@@ -1,0 +1,302 @@
+subject: navigation
+questions:
+  - id: NVQ-0001
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "One minute of arc measured along a meridian (one minute of latitude) is equal to approximately:"
+    choices:
+      A: "1 nautical mile"
+      B: "1 statute mile"
+      C: "1 kilometre"
+      D: "60 nautical miles"
+    answer: A
+    explanation: "The nautical mile is based on one minute of arc of latitude, so 1′ of latitude ≈ 1 NM and 1° ≈ 60 NM. Sixty nautical miles is a whole degree, not a minute."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0002
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "Two aerodromes lie on the same meridian, one at 46°10′N and the other at 48°40′N. What is the distance between them?"
+    choices:
+      A: "250 NM"
+      B: "173 NM"
+      C: "150 NM"
+      D: "130 NM"
+    answer: C
+    explanation: "Change of latitude = 48°40′ − 46°10′ = 2°30′ = 150′. Along a meridian each minute is 1 NM, so 150 NM. 173 is 150 NM converted to statute miles; 250 multiplies 2.5° by 100 instead of 60."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0003
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "Why does one degree of longitude represent fewer nautical miles at 55°N than at the equator?"
+    choices:
+      A: "Meridians converge toward the poles"
+      B: "Parallels of latitude are closer together near the poles"
+      C: "The earth is wider at the poles than at the equator"
+      D: "Magnetic variation increases with latitude"
+    answer: A
+    explanation: "All meridians meet at the poles, so the east-west distance between two of them shrinks with latitude (about 60 NM × cos latitude). Parallels of latitude stay evenly spaced; the earth is actually slightly flattened at the poles."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0004
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "At 60°N, approximately how many nautical miles does one degree of longitude represent?"
+    choices:
+      A: "60 NM"
+      B: "52 NM"
+      C: "15 NM"
+      D: "30 NM"
+    answer: D
+    explanation: "Distance per degree of longitude ≈ 60 NM × cos(latitude) = 60 × cos 60° = 60 × 0.5 = 30 NM. 60 NM applies only at the equator; 52 NM would use sin 60° instead of cos 60°."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0005
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "Which of the following is a great circle?"
+    choices:
+      A: "The 49th parallel"
+      B: "The equator"
+      C: "The Arctic Circle"
+      D: "A rhumb line crossing every meridian at 45°"
+    answer: B
+    explanation: "A great circle is formed by a plane passing through the centre of the earth. The equator and every meridian qualify; parallels other than the equator are small circles, and a line of constant true track is a rhumb line."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0006
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "The shortest distance between two points on the surface of the earth lies along:"
+    choices:
+      A: "A rhumb line"
+      B: "The arc of a great circle"
+      C: "A parallel of latitude"
+      D: "A line of constant magnetic heading"
+    answer: B
+    explanation: "The great-circle arc is the shortest route on a sphere. A rhumb line keeps a constant true track but is generally longer, except along a meridian or the equator, where the two coincide."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0007
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "A rhumb line is a line on the earth's surface that:"
+    choices:
+      A: "Is the shortest distance between two points"
+      B: "Joins points of equal magnetic variation"
+      C: "Crosses every meridian at the same angle"
+      D: "Passes through the centre of the earth"
+    answer: C
+    explanation: "A rhumb line cuts all meridians at the same angle, so its true track stays constant. The shortest-distance line is the great circle; lines of equal variation are isogonic lines."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0008
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "A pilot flies a long great-circle route from west to east across northern Canada (not along the equator or a meridian). What happens to the true track along the route?"
+    choices:
+      A: "It stays constant from start to finish"
+      B: "It changes continuously because the route crosses converging meridians at different angles"
+      C: "It changes only when magnetic variation changes"
+      D: "It changes only if the wind changes"
+    answer: B
+    explanation: "Except along a meridian or the equator, a great circle crosses each meridian at a different angle, so the true track changes along the route. A constant true track is the property of a rhumb line."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0009
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "On a VFR Navigation Chart, a straight line drawn between two points closely represents:"
+    choices:
+      A: "A rhumb line"
+      B: "A parallel of latitude"
+      C: "A line of constant magnetic track"
+      D: "A great circle"
+    answer: D
+    explanation: "The VNC uses the Lambert conformal conic projection, on which a straight line closely approximates a great circle. Rhumb lines appear as curves concave toward the pole."
+    source: "VNC chart margin (Lambert conformal conic projection); TP 1102 (Flight Training Manual)"
+  - id: NVQ-0010
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "Because a straight line on a Lambert chart is a great circle, where should the true track of a long route be measured to get the best average value?"
+    choices:
+      A: "At the meridian of the departure point"
+      B: "At the meridian nearest the midpoint of the route"
+      C: "At the meridian of the destination"
+      D: "Along the nearest parallel of latitude"
+    answer: B
+    explanation: "The true track of a great circle changes as it crosses converging meridians, so measuring at the mid-route meridian gives the average track. Measuring at either end gives the track only at that end."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0011
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "Latitude is measured:"
+    choices:
+      A: "North or south of the equator, from 0° to 90°"
+      B: "East or west of the prime meridian, from 0° to 180°"
+      C: "North or south of the equator, from 0° to 180°"
+      D: "East or west of the prime meridian, from 0° to 90°"
+    answer: A
+    explanation: "Latitude is the angular distance north or south of the equator, 0° to 90°. Longitude is measured east or west of the Greenwich (prime) meridian, 0° to 180°."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0012
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "Every point in Canada has a position described as:"
+    choices:
+      A: "North latitude and east longitude"
+      B: "South latitude and west longitude"
+      C: "North latitude and west longitude"
+      D: "North latitude and either east or west longitude, depending on the province"
+    answer: C
+    explanation: "Canada lies north of the equator and west of the Greenwich meridian, so all Canadian positions are N latitude and W longitude."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0013
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "An aircraft flies due east along the 50°N parallel from 090°W to 080°W. Approximately how far has it flown? (cos 50° ≈ 0.64)"
+    choices:
+      A: "600 NM"
+      B: "460 NM"
+      C: "300 NM"
+      D: "386 NM"
+    answer: D
+    explanation: "Change of longitude 10° = 600′. Departure = 600 × cos 50° ≈ 600 × 0.643 ≈ 386 NM. 600 NM ignores meridian convergence, which would only be correct on the equator."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0014
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "Which geodetic datum is used to determine geographic coordinates in Canadian aviation publications?"
+    choices:
+      A: "NAD 27"
+      B: "ED 50"
+      C: "WGS-84"
+      D: "NAD 83 CSRS only, never WGS-84"
+    answer: C
+    explanation: "The TC AIM states that geographic coordinates are determined using the World Geodetic System 1984 (WGS-84) datum."
+    source: "TC AIM GEN 1.4.2"
+  - id: NVQ-0015
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "In Canadian aviation, which unit is used for distances used in navigation?"
+    choices:
+      A: "Statute miles"
+      B: "Kilometres"
+      C: "Feet"
+      D: "Nautical miles"
+    answer: D
+    explanation: "The TC AIM units table lists nautical miles (NM) for navigation distances. Statute miles are used for visibility, and feet for relatively short distances and altitudes."
+    source: "TC AIM GEN 1.4.1, Table 1.1"
+  - id: NVQ-0016
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "In Canadian weather reports and aviation publications, visibility is expressed in:"
+    choices:
+      A: "Nautical miles"
+      B: "Kilometres"
+      C: "Statute miles"
+      D: "Metres"
+    answer: C
+    explanation: "Table 1.1 of the TC AIM lists visibility in statute miles (SM), while navigation distances are in nautical miles."
+    source: "TC AIM GEN 1.4.1, Table 1.1"
+  - id: NVQ-0017
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "One nautical mile is approximately equal to:"
+    choices:
+      A: "0.87 statute miles or 1.609 km"
+      B: "1.61 statute miles or 1.852 km"
+      C: "1.15 statute miles or 1.609 km"
+      D: "1.15 statute miles or 1.852 km"
+    answer: D
+    explanation: "1 NM ≈ 6 076 ft ≈ 1.852 km ≈ 1.15 SM. 1.609 km is the length of a statute mile, and 0.87 is the SM-to-NM factor."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0018
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "A distance of 92 statute miles is approximately how many nautical miles?"
+    choices:
+      A: "106 NM"
+      B: "80 NM"
+      C: "148 NM"
+      D: "92 NM"
+    answer: B
+    explanation: "NM = SM ÷ 1.15 = 92 ÷ 1.15 = 80 NM. Multiplying instead of dividing gives 106; 148 is 92 SM expressed in kilometres."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0019
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "Through how many degrees of longitude does the earth turn in one hour?"
+    choices:
+      A: "1°"
+      B: "4°"
+      C: "24°"
+      D: "15°"
+    answer: D
+    explanation: "The earth turns 360° in 24 hours: 360 ÷ 24 = 15° per hour, or 1° every 4 minutes."
+    source: "TC AIM GEN 1.5.2; TP 1102 (Flight Training Manual)"
+  - id: NVQ-0020
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "An aircraft departs a point at 45°30′N and flies due north for 75 NM. What is its new latitude?"
+    choices:
+      A: "46°15′N"
+      B: "46°05′N"
+      C: "45°45′N"
+      D: "46°45′N"
+    answer: D
+    explanation: "75 NM north = 75′ = 1°15′ of latitude. 45°30′ + 1°15′ = 46°45′N. 46°15′ results from adding 0.75° instead of 1.25°."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0021
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "Which statement about meridians is correct?"
+    choices:
+      A: "They are small circles parallel to the equator"
+      B: "They are halves of great circles running from pole to pole"
+      C: "They are evenly spaced at every latitude"
+      D: "They cross the equator at 45°"
+    answer: B
+    explanation: "Each meridian is half of a great circle joining the poles, crossing the equator at 90°. Because they converge at the poles, their spacing decreases with latitude."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0022
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "A pilot plans a short 60 NM cross-country in southern Ontario. Why is the difference between the great-circle and rhumb-line routes of no practical concern?"
+    choices:
+      A: "Rhumb lines are always shorter on short routes"
+      B: "Great circles cannot be drawn on a VNC"
+      C: "Short flights are flown on magnetic tracks, which removes the difference"
+      D: "Over short distances the two routes are almost identical"
+    answer: D
+    explanation: "The separation between a great circle and a rhumb line grows with distance and latitude; over 60 NM it is negligible. On the VNC a straight line is already a close great-circle approximation."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0023
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "Position A is 49°00′N 097°00′W and position B is 49°00′N 096°00′W. B is located:"
+    choices:
+      A: "About 60 NM west of A"
+      B: "About 39 NM west of A"
+      C: "About 60 NM east of A"
+      D: "About 39 NM east of A"
+    answer: D
+    explanation: "B has a smaller west longitude, so it lies east of A. One degree of longitude at 49°N ≈ 60 × cos 49° ≈ 60 × 0.656 ≈ 39 NM."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0024
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "How many feet are there in one nautical mile, approximately?"
+    choices:
+      A: "5 280 ft"
+      B: "3 280 ft"
+      C: "6 076 ft"
+      D: "6 280 ft"
+    answer: C
+    explanation: "1 NM ≈ 6 076 ft. 5 280 ft is a statute mile, and 3 280 ft is a kilometre."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0025
+    area: "Earth, latitude/longitude, great circles and rhumb lines"
+    lesson: "NAV-002"
+    prompt: "Which line has a constant true direction and, if followed far enough toward the pole, spirals toward it rather than reaching it directly?"
+    choices:
+      A: "A great circle"
+      B: "A meridian"
+      C: "An agonic line"
+      D: "A rhumb line"
+    answer: D
+    explanation: "A rhumb line keeps the same angle with every meridian, so (unless it is a meridian or parallel) it spirals toward the pole. Meridians run straight to the pole; an agonic line joins points of zero variation."
+    source: "TP 1102 (Flight Training Manual)"

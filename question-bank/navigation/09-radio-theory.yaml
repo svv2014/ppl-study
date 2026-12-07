@@ -1,0 +1,167 @@
+subject: navigation
+questions:
+  - id: NVQ-0231
+    area: "Radio theory and propagation"
+    prompt: "The very high frequency (VHF) band covers:"
+    choices:
+      A: "3 to 30 MHz"
+      B: "300 to 3 000 MHz"
+      C: "300 to 3 000 kHz"
+      D: "30 to 300 MHz"
+    answer: D
+    explanation: "VHF is 30–300 MHz. 3–30 MHz is HF, 300–3 000 MHz is UHF and 300–3 000 kHz is MF."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0232
+    area: "Radio theory and propagation"
+    prompt: "Non-directional beacons in Canada operate in which frequency bands?"
+    choices:
+      A: "VHF, 108–118 MHz"
+      B: "UHF, 962–1 213 MHz"
+      C: "LF/MF, 190–415 kHz and 510–535 kHz"
+      D: "HF, 2–30 MHz"
+    answer: C
+    explanation: "NDBs transmit in the low and medium frequency bands of 190–415 kHz and 510–535 kHz."
+    source: "TC AIM COM 4.6"
+  - id: NVQ-0233
+    area: "Radio theory and propagation"
+    prompt: "VORs in Canada operate on channels in which frequency range?"
+    choices:
+      A: "118.0 to 136.0 MHz"
+      B: "112.0 to 117.95 MHz"
+      C: "190 to 535 kHz"
+      D: "1 030 to 1 090 MHz"
+    answer: B
+    explanation: "Canadian VORs use 50 kHz channels from 112.0 to 117.95 MHz. 118–136 MHz is used for VHF voice communications."
+    source: "TC AIM COM 4.5(a)"
+  - id: NVQ-0234
+    area: "Radio theory and propagation"
+    prompt: "According to RIC-21, the band 117.975–136.000 MHz is used mainly for:"
+    choices:
+      A: "Aeronautical radionavigation (VOR and ILS)"
+      B: "Air traffic control, general aviation and operational communications"
+      C: "Distance measuring equipment"
+      D: "Emergency locator transmitters only"
+    answer: B
+    explanation: "RIC-21 Appendix E assigns 108.1–117.975 MHz to aeronautical radionavigation and divides 117.975–136.0 MHz among ATC services, general aviation and operational control communications."
+    source: "RIC-21, Appendix E"
+  - id: NVQ-0235
+    area: "Radio theory and propagation"
+    prompt: "VHF radio signals travel essentially by:"
+    choices:
+      A: "Line of sight"
+      B: "Ground wave following the earth's curvature"
+      C: "Sky wave reflected from the ionosphere"
+      D: "Conduction through the ground"
+    answer: A
+    explanation: "VHF and UHF are line-of-sight, so reception depends on altitude and terrain. VOR reception, for example, is about 50 NM at 1 500 ft AGL."
+    source: "TC AIM COM 4.5(b)"
+  - id: NVQ-0236
+    area: "Radio theory and propagation"
+    prompt: "Why does VOR reception range increase as the aircraft climbs?"
+    choices:
+      A: "The VOR transmits more power to high aircraft"
+      B: "VHF is line-of-sight, so a higher aircraft can 'see' farther over the earth's curvature"
+      C: "VHF reflects off the ionosphere at higher altitudes"
+      D: "The receiver becomes more sensitive in colder air"
+    answer: B
+    explanation: "VOR reception is subject to line-of-sight and varies with altitude: about 50 NM at 1 500 ft AGL and 150 NM or more above 30 000 ft."
+    source: "TC AIM COM 4.5(b)"
+  - id: NVQ-0237
+    area: "Radio theory and propagation"
+    prompt: "Approximately what VOR reception range can be expected at 1 500 ft AGL, subject to shadow effect?"
+    choices:
+      A: "About 50 NM"
+      B: "About 15 NM"
+      C: "About 150 NM"
+      D: "About 300 NM"
+    answer: A
+    explanation: "The TC AIM gives about 50 NM at 1 500 ft AGL; 150 NM or more applies above 30 000 ft."
+    source: "TC AIM COM 4.5(b)"
+  - id: NVQ-0238
+    area: "Radio theory and propagation"
+    prompt: "An aircraft flying low in a valley loses a VOR signal that it received well at higher altitude. The most likely cause is:"
+    choices:
+      A: "Night effect"
+      B: "Terrain shadowing the line-of-sight signal"
+      C: "Sky-wave interference"
+      D: "Coastal refraction"
+    answer: B
+    explanation: "VHF needs a line of sight; intervening terrain blocks it. Night effect and coastal refraction affect LF/MF signals such as NDBs."
+    source: "TC AIM COM 4.5(b)"
+  - id: NVQ-0239
+    area: "Radio theory and propagation"
+    prompt: "Which errors particularly affect LF/MF (NDB) signals?"
+    choices:
+      A: "Line-of-sight limitations only"
+      B: "Slant range error"
+      C: "Sunrise/sunset effects, terrain reflections, shoreline refraction and thunderstorms"
+      D: "Errors caused by RAIM outages"
+    answer: C
+    explanation: "The TC AIM lists propagation disturbances at sunrise or sunset, reflection from high terrain, refraction where signals cross shorelines at less than 30°, and electrical storms."
+    source: "TC AIM COM 4.6(c)"
+  - id: NVQ-0240
+    area: "Radio theory and propagation"
+    prompt: "The radiation from an FM radio or a TV receiver carried on board is most likely to interfere with:"
+    choices:
+      A: "ADF equipment"
+      B: "VOR and ILS localizer equipment"
+      C: "The magnetic compass"
+      D: "The ELT"
+    answer: B
+    explanation: "The TC AIM notes FM and TV receiver radiation falls within the VOR and ILS localizer band, while AM receivers fall within the ADF range."
+    source: "TC AIM COM 4.4"
+  - id: NVQ-0241
+    area: "Radio theory and propagation"
+    prompt: "An AM radio used on board is most likely to interfere with:"
+    choices:
+      A: "The ADF"
+      B: "The VOR"
+      C: "The transponder"
+      D: "GNSS receivers"
+    answer: A
+    explanation: "AM receivers radiate within the frequency range of ADF receivers; FM and TV receivers affect VOR/ILS."
+    source: "TC AIM COM 4.4"
+  - id: NVQ-0242
+    area: "Radio theory and propagation"
+    prompt: "Industry Canada testing found that handheld electronic calculators can interfere with ADF equipment in the 200–450 kHz range when within about:"
+    choices:
+      A: "5 ft of the loop or sense antenna or lead-in cable"
+      B: "50 ft of the antenna"
+      C: "1 inch of the antenna"
+      D: "Any distance in the cabin"
+    answer: A
+    explanation: "Calculators held or placed within 5 ft of the ADF loop or sense antenna or lead-in cable can cause interference."
+    source: "TC AIM COM 4.4"
+  - id: NVQ-0243
+    area: "Radio theory and propagation"
+    prompt: "Distance measuring equipment (DME) operates in which band?"
+    choices:
+      A: "VHF"
+      B: "MF"
+      C: "UHF"
+      D: "HF"
+    answer: C
+    explanation: "DME is in the UHF band and is therefore limited to line-of-sight, with a range similar to a VOR."
+    source: "TC AIM COM 4.7"
+  - id: NVQ-0244
+    area: "Radio theory and propagation"
+    prompt: "As radio frequency increases, wavelength:"
+    choices:
+      A: "Increases"
+      B: "Stays the same"
+      C: "Decreases"
+      D: "Doubles every 1 MHz"
+    answer: C
+    explanation: "Wavelength and frequency are inversely related (wavelength = speed of light ÷ frequency). LF signals have long waves; VHF and UHF have short ones."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0245
+    area: "Radio theory and propagation"
+    prompt: "Low-frequency NDB signals can be received at low altitude well beyond the horizon mainly because:"
+    choices:
+      A: "They travel by line of sight"
+      B: "The ground wave follows the curvature of the earth"
+      C: "They are relayed by satellites"
+      D: "They are reflected by the aircraft's own antenna"
+    answer: B
+    explanation: "LF/MF signals travel partly as ground waves that follow the earth's surface, so they are not limited to line-of-sight like VHF."
+    source: "TP 1102 (Flight Training Manual)"

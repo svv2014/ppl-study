@@ -1,0 +1,302 @@
+subject: navigation
+questions:
+  - id: NVQ-0246
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "Before using a VOR for navigation, the pilot should:"
+    choices:
+      A: "Tune it and confirm the Morse identifier aurally"
+      B: "Check that the VOR shows a TO flag"
+      C: "Confirm the station is on the agonic line"
+      D: "Wait for ATC to confirm the VOR is working"
+    answer: A
+    explanation: "The TC AIM asks pilots to check NOTAMs, make sure receivers are tuned properly and aurally confirm the NAVAID identifier before use."
+    source: "TC AIM COM 4.2"
+  - id: NVQ-0247
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "A VOR is still transmitting a navigation signal, but its identifier has been removed. What should the pilot do?"
+    choices:
+      A: "Use it normally, since only the voice feature is lost"
+      B: "Use it only for DME"
+      C: "Use it if the CDI centres smoothly"
+      D: "Not use it, as removal of the ident warns that the facility may be unreliable"
+    answer: D
+    explanation: "Removing the identifier warns that the facility may be unreliable even if a signal is transmitted; it should not be used."
+    source: "TC AIM COM 4.2"
+  - id: NVQ-0248
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "A NOTAM says a VOR is 'unmonitored'. This means:"
+    choices:
+      A: "The VOR may be used, but the pilot must monitor it to confirm it is working properly"
+      B: "The VOR is out of service and must not be used"
+      C: "The VOR may be used only by IFR aircraft"
+      D: "The VOR's identifier has been removed"
+    answer: A
+    explanation: "If the monitoring equipment fails while the NAVAID was working normally, a NOTAM declares it unmonitored; pilots may still use it but must confirm it is working."
+    source: "TC AIM COM 4.2"
+  - id: NVQ-0249
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "A pilot notices a VOR course shifting abnormally in flight. What should be done?"
+    choices:
+      A: "Report it to the appropriate ATS facility, including the approximate size and direction of the shift, distance from the NAVAID and time"
+      B: "Nothing; pilots cannot report NAVAID problems"
+      C: "Report it only if it exceeds 10°"
+      D: "Report it to Transport Canada within 30 days"
+    answer: A
+    explanation: "Pilots are responsible for reporting NAVAID failures or abnormalities to ATS, after landing if not practical in flight, with the magnitude and direction of the shift, distance and time."
+    source: "TC AIM COM 4.3"
+  - id: NVQ-0250
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "What is the course alignment accuracy of published VOR radials?"
+    choices:
+      A: "±3°"
+      B: "±1°"
+      C: "±6°"
+      D: "±10°"
+    answer: A
+    explanation: "Published VOR radials are accurate to ±3°. Unpublished radials have no required standard. ±6° is the airborne check limit and ±10° the NDB en route accuracy."
+    source: "TC AIM COM 4.5(d)"
+  - id: NVQ-0251
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "Two VOR receivers tuned to the same station show bearings 6° apart. What does this indicate?"
+    choices:
+      A: "One receiver may be beyond acceptable tolerance; the difference exceeds 4°"
+      B: "Both receivers are within tolerance"
+      C: "The station is unmonitored"
+      D: "The aircraft is on the agonic line"
+    answer: A
+    explanation: "A difference greater than 4° between two VOR receivers indicates one may be out of tolerance; the cause should be investigated before IFR use."
+    source: "TC AIM COM 4.5.1"
+  - id: NVQ-0252
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "During an airborne VOR check over a landmark on a published radial, how much error makes the equipment unusable for IFR navigation?"
+    choices:
+      A: "More than ±6°"
+      B: "More than ±4°"
+      C: "More than ±3°"
+      D: "More than ±10°"
+    answer: A
+    explanation: "Equipment that varies by more than ±6° from the published radial during an airborne check should not be used for IFR navigation. 4° is the dual-receiver limit."
+    source: "TC AIM COM 4.5.2"
+  - id: NVQ-0253
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "How is a VOR identified?"
+    choices:
+      A: "A three-letter identifier keyed in Morse code"
+      B: "A two-letter identifier in Morse code"
+      C: "A voice recording of the station name only"
+      D: "A continuous tone"
+    answer: A
+    explanation: "VORs are identified by a three-letter location indicator keyed in Morse code at regular intervals."
+    source: "TC AIM COM 4.5(c)"
+  - id: NVQ-0254
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "Where are significant anomalies in published radials of a VOR serving an aerodrome published?"
+    choices:
+      A: "On the VNC only"
+      B: "In the Canada Flight Supplement"
+      C: "In the POH"
+      D: "In the TC AIM COM section"
+    answer: B
+    explanation: "Significant anomalies in published radials of VORs serving aerodromes are published in the CFS."
+    source: "TC AIM COM 4.5(d)"
+  - id: NVQ-0255
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "An aircraft is on the 090 radial of a VOR. Where is the aircraft relative to the station?"
+    choices:
+      A: "East of the station"
+      B: "West of the station"
+      C: "North of the station"
+      D: "South of the station"
+    answer: A
+    explanation: "A radial is a magnetic bearing from the station, so the 090 radial runs east from the VOR."
+    source: "TC AIM GEN 5.1 (Definitions: radial)"
+  - id: NVQ-0256
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "An aircraft is on the 090 radial and the pilot wants to fly directly to the VOR. What course should be set on the OBS to get a TO indication with the needle sensing correctly?"
+    choices:
+      A: "090°"
+      B: "270°"
+      C: "180°"
+      D: "360°"
+    answer: B
+    explanation: "To fly inbound on the 090 radial, the inbound course is the reciprocal, 270°, which gives a TO flag. Setting 090° would give a FROM flag and reverse sensing when flying toward the station."
+    source: "TC AIM GEN 5.1 (Definitions: radial); TP 1102 (Flight Training Manual)"
+  - id: NVQ-0257
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "The OBS is set to 045°, the CDI is centred and the flag shows FROM. Where is the aircraft?"
+    choices:
+      A: "On the 225 radial, southwest of the station"
+      B: "On the 045 radial, northeast of the station"
+      C: "On the 045 radial, southwest of the station"
+      D: "On the 135 radial, southeast of the station"
+    answer: B
+    explanation: "With a FROM flag and a centred needle, the aircraft is on the radial set in the OBS, i.e. the 045 radial, which lies northeast of the VOR."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0258
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "The OBS is set to 180°, the CDI is centred and the flag shows TO. On which radial is the aircraft?"
+    choices:
+      A: "The 360 radial"
+      B: "The 180 radial"
+      C: "The 090 radial"
+      D: "The 270 radial"
+    answer: A
+    explanation: "With a TO flag, the OBS shows the course to the station: 180° to the station means the aircraft is north of it, on the 360 radial."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0259
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "What indicates that an aircraft has just passed over a VOR?"
+    choices:
+      A: "The CDI swings full scale and stays there"
+      B: "The TO/FROM indicator changes from TO to FROM"
+      C: "The Morse identifier stops"
+      D: "The DME reads zero"
+    answer: B
+    explanation: "Station passage is shown by the flag changing from TO to FROM. DME would read the aircraft's height in NM, not zero."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0260
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "A VOR indicator does NOT depend on the aircraft's heading. This means that:"
+    choices:
+      A: "The VOR works only on north headings"
+      B: "The CDI shows position relative to the selected radial regardless of which way the aircraft points"
+      C: "The needle always points to the station"
+      D: "Heading changes rotate the OBS automatically"
+    answer: B
+    explanation: "A VOR display shows the aircraft's position relative to the selected course, not the heading. Only an ADF needle points to the station and changes with heading."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0261
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "Using an ADF, the magnetic heading is 060° and the relative bearing to the NDB is 330°. What is the magnetic bearing to the station?"
+    choices:
+      A: "270°"
+      B: "030°"
+      C: "090°"
+      D: "210°"
+    answer: B
+    explanation: "MB to station = MH + RB = 060 + 330 = 390 − 360 = 030°. 210° is the bearing from the station (the reciprocal)."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0262
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "Magnetic heading 300°, ADF relative bearing 090°. What is the magnetic bearing FROM the NDB to the aircraft?"
+    choices:
+      A: "030°"
+      B: "300°"
+      C: "210°"
+      D: "120°"
+    answer: C
+    explanation: "Bearing to station = 300 + 090 = 390 = 030°. Bearing from the station is the reciprocal, 210°."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: NVQ-0263
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "NDB systems are flight-checked to an accuracy of at least:"
+    choices:
+      A: "±5° for an approach and ±10° en route"
+      B: "±3° for an approach and ±6° en route"
+      C: "±1° for all uses"
+      D: "±10° for an approach and ±15° en route"
+    answer: A
+    explanation: "NDBs are checked to ±5° for approaches and ±10° en route, though much larger errors are possible from propagation effects."
+    source: "TC AIM COM 4.6(c)"
+  - id: NVQ-0264
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "An NDB is classified as 'H' power. What is its output?"
+    choices:
+      A: "50 W to less than 2 000 W"
+      B: "Less than 50 W"
+      C: "2 000 W or more"
+      D: "Exactly 1 000 W"
+    answer: C
+    explanation: "H is 2 000 W or more; M is 50 W to less than 2 000 W; L is less than 50 W."
+    source: "TC AIM COM 4.6(b)"
+  - id: NVQ-0265
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "How are NDBs identified?"
+    choices:
+      A: "Three-letter voice identifiers only"
+      B: "Two- or three-character Morse identifiers"
+      C: "Four-letter ICAO identifiers keyed in Morse"
+      D: "They are not identified"
+    answer: B
+    explanation: "NDB identification is two or three letters or numbers keyed in Morse code at regular intervals."
+    source: "TC AIM COM 4.6(a)"
+  - id: NVQ-0266
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "An ADF needle swings erratically toward a nearby cumulonimbus. This is because:"
+    choices:
+      A: "Electrical storms disturb LF/MF signals and can attract the ADF needle"
+      B: "The VOR signal is reflected by rain"
+      C: "The magnetic compass is affected by lightning"
+      D: "GNSS satellites are masked by cloud"
+    answer: A
+    explanation: "The TC AIM lists electrical storms among the causes of large NDB errors; static from lightning can pull the ADF needle toward the storm."
+    source: "TC AIM COM 4.6(c); TP 1102 (Flight Training Manual)"
+  - id: NVQ-0267
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "An aircraft passes directly over a DME station at 6 000 ft above the station. What will the DME read, approximately?"
+    choices:
+      A: "0 NM"
+      B: "6 NM"
+      C: "0.1 NM"
+      D: "1 NM"
+    answer: D
+    explanation: "DME measures slant range. 6 000 ft ≈ 1 NM (1 NM ≈ 6 076 ft), so overhead the DME reads about 1 NM, not zero."
+    source: "TC AIM COM 4.7"
+  - id: NVQ-0268
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "When is the difference between DME slant range and actual ground distance greatest?"
+    choices:
+      A: "When the aircraft is low and far from the station"
+      B: "When the aircraft is on a cardinal radial"
+      C: "It is the same everywhere"
+      D: "When the aircraft is high and close to the station"
+    answer: D
+    explanation: "DME shows slant range, which differs most from horizontal distance when altitude is large compared with the ground distance, i.e. high and close in."
+    source: "TC AIM COM 4.7"
+  - id: NVQ-0269
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "What is the accuracy of the DME system at 40 NM from the station?"
+    choices:
+      A: "±0.5 NM"
+      B: "±0.12 NM"
+      C: "±1.2 NM"
+      D: "±4 NM"
+    answer: C
+    explanation: "Accuracy is ±0.5 NM or 3% of distance, whichever is greater. 3% of 40 NM = 1.2 NM, which exceeds 0.5 NM."
+    source: "TC AIM COM 4.7"
+  - id: NVQ-0270
+    area: "VOR, NDB/ADF and DME"
+    lesson: "NAV-010"
+    prompt: "A pilot tunes a VOR frequency paired with a TACAN to get DME from it. The avionics also show a 'radial'. What should be done with that radial information?"
+    choices:
+      A: "Use it like a normal VOR radial"
+      B: "Use it only within 10 NM"
+      C: "Ignore it; only DME information is valid from a TACAN"
+      D: "Add the local variation to it"
+    answer: C
+    explanation: "From an independent TACAN, civil avionics receive only DME information; any apparent radial information must be ignored."
+    source: "TC AIM COM 4.7, 4.8"
