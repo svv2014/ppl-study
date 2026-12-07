@@ -6,7 +6,7 @@ slug: takeoff-landing-perf
 title: "Takeoff and Landing Performance"
 duration_min: 20
 status: complete
-audio: https://media.suprun.workers.dev/ppl/lessons/general-knowledge/011-takeoff-landing-perf.m4a
+audio: https://media.suprun.workers.dev/ppl/lessons/general-knowledge/011-takeoff-landing-perf.m4a?v=2
 visual: /visuals/gk011-takeoff-landing-perf.html
 sources:
   - TP 1102 (Flight Training Manual)

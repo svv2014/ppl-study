@@ -6,7 +6,7 @@ slug: performance-charts
 title: "Performance Charts"
 duration_min: 20
 status: complete
-audio: https://media.suprun.workers.dev/ppl/lessons/general-knowledge/010-performance-charts.m4a
+audio: https://media.suprun.workers.dev/ppl/lessons/general-knowledge/010-performance-charts.m4a?v=2
 visual: /visuals/gk010-performance-charts.html
 sources:
   - TP 1102 (Flight Training Manual)

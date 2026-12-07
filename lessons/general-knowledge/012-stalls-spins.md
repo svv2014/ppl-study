@@ -6,7 +6,7 @@ slug: stalls-spins
 title: "Stalls and Spins"
 duration_min: 20
 status: complete
-audio: https://media.suprun.workers.dev/ppl/lessons/general-knowledge/012-stalls-spins.m4a
+audio: https://media.suprun.workers.dev/ppl/lessons/general-knowledge/012-stalls-spins.m4a?v=2
 visual: /visuals/gk012-stalls-spins.html
 sources:
   - TP 1102 (Flight Training Manual)
