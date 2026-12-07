@@ -61,7 +61,7 @@ export default function QuizRunner({ questions, onComplete, renderOption }: Quiz
         <LinearProgress variant="determinate" value={progress} color="info" />
       </Box>
 
-      <Typography variant="h6" sx={{ mb: 2 }}>
+      <Typography variant="h6" sx={{ mb: 2, whiteSpace: 'pre-line' }}>
         {question.prompt}
       </Typography>
 

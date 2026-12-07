@@ -42,16 +42,16 @@ export default function PSTARPath() {
           PSTAR Path
         </Typography>
         <Typography variant="body2" color="text.secondary" gutterBottom>
-          Pre-Solo Standard Test of Air Regulations — 50 questions · 40 min · pass mark: 90%
+          Pre-Solo Standard Test of Air Regulations — 50 questions from TP 11919 · pass mark 90%
         </Typography>
         <Typography variant="body2" color="text.secondary" sx={{ mb: 1 }}>
           Study resource:{' '}
           <Link
-            href="https://tc.canada.ca/en/aviation/publications/study-reference-guide-pre-solo-standard-test-air-regulations-pstar-tp-13014"
+            href="https://tc.canada.ca/en/aviation/publications/student-pilot-permit-private-pilot-licence-foreign-military-applicants-aviation-regulations-tp-11919"
             target="_blank"
             rel="noopener noreferrer"
           >
-            TP 13014E — Air Regulations (Transport Canada)
+            TP 11919E — PSTAR question guide (Transport Canada)
           </Link>
         </Typography>
 
