@@ -4,7 +4,7 @@
 
 A structured, audio-first curriculum for Transport Canada PPL (Aeroplane) written exam preparation. Each lesson is a 20-minute audio module with practice questions and linked regulatory sources.
 
-**Target:** Transport Canada PPL written exam (passing grade 60%, target 80%+)  
+**Target:** Transport Canada PPL written exam (PPAER: 100 questions, 3 hours, 60% overall and 60% in each subject; target 80%+)  
 **Audience:** Student pilots preparing for the Canadian pilot licence  
 **Format:** Audio-first lessons with visual support and practice questions
 

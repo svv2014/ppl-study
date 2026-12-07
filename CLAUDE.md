@@ -7,22 +7,34 @@ administered by Transport Canada. Goal: pass with 70%+ (minimum); target 80%+.
 
 ## Exam Facts
 
-- **Exam:** Transport Canada PPL (Aeroplane) Written Exam
-- **Prerequisite:** PSTAR (Pre-Solo Standard Test of Air Regulations) — must pass first
-- **Passing grade:** 60% minimum; recommend targeting 80%+
-- **Format:** Multiple choice, ~100 questions, 3.5 hours
+Verified 2026-12-06 against tc.canada.ca (see `docs/EXAM-READINESS-REVIEW-2026-12.md`).
+
+- **Exam:** Transport Canada Private Pilot – Aeroplane written exam (PPAER)
+- **Format:** 100 multiple-choice questions, **3 hours**
+- **Pass rule:** **60% overall AND 60% in each of the four subjects** (Air Law, Navigation,
+  Meteorology, Aeronautics – General Knowledge). 60%+ overall with a failed subject = partial
+  pass: rewrite only the failed subjects as supplementary exams (PALAW 20 q / PANAV 20 q /
+  PAMET 30 q / PAGEN 30 q, 60% each). TC does not publish the per-subject split of the 100.
+- **Prerequisite for solo:** PSTAR — 50 questions drawn from TP 11919 (7th ed., Dec 2022),
+  pass mark 90%, no published time limit. The web PSTAR practice exam uses that official bank.
+- **ROC-A (radio):** issued by ISED Canada, exam by an accredited examiner; study guide RIC-21.
+  ISED publishes no pass mark or question count — never state one as official.
 - **Official resources:**
-  - TP 12880E — Aeroplane Flight Training Manual (core textbook)
-  - TP 1102 — Air Pilot's Manual series
-  - TP 13014 — Sample exam questions (free PDF from Transport Canada)
-  - Practice: PilotExamCanada.com, PrivatePilotCanada.com
+  - TP 12880E — Study and Reference Guide for the PPL-A written exam (6th ed., May 2025): syllabus + exam rules
+  - TP 1102E — Flight Training Manual
+  - TP 14371E — TC AIM (Aeronautical Information Manual)
+  - TP 13014E — Sample exam for RPP/PPL (free PDF)
+  - TP 12863E — Human Factors for Aviation – Basic Handbook
+  - TP 11919E — PSTAR question guide
 
 ## Syllabus Topics (Transport Canada)
 
-1. **Air Law** — CARs, airspace classifications, rules of the air, NOTAMs, flight plans
-2. **Navigation** — Charts, VFR charts, dead reckoning, wind correction, cross-country planning
-3. **Meteorology** — METAR, TAF, GFAs, PIREPs, icing, fog, thunderstorms
-4. **Aeronautics (General Knowledge)** — Aircraft systems, engines, instruments, weight & balance, performance
+Per TP 12880 6th ed.:
+
+1. **Air Law and Procedure** — CARs Parts I, II (registration), III (aerodromes), IV (licensing, medical), VI; TSB reporting; ATS procedures (clearances, MF/ATF, VFR holding, LAHSO, runway incursions)
+2. **Navigation and Radio Aids** — charts (VNC/VTA), time/UTC, pilot navigation, diversions, lost procedures, flight computer, EFB/PEDs, GNSS, transponder, ADS-B, ELT, radar, TCAS
+3. **Meteorology** — atmosphere, altimetry, stability, clouds, fog, wind, air masses, fronts, icing, thunderstorms, met services and products (METAR, TAF, GFA, PIREP, FB, AIRMET, SIGMET)
+4. **Aeronautics – General Knowledge** — airframes/engines/systems, theory of flight, flight instruments, flight operations (PIC duties, winter/mountain ops, performance, W&B, wake turbulence, SAR, surface contamination) and **human factors**
 
 ## Lesson Design Rules
 
