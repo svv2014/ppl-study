@@ -23,6 +23,14 @@ function readCard(track: string, lessonSlug: string, questionIndex: number): SRS
   return createCard();
 }
 
+function hasCard(track: string, lessonSlug: string, questionIndex: number): boolean {
+  try {
+    return localStorage.getItem(storageKey(track, lessonSlug, questionIndex)) !== null;
+  } catch {
+    return false;
+  }
+}
+
 function writeCard(track: string, lessonSlug: string, questionIndex: number, card: SRSCard): void {
   try {
     localStorage.setItem(storageKey(track, lessonSlug, questionIndex), JSON.stringify(card));
@@ -34,8 +42,21 @@ function writeCard(track: string, lessonSlug: string, questionIndex: number, car
 export interface UseSRSStoreReturn {
   getCard: (lessonSlug: string, questionIndex: number) => SRSCard;
   updateCard: (lessonSlug: string, questionIndex: number, grade: SRSGrade) => SRSCard;
-  getDueCards: (lessonSlugs: string[], questionsPerLesson: Record<string, number>) => SRSCardRef[];
-  getDueCount: (lessonSlugs: string[], questionsPerLesson: Record<string, number>) => number;
+  /**
+   * Cards due today. A card never reviewed counts only if its lesson is in `startedSlugs`
+   * (when given): a new learner should not open the app to "500 cards due" for lessons they
+   * have not met yet.
+   */
+  getDueCards: (
+    lessonSlugs: string[],
+    questionsPerLesson: Record<string, number>,
+    startedSlugs?: ReadonlySet<string>,
+  ) => SRSCardRef[];
+  getDueCount: (
+    lessonSlugs: string[],
+    questionsPerLesson: Record<string, number>,
+    startedSlugs?: ReadonlySet<string>,
+  ) => number;
 }
 
 export function useSRSStore(track: string): UseSRSStoreReturn {
@@ -56,12 +77,18 @@ export function useSRSStore(track: string): UseSRSStoreReturn {
   );
 
   const getDueCards = useCallback(
-    (lessonSlugs: string[], questionsPerLesson: Record<string, number>): SRSCardRef[] => {
+    (
+      lessonSlugs: string[],
+      questionsPerLesson: Record<string, number>,
+      startedSlugs?: ReadonlySet<string>,
+    ): SRSCardRef[] => {
       const today = todayISO();
       const refs: SRSCardRef[] = [];
       for (const lessonSlug of lessonSlugs) {
         const count = questionsPerLesson[lessonSlug] ?? 0;
+        const started = !startedSlugs || startedSlugs.has(lessonSlug);
         for (let i = 0; i < count; i++) {
+          if (!started && !hasCard(track, lessonSlug, i)) continue;
           const card = readCard(track, lessonSlug, i);
           if (card.dueDate <= today && !isMastered(card)) {
             refs.push({ track, lessonSlug, questionIndex: i, card });
@@ -74,8 +101,11 @@ export function useSRSStore(track: string): UseSRSStoreReturn {
   );
 
   const getDueCount = useCallback(
-    (lessonSlugs: string[], questionsPerLesson: Record<string, number>): number =>
-      getDueCards(lessonSlugs, questionsPerLesson).length,
+    (
+      lessonSlugs: string[],
+      questionsPerLesson: Record<string, number>,
+      startedSlugs?: ReadonlySet<string>,
+    ): number => getDueCards(lessonSlugs, questionsPerLesson, startedSlugs).length,
     [getDueCards],
   );
 

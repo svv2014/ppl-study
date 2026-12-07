@@ -71,7 +71,7 @@ function SectionHead({ title, meta }: { title: string; meta: string }) {
 
 export default function SRSQueue() {
   const theme = useTheme();
-  const { activeTrack } = useExamTrack();
+  const { activeTrack, trackProgress } = useExamTrack();
   const { updateCard, getDueCards } = useSRSStore(activeTrack.id);
 
   const allLessons = useMemo(
@@ -95,7 +95,12 @@ export default function SRSQueue() {
   }, [allLessons]);
 
   const initialQueue = useMemo(
-    () => getDueCards(lessonSlugs, questionsPerLesson),
+    () =>
+      getDueCards(
+        lessonSlugs,
+        questionsPerLesson,
+        new Set(allLessons.filter((l) => trackProgress.completed.includes(l.id)).map((l) => l.slug)),
+      ),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [activeTrack.id],
   );
@@ -183,7 +188,9 @@ export default function SRSQueue() {
                 ◆ No Cards Due
               </Box>
               <Typography variant="body1" color="text.secondary">
-                All cards are up to date. Check back tomorrow.
+                {trackProgress.completed.length === 0
+                  ? 'Review cards appear here once you mark a lesson complete.'
+                  : 'All cards are up to date. Check back tomorrow.'}
               </Typography>
             </Box>
           ) : (
