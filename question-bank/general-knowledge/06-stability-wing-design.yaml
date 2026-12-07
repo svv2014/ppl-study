@@ -1,0 +1,242 @@
+subject: general-knowledge
+questions:
+  - id: GKQ-0116
+    area: "Stability, wing design and flight controls"
+    lesson: GK-002
+    prompt: "An aeroplane that tends to return to its original attitude after being disturbed, without the pilot doing anything, has:"
+    choices:
+      A: "Neutral static stability"
+      B: "Positive static stability"
+      C: "Negative static stability"
+      D: "Negative dynamic stability"
+    answer: B
+    explanation: "Static stability is the initial tendency after a disturbance. A tendency to return is positive, to stay in the new attitude is neutral, and to move further away is negative."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0117
+    area: "Stability, wing design and flight controls"
+    lesson: GK-002
+    prompt: "After a gust, an aeroplane's nose pitches up and down in oscillations that get smaller and smaller until it settles back to its trimmed attitude. It shows:"
+    choices:
+      A: "Positive static and negative dynamic stability"
+      B: "Positive static and positive dynamic stability"
+      C: "Neutral static and neutral dynamic stability"
+      D: "Negative static and positive dynamic stability"
+    answer: B
+    explanation: "The tendency to return is positive static stability, and oscillations that die out over time show positive dynamic stability. Growing oscillations would be negative dynamic stability."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0118
+    area: "Stability, wing design and flight controls"
+    lesson: GK-002
+    prompt: "Longitudinal stability is stability around the:"
+    choices:
+      A: "Lateral axis (pitch)"
+      B: "Longitudinal axis (roll)"
+      C: "Vertical axis (yaw)"
+      D: "Propeller axis"
+    answer: A
+    explanation: "Longitudinal stability is stability in pitch, which happens around the lateral axis. Lateral stability is in roll and directional stability is in yaw."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0119
+    area: "Stability, wing design and flight controls"
+    lesson: GK-002
+    prompt: "In a conventional aeroplane, longitudinal stability comes mainly from:"
+    choices:
+      A: "Wing dihedral"
+      B: "The vertical fin"
+      C: "The centre of gravity being well behind the centre of pressure"
+      D: "The centre of gravity being ahead of the centre of pressure, balanced by the horizontal tail"
+    answer: D
+    explanation: "With the centre of gravity forward of the centre of pressure, the aeroplane is nose-heavy, and the horizontal tail produces a balancing download. A disturbance changes the tail's angle of attack and creates a restoring moment."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0120
+    area: "Stability, wing design and flight controls"
+    lesson: GK-009
+    prompt: "Compared with a forward centre of gravity, loading an aeroplane toward its aft CG limit generally makes it:"
+    choices:
+      A: "More stable in pitch, with heavier elevator forces"
+      B: "Unaffected in pitch, because the trim compensates"
+      C: "More stable in roll only"
+      D: "Less stable in pitch, with lighter elevator forces"
+    answer: D
+    explanation: "Moving the CG aft shortens the lever arm between the CG and the tail, reducing longitudinal stability and making the controls lighter. Beyond the aft limit, stall and spin recovery may become impossible."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0121
+    area: "Stability, wing design and flight controls"
+    lesson: GK-009
+    prompt: "Why does the stall speed increase as the centre of gravity moves forward?"
+    choices:
+      A: "The wing area effectively becomes smaller"
+      B: "The tail must produce more download, so the wing must produce more lift"
+      C: "The propeller is less efficient"
+      D: "The aeroplane is lighter"
+    answer: B
+    explanation: "A forward CG needs more tail download to balance it. That download adds to the load the wing must carry, so the wing reaches the critical angle of attack at a higher airspeed."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0122
+    area: "Stability, wing design and flight controls"
+    lesson: GK-009
+    prompt: "An aeroplane loaded beyond its forward CG limit is most likely to have which problem?"
+    choices:
+      A: "An unrecoverable flat spin"
+      B: "Too little stability in pitch"
+      C: "Not enough elevator authority to raise the nose for the landing flare"
+      D: "Very light elevator forces"
+    answer: C
+    explanation: "With the CG too far forward the aeroplane is very nose-heavy, and at low speed the elevator may not be able to raise the nose for rotation or the flare. Spin and instability problems come with an aft CG."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0123
+    area: "Stability, wing design and flight controls"
+    lesson: GK-002
+    prompt: "Dihedral improves lateral stability because when the aeroplane sideslips toward the lower wing:"
+    choices:
+      A: "The upper wing meets the airflow at a greater angle of attack and produces more lift"
+      B: "The fin is pushed down toward the lower wing"
+      C: "The lower wing produces more drag and yaws the aeroplane away"
+      D: "The lower wing meets the airflow at a greater angle of attack and produces more lift"
+    answer: D
+    explanation: "In a sideslip the lower, leading wing has a higher effective angle of attack because of the dihedral. The extra lift on that wing rolls the aeroplane back toward level."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0124
+    area: "Stability, wing design and flight controls"
+    lesson: GK-002
+    prompt: "A high-wing aeroplane gets extra lateral stability from the fuselage hanging below the wing. This is called:"
+    choices:
+      A: "Washout"
+      B: "Ground effect"
+      C: "Keel (pendulum) effect"
+      D: "Adverse yaw"
+    answer: C
+    explanation: "With the centre of gravity hanging well below the wing, the aeroplane tends to swing back toward wings-level like a pendulum after a roll disturbance. Training texts call this the keel or pendulum effect."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0125
+    area: "Stability, wing design and flight controls"
+    lesson: GK-002
+    prompt: "Directional stability (around the vertical axis) is provided mainly by:"
+    choices:
+      A: "The horizontal stabilizer"
+      B: "The vertical fin and the side area behind the centre of gravity"
+      C: "Wing dihedral"
+      D: "Ailerons"
+    answer: B
+    explanation: "Like the feathers on an arrow, the fin and rear fuselage side area turn the nose back into the relative airflow when the aeroplane yaws."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0126
+    area: "Stability, wing design and flight controls"
+    lesson: GK-002
+    prompt: "An aeroplane with strong directional stability but weak lateral stability tends to develop, when left alone after a bank:"
+    choices:
+      A: "Dutch roll"
+      B: "A phugoid with long, gentle pitch oscillations only"
+      C: "A flat spin"
+      D: "Spiral instability, with the bank and turn slowly steepening"
+    answer: D
+    explanation: "A strong fin keeps the nose turning into the bank while weak lateral stability does not level the wings, so the bank slowly increases into a spiral. Dutch roll is linked to strong lateral and weaker directional stability."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0127
+    area: "Stability, wing design and flight controls"
+    lesson: GK-012
+    prompt: "Washout means the wing is built with:"
+    choices:
+      A: "A larger angle of incidence at the tip than at the root"
+      B: "A smaller angle of incidence at the tip than at the root"
+      C: "More dihedral at the tip than at the root"
+      D: "Slots along the trailing edge"
+    answer: B
+    explanation: "Washout twists the wing so the tip meets the air at a lower angle of attack than the root. The root stalls first, so the ailerons keep working into the stall."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0128
+    area: "Stability, wing design and flight controls"
+    lesson: GK-012
+    prompt: "Why is it desirable for a wing to stall at the root first?"
+    choices:
+      A: "It reduces the stall speed by about 20%"
+      B: "The ailerons stay effective and the stall warning buffet reaches the tail"
+      C: "It prevents adverse yaw"
+      D: "It makes the stall happen at a lower angle of attack"
+    answer: B
+    explanation: "A root-first stall leaves the outer wing and ailerons flying, giving lateral control, and the disturbed air from the root strikes the tail to give buffet warning. A tip stall can cause a sudden wing drop."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0129
+    area: "Stability, wing design and flight controls"
+    lesson: GK-012
+    prompt: "Small triangular stall strips fitted to the leading edge near the wing root are used to:"
+    choices:
+      A: "Make the root stall before the tip"
+      B: "Delay the stall at the root"
+      C: "Reduce parasite drag in cruise"
+      D: "Prevent ice forming on the leading edge"
+    answer: A
+    explanation: "Stall strips trip the airflow at the root at high angle of attack so the root stalls first, keeping the tips and ailerons flying longer."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0130
+    area: "Stability, wing design and flight controls"
+    lesson: GK-012
+    prompt: "A rectangular planform wing tends to stall first at the:"
+    choices:
+      A: "Tip"
+      B: "Whole span at the same moment"
+      C: "Root"
+      D: "Aileron hinge line"
+    answer: C
+    explanation: "A rectangular wing has its highest local lift coefficient near the root, so the stall begins there and spreads outward. This gives benign stall behaviour, which is why it is common on trainers."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0131
+    area: "Stability, wing design and flight controls"
+    lesson: GK-012
+    prompt: "A leading-edge slot delays the stall by:"
+    choices:
+      A: "Reducing the wing's angle of incidence"
+      B: "Ducting high-energy air from below the wing over the upper surface to keep the airflow attached"
+      C: "Adding weight to the leading edge"
+      D: "Increasing the wing's aspect ratio"
+    answer: B
+    explanation: "Air passing through the slot re-energizes the boundary layer on the upper surface, so the wing can reach a higher angle of attack before the flow separates."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0132
+    area: "Stability, wing design and flight controls"
+    lesson: GK-012
+    prompt: "Vortex generators on a wing's upper surface:"
+    choices:
+      A: "Mix high-energy air into the boundary layer, delaying flow separation"
+      B: "Create wingtip vortices to reduce induced drag"
+      C: "Increase the stall speed to improve stall warning"
+      D: "Act as small spoilers to steepen the descent"
+    answer: A
+    explanation: "Vortex generators stir faster-moving air into the slow boundary layer, helping the flow stay attached at higher angles of attack and improving control at low speed."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0133
+    area: "Stability, wing design and flight controls"
+    lesson: GK-001
+    prompt: "A servo tab on an elevator moves in the opposite direction to the elevator in order to:"
+    choices:
+      A: "Help the pilot move the control surface, reducing control force"
+      B: "Increase the control force to prevent over-controlling"
+      C: "Trim the aeroplane only on the ground"
+      D: "Prevent flutter at high speed"
+    answer: A
+    explanation: "A servo (balance) tab moves opposite to the surface, and the airflow on the tab helps push the surface in the desired direction. An anti-servo tab moves the same way as the surface and increases the control force, as on a stabilator."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0134
+    area: "Stability, wing design and flight controls"
+    lesson: GK-001
+    prompt: "On a stabilator, an anti-servo tab moves in the same direction as the trailing edge of the stabilator in order to:"
+    choices:
+      A: "Reduce control force to nearly zero"
+      B: "Provide roll control"
+      C: "Increase control force and give the pilot proper feel, preventing over-controlling"
+      D: "Act as a speed brake"
+    answer: C
+    explanation: "An all-moving tail is very sensitive. The anti-servo tab moves with the surface and resists its movement, giving the pilot a natural feel. On many aeroplanes it also serves as the trim tab."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0135
+    area: "Stability, wing design and flight controls"
+    lesson: GK-012
+    prompt: "Spoilers on the upper surface of a wing, when raised:"
+    choices:
+      A: "Increase lift and reduce drag on that wing"
+      B: "Reduce lift and increase drag on that wing"
+      C: "Increase the wing's camber"
+      D: "Lower the stall speed"
+    answer: B
+    explanation: "Spoilers disturb the airflow over the upper surface, which destroys some lift and adds drag. They are used for roll control, descent control or to dump lift after touchdown."
+    source: "TP 1102 (Flight Training Manual)"

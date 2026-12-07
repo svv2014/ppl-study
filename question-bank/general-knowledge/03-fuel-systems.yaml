@@ -1,0 +1,182 @@
+subject: general-knowledge
+questions:
+  - id: GKQ-0051
+    area: "Fuel systems and fuels"
+    lesson: GK-004
+    prompt: "In Canada, 100LL aviation gasoline is dyed:"
+    choices:
+      A: "Blue"
+      B: "Green"
+      C: "Red"
+      D: "Straw-coloured"
+    answer: A
+    explanation: "The TC AIM fuel table lists 100LL as blue. AVGAS 80/87 is red, AVGAS 100/130 is green, and turbine fuels are straw-coloured or undyed."
+    source: "TC AIM AIR 1.3.1"
+  - id: GKQ-0052
+    area: "Fuel systems and fuels"
+    lesson: GK-004
+    prompt: "A fuel sample from a refuelled piston aeroplane is clear and colourless to straw-coloured and smells like kerosene. The most likely problem is:"
+    choices:
+      A: "The 100LL has been contaminated with water"
+      B: "The sample is normal 100LL"
+      C: "The fuel is AVGAS 80/87"
+      D: "The aircraft has been fuelled with jet fuel"
+    answer: D
+    explanation: "Turbine fuels are straw-coloured or undyed, while 100LL is blue and 80/87 is red. A piston engine run on jet fuel can fail, so the aircraft must not fly until the fuel is cleared."
+    source: "TC AIM AIR 1.3.1"
+  - id: GKQ-0053
+    area: "Fuel systems and fuels"
+    lesson: GK-004
+    prompt: "AVGAS 80/87 is identified by which colour?"
+    choices:
+      A: "Red"
+      B: "Blue"
+      C: "Green"
+      D: "Undyed"
+    answer: A
+    explanation: "The TC AIM fuel table lists AVGAS 80/87 as red. 100LL is blue and 100/130 is green."
+    source: "TC AIM AIR 1.3.1"
+  - id: GKQ-0054
+    area: "Fuel systems and fuels"
+    lesson: GK-004
+    prompt: "Using a grade of aviation fuel other than the one specified for the aircraft is:"
+    choices:
+      A: "Acceptable if the grade is higher than specified"
+      B: "Contrary to a condition of the Certificate of Airworthiness, and so a contravention of the regulations"
+      C: "Acceptable for flights under one hour"
+      D: "Allowed whenever the PIC records it in the journey log"
+    answer: B
+    explanation: "The TC AIM states that using fuel other than that specified is contrary to a condition of the Certificate of Airworthiness and therefore a contravention of the regulations."
+    source: "TC AIM AIR 1.3.1"
+  - id: GKQ-0055
+    area: "Fuel systems and fuels"
+    lesson: GK-004
+    prompt: "Which Transport Canada publication gives guidance on using automotive gasoline (MOGAS) in general aviation aircraft?"
+    choices:
+      A: "TP 10643"
+      B: "TP 12863"
+      C: "TP 10737"
+      D: "TP 14371"
+    answer: C
+    explanation: "TP 10737 covers MOGAS use. TP 10643 is the critical surface contamination training manual, TP 12863 the human factors basic handbook and TP 14371 the TC AIM."
+    source: "TC AIM AIR 1.3.1"
+  - id: GKQ-0056
+    area: "Fuel systems and fuels"
+    lesson: GK-004
+    prompt: "An owner wants to use MOGAS in a type-certified aeroplane. Which statement is correct?"
+    choices:
+      A: "MOGAS is allowed in any aircraft if it is at least 91 octane"
+      B: "MOGAS containing up to 10% ethanol is acceptable in all aircraft"
+      C: "An STC covering both the aircraft and the engine is required, and fuel containing alcohol is prohibited"
+      D: "No approval is needed if the engine was originally certified for 80/87"
+    answer: C
+    explanation: "Transport Canada's Aviation Safety Letter states that MOGAS use in a type-certified aircraft must be supported by an STC for both aircraft and engine, and that TP 10737 prohibits fuel containing alcohol other than trace de-icing amounts."
+    source: "TC Aviation Safety Letter 2/2024 (MOGAS); TP 10737"
+  - id: GKQ-0057
+    area: "Fuel systems and fuels"
+    lesson: GK-004
+    prompt: "Why is ethanol-blended automotive gasoline a problem in an aircraft fuel system?"
+    choices:
+      A: "It absorbs water, attacks some seals and materials, and is more prone to vapour lock"
+      B: "It raises the energy content so the engine overheats"
+      C: "It freezes at a much higher temperature than AVGAS"
+      D: "It makes the fuel too heavy for gravity feed"
+    answer: A
+    explanation: "Transport Canada lists the effects of alcohol in fuel: it is hygroscopic, corrosive and incompatible with some seals and non-metallic parts, it lowers energy content and it increases susceptibility to vapour lock."
+    source: "TC Aviation Safety Letter 2/2024 (MOGAS)"
+  - id: GKQ-0058
+    area: "Fuel systems and fuels"
+    lesson: GK-004
+    prompt: "To check for water, a fuel sample should be drawn from:"
+    choices:
+      A: "The top of the tank through the filler neck"
+      B: "The carburettor bowl only, after the engine is started"
+      C: "Any point, since water mixes evenly with fuel"
+      D: "The lowest points in the fuel system, into a clear container"
+    answer: D
+    explanation: "Water is heavier than fuel and settles at the lowest points. The TC AIM advises drawing a generous sample from the lowest point into a clear container and checking that it is 'clear and bright'."
+    source: "TC AIM AIR 1.3.2"
+  - id: GKQ-0059
+    area: "Fuel systems and fuels"
+    lesson: GK-004
+    prompt: "A fuel sample looks cloudy or hazy. According to the TC AIM, this is usually caused by:"
+    choices:
+      A: "The normal dye in 100LL"
+      B: "Fuel that is too cold"
+      C: "Free and dispersed water"
+      D: "Anti-icing additive"
+    answer: C
+    explanation: "The TC AIM says cloudy or hazy fuel is usually caused by free and dispersed water, though fine dirt can also cause it. Good fuel is clear and bright."
+    source: "TC AIM AIR 1.3.2"
+  - id: GKQ-0060
+    area: "Fuel systems and fuels"
+    lesson: GK-004
+    prompt: "Before removing the tank cap for over-wing refuelling, the hose nozzle must be bonded to the aircraft in order to:"
+    choices:
+      A: "Stop fuel from foaming in the tank"
+      B: "Measure how much fuel is delivered"
+      C: "Hold the nozzle in place during fuelling"
+      D: "Equalize static charges and prevent a spark"
+    answer: D
+    explanation: "Bonding equalizes or drains the electric potential between nozzle and aircraft, so no spark can jump near the fuel vapour."
+    source: "TC AIM AIR 1.3.2"
+  - id: GKQ-0061
+    area: "Fuel systems and fuels"
+    lesson: GK-004
+    prompt: "Which statement about refuelling from plastic jerry cans is correct?"
+    choices:
+      A: "Plastic cans are safer than metal because they do not conduct static"
+      B: "Plastic cans need no filter because they do not rust"
+      C: "Plastic containers cannot be properly bonded or grounded, which increases the risk of fire"
+      D: "Empty plastic cans contain no flammable vapour"
+    answer: C
+    explanation: "The TC AIM warns that plastic fuel containers cannot be properly bonded or grounded, and that vapour left in empty containers can be highly flammable."
+    source: "TC AIM AIR 1.3.4"
+  - id: GKQ-0062
+    area: "Fuel systems and fuels"
+    lesson: GK-004
+    prompt: "Filling the fuel tanks at the end of the day's flying, especially in cold weather, helps to:"
+    choices:
+      A: "Raise the octane rating of the fuel"
+      B: "Prevent the fuel from changing colour"
+      C: "Reduce condensation of water inside the tanks overnight"
+      D: "Reduce the takeoff weight for the next flight"
+    answer: C
+    explanation: "An empty tank holds moist air that can condense on the cold tank walls overnight. A full tank leaves little room for that air."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0063
+    area: "Fuel systems and fuels"
+    lesson: GK-004
+    prompt: "In a typical high-wing light aeroplane with a gravity-feed fuel system:"
+    choices:
+      A: "An electric boost pump must be on for all phases of flight"
+      B: "Fuel is drawn from the lower tank first by an engine-driven pump"
+      C: "Fuel flows from the wing tanks down to the engine by gravity"
+      D: "The fuel tanks are in the fuselage below the engine"
+    answer: C
+    explanation: "With tanks in the high wing above the engine, fuel can flow by gravity. Low-wing aeroplanes have their tanks below the engine and need engine-driven and electric boost pumps."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0064
+    area: "Fuel systems and fuels"
+    lesson: GK-004
+    prompt: "The fuel tank vents on a light aeroplane are blocked. In flight, the most likely result is:"
+    choices:
+      A: "Fuel overflows through the filler cap"
+      B: "The fuel gauge reads full regardless of quantity"
+      C: "The mixture becomes too lean only at idle power"
+      D: "Fuel flow falls as a vacuum forms in the tank, possibly stopping the engine"
+    answer: D
+    explanation: "As fuel is used, air must enter to replace it. With the vent blocked, a partial vacuum builds in the tank and fuel flow to the engine can stop. Vents are a pre-flight check item."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0065
+    area: "Fuel systems and fuels"
+    lesson: GK-004
+    prompt: "Fuel anti-icing additives such as EGME are used to:"
+    choices:
+      A: "Prevent carburettor ice in the venturi"
+      B: "Remove frost from the wings"
+      C: "Raise the octane rating of AVGAS"
+      D: "Stop water suspended in the fuel from forming ice crystals that block filters and lines"
+    answer: D
+    explanation: "Water held in suspension can freeze into crystals in filters, line bends and selectors as fuel cools. Approved anti-icing additives inhibit that; they must be used as the manufacturer instructs."
+    source: "TC AIM AIR 1.3.3"

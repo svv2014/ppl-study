@@ -1,0 +1,362 @@
+subject: general-knowledge
+questions:
+  - id: GKQ-0086
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "In straight-and-level flight at a constant airspeed:"
+    choices:
+      A: "Lift is greater than weight and thrust equals drag"
+      B: "Lift equals weight and thrust equals drag"
+      C: "Thrust is greater than drag and lift equals weight"
+      D: "Lift equals drag and thrust equals weight"
+    answer: B
+    explanation: "With no acceleration in any direction, the opposing forces balance: lift against weight and thrust against drag."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0087
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "The angle of attack is the angle between the:"
+    choices:
+      A: "Chord line of the wing and the horizon"
+      B: "Longitudinal axis and the horizon"
+      C: "Chord line of the wing and the relative airflow"
+      D: "Wing and the fuselage centreline"
+    answer: C
+    explanation: "Angle of attack is measured between the chord line and the relative airflow. The angle between the longitudinal axis and the horizon is pitch attitude; the fixed wing-to-fuselage angle is the angle of incidence."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0088
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "The angle of incidence of a wing is:"
+    choices:
+      A: "The fixed angle between the wing chord and the aeroplane's longitudinal axis"
+      B: "The angle between the chord line and the relative airflow"
+      C: "The angle at which the wing stalls"
+      D: "The upward angle of the wings seen from the front"
+    answer: A
+    explanation: "Angle of incidence is built into the aeroplane and the pilot cannot change it. The upward angle of the wings seen from the front is dihedral."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0089
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "The chord line of an aerofoil is a straight line joining:"
+    choices:
+      A: "The wing root to the wing tip"
+      B: "The leading edge to the trailing edge"
+      C: "The points of maximum thickness on the upper and lower surfaces"
+      D: "The centre of pressure to the centre of gravity"
+    answer: B
+    explanation: "The chord line runs from leading edge to trailing edge. The curved line halfway between the upper and lower surfaces is the mean camber line."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0090
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "Bernoulli's principle, as it applies to a wing, states that where the speed of the airflow increases:"
+    choices:
+      A: "Its static pressure decreases"
+      B: "Its static pressure increases"
+      C: "Its temperature increases"
+      D: "Its density increases"
+    answer: A
+    explanation: "In a steady flow, total energy stays the same, so a rise in speed is balanced by a fall in static pressure. Faster flow over the upper surface gives lower pressure there and produces lift."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0091
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "The relative airflow acting on an aeroplane in flight is always:"
+    choices:
+      A: "Parallel to the longitudinal axis"
+      B: "Horizontal"
+      C: "Perpendicular to the chord line"
+      D: "Parallel and opposite to the flight path"
+    answer: D
+    explanation: "Relative airflow is the air moving past the aeroplane, equal and opposite to its flight path. In a climb or descent it is not horizontal, and it differs from the longitudinal axis by the angle of attack."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0092
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "Lift acts:"
+    choices:
+      A: "Parallel to the relative airflow"
+      B: "Always vertically upward"
+      C: "Perpendicular to the relative airflow"
+      D: "Along the chord line"
+    answer: C
+    explanation: "Lift is by definition the component of the aerodynamic force perpendicular to the relative airflow. Drag is the component parallel to it. In a bank, lift tilts with the wings."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0093
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "If true airspeed is doubled while angle of attack, air density and wing area stay the same, lift will become:"
+    choices:
+      A: "Twice as great"
+      B: "Half as great"
+      C: "Unchanged"
+      D: "Four times as great"
+    answer: D
+    explanation: "Lift is proportional to the square of speed. Doubling the speed gives 2 squared, which is 4 times the lift."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0094
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "An aeroplane slows down in level flight at a constant weight. To keep lift equal to weight, the pilot must:"
+    choices:
+      A: "Decrease the angle of attack"
+      B: "Keep the angle of attack constant and reduce power"
+      C: "Increase the angle of attack"
+      D: "Lower the nose to keep the attitude constant"
+    answer: C
+    explanation: "Lower speed means less dynamic pressure, so the coefficient of lift, and therefore angle of attack, must rise to keep lift the same. That is why the nose comes up as the aeroplane slows in level flight."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0095
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "An aeroplane takes off from a high, hot aerodrome. At the same indicated airspeed as at a sea-level aerodrome, the wing produces:"
+    choices:
+      A: "The same lift, but the true airspeed and groundspeed are higher"
+      B: "Less lift, so the indicated lift-off speed must be increased"
+      C: "More lift, because the air is warmer"
+      D: "The same lift at a lower true airspeed"
+    answer: A
+    explanation: "Indicated airspeed reflects dynamic pressure, which is what the wing responds to. In thin air the same indicated speed means a higher true airspeed, so the takeoff run gets longer."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0096
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "Induced drag is a by-product of:"
+    choices:
+      A: "Skin friction"
+      B: "The shape of the fuselage"
+      C: "Airflow interference at the wing root"
+      D: "Producing lift"
+    answer: D
+    explanation: "Induced drag comes from the wingtip vortices and downwash that go with producing lift. Skin friction, form drag and interference drag are all parasite drag."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0097
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "As airspeed decreases in level flight, induced drag:"
+    choices:
+      A: "Increases"
+      B: "Decreases"
+      C: "Stays the same"
+      D: "Disappears below the stall speed"
+    answer: A
+    explanation: "At low speed the wing needs a high angle of attack, so the wingtip vortices and downwash are stronger and induced drag is greater. Parasite drag does the opposite."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0098
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "If airspeed is doubled, parasite drag will become approximately:"
+    choices:
+      A: "Four times as great"
+      B: "Twice as great"
+      C: "One quarter as great"
+      D: "Unchanged"
+    answer: A
+    explanation: "Parasite drag varies with the square of airspeed, so doubling the speed roughly quadruples it."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0099
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "Which is a form of parasite drag?"
+    choices:
+      A: "Drag caused by wingtip vortices"
+      B: "Drag caused by downwash behind the wing"
+      C: "Drag that decreases as speed increases"
+      D: "Interference drag where the wing joins the fuselage"
+    answer: D
+    explanation: "Parasite drag includes form drag, skin friction and interference drag. Vortex and downwash effects are induced drag, which is the type that decreases with speed."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0100
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "Total drag on an aeroplane is lowest at the airspeed where:"
+    choices:
+      A: "Induced drag and parasite drag are equal"
+      B: "Induced drag is at its maximum"
+      C: "Parasite drag is zero"
+      D: "The aeroplane is just above the stall"
+    answer: A
+    explanation: "The total drag curve is U-shaped. Its lowest point, at the speed of best lift/drag ratio, is where the falling induced drag curve crosses the rising parasite drag curve."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0101
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "With the engine failed, the greatest glide distance in still air is obtained by flying at the speed for:"
+    choices:
+      A: "The lowest possible airspeed above the stall"
+      B: "Vne"
+      C: "The best lift/drag ratio"
+      D: "Maximum rate of climb with the flaps extended"
+    answer: C
+    explanation: "At the best lift/drag ratio the aeroplane loses the least height for the distance flown, so it gives the flattest glide. The POH publishes this as the best glide speed."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0102
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "An aeroplane has a glide ratio of 9:1 in still air. Gliding from 4 000 ft AGL, about how far can it travel? (1 NM = 6 076 ft)"
+    choices:
+      A: "About 5.9 NM"
+      B: "About 3.6 NM"
+      C: "About 9.0 NM"
+      D: "About 7.4 NM"
+    answer: A
+    explanation: "Distance = 9 x 4 000 ft = 36 000 ft. 36 000 / 6 076 = 5.9 NM."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0103
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "An aeroplane glides at its best glide speed into a strong headwind. Compared with still air, the glide:"
+    choices:
+      A: "Covers more distance, because the headwind adds lift"
+      B: "Covers the same distance, because the glide ratio is fixed"
+      C: "Has a higher rate of descent"
+      D: "Covers less distance over the ground, though the rate of descent through the air is unchanged"
+    answer: D
+    explanation: "Wind does not change the aeroplane's performance through the air, but a headwind reduces groundspeed, so less ground is covered in the time it takes to descend. A pilot may fly a little faster than best glide into a strong headwind, as the POH or training permits."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0104
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "Two identical aeroplanes glide at their best glide speeds; one is heavily loaded and one is light. In still air:"
+    choices:
+      A: "The heavier one glides much farther"
+      B: "The lighter one glides much farther"
+      C: "Both can reach the same distance, but the heavier one must fly faster"
+      D: "Both fly at the same best glide speed and cover the same distance"
+    answer: C
+    explanation: "Weight does not change the best lift/drag ratio, so the glide angle is the same. The heavier aeroplane reaches it at a higher airspeed and arrives sooner."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0105
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "Ground effect is most noticeable when an aeroplane is flying:"
+    choices:
+      A: "Within about one wingspan of the surface"
+      B: "Below 1 000 ft AGL"
+      C: "Above the tops of nearby trees"
+      D: "At any height in a steep turn"
+    answer: A
+    explanation: "The surface interferes with the wingtip vortices and downwash, and the effect becomes significant within roughly one wingspan of the ground, increasing the closer the wing gets."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0106
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "Entering ground effect on landing, an aeroplane tends to float because:"
+    choices:
+      A: "Parasite drag is reduced"
+      B: "The stall speed increases"
+      C: "The propeller produces more thrust near the ground"
+      D: "Induced drag is reduced"
+    answer: D
+    explanation: "Ground effect weakens the downwash and wingtip vortices, which cuts induced drag. With less drag the aeroplane does not slow down as quickly and floats, especially if the approach speed was too high."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0107
+    area: "Theory of flight"
+    lesson: GK-011
+    prompt: "During a soft-field takeoff, the aeroplane lifts off in ground effect at a low airspeed. If the pilot then climbs out of ground effect immediately, the aeroplane may:"
+    choices:
+      A: "Accelerate faster because drag falls with height"
+      B: "Become more stable laterally"
+      C: "Settle back or stall as induced drag increases"
+      D: "Gain lift because the air is less turbulent higher up"
+    answer: C
+    explanation: "Leaving ground effect brings back the full induced drag and needs a higher angle of attack for the same lift. At a low airspeed the aeroplane can sink or stall, so the pilot should accelerate in ground effect first."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0108
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "Aspect ratio is the ratio of the wing's:"
+    choices:
+      A: "Chord to its thickness"
+      B: "Span to its mean chord"
+      C: "Root chord to tip chord"
+      D: "Area to the aeroplane's weight"
+    answer: B
+    explanation: "Aspect ratio is span divided by mean chord, or span squared divided by area. Root-to-tip chord ratio is taper ratio, and weight divided by area is wing loading."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0109
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "Compared with a short, stubby wing of the same area, a long, narrow (high aspect ratio) wing produces:"
+    choices:
+      A: "More induced drag"
+      B: "More parasite drag only"
+      C: "The same induced drag"
+      D: "Less induced drag"
+    answer: D
+    explanation: "A high aspect ratio wing has relatively less of its span affected by the tip vortices, so induced drag is lower. That is why gliders have long, narrow wings."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0110
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "As the angle of attack of a cambered wing is increased toward the stall, the centre of pressure generally:"
+    choices:
+      A: "Moves rearward"
+      B: "Stays fixed at the quarter chord"
+      C: "Moves forward"
+      D: "Moves toward the wing tip"
+    answer: C
+    explanation: "On a conventional cambered aerofoil the centre of pressure moves forward as angle of attack increases, then moves sharply aft at the stall."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0111
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "Which change will increase the lift produced by a wing at a given airspeed and angle of attack?"
+    choices:
+      A: "Flying at a higher density altitude"
+      B: "Reducing the wing area"
+      C: "Adding frost to the upper surface"
+      D: "Extending flaps to increase camber"
+    answer: D
+    explanation: "Extending flaps increases camber, which raises the coefficient of lift. Thin air, a smaller area and surface roughness all reduce lift."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0112
+    area: "Theory of flight"
+    lesson: GK-012
+    prompt: "Frost with the roughness of medium or coarse sandpaper on the leading edge and upper surface of a wing can, according to test data in the TC AIM:"
+    choices:
+      A: "Reduce lift by about 3% with no change in drag"
+      B: "Reduce drag, because frost is smoother than paint"
+      C: "Affect only the stall warning, not lift or drag"
+      D: "Reduce lift by as much as 30% and increase drag by 40%"
+    answer: D
+    explanation: "The TC AIM cites test data showing up to 30% loss of lift and 40% more drag, which raises the stall speed and reduces controllability."
+    source: "TC AIM AIR 2.12.2"
+  - id: GKQ-0113
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "Wingtip vortices are formed because air:"
+    choices:
+      A: "Flows from the high-pressure area below the wing around the tip to the low-pressure area above"
+      B: "Flows from the low-pressure area above the wing to the high-pressure area below"
+      C: "Is pushed outward by the propeller slipstream"
+      D: "Separates from the wing at the stall"
+    answer: A
+    explanation: "The TC AIM describes higher-pressure air under the wing moving toward the tips and rolling up into the lower pressure on top, forming two counter-rotating vortices behind the aircraft."
+    source: "TC AIM AIR 2.9"
+  - id: GKQ-0114
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "In a steady climb at constant airspeed, which statement is correct?"
+    choices:
+      A: "Thrust is greater than drag, because thrust must also balance a component of weight acting rearward"
+      B: "Lift is greater than weight"
+      C: "Thrust equals drag exactly, the same as in level flight"
+      D: "Lift is zero and thrust supports the aeroplane"
+    answer: A
+    explanation: "In a climb, part of the weight acts backward along the flight path, so thrust must exceed drag. Lift is actually slightly less than weight, because part of the weight is carried by thrust."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0115
+    area: "Theory of flight"
+    lesson: GK-002
+    prompt: "The best rate of climb speed (Vy) gives the greatest:"
+    choices:
+      A: "Gain in height per unit of distance"
+      B: "Distance covered over the ground"
+      C: "Fuel economy in cruise"
+      D: "Gain in height per unit of time"
+    answer: D
+    explanation: "Vy gives the most altitude per minute. Vx, the best angle of climb speed, gives the most altitude per distance and is used to clear obstacles."
+    source: "TP 1102 (Flight Training Manual)"

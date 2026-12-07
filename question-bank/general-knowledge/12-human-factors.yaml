@@ -1,0 +1,446 @@
+subject: general-knowledge
+questions:
+  - id: GKQ-0277
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "Under CAR 602.03, no person shall act as a crew member of an aircraft within how many hours after consuming an alcoholic beverage?"
+    choices:
+      A: "8 hours"
+      B: "24 hours"
+      C: "12 hours"
+      D: "6 hours"
+    answer: C
+    explanation: "CAR 602.03(a) sets 12 hours, and (b) also prohibits flying while under the influence. The 8-hour figure is the US rule. The TC AIM recommends at least 24 hours between the last drink and takeoff."
+    source: "CAR 602.03"
+  - id: GKQ-0278
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "A pilot had two drinks 14 hours before a planned departure and still feels the effects of a hangover. Which statement is correct?"
+    choices:
+      A: "The pilot may fly because more than 12 hours have passed"
+      B: "The pilot may fly after drinking coffee and breathing oxygen"
+      C: "The pilot must wait exactly 48 hours under the CARs"
+      D: "The 12-hour rule is met, but the pilot must not fly while under the influence; the TC AIM advises at least 24 hours"
+    answer: D
+    explanation: "CAR 602.03 has two separate tests: 12 hours, and not under the influence. Alcohol can stay in the inner ear after blood alcohol is gone, and nothing speeds up the body's fixed rate of metabolizing it."
+    source: "CAR 602.03; TC AIM AIR 3.9"
+  - id: GKQ-0279
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "According to the TC AIM, Transport Canada's policy requires pilots to abstain from any cannabis use for at least how long before duty?"
+    choices:
+      A: "24 hours"
+      B: "28 days"
+      C: "12 hours"
+      D: "7 days"
+    answer: B
+    explanation: "The Civil Aviation Medicine cannabis policy requires pilots, flight engineers and controllers to abstain from cannabis, including CBD, for at least 28 days before reporting for duty."
+    source: "TC AIM AIR 3.10"
+  - id: GKQ-0280
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "A pilot wants to take an over-the-counter antihistamine for a head cold before a flight. The TC AIM advises that:"
+    choices:
+      A: "Non-prescription medications are always safe for flying"
+      B: "Herbal remedies are exempt from any concern"
+      C: "It is safe if taken at least 1 hour before takeoff"
+      D: "Pilots should not fly under the influence of such medication unless cleared by a CAME"
+    answer: D
+    explanation: "Sedating antihistamines, cough medicines and herbal products can impair alertness and judgement, and the medicine may mask the condition. The TC AIM says not to fly under their influence unless cleared by a CAME."
+    source: "TC AIM AIR 3.10"
+  - id: GKQ-0281
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "Hypoxia is dangerous partly because its onset is often accompanied by:"
+    choices:
+      A: "A feeling of well-being (euphoria)"
+      B: "Severe pain in the joints"
+      C: "An immediate loss of consciousness"
+      D: "A strong feeling of cold"
+    answer: A
+    explanation: "The TC AIM says hypoxia's onset is insidious and may come with euphoria, so the pilot may not recognize it. Minor hypoxia already impairs night vision and slows reactions."
+    source: "TC AIM AIR 3.2.1"
+  - id: GKQ-0282
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "The TC AIM recommends that, to avoid hypoxia, pilots not fly above which altitude without supplemental oxygen or pressurization?"
+    choices:
+      A: "8 000 ft ASL"
+      B: "12 500 ft ASL"
+      C: "10 000 ft ASL"
+      D: "14 000 ft ASL"
+    answer: C
+    explanation: "By 10 000 ft all pilots experience mild hypoxia and some become symptomatic, so the TC AIM advises not flying above 10 000 ft without oxygen or pressurization."
+    source: "TC AIM AIR 3.2.1"
+  - id: GKQ-0283
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "Hypoxia caused by the low partial pressure of oxygen at altitude is called:"
+    choices:
+      A: "Hypoxic (hypobaric) hypoxia"
+      B: "Anaemic hypoxia"
+      C: "Stagnant hypoxia"
+      D: "Histotoxic hypoxia"
+    answer: A
+    explanation: "Hypoxic hypoxia is low oxygen in the blood, most often from altitude exposure. Anaemic hypoxia is reduced oxygen-carrying capacity, stagnant is poor blood flow, and histotoxic is cells unable to use oxygen."
+    source: "TC AIM AIR 3.2.1"
+  - id: GKQ-0284
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "Carbon monoxide poisoning produces which type of hypoxia?"
+    choices:
+      A: "Anaemic hypoxia"
+      B: "Hypoxic hypoxia"
+      C: "Stagnant hypoxia"
+      D: "Histotoxic hypoxia"
+    answer: A
+    explanation: "The TC AIM lists carbon monoxide poisoning among causes of anaemic hypoxia, because CO ties up haemoglobin so the blood carries less oxygen."
+    source: "TC AIM AIR 3.2.1"
+  - id: GKQ-0285
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "According to the TC AIM, a high blood alcohol level can cause which type of hypoxia?"
+    choices:
+      A: "Stagnant hypoxia"
+      B: "Anaemic hypoxia"
+      C: "Hypoxic hypoxia"
+      D: "Histotoxic hypoxia"
+    answer: D
+    explanation: "The TC AIM says histotoxic hypoxia, where cells cannot use the oxygen available, can be caused by high blood alcohol levels as well as some drugs and poisons."
+    source: "TC AIM AIR 3.2.1"
+  - id: GKQ-0286
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "Haemoglobin picks up carbon monoxide how much more readily than oxygen?"
+    choices:
+      A: "About 2 times"
+      B: "Over 200 times"
+      C: "About 20 times"
+      D: "About the same"
+    answer: B
+    explanation: "The TC AIM says haemoglobin takes up CO over 200 times more readily than oxygen, so even tiny amounts from an exhaust leak can incapacitate a pilot."
+    source: "TC AIM AIR 3.2.2"
+  - id: GKQ-0287
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "In winter, with the cabin heat on, a pilot develops a headache, dizziness and trouble concentrating. The pilot should:"
+    choices:
+      A: "Turn the heater up to stay warm and continue"
+      B: "Turn off the heater, open the fresh-air vents, use oxygen if available, descend if safe and land as soon as possible"
+      C: "Climb to get above the problem"
+      D: "Breathe into a paper bag"
+    answer: B
+    explanation: "These are CO poisoning symptoms, commonly from an exhaust leak into the heater. The TC AIM lists these actions and says to land as soon as possible if an exhaust leak is suspected."
+    source: "TC AIM AIR 3.2.2"
+  - id: GKQ-0288
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "Why can a heavy smoker become hypoxic at altitudes below 10 000 ft?"
+    choices:
+      A: "Smoking raises the cabin altitude"
+      B: "Smoke blocks the pitot-static system"
+      C: "Smokers may already have 5 to 10% of their haemoglobin saturated with carbon monoxide"
+      D: "Nicotine prevents nitrogen leaving the blood"
+    answer: C
+    explanation: "The TC AIM says smokers carry some CO all the time, with 5 to 10% of haemoglobin saturated, which reduces oxygen-carrying capacity."
+    source: "TC AIM AIR 3.2.2"
+  - id: GKQ-0289
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "During a stressful approach, a student pilot breathes rapidly and feels dizzy, with tingling in the hands and a tight band around the head, at 2 000 ft ASL. The most likely cause and treatment are:"
+    choices:
+      A: "Hypoxia; climb to a higher altitude"
+      B: "Hyperventilation; consciously slow the breathing to 10 to 12 breaths per minute"
+      C: "Carbon monoxide; turn on the cabin heat"
+      D: "Decompression sickness; descend immediately"
+    answer: B
+    explanation: "Rapid breathing from anxiety blows off carbon dioxide. Below 8 000 ft hypoxia is unlikely, so the TC AIM advice is to slow the breathing rate to 10 to 12 breaths a minute, not breathing deeply."
+    source: "TC AIM AIR 3.2.3"
+  - id: GKQ-0290
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "A pilot cannot tell whether the symptoms are hypoxia or hyperventilation. The TC AIM advises first to:"
+    choices:
+      A: "Breathe 100% oxygen if available; hypoxia symptoms improve markedly within three or four breaths"
+      B: "Breathe faster and deeper"
+      C: "Climb to improve airflow in the cabin"
+      D: "Hold the breath for one minute"
+    answer: A
+    explanation: "Because the symptoms are similar, the TC AIM says to breathe oxygen first. If symptoms persist, slow the breathing rate."
+    source: "TC AIM AIR 3.2.3"
+  - id: GKQ-0291
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "A pilot did a scuba dive to 25 ft that did not require decompression stops. According to the TC AIM, flights up to 8 000 ft ASL should be avoided for:"
+    choices:
+      A: "24 hours"
+      B: "12 hours"
+      C: "4 hours"
+      D: "48 hours"
+    answer: B
+    explanation: "The TC AIM gives 12 hours after dives less than 33 ft without decompression stops, 24 hours if decompression stops were needed, and 24 hours for any flight above 8 000 ft."
+    source: "TC AIM AIR 3.4"
+  - id: GKQ-0292
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "After a scuba dive that required decompression stops, a pilot should wait at least how long before flying?"
+    choices:
+      A: "12 hours"
+      B: "24 hours"
+      C: "6 hours"
+      D: "72 hours"
+    answer: B
+    explanation: "The TC AIM sets 24 hours where decompression stops were required, and 24 hours for flights above 8 000 ft regardless of the dive."
+    source: "TC AIM AIR 3.4"
+  - id: GKQ-0293
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "Decompression sickness, such as 'the bends', is caused by:"
+    choices:
+      A: "A shortage of oxygen in the blood"
+      B: "Too much carbon dioxide in the blood"
+      C: "Nitrogen coming out of solution and forming bubbles in the body as pressure drops"
+      D: "Trapped gas in the middle ear"
+    answer: C
+    explanation: "The TC AIM compares it to the bubbles in a bottle of pop when opened: rapid pressure reduction lets nitrogen form bubbles in joints, skin or lungs. Treatment is immediate descent."
+    source: "TC AIM AIR 3.3"
+  - id: GKQ-0294
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "The TC AIM recommends that a pilot who has donated blood wait at least how long before flying?"
+    choices:
+      A: "12 hours"
+      B: "48 hours"
+      C: "24 hours"
+      D: "7 days"
+    answer: B
+    explanation: "Blood loss can disturb circulation for several days in some people, so the TC AIM advises active pilots not to donate, and to wait at least 48 hours if they have."
+    source: "TC AIM AIR 3.12"
+  - id: GKQ-0295
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "A pilot with a head cold descends quickly and feels severe ear pain that swallowing and yawning do not relieve. The TC AIM advises:"
+    choices:
+      A: "Descending faster to get the pain over with"
+      B: "Holding the breath until landing"
+      C: "Climbing back to the original altitude or higher, clearing the ears, then descending gradually"
+      D: "Ignoring it, as it will clear on the ground"
+    answer: C
+    explanation: "Swollen Eustachian tubes can let air out on the climb but not back in on descent. Climbing reduces the pressure difference; the pilot then clears the ears and descends slowly. Barotrauma needs medical attention."
+    source: "TC AIM AIR 3.6"
+  - id: GKQ-0296
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "Why are ear problems more likely during descent than during climb when a pilot has a cold?"
+    choices:
+      A: "Air in the middle ear expands during descent"
+      B: "The swollen Eustachian tube lets air out of the middle ear easily but can close like a flap when air must flow back in"
+      C: "Cabin temperature rises during descent"
+      D: "The sinuses fill with fluid only during descent"
+    answer: B
+    explanation: "On the climb expanding air can still vent out. On descent the outside pressure rises and the narrowed tube can stay closed, pushing the eardrum inward."
+    source: "TC AIM AIR 3.6"
+  - id: GKQ-0297
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "At night, a pilot sees a dim light but it disappears when looked at directly. The best technique is to:"
+    choices:
+      A: "Look 10 to 15 degrees to one side of the object"
+      B: "Stare directly at it for several seconds"
+      C: "Turn the cockpit lights up full"
+      D: "Close one eye"
+    answer: A
+    explanation: "The centre of the retina is not well suited to night vision. The TC AIM says an object seen in dim light often reappears if the pilot looks 10 to 15 degrees off to one side."
+    source: "TC AIM AIR 3.5"
+  - id: GKQ-0298
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "Which part of the body does the TC AIM describe as more sensitive to hypoxia than any other, making reduced night vision an early symptom?"
+    choices:
+      A: "The inner ear"
+      B: "The retina of the eye"
+      C: "The skin of the fingers"
+      D: "The lungs"
+    answer: B
+    explanation: "The TC AIM says the retina is more sensitive to hypoxia than any part of the body, so pilots flying at night are advised to use oxygen, if available, from the ground up."
+    source: "TC AIM AIR 3.5"
+  - id: GKQ-0299
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "Gazing at a featureless sky can let the eyes relax to a short focal distance, so distant aircraft are missed. This is called:"
+    choices:
+      A: "Flat light"
+      B: "Empty-field myopia"
+      C: "The black-hole illusion"
+      D: "Autokinesis"
+    answer: B
+    explanation: "The TC AIM calls it empty-field (empty-sky) myopia and advises focusing on a distant object and then scanning all sectors, refocusing as needed."
+    source: "TC AIM AIR 3.5"
+  - id: GKQ-0300
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "A pilot holds a steady turn in cloud for some time, then rolls level. The pilot will probably feel:"
+    choices:
+      A: "A turn in the opposite direction, which may lead to re-entering the original turn"
+      B: "That the aeroplane is still level and stable"
+      C: "A strong nose-up pitch"
+      D: "No sensation at all"
+    answer: A
+    explanation: "Once a turn is steady, the inner ear stops sensing it. Rolling out then feels like a turn the other way, and the pilot may roll back into the turn, which the TC AIM says has caused many spiral and spin accidents."
+    source: "TC AIM AIR 3.7"
+  - id: GKQ-0301
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "Which of the orienting senses does the TC AIM describe as the strongest?"
+    choices:
+      A: "The inner ear"
+      B: "Muscle sense"
+      C: "Hearing"
+      D: "Vision"
+    answer: D
+    explanation: "Vision is the strongest orienting sense, which is why disorientation is so dangerous when the horizon disappears in cloud or whiteout."
+    source: "TC AIM AIR 3.7"
+  - id: GKQ-0302
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "On approach at night to a runway that slopes upward, a pilot who is not aware of the slope will tend to:"
+    choices:
+      A: "Feel too low and fly a higher-than-normal approach"
+      B: "Have no illusion, because runway lights correct it"
+      C: "Land long because the runway looks shorter"
+      D: "Feel too high and fly a lower-than-normal approach"
+    answer: D
+    explanation: "An upsloping runway looks steeper, giving the impression of being high, so the pilot tends to descend below the proper path. A downslope gives the opposite illusion."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0303
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "Under 'positive G' (eyeballs down), the first symptom a relaxed pilot usually notices is:"
+    choices:
+      A: "Red-out, a red haze in the vision"
+      B: "Immediate loss of consciousness at +2 G"
+      C: "Ear pain"
+      D: "Grey-out, a dimming of vision beginning at the edges, at about +2 G"
+    answer: D
+    explanation: "The TC AIM says positive G drains blood from the head; vision dims from the periphery (grey-out) at about +2 G, black-out is usually complete at +4 G and consciousness is usually lost above +6 G. Red-out comes with negative G."
+    source: "TC AIM AIR 3.15.2"
+  - id: GKQ-0304
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "The TC AIM lists the most common causes of fatigue as:"
+    choices:
+      A: "Carbon monoxide and alcohol"
+      B: "Flying above 10 000 ft"
+      C: "Insufficient rest, lack of sleep and overexertion"
+      D: "Too much caffeine only"
+    answer: C
+    explanation: "Fatigue slows reaction time and leads to errors of attention. It can be made worse by stress, illness and boredom; keeping busy with groundspeed and fuel checks helps."
+    source: "TC AIM AIR 3.8"
+  - id: GKQ-0305
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "In the threat and error management (TEM) model, the three basic components are:"
+    choices:
+      A: "Hazards, risks and accidents"
+      B: "Planning, execution and review"
+      C: "Threats, errors and undesired aircraft states"
+      D: "Pilot, aircraft and environment"
+    answer: C
+    explanation: "Transport Canada describes TEM as built on threats, errors and undesired aircraft states. An undesired aircraft state is the last opportunity to avoid an unsafe outcome."
+    source: "TC AC 700-042 (CRM training, TEM)"
+  - id: GKQ-0306
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "In TEM terms, a threat is:"
+    choices:
+      A: "Any condition that increases the complexity of the operation"
+      B: "Only a mistake made by the pilot"
+      C: "An accident that has already happened"
+      D: "A rule in the CARs"
+    answer: A
+    explanation: "Transport Canada defines a threat as any condition that increases the complexity of the operation. Threats can reduce safety margins and lead to errors."
+    source: "TC AC 700-042 (CRM training, TEM)"
+  - id: GKQ-0307
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "A pilot preparing for a cross-country flight is tired after a long workday. In TEM terms, the fatigue is:"
+    choices:
+      A: "An external threat, outside the pilot's control"
+      B: "An internal threat, within the pilot's control"
+      C: "An undesired aircraft state"
+      D: "An error"
+    answer: B
+    explanation: "Transport Canada divides threats into external ones outside the pilot's control, such as weather, and internal (human) ones within it, such as fatigue and stress."
+    source: "TC AC 700-042 (CRM training, TEM)"
+  - id: GKQ-0308
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "A pilot forgets to switch fuel tanks as planned and notices it on the next fuel check, then corrects it before any effect on the flight. In TEM terms, the outcome of this error was:"
+    choices:
+      A: "Inconsequential"
+      B: "An undesired aircraft state"
+      C: "An additional error"
+      D: "An external threat"
+    answer: A
+    explanation: "Transport Canada lists three error outcomes: inconsequential (no immediate effect on safety), undesired state (risk increased) and additional errors. Catching it on a routine check before any effect makes it inconsequential."
+    source: "TC AC 700-042 (CRM training, TEM)"
+  - id: GKQ-0309
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "The three levels of situational awareness are:"
+    choices:
+      A: "Seeing, hearing and feeling"
+      B: "Planning, flying and debriefing"
+      C: "Aviate, navigate and communicate"
+      D: "Perception, comprehension and projection"
+    answer: D
+    explanation: "Transport Canada's CRM guidance gives the three levels as perceiving what is happening, understanding what it means, and projecting what will happen next."
+    source: "TC AC 700-042 (CRM training, situational awareness)"
+  - id: GKQ-0310
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "In the SHEL model of human factors, the central component that interacts with all the others is:"
+    choices:
+      A: "Hardware, the aircraft and equipment"
+      B: "Software, the procedures and checklists"
+      C: "Liveware, the human"
+      D: "Environment"
+    answer: C
+    explanation: "The SHEL model places the person (Liveware) at the centre, interacting with software, hardware, environment and other people. A mismatch at any interface can lead to error."
+    source: "TC AC 700-042 (SHEL model)"
+  - id: GKQ-0311
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "According to Transport Canada's human factors handbook material, human error has contributed to about what share of aviation accidents?"
+    choices:
+      A: "About 20%"
+      B: "About 50%"
+      C: "Under 10%"
+      D: "Over 80%"
+    answer: D
+    explanation: "Transport Canada introduces the Human Factors for Aviation handbooks (TP 12863 and related) by noting that human error has contributed to over 80% of aviation accidents."
+    source: "TP 12863 (Human Factors for Aviation – Basic Handbook), TC publication page"
+  - id: GKQ-0312
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "Which is NOT a recognized countermeasure for stress in Transport Canada's CRM guidance?"
+    choices:
+      A: "Goal setting"
+      B: "Self-talk"
+      C: "Tactical breathing"
+      D: "Skipping the checklist to save time"
+    answer: D
+    explanation: "Transport Canada lists goal setting, visualization, self-talk and tactical breathing as stress countermeasures. Skipping checklists removes a key error-trapping tool."
+    source: "TC AC 700-042 (CRM training, pressure and stress)"
+  - id: GKQ-0313
+    area: "Human factors"
+    lesson: GK-015
+    prompt: "Under CAR 602.02, a person must not act as a flight crew member if:"
+    choices:
+      A: "They have flown more than 4 hours that day"
+      B: "They have not eaten in the last 2 hours"
+      C: "They have reason to believe they are not, or are not likely to be, fit for duty"
+      D: "They are carrying passengers for the first time"
+    answer: C
+    explanation: "CAR 602.02 puts the fitness decision on both the operator and the person: neither may proceed if there is reason to believe the person is not fit for duty."
+    source: "CAR 602.02"

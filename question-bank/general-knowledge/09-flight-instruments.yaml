@@ -1,0 +1,434 @@
+subject: general-knowledge
+questions:
+  - id: GKQ-0166
+    area: "Flight instruments"
+    lesson: GK-006
+    prompt: "The airspeed indicator works by measuring the difference between:"
+    choices:
+      A: "Static pressure and a sealed aneroid capsule"
+      B: "Pitot pressure and the vacuum system suction"
+      C: "Pitot (total) pressure and static pressure"
+      D: "Static pressure now and static pressure a few seconds ago"
+    answer: C
+    explanation: "Pitot pressure is static plus dynamic pressure. Subtracting static pressure leaves dynamic pressure, which the ASI shows as indicated airspeed."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0167
+    area: "Flight instruments"
+    lesson: GK-006
+    prompt: "Which instruments are connected to the static system only?"
+    choices:
+      A: "Airspeed indicator and altimeter"
+      B: "Attitude indicator and heading indicator"
+      C: "Airspeed indicator only"
+      D: "Altimeter and vertical speed indicator"
+    answer: D
+    explanation: "The altimeter and VSI need static pressure only. The airspeed indicator needs both pitot and static pressure; the gyro instruments use neither."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0168
+    area: "Flight instruments"
+    lesson: GK-006
+    prompt: "On an airspeed indicator, the white arc shows the:"
+    choices:
+      A: "Normal operating range, from Vs1 to Vno"
+      B: "Caution range, for smooth air only"
+      C: "Flap operating range, from the full-flap stall speed (Vso) to Vfe"
+      D: "Range used for best rate of climb"
+    answer: C
+    explanation: "The white arc runs from Vso at its lower end to Vfe at its upper end. The green arc is the normal range and the yellow arc the smooth-air caution range."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0169
+    area: "Flight instruments"
+    lesson: GK-006
+    prompt: "The lower end of the green arc on the airspeed indicator represents:"
+    choices:
+      A: "The stall speed with full flap (Vso)"
+      B: "The maximum flap-extended speed"
+      C: "The stall speed in a specified configuration, usually flaps up (Vs1)"
+      D: "The best glide speed"
+    answer: C
+    explanation: "The green arc starts at Vs1, the stall speed in a specified clean configuration, and runs to Vno. Vso is the bottom of the white arc."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0170
+    area: "Flight instruments"
+    lesson: GK-006
+    prompt: "The red radial line on an airspeed indicator marks:"
+    choices:
+      A: "Vno, the maximum structural cruising speed"
+      B: "Va, the manoeuvring speed"
+      C: "Vfe, the maximum flap-extended speed"
+      D: "Vne, the never-exceed speed"
+    answer: D
+    explanation: "The red line is Vne. Va is not usually marked on the ASI and must be found in the POH."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0171
+    area: "Flight instruments"
+    lesson: GK-006
+    prompt: "Indicated airspeed corrected for instrument and position (installation) errors is called:"
+    choices:
+      A: "True airspeed"
+      B: "Equivalent airspeed"
+      C: "Groundspeed"
+      D: "Calibrated airspeed"
+    answer: D
+    explanation: "Correcting IAS for instrument and position error gives calibrated airspeed. Correcting CAS for density (altitude and temperature) gives true airspeed."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0172
+    area: "Flight instruments"
+    lesson: GK-006
+    prompt: "An aeroplane cruises at 100 KIAS at 6 000 ft. Using the rule of thumb that true airspeed is about 2% more than indicated for each 1 000 ft, the TAS is about:"
+    choices:
+      A: "112 kt"
+      B: "100 kt"
+      C: "88 kt"
+      D: "120 kt"
+    answer: A
+    explanation: "6 x 2% = 12%. 100 + 12 = 112 kt. TAS is normally higher than IAS at altitude because the air is less dense."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0173
+    area: "Flight instruments"
+    lesson: GK-006
+    prompt: "In flight the pitot tube becomes blocked by ice but its drain hole stays open, and the static port is clear. The airspeed indicator will:"
+    choices:
+      A: "Read too high in a climb"
+      B: "Freeze at the last reading and act like an altimeter"
+      C: "Drop toward zero"
+      D: "Read normally"
+    answer: C
+    explanation: "With the ram opening blocked and the drain open, pitot pressure leaks away to static, so the pressure difference falls and the ASI drops toward zero."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0174
+    area: "Flight instruments"
+    lesson: GK-006
+    prompt: "Both the pitot opening and its drain hole become blocked, while the static port stays clear. As the aeroplane climbs, the airspeed indicator will:"
+    choices:
+      A: "Show an increase in airspeed"
+      B: "Show a decrease in airspeed"
+      C: "Stay at the last reading"
+      D: "Drop to zero immediately"
+    answer: A
+    explanation: "Pressure is trapped in the pitot line while static pressure falls with height, so the difference grows and the ASI shows a false increase, like an altimeter. In a descent it would show a false decrease."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0175
+    area: "Flight instruments"
+    lesson: GK-006
+    prompt: "The static port becomes blocked by ice during a level cruise. The pilot will notice that the:"
+    choices:
+      A: "Altimeter stays at the same reading and the VSI shows zero, whatever the aeroplane does"
+      B: "Airspeed indicator drops to zero"
+      C: "Attitude indicator tumbles"
+      D: "Altimeter unwinds steadily"
+    answer: A
+    explanation: "With static pressure trapped, the altimeter stays fixed and the VSI reads zero. The ASI will also give wrong readings once the altitude changes."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0176
+    area: "Flight instruments"
+    lesson: GK-006
+    prompt: "With the static port blocked, the aeroplane descends. The airspeed indicator will read:"
+    choices:
+      A: "Higher than the actual airspeed"
+      B: "Lower than the actual airspeed"
+      C: "Correctly"
+      D: "Zero"
+    answer: A
+    explanation: "The trapped static pressure is lower than the real outside pressure during the descent, so the ASI sees a bigger difference and over-reads. In a climb it would under-read."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0177
+    area: "Flight instruments"
+    lesson: GK-006
+    prompt: "In an unpressurized light aeroplane, a pilot selects the alternate static source, which draws from inside the cabin. Typically the altimeter and airspeed indicator will:"
+    choices:
+      A: "Both read slightly lower than normal"
+      B: "Both read slightly higher than normal"
+      C: "Freeze at their last readings"
+      D: "Be unaffected"
+    answer: B
+    explanation: "Cabin pressure is usually a little lower than outside static pressure because of the airflow around the fuselage. Lower static pressure makes the altimeter and ASI read slightly high; the POH gives corrections."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0178
+    area: "Flight instruments"
+    lesson: GK-006
+    prompt: "On the ground with the current aerodrome altimeter setting applied, an altimeter should not differ from the known aerodrome elevation by more than:"
+    choices:
+      A: "20 ft"
+      B: "75 ft"
+      C: "100 ft"
+      D: "50 ft"
+    answer: D
+    explanation: "The TC AIM says the error should not exceed plus or minus 50 ft; beyond that it should be checked by maintenance. The 20 ft figure is the sea-level calibration tolerance."
+    source: "TC AIM AIR 1.5.1"
+  - id: GKQ-0179
+    area: "Flight instruments"
+    lesson: GK-006
+    prompt: "In the ICAO Standard Atmosphere, the mean sea level pressure and temperature are:"
+    choices:
+      A: "30.00 in Hg and 0°C"
+      B: "29.92 in Hg and 0°C"
+      C: "29.92 in Hg and 15°C"
+      D: "1 000 hPa and 15°C"
+    answer: C
+    explanation: "The TC AIM lists the standard atmosphere as dry air, 29.92 in Hg and 15°C at sea level, with temperature falling 1.98°C per 1 000 ft up to the level where it reaches -56.5°C."
+    source: "TC AIM AIR 1.5.2"
+  - id: GKQ-0180
+    area: "Flight instruments"
+    lesson: GK-006
+    prompt: "A pilot departs with the altimeter set to 30.12 in Hg and does not reset it. At the destination area the correct setting is 29.82 in Hg. With the altimeter reading 4 500 ft, the aeroplane is actually at about:"
+    choices:
+      A: "4 800 ft ASL"
+      B: "4 500 ft ASL"
+      C: "4 200 ft ASL"
+      D: "4 470 ft ASL"
+    answer: C
+    explanation: "The error is 30.12 - 29.82 = 0.30 in Hg, about 1 000 ft per inch, so 300 ft. A setting too high gives a reading too high, so the aeroplane is 300 ft lower: 4 500 - 300 = 4 200 ft."
+    source: "TC AIM AIR 1.5.3"
+  - id: GKQ-0181
+    area: "Flight instruments"
+    lesson: GK-006
+    prompt: "A pilot flies from an area of high pressure into an area of low pressure without changing the altimeter setting. If the indicated altitude is held constant, the aeroplane's true altitude will:"
+    choices:
+      A: "Increase, so the aeroplane is higher than indicated"
+      B: "Stay the same"
+      C: "Decrease, so the aeroplane is lower than indicated"
+      D: "Decrease only if the temperature also falls"
+    answer: C
+    explanation: "The subscale setting is now too high for the area, and a too-high setting means a too-high reading. The aeroplane is lower than the altimeter shows, which is the dangerous case the TC AIM warns about."
+    source: "TC AIM AIR 1.5.3"
+  - id: GKQ-0182
+    area: "Flight instruments"
+    lesson: GK-006
+    prompt: "A pilot flies in air much colder than standard with the correct local altimeter setting. Compared with the indicated altitude, the true altitude is:"
+    choices:
+      A: "Higher"
+      B: "Lower"
+      C: "The same, because the altimeter setting corrects for temperature"
+      D: "Higher by exactly 4%"
+    answer: B
+    explanation: "In cold air the pressure levels are closer together, so the altimeter over-reads and the aeroplane is lower than indicated. The TC AIM gives about 4% of indicated altitude per 11°C of difference from standard."
+    source: "TC AIM AIR 1.5.4"
+  - id: GKQ-0183
+    area: "Flight instruments"
+    lesson: GK-006
+    prompt: "In cold, dry air the local altimeter setting is above 31.00 in Hg, but the aeroplane's altimeter cannot be set higher than 31.00. The aeroplane's true altitude will be:"
+    choices:
+      A: "Lower than the indicated altitude"
+      B: "Equal to the indicated altitude"
+      C: "Higher than the indicated altitude"
+      D: "Equal to the pressure altitude"
+    answer: C
+    explanation: "The TC AIM states that when the setting exceeds 31.00 in Hg and the altimeter cannot be set above 31.00, the true altitude is higher than indicated, because the subscale setting is too low."
+    source: "TC AIM AIR 1.5.9"
+  - id: GKQ-0184
+    area: "Flight instruments"
+    lesson: GK-010
+    prompt: "An aerodrome's elevation is 1 200 ft and its altimeter setting is 30.22 in Hg. What is the pressure altitude?"
+    choices:
+      A: "1 500 ft"
+      B: "900 ft"
+      C: "1 200 ft"
+      D: "1 230 ft"
+    answer: B
+    explanation: "Pressure altitude = elevation + (29.92 - altimeter setting) x 1 000 = 1 200 + (29.92 - 30.22) x 1 000 = 1 200 - 300 = 900 ft. Setting 29.92 on the subscale would show the same."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0185
+    area: "Flight instruments"
+    lesson: GK-010
+    prompt: "Pressure altitude is the altitude shown on the altimeter when the subscale is set to:"
+    choices:
+      A: "The current local altimeter setting"
+      B: "The aerodrome elevation"
+      C: "29.92 in Hg"
+      D: "Zero"
+    answer: C
+    explanation: "Pressure altitude is height above the standard datum plane of 29.92 in Hg. It is used to find density altitude and in performance charts."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0186
+    area: "Flight instruments"
+    lesson: GK-006
+    prompt: "The vertical speed indicator gives a rate of climb or descent by measuring the:"
+    choices:
+      A: "Difference between pitot and static pressure"
+      B: "Precession of a gyroscope"
+      C: "Rate of change of engine RPM"
+      D: "Rate of change of static pressure, through a calibrated leak"
+    answer: D
+    explanation: "The VSI compares the static pressure in a diaphragm with the slightly delayed pressure in its case, which leaks through a calibrated restriction. The difference shows the rate of change."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0187
+    area: "Flight instruments"
+    lesson: GK-006
+    prompt: "A pilot levels off after a climb, and the VSI keeps showing a climb for several seconds. This is because:"
+    choices:
+      A: "The static port is blocked"
+      B: "The aeroplane is still climbing"
+      C: "The VSI is connected to the pitot line"
+      D: "The VSI has a normal lag of several seconds before showing the steady rate"
+    answer: D
+    explanation: "The VSI shows the trend at once but takes several seconds to settle on an accurate rate. Pilots should not chase the needle."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0188
+    area: "Flight instruments"
+    lesson: GK-007
+    prompt: "The attitude indicator and heading indicator rely mainly on which property of a gyroscope?"
+    choices:
+      A: "Precession"
+      B: "Rigidity in space"
+      C: "Magnetic dip"
+      D: "Centrifugal force"
+    answer: B
+    explanation: "A spinning rotor resists changes to the direction of its axis, so it gives a stable reference for attitude and heading. Precession is the property used in the turn coordinator."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0189
+    area: "Flight instruments"
+    lesson: GK-007
+    prompt: "The heading indicator should be checked against the magnetic compass about every 15 minutes because:"
+    choices:
+      A: "The magnetic compass drifts out of alignment"
+      B: "Precession makes the heading indicator drift"
+      C: "Variation changes as the aeroplane flies"
+      D: "The vacuum system cannot hold its speed for longer"
+    answer: B
+    explanation: "Friction and the earth's rotation cause the gyro to precess and drift. The heading indicator has no magnetic sensing, so the pilot resets it to the compass in steady, unaccelerated flight."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0190
+    area: "Flight instruments"
+    lesson: GK-007
+    prompt: "The turn coordinator shows:"
+    choices:
+      A: "Bank angle and pitch attitude"
+      B: "Heading and rate of climb"
+      C: "Rate of turn only, without any roll information"
+      D: "The rate of roll and rate of turn"
+    answer: D
+    explanation: "Its gyro is canted so it senses both roll and yaw, showing roll rate first and then turn rate. It does not show pitch or the actual bank angle. A turn-and-slip indicator shows rate of turn only."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0191
+    area: "Flight instruments"
+    lesson: GK-007
+    prompt: "In a turn, the ball of the inclinometer is displaced to the inside of the turn. The aeroplane is:"
+    choices:
+      A: "Skidding; apply less rudder in the direction of the turn"
+      B: "Coordinated; no correction is needed"
+      C: "Slipping; apply more rudder in the direction of the turn"
+      D: "Stalling; lower the nose"
+    answer: C
+    explanation: "A ball to the inside means too much bank for the rate of turn, a slip. 'Step on the ball': rudder on the side the ball has moved to centres it."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0192
+    area: "Flight instruments"
+    lesson: GK-007
+    prompt: "A standard-rate turn is a turn of:"
+    choices:
+      A: "3 degrees per second, taking 2 minutes for 360 degrees"
+      B: "3 degrees per second, taking 1 minute for 360 degrees"
+      C: "6 degrees per second, taking 1 minute for 360 degrees"
+      D: "1.5 degrees per second, taking 2 minutes for 360 degrees"
+    answer: A
+    explanation: "Standard rate is 3 degrees per second, so a full circle takes 120 seconds."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0193
+    area: "Flight instruments"
+    lesson: GK-007
+    prompt: "Using the common rule of thumb (TAS divided by 10, plus 7), the bank angle needed for a standard-rate turn at 90 kt TAS is about:"
+    choices:
+      A: "9 degrees"
+      B: "25 degrees"
+      C: "30 degrees"
+      D: "16 degrees"
+    answer: D
+    explanation: "90 / 10 = 9, plus 7 = 16 degrees. Faster aeroplanes need more bank for the same rate of turn."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0194
+    area: "Flight instruments"
+    lesson: GK-007
+    prompt: "In the northern hemisphere, a pilot on a northerly heading starts a turn to the east. The magnetic compass will initially:"
+    choices:
+      A: "Lead the turn, showing more than the actual heading change"
+      B: "Show the correct heading at once"
+      C: "Show a turn in the opposite direction, or lag behind the turn"
+      D: "Spin freely until the turn is complete"
+    answer: C
+    explanation: "Magnetic dip causes the northerly turning error: turning from north, the compass at first swings the wrong way or lags. Turning from south, it leads."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0195
+    area: "Flight instruments"
+    lesson: GK-007
+    prompt: "In the northern hemisphere, on an easterly heading, a pilot accelerates. The magnetic compass will briefly indicate:"
+    choices:
+      A: "A turn toward south"
+      B: "No change"
+      C: "A turn toward north"
+      D: "A reversal of heading"
+    answer: C
+    explanation: "Acceleration error on east or west headings: accelerate, the compass shows north; decelerate, it shows south (ANDS)."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0196
+    area: "Flight instruments"
+    lesson: GK-007
+    prompt: "The compass deviation card in the cockpit corrects for:"
+    choices:
+      A: "The angle between true north and magnetic north"
+      B: "Errors caused by acceleration"
+      C: "Turning errors near north and south"
+      D: "Magnetic fields from the aeroplane's own equipment and structure"
+    answer: D
+    explanation: "Deviation is caused by the aeroplane's own magnetism and electrical equipment and is recorded on the deviation card. The angle between true and magnetic north is variation, shown on charts."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0197
+    area: "Flight instruments"
+    lesson: GK-007
+    prompt: "In an aeroplane with an electronic flight display, the attitude and heading information is usually provided by an AHRS. An AHRS:"
+    choices:
+      A: "Uses solid-state sensors to calculate attitude and heading, without a vacuum-driven spinning gyro"
+      B: "Needs the vacuum pump to keep its gyros spinning"
+      C: "Measures airspeed and altitude from the pitot-static system"
+      D: "Works only with GPS signals"
+    answer: A
+    explanation: "An attitude and heading reference system uses solid-state rate sensors, accelerometers and a magnetometer. Airspeed and altitude come from a separate air data computer connected to the pitot-static system."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0198
+    area: "Flight instruments"
+    lesson: GK-007
+    prompt: "An aeroplane's primary flight display goes blank in flight. The pilot should:"
+    choices:
+      A: "Fly by the magnetic compass alone"
+      B: "Turn off the master switch and restart the display"
+      C: "Fly using the standby instruments and follow the POH procedure"
+      D: "Continue the flight relying on the autopilot without monitoring"
+    answer: C
+    explanation: "Glass-cockpit aeroplanes carry standby attitude, airspeed and altitude instruments for this reason. The pilot transitions to them and follows the POH or AFM supplement for display failure."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0199
+    area: "Flight instruments"
+    lesson: GK-007
+    prompt: "During attitude instrument flying, the instrument at the centre of the scan, which the pilot returns to between glances at the others, is the:"
+    choices:
+      A: "Altimeter"
+      B: "Attitude indicator"
+      C: "Airspeed indicator"
+      D: "Magnetic compass"
+    answer: B
+    explanation: "The attitude indicator is the only instrument giving a direct picture of pitch and bank, so the scan radiates out from it to the supporting instruments and back."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0200
+    area: "Flight instruments"
+    lesson: GK-015
+    prompt: "A VFR pilot with no instrument training inadvertently enters cloud. According to the TC AIM, the rule of survival is to:"
+    choices:
+      A: "Rely on the feeling of the seat to judge bank"
+      B: "Rely on the flight instruments, not on body sensations"
+      C: "Look outside for any glimpse of the ground and follow it"
+      D: "Close the eyes briefly to reset the inner ear"
+    answer: B
+    explanation: "The TC AIM says that when disoriented the pilot must rely on the flight instruments. The inner ear gives false information in cloud, and pilots without instrument training should never plan VFR into areas of low visibility."
+    source: "TC AIM AIR 3.7"
+  - id: GKQ-0201
+    area: "Flight instruments"
+    lesson: GK-007
+    prompt: "On a vacuum-driven attitude indicator, the pilot notices the miniature aeroplane slowly tilting and the instrument disagreeing with the turn coordinator and altimeter. The most likely cause is:"
+    choices:
+      A: "Failure of the vacuum system, causing the gyro to slow down"
+      B: "A blocked pitot tube"
+      C: "A failed alternator affecting only the attitude indicator"
+      D: "Magnetic interference from the radio"
+    answer: A
+    explanation: "As suction is lost, the gyro rotor slows and the attitude indicator becomes unreliable. Cross-checking with the suction gauge, turn coordinator, altimeter and ASI identifies the failure."
+    source: "TP 1102 (Flight Training Manual)"

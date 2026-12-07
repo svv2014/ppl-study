@@ -1,0 +1,122 @@
+subject: general-knowledge
+questions:
+  - id: GKQ-0136
+    area: "Propellers"
+    lesson: GK-003
+    prompt: "A propeller blade is twisted so that the blade angle is:"
+    choices:
+      A: "Smallest near the hub and greatest near the tip"
+      B: "Greatest near the hub and smallest near the tip"
+      C: "The same along the whole blade"
+      D: "Greatest at mid-blade"
+    answer: B
+    explanation: "The tip travels much faster than the root. Reducing the blade angle toward the tip keeps the angle of attack roughly even along the blade, so each section produces thrust efficiently."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0137
+    area: "Propellers"
+    lesson: GK-003
+    prompt: "A fixed-pitch 'climb' propeller, compared with a 'cruise' propeller on the same aeroplane, has:"
+    choices:
+      A: "A higher blade angle, giving better takeoff and climb"
+      B: "A lower blade angle, giving better takeoff and climb but lower cruise speed"
+      C: "A higher blade angle, giving higher cruise speed and better climb"
+      D: "Variable pitch controlled by the pilot"
+    answer: B
+    explanation: "A low blade angle (fine pitch) lets the engine reach higher RPM at low airspeed, which helps takeoff and climb, but the engine reaches its RPM limit at a lower cruise speed."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0138
+    area: "Propellers"
+    lesson: GK-003
+    prompt: "In an aeroplane with a constant-speed propeller, the propeller control directly sets the:"
+    choices:
+      A: "Engine RPM, which the governor holds by changing blade angle"
+      B: "Manifold pressure"
+      C: "Fuel flow"
+      D: "Blade angle, which stays fixed until moved again"
+    answer: A
+    explanation: "The propeller lever selects an RPM. The governor then changes blade angle automatically to hold that RPM as airspeed and power change. Manifold pressure is set with the throttle."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0139
+    area: "Propellers"
+    lesson: GK-003
+    prompt: "For takeoff, the propeller control of a constant-speed propeller is normally set to:"
+    choices:
+      A: "Full aft, high pitch and low RPM"
+      B: "Mid-range, for cruise RPM"
+      C: "Feathered"
+      D: "Full forward, low pitch and high RPM"
+    answer: D
+    explanation: "Low blade angle and high RPM let the engine develop full rated power at the low airspeeds of the takeoff roll."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0140
+    area: "Propellers"
+    lesson: GK-008
+    prompt: "In an aeroplane with a constant-speed propeller and a carburetted engine, the usual order for increasing power is:"
+    choices:
+      A: "Throttle forward, then propeller, then mixture"
+      B: "Propeller forward, throttle forward, then mixture"
+      C: "Mixture rich, propeller forward, then throttle"
+      D: "Throttle forward only; the governor adjusts the rest"
+    answer: C
+    explanation: "Increasing RPM before manifold pressure avoids high manifold pressure at low RPM, which over-stresses the engine. To reduce power the order is reversed: throttle, then propeller, then mixture as needed."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0141
+    area: "Propellers"
+    lesson: GK-003
+    prompt: "In a constant-speed propeller aeroplane in cruise, the pilot lowers the nose and airspeed increases with no change of controls. The governor will:"
+    choices:
+      A: "Decrease the blade angle to keep the RPM constant"
+      B: "Increase the blade angle to keep the RPM constant"
+      C: "Let the RPM rise with airspeed"
+      D: "Reduce the manifold pressure"
+    answer: B
+    explanation: "Higher airspeed would drive the propeller faster, so the governor coarsens the pitch (raises the blade angle) to absorb the extra power and hold the selected RPM."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0142
+    area: "Propellers"
+    lesson: GK-003
+    prompt: "With a propeller rotating clockwise as seen from the cockpit, the engine torque reaction tends to:"
+    choices:
+      A: "Roll the aeroplane to the right"
+      B: "Roll the aeroplane to the left"
+      C: "Pitch the nose up"
+      D: "Yaw the nose to the right"
+    answer: B
+    explanation: "Newton's third law: turning the propeller clockwise pushes the aeroplane the other way, rolling it to the left and pressing the left wheel harder on the ground during takeoff."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0143
+    area: "Propellers"
+    lesson: GK-003
+    prompt: "P-factor (asymmetric blade effect) in a typical clockwise-rotating light aeroplane causes a yaw to the left mainly when:"
+    choices:
+      A: "The aeroplane is in a high-speed descent"
+      B: "The aeroplane is in level cruise"
+      C: "The aeroplane is at a high angle of attack, as in a climb"
+      D: "The engine is at idle"
+    answer: C
+    explanation: "At a high angle of attack, the descending right-hand blade meets the air at a greater angle than the rising left blade and produces more thrust. The thrust centre moves right and the nose yaws left."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0144
+    area: "Propellers"
+    lesson: GK-003
+    prompt: "In a tailwheel aeroplane, raising the tail quickly during the takeoff roll causes a yaw to the left because of:"
+    choices:
+      A: "The torque reaction of the engine"
+      B: "Adverse aileron yaw"
+      C: "Gyroscopic precession of the propeller"
+      D: "Ground effect"
+    answer: C
+    explanation: "Pitching the spinning propeller disc down acts like a force on its top; precession shifts the effect 90 degrees in the direction of rotation, so the nose yaws left."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0145
+    area: "Propellers"
+    lesson: GK-003
+    prompt: "The spiralling slipstream from a clockwise-rotating propeller strikes the left side of the vertical fin, causing the nose to:"
+    choices:
+      A: "Yaw right, strongest at high airspeed"
+      B: "Pitch up during the takeoff roll"
+      C: "Yaw left, which is strongest at high power and low airspeed"
+      D: "Roll right during cruise"
+    answer: C
+    explanation: "The slipstream corkscrews around the fuselage and hits the left side of the fin, pushing the tail right and the nose left. The effect is greatest at high power and low airspeed, such as the takeoff roll."
+    source: "TP 1102 (Flight Training Manual)"

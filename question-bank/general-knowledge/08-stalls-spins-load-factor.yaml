@@ -1,0 +1,242 @@
+subject: general-knowledge
+questions:
+  - id: GKQ-0146
+    area: "Stalls, spins, load factor and manoeuvring speed"
+    lesson: GK-012
+    prompt: "A wing stalls when:"
+    choices:
+      A: "It exceeds its critical angle of attack"
+      B: "The airspeed falls below the published stall speed"
+      C: "The nose is raised above the horizon"
+      D: "The engine power is reduced to idle"
+    answer: A
+    explanation: "The stall is caused by exceeding the critical angle of attack, where the airflow separates from the upper surface. That can happen at any airspeed, attitude or power setting."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0147
+    area: "Stalls, spins, load factor and manoeuvring speed"
+    lesson: GK-012
+    prompt: "A pilot pulls back sharply on the controls in a high-speed dive pull-out, and the aeroplane buffets and a wing drops. This shows that:"
+    choices:
+      A: "The aeroplane has exceeded Vne"
+      B: "A stall can occur at a speed well above the published stall speed"
+      C: "Carburettor ice has formed"
+      D: "The flaps have extended"
+    answer: B
+    explanation: "Abrupt back pressure raised the angle of attack past the critical angle, causing an accelerated stall at high airspeed. Published stall speeds apply only at 1 G."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0148
+    area: "Stalls, spins, load factor and manoeuvring speed"
+    lesson: GK-012
+    prompt: "The first action to recover from a stall is to:"
+    choices:
+      A: "Apply full power while holding the nose up"
+      B: "Reduce the angle of attack by easing the control column forward"
+      C: "Raise the dropped wing with aileron"
+      D: "Retract the flaps fully"
+    answer: B
+    explanation: "Recovery depends on getting the wing back below the critical angle of attack. Power is added and the wings levelled with coordinated controls, but reducing angle of attack comes first."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0149
+    area: "Stalls, spins, load factor and manoeuvring speed"
+    lesson: GK-013
+    prompt: "In a level, coordinated turn at 60 degrees of bank, the load factor is:"
+    choices:
+      A: "2 G"
+      B: "1.41 G"
+      C: "1.15 G"
+      D: "3 G"
+    answer: A
+    explanation: "Load factor in a level turn is 1 divided by the cosine of the bank angle. Cos 60 = 0.5, so the load factor is 2 G."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0150
+    area: "Stalls, spins, load factor and manoeuvring speed"
+    lesson: GK-012
+    prompt: "An aeroplane stalls at 50 KIAS wings level. What is its approximate stall speed in a level 60 degree bank turn?"
+    choices:
+      A: "50 KIAS"
+      B: "60 KIAS"
+      C: "100 KIAS"
+      D: "71 KIAS"
+    answer: D
+    explanation: "At 60 degrees the load factor is 2. Stall speed rises with the square root of load factor: 50 x 1.414 = 70.7, about 71 KIAS. Doubling the stall speed would be the mistake of using the load factor itself."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0151
+    area: "Stalls, spins, load factor and manoeuvring speed"
+    lesson: GK-012
+    prompt: "An aeroplane stalls at 60 KIAS wings level. In a level 45 degree bank turn (load factor about 1.41), the stall speed is approximately:"
+    choices:
+      A: "85 KIAS"
+      B: "64 KIAS"
+      C: "71 KIAS"
+      D: "60 KIAS"
+    answer: C
+    explanation: "The square root of 1.41 is about 1.19. 60 x 1.19 = 71.4, about 71 KIAS. Multiplying by 1.41 directly would give the wrong answer of 85."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0152
+    area: "Stalls, spins, load factor and manoeuvring speed"
+    lesson: GK-012
+    prompt: "The weight of an aeroplane is increased by about 21%. Its stall speed will increase by about:"
+    choices:
+      A: "10%"
+      B: "21%"
+      C: "42%"
+      D: "It will not change"
+    answer: A
+    explanation: "Stall speed varies with the square root of weight. The square root of 1.21 is 1.10, so the stall speed rises by about 10%."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0153
+    area: "Stalls, spins, load factor and manoeuvring speed"
+    lesson: GK-013
+    prompt: "A light aeroplane certified in the normal category is typically designed for a positive limit load factor of:"
+    choices:
+      A: "4.4 G"
+      B: "6.0 G"
+      C: "3.8 G"
+      D: "2.5 G"
+    answer: C
+    explanation: "Light normal category aeroplanes are typically designed to +3.8 G (and -1.52 G); utility category to +4.4 G and aerobatic to +6.0 G."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0154
+    area: "Stalls, spins, load factor and manoeuvring speed"
+    lesson: GK-013
+    prompt: "In a level, coordinated turn, which bank angle would take a normal category aeroplane beyond its +3.8 G limit load factor?"
+    choices:
+      A: "60 degrees"
+      B: "80 degrees"
+      C: "45 degrees"
+      D: "70 degrees"
+    answer: B
+    explanation: "Load factor = 1 / cos(bank). At 80 degrees, 1 / 0.174 = 5.8 G, above 3.8 G. At 70 degrees it is 2.9 G, at 60 degrees 2 G and at 45 degrees 1.41 G, all within the limit."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0155
+    area: "Stalls, spins, load factor and manoeuvring speed"
+    lesson: GK-013
+    prompt: "Design manoeuvring speed (Va) is the speed:"
+    choices:
+      A: "Above which the flaps must not be extended"
+      B: "That must never be exceeded in any conditions"
+      C: "At or below which the aeroplane will stall before an abrupt full control input or gust can exceed the limit load factor"
+      D: "That gives the best rate of climb"
+    answer: C
+    explanation: "At or below Va the wing reaches the critical angle of attack, and stalls, before the load factor reaches the structural limit. Above Va, a sudden full deflection or strong gust could overstress the aeroplane."
+    source: "TC Aviation Safety Letter 2/2024 (Va and Vno); TP 1102 (Flight Training Manual)"
+  - id: GKQ-0156
+    area: "Stalls, spins, load factor and manoeuvring speed"
+    lesson: GK-013
+    prompt: "An aeroplane stalls at 55 KIAS and has a maximum rated load factor of 4 G. Its manoeuvring speed is approximately:"
+    choices:
+      A: "110 KIAS"
+      B: "220 KIAS"
+      C: "78 KIAS"
+      D: "55 KIAS"
+    answer: A
+    explanation: "Va = stall speed x square root of the limit load factor. The square root of 4 is 2, so Va = 55 x 2 = 110 KIAS."
+    source: "TC Aviation Safety Letter 2/2024 (Va and Vno)"
+  - id: GKQ-0157
+    area: "Stalls, spins, load factor and manoeuvring speed"
+    lesson: GK-013
+    prompt: "As the weight of an aeroplane decreases, its manoeuvring speed (Va):"
+    choices:
+      A: "Increases"
+      B: "Decreases"
+      C: "Stays the same"
+      D: "Increases only if the CG moves aft"
+    answer: B
+    explanation: "A lighter aeroplane needs less angle of attack, so a sudden input or gust can push it to the limit load factor before it stalls. A lower Va restores that protection. Transport Canada's rule of thumb is that a 2% weight change gives a 1% change in Va."
+    source: "TC Aviation Safety Letter 2/2024 (Va and Vno)"
+  - id: GKQ-0158
+    area: "Stalls, spins, load factor and manoeuvring speed"
+    lesson: GK-013
+    prompt: "The POH gives Va as 100 KIAS at 2 500 lb. On the next leg the aeroplane weighs 2 000 lb. Using the rule that a 2% weight change gives a 1% change in Va, the new Va is about:"
+    choices:
+      A: "100 KIAS"
+      B: "90 KIAS"
+      C: "80 KIAS"
+      D: "110 KIAS"
+    answer: B
+    explanation: "Weight dropped by 500 / 2 500 = 20%, so Va drops by 10%: 100 - 10 = 90 KIAS. Va goes down with weight, never up."
+    source: "TC Aviation Safety Letter 2/2024 (Va and Vno)"
+  - id: GKQ-0159
+    area: "Stalls, spins, load factor and manoeuvring speed"
+    lesson: GK-013
+    prompt: "Vno, the top of the green arc on the airspeed indicator, is the:"
+    choices:
+      A: "Never-exceed speed"
+      B: "Maximum flap-extended speed"
+      C: "Design manoeuvring speed"
+      D: "Maximum structural cruising speed, not to be exceeded except in smooth air"
+    answer: D
+    explanation: "Vno is the maximum structural cruising speed. The yellow arc above it is the caution range for smooth air only. Vne is the red line."
+    source: "TC Aviation Safety Letter 2/2024 (Va and Vno); TP 1102 (Flight Training Manual)"
+  - id: GKQ-0160
+    area: "Stalls, spins, load factor and manoeuvring speed"
+    lesson: GK-013
+    prompt: "A pilot encounters moderate turbulence while cruising in the yellow arc. The best action is to:"
+    choices:
+      A: "Slow to Va or below (or the POH turbulence speed) and fly attitude smoothly"
+      B: "Climb at Vy to get above the turbulence"
+      C: "Increase speed to get through the turbulence quickly"
+      D: "Extend full flap to reduce speed"
+    answer: A
+    explanation: "Gusts add load factor, and the yellow arc is for smooth air only. Slowing to Va or the POH turbulence speed lets the aeroplane stall before it is overstressed. Extending flaps lowers the allowable load factor."
+    source: "TP 1102 (Flight Training Manual); TC Aviation Safety Letter 2/2024 (Va and Vno)"
+  - id: GKQ-0161
+    area: "Stalls, spins, load factor and manoeuvring speed"
+    lesson: GK-012
+    prompt: "For an aeroplane to spin, it must be:"
+    choices:
+      A: "Stalled and yawing"
+      B: "Stalled with wings level and no yaw"
+      C: "Above Va with full aileron"
+      D: "In a steep, high-speed spiral"
+    answer: A
+    explanation: "A spin is autorotation of a stalled wing: one wing is more deeply stalled than the other, driven by yaw. Without a stall there is no spin."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0162
+    area: "Stalls, spins, load factor and manoeuvring speed"
+    lesson: GK-012
+    prompt: "The main difference between a spin and a spiral dive is that in a spiral dive:"
+    choices:
+      A: "The wing is stalled and the airspeed stays low"
+      B: "The wing is not stalled and the airspeed increases rapidly"
+      C: "The aeroplane rotates around a vertical axis at constant low airspeed"
+      D: "Full opposite rudder is the main recovery action"
+    answer: B
+    explanation: "A spiral dive is a steep, unstalled descending turn with rapidly rising airspeed and load factor. A spin has the wing stalled with low, nearly steady airspeed. Recovery methods differ."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0163
+    area: "Stalls, spins, load factor and manoeuvring speed"
+    lesson: GK-012
+    prompt: "In a typical light aeroplane, unless the POH says otherwise, the standard spin recovery is:"
+    choices:
+      A: "Full power, full back elevator, rudder into the spin"
+      B: "Power to idle, ailerons neutral, full opposite rudder, then elevator briskly forward"
+      C: "Ailerons against the spin, power to full, elevator neutral"
+      D: "Flaps fully extended, then pull back firmly"
+    answer: B
+    explanation: "Power off and neutral ailerons remove forces that can flatten or speed the spin, opposite rudder stops the rotation, and forward elevator breaks the stall. Then the pilot centres the rudder and eases out of the dive."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0164
+    area: "Stalls, spins, load factor and manoeuvring speed"
+    lesson: GK-012
+    prompt: "According to the TC AIM, practice spin recoveries should be completed no lower than:"
+    choices:
+      A: "1 000 ft AGL in all cases"
+      B: "3 000 ft AGL in all cases"
+      C: "500 ft AGL away from built-up areas"
+      D: "2 000 ft AGL, or the height the manufacturer recommends, whichever is greater"
+    answer: D
+    explanation: "The TC AIM notes fatal accidents from low-altitude practice spins and says recoveries should be completed no lower than 2 000 ft AGL, or higher if the manufacturer recommends it."
+    source: "TC AIM AIR 4.3"
+  - id: GKQ-0165
+    area: "Stalls, spins, load factor and manoeuvring speed"
+    lesson: GK-012
+    prompt: "A pilot turning from base to final overshoots the centreline and adds bottom rudder to tighten the turn while holding opposite aileron. This creates a high risk of:"
+    choices:
+      A: "A spiral dive at high airspeed"
+      B: "Exceeding Vne"
+      C: "Carburettor icing"
+      D: "A cross-controlled stall that can quickly become a spin"
+    answer: D
+    explanation: "Skidding with bottom rudder and opposite aileron at low speed puts the inside wing at a higher angle of attack. If it stalls, it drops sharply and a spin can develop near the ground, leaving no room to recover."
+    source: "TP 1102 (Flight Training Manual)"

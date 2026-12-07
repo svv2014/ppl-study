@@ -1,0 +1,482 @@
+subject: general-knowledge
+questions:
+  - id: GKQ-0237
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "Before commencing a flight, the pilot-in-command must be familiar with:"
+    choices:
+      A: "All available information appropriate to the intended flight, including weather"
+      B: "Only the weather at the destination"
+      C: "Only NOTAMs for the departure aerodrome"
+      D: "Only the information the flight school provides"
+    answer: A
+    explanation: "CAR 602.71 requires familiarity with the available information appropriate to the intended flight, and CAR 602.72 specifically requires familiarity with the available weather information."
+    source: "CAR 602.71; CAR 602.72"
+  - id: GKQ-0238
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "Before takeoff, the PIC must ensure passengers are briefed on items including:"
+    choices:
+      A: "Exits, safety belts, seat positioning, carry-on stowage and any smoking prohibition"
+      B: "The aircraft's fuel consumption and cruise speed"
+      C: "The pilot's licence number"
+      D: "Air traffic control phraseology"
+    answer: A
+    explanation: "CAR 602.89(1) lists the pre-takeoff briefing items: exits, belts and harnesses, seats, carry-on baggage, oxygen where applicable, and smoking."
+    source: "CAR 602.89(1)"
+  - id: GKQ-0239
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "In a small aeroplane that must carry an ELT, the PIC must also make sure, before takeoff, that passengers are told the location and use of:"
+    choices:
+      A: "The fuel selector"
+      B: "The circuit breakers"
+      C: "The ELT, the first aid kit and the survival equipment"
+      D: "The pitot heat switch"
+    answer: C
+    explanation: "CAR 602.89(3) requires passengers to be given information on first aid kits and survival equipment, and, in a helicopter or small aeroplane, any required ELT."
+    source: "CAR 602.89(3)"
+  - id: GKQ-0240
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "For flight over land, survival equipment carried under CAR 602.61 must provide the means for:"
+    choices:
+      A: "Starting a fire and cooking food only"
+      B: "Starting a fire, providing shelter, providing or purifying water, and visually signalling distress"
+      C: "Radio communication with a ground station"
+      D: "Treating injuries only"
+    answer: B
+    explanation: "CAR 602.61(1) lists fire, shelter, water and visual distress signalling, sized for the people on board, the area and the season."
+    source: "CAR 602.61(1)"
+  - id: GKQ-0241
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "Which flight is exempt from the CAR 602.61 survival equipment requirement?"
+    choices:
+      A: "A flight within 25 NM of the departure aerodrome with radio contact to a ground station throughout"
+      B: "Any day VFR flight under 2 hours"
+      C: "Any flight in a single-engine aeroplane"
+      D: "Any flight below 3 000 ft AGL"
+    answer: A
+    explanation: "CAR 602.61(2)(b) exempts aircraft operated within 25 NM of the departure aerodrome that can communicate by radio with a surface station for the whole flight."
+    source: "CAR 602.61(2)(b)"
+  - id: GKQ-0242
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "A pilot wants to take off with a thin layer of frost on the upper surface of the wings and tailplane. Under the CARs:"
+    choices:
+      A: "Takeoff is prohibited with frost, ice or snow adhering to any critical surface"
+      B: "Takeoff is allowed if the frost is thinner than 3 mm"
+      C: "Takeoff is allowed if the takeoff speed is increased by 10%"
+      D: "Takeoff is allowed if the frost is polished smooth"
+    answer: A
+    explanation: "CAR 602.11(2) prohibits takeoff with frost, ice or snow adhering to any critical surface; this is the Clean Aircraft Concept. The only exception, in CAR 602.11(3), is frost caused by cold-soaked fuel on the wings when the takeoff follows the manufacturer's instructions."
+    source: "CAR 602.11(2), (3); TC AIM AIR 2.12.2"
+  - id: GKQ-0243
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "Which of the following is NOT listed as a critical surface in CAR 602.11?"
+    choices:
+      A: "The propellers"
+      B: "The landing gear doors"
+      C: "The horizontal stabilizer"
+      D: "The control surfaces"
+    answer: B
+    explanation: "CAR 602.11(1) defines critical surfaces as wings, control surfaces, rotors, propellers, horizontal and vertical stabilizers, other stabilizing surfaces, and any surfaces the AFM identifies."
+    source: "CAR 602.11(1)"
+  - id: GKQ-0244
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "Where frost, ice or snow may reasonably be expected to adhere, a private aeroplane not operated under Subpart 705 must, before takeoff:"
+    choices:
+      A: "Be de-iced with Type IV fluid in every case"
+      B: "Have a ground icing program approved by NAV CANADA"
+      C: "Be inspected immediately prior to takeoff for contamination on its critical surfaces"
+      D: "Wait for the temperature to rise above 0°C"
+    answer: C
+    explanation: "CAR 602.11(4)(a) requires an inspection immediately prior to takeoff, or an approved inspection program. The PIC, a designated crew member or a trained, designated person may do it."
+    source: "CAR 602.11(4), (5)"
+  - id: GKQ-0245
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "Holdover time for a de-icing or anti-icing fluid begins:"
+    choices:
+      A: "When the aeroplane starts to taxi"
+      B: "At the start of the final application of the fluid"
+      C: "When the final application is completed"
+      D: "When the pilot receives takeoff clearance"
+    answer: B
+    explanation: "The TC AIM defines holdover time as starting at the beginning of the final application of fluid and ending when the fluid can no longer absorb precipitation."
+    source: "TC AIM AIR 2.12.2"
+  - id: GKQ-0246
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "An aeroplane has been in a heated hangar to melt snow. Before taxiing out into below-freezing air, the pilot should make sure that:"
+    choices:
+      A: "The aeroplane is completely dry, so water does not refreeze on critical surfaces"
+      B: "The engine is still warm"
+      C: "Some snow remains to protect the paint"
+      D: "The fuel tanks are empty"
+    answer: A
+    explanation: "The TC AIM warns that water pooled on the aeroplane may refreeze in critical areas once it is moved outside."
+    source: "TC AIM AIR 2.12.2"
+  - id: GKQ-0247
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "Thickened Type II de-icing/anti-icing fluids are generally intended for aircraft with rotation speeds above about:"
+    choices:
+      A: "60 KIAS"
+      B: "150 KIAS"
+      C: "200 KIAS"
+      D: "100 KIAS"
+    answer: D
+    explanation: "The TC AIM says SAE/ISO Type II fluids should be used on aircraft with rotation speeds above 100 KIAS, since they may not flow off in time at lower speeds. Any fluid must be approved by the aircraft manufacturer."
+    source: "TC AIM AIR 2.12.2"
+  - id: GKQ-0248
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "Ice accretion on an aeroplane in flight will:"
+    choices:
+      A: "Raise the stall speed and lower the stalling angle of attack, so the wing may stall before the stall warning sounds"
+      B: "Lower the stall speed because of added weight"
+      C: "Affect only the propeller"
+      D: "Increase lift because of the larger wing area"
+    answer: A
+    explanation: "The TC AIM lists reduced lift, more drag and weight, a higher stall speed and a lower stalling angle of attack, which means an aerodynamic stall can occur before the stall warning system activates."
+    source: "TC AIM AIR 2.12.3"
+  - id: GKQ-0249
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "Which type of ice is glassy and hard, spreads back from the leading edge and is the most serious?"
+    choices:
+      A: "Clear ice, formed from large supercooled droplets near 0°C"
+      B: "Rime ice, formed from small droplets at low temperatures"
+      C: "Frost, formed in clear air"
+      D: "Hoar frost, formed only on the ground"
+    answer: A
+    explanation: "The TC AIM describes clear ice as glassy, smooth and hard, forming at or just below 0°C with large supercooled droplets. It adheres firmly and is hard to remove. Rime ice is opaque and pebbly."
+    source: "TC AIM AIR 2.12.3.1"
+  - id: GKQ-0250
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "A pilot plans to land a wheel-equipped light aeroplane on a frozen lake covered with deep snow. The TC AIM warns this has almost always resulted in:"
+    choices:
+      A: "The aircraft nosing over"
+      B: "Hydroplaning"
+      C: "Carburettor icing"
+      D: "Propeller overspeed"
+    answer: A
+    explanation: "The TC AIM says accidents landing wheel-equipped aircraft on deep snow have almost invariably resulted in nose-overs, and such landings should not be made unless the snow is known not to be a hazard."
+    source: "TC AIM AIR 2.12.4"
+  - id: GKQ-0251
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "In flat light over snow-covered terrain under a uniform overcast, a pilot may:"
+    choices:
+      A: "Lose depth perception and believe the aeroplane is level when it is climbing or descending"
+      B: "See shadows more clearly than normal"
+      C: "Judge distance better because of the even lighting"
+      D: "Have no problem as long as the horizon is visible"
+    answer: A
+    explanation: "The TC AIM describes flat light as removing shadows, horizon and contrast, which destroys depth perception and can give the illusion of level flight while ascending or descending."
+    source: "TC AIM AIR 2.12.7"
+  - id: GKQ-0252
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "Strong winds blow across a mountain range at more than about 50 kt, roughly perpendicular to the ridge. A pilot should expect:"
+    choices:
+      A: "Mountain waves with strong downdrafts on the lee side, possibly extending about 100 NM downwind"
+      B: "Smooth air close to the lee slopes"
+      C: "Updrafts only, on the downwind side"
+      D: "Calm conditions above the ridge height"
+    answer: A
+    explanation: "The TC AIM says winds over about 50 kt within 30 degrees of perpendicular often create mountain waves that can extend 100 NM downwind, with lee-side downdrafts near summit height that can reach about 5 000 ft/min."
+    source: "TC AIM AIR 1.5.6, 1.5.7"
+  - id: GKQ-0253
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "Near a mountain range in strong winds, the combination of mountain wave and non-standard temperature can make the altimeter over-read by as much as:"
+    choices:
+      A: "3 000 ft"
+      B: "300 ft"
+      C: "1 000 ft"
+      D: "50 ft"
+    answer: A
+    explanation: "The TC AIM warns that the pressure drop in a mountain wave plus temperature error can cause an altimeter over-reading of as much as 3 000 ft, leaving the aeroplane much lower than indicated."
+    source: "TC AIM AIR 1.5.8"
+  - id: GKQ-0254
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "VFR routes marked with diamonds on charts in the western mountains:"
+    choices:
+      A: "Are mandatory for all VFR flights through the mountains"
+      B: "Are for convenience in planning and do not imply any special facilities or relieve the pilot of planning responsibility"
+      C: "Guarantee radio coverage and emergency landing sites"
+      D: "Are reserved for commercial traffic"
+    answer: B
+    explanation: "The TC AIM says the diamond-marked routes are a planning convenience only. Choosing a suitable route remains the PIC's sole responsibility."
+    source: "TC AIM AIR 2.13"
+  - id: GKQ-0255
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "The strongest wingtip vortices are generated by an aircraft that is:"
+    choices:
+      A: "Heavy, in clean configuration, and slow"
+      B: "Light, with flaps extended, and fast"
+      C: "Heavy, with flaps extended, and fast"
+      D: "Light, in clean configuration, and slow"
+    answer: A
+    explanation: "The TC AIM says vortex strength depends mainly on weight, and is greatest with heavy weight, clean configuration and slow speed."
+    source: "TC AIM AIR 2.9"
+  - id: GKQ-0256
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "Wake vortices from a large aircraft tend to:"
+    choices:
+      A: "Rise above the generating aircraft's flight path"
+      B: "Sink at a few hundred feet per minute and level off less than 1 000 ft below the flight path"
+      C: "Stay at the generating aircraft's altitude indefinitely"
+      D: "Descend all the way to the ground at 2 000 ft/min"
+    answer: B
+    explanation: "The TC AIM says vortices descend at about 400 to 500 ft/min for large heavy aircraft, descending less than 1 000 ft in total in 2 minutes. Pilots should stay at or above the larger aircraft's flight path."
+    source: "TC AIM AIR 2.9.1"
+  - id: GKQ-0257
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "A light aeroplane is cleared to take off after a large aircraft has departed from the same runway. To avoid its wake, the pilot should plan to:"
+    choices:
+      A: "Lift off well beyond the large aircraft's rotation point"
+      B: "Lift off before the large aircraft's rotation point and stay above its climb path"
+      C: "Climb below the large aircraft's flight path"
+      D: "Start the takeoff from an intersection further down the runway"
+    answer: B
+    explanation: "Vortices start at rotation. Becoming airborne before that point and climbing above the departure path keeps the aeroplane out of the wake. Starting further down the runway puts the light aircraft into the wake."
+    source: "TC AIM AIR 2.9.2"
+  - id: GKQ-0258
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "Landing behind a large aircraft that has just landed on the same runway, the pilot should:"
+    choices:
+      A: "Stay at or above its approach path and land beyond its touchdown point"
+      B: "Fly below its approach path and land short of its touchdown point"
+      C: "Land at the same point it touched down"
+      D: "Fly a low, flat approach to land as early as possible"
+    answer: A
+    explanation: "Vortex generation ends when the nosewheel touches down. Staying above the preceding approach path and landing beyond its touchdown point avoids the wake."
+    source: "TC AIM AIR 2.9.2"
+  - id: GKQ-0259
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "In which wind condition is the upwind vortex of a landing aircraft most likely to stay in the touchdown zone?"
+    choices:
+      A: "A strong crosswind of 25 kt"
+      B: "A light crosswind of about 3 to 7 kt"
+      C: "A strong headwind with gusts"
+      D: "Moderate turbulence"
+    answer: B
+    explanation: "Vortices drift apart at about 5 kt. The TC AIM says a light 3 to 7 kt crosswind can hold the upwind vortex in the touchdown zone. Strong wind and turbulence break vortices up faster."
+    source: "TC AIM AIR 2.9.1"
+  - id: GKQ-0260
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "When an ATS surveillance controller vectors a light aircraft directly behind a heavy aircraft at less than 1 000 ft vertically, the wake turbulence separation applied is:"
+    choices:
+      A: "4 NM"
+      B: "6 NM"
+      C: "5 NM"
+      D: "8 NM"
+    answer: B
+    explanation: "RAC 4.1.1 Table 4.1 gives 6 NM for a light behind a heavy, 4 NM for a light behind a medium and 8 NM for a light behind a super heavy."
+    source: "TC AIM RAC 4.1.1"
+  - id: GKQ-0261
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "A Cessna 172 is in which ICAO wake turbulence category?"
+    choices:
+      A: "Light, 7 000 kg or less"
+      B: "Medium, 7 000 to 136 000 kg"
+      C: "Heavy"
+      D: "Small, 5 700 kg or less"
+    answer: A
+    explanation: "RAC 4.1.1 Table 4.1 lists aircraft of 7 000 kg or less, such as the C150/152/172, as Light."
+    source: "TC AIM RAC 4.1.1"
+  - id: GKQ-0262
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "On a PAPI, the pilot sees two red lights nearest the runway and two white lights farther out. The aeroplane is:"
+    choices:
+      A: "Slightly above the approach slope"
+      B: "Slightly below the approach slope"
+      C: "On or close to the approach slope"
+      D: "Well below the approach slope"
+    answer: C
+    explanation: "Two red and two white means on slope. One red and three white is slightly high, three red and one white is slightly low, and four red is well below."
+    source: "TC AIM AGA 7.6.3"
+  - id: GKQ-0263
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "On final approach, a pilot sees all four PAPI lights red. The correct action is to:"
+    choices:
+      A: "Continue; all red means on slope for light aircraft"
+      B: "Descend more steeply to reach the white sector"
+      C: "Recognize that the aeroplane is well below the approach slope and correct to regain it, or go around"
+      D: "Ignore it, because PAPI is for jets only"
+    answer: C
+    explanation: "Four red lights mean well below the approach slope and possibly below the obstacle protection surface. The pilot must climb back to the slope or go around."
+    source: "TC AIM AGA 7.6.3, 7.6.6"
+  - id: GKQ-0264
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "An APAPI shows one red light (nearest the runway) and one white light. The aeroplane is:"
+    choices:
+      A: "On or close to the approach slope"
+      B: "Above the approach slope"
+      C: "Below the approach slope"
+      D: "Well right of the centreline"
+    answer: A
+    explanation: "APAPI has two units: both white is above, one red and one white is on or close to the slope, and both red is below."
+    source: "TC AIM AGA 7.6.3"
+  - id: GKQ-0265
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "Just after a PAPI is turned on on a cold, humid morning, a pilot sees a mostly white display while the runway perspective looks normal. According to the TC AIM, the pilot should suspect:"
+    choices:
+      A: "The aeroplane is far too high and should descend steeply"
+      B: "The PAPI is set for jets and does not apply"
+      C: "Frost or condensation on the lenses giving a false signal, and use other cues"
+      D: "A failed approach lighting system"
+    answer: C
+    explanation: "The TC AIM cautions that frost or condensation can mix the red and white beams so the display looks mostly white, which could be read as a fly-down signal. A true signal shows a crisp white-to-red transition; if contamination is suspected, disregard the PAPI."
+    source: "TC AIM AGA 7.6.3"
+  - id: GKQ-0266
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "At night, a pilot sees green lights across the near end of the runway and red lights across the far end. The green lights are the:"
+    choices:
+      A: "Runway end lights"
+      B: "Threshold lights, seen in the approach direction"
+      C: "Taxiway edge lights"
+      D: "Unserviceable area markers"
+    answer: B
+    explanation: "Threshold lights show green toward approaching aircraft, and runway end lights show red in the direction of takeoff. Unserviceable areas are marked with steady red lights."
+    source: "TC AIM AGA 7.8.2"
+  - id: GKQ-0267
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "In Canada, the visual search for a missing aircraft will typically extend up to how far on either side of the flight-planned route?"
+    choices:
+      A: "15 NM"
+      B: "5 NM"
+      C: "25 NM"
+      D: "50 NM"
+    answer: A
+    explanation: "The TC AIM says the visual search area typically extends up to 15 NM either side of the planned route, which is why staying on the filed route and reporting changes matters."
+    source: "TC AIM SAR 2.1, 4.7.1"
+  - id: GKQ-0268
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "A pilot on a flight plan lands at an unplanned site to wait out weather and cannot contact anyone. No emergency exists. A search will begin if the delay goes beyond:"
+    choices:
+      A: "24 hours past the ETA on the flight plan"
+      B: "30 minutes past the ETA on the flight plan"
+      C: "The time the pilot activates the ELT"
+      D: "1 hour past the ETA on the flight plan"
+    answer: D
+    explanation: "The TC AIM says a search begins 1 hour past the flight-plan ETA. For a flight itinerary, the TC AIM lists the SAR time specified, 24 hours after the duration of the flight, or the ETA specified."
+    source: "TC AIM SAR 3.5"
+  - id: GKQ-0269
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "After a forced landing in an uninhabited area, the TC AIM advises survivors to:"
+    choices:
+      A: "Walk toward the nearest road as soon as possible"
+      B: "Leave the aircraft and climb to high ground"
+      C: "Switch the ELT on and off to save the battery"
+      D: "Stay with the aircraft, because the search is aimed at finding the aircraft"
+    answer: D
+    explanation: "Aircraft are easier to see than people, so the search looks for the aircraft first. Survivors should stay near it, keep it clear of snow, and leave the ELT on once it is activated."
+    source: "TC AIM SAR 3.6, 4.7.1, 4.7.2"
+  - id: GKQ-0270
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "In the ground-to-air emergency signal code, a large 'X' laid out on the ground means:"
+    choices:
+      A: "Require assistance"
+      B: "No or negative"
+      C: "Require medical assistance"
+      D: "All is well"
+    answer: C
+    explanation: "In Table 4.2 of the TC AIM, V means require assistance, X means require medical assistance, N means no, Y means yes and LL means all is well."
+    source: "TC AIM SAR 4.7.1"
+  - id: GKQ-0271
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "Which is the standard distress signal using fires, according to the TC AIM?"
+    choices:
+      A: "Two fires in a line"
+      B: "Three fires in a triangle"
+      C: "One fire with white smoke"
+      D: "Four fires in a square"
+    answer: B
+    explanation: "The TC AIM says three signal fires in a triangle is the standard distress signal, though one large smoky fire should also attract searchers."
+    source: "TC AIM SAR 4.7.1"
+  - id: GKQ-0272
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "After a crash, a survivor removes a portable ELT from the aircraft. To get the best range, it should be:"
+    choices:
+      A: "Held close to the body to keep the battery warm"
+      B: "Buried in snow to protect it"
+      C: "Placed as high as possible on a level surface with the antenna vertical"
+      D: "Laid flat with the antenna horizontal"
+    answer: C
+    explanation: "The TC AIM says raising an ELT to about 8 ft can increase range by 20 to 40%, the antenna should be vertical, and holding it against the body absorbs the signal."
+    source: "TC AIM SAR 3.6"
+  - id: GKQ-0273
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "A pilot hears the ELT's siren-like tone on 121.5 MHz after landing and is sure it is their own unit. According to the TC AIM, the pilot should:"
+    choices:
+      A: "Leave it on until a search aircraft arrives"
+      B: "Switch it off and take no further action"
+      C: "Switch the ELT off and notify the nearest ATS unit or JRCC of the time and duration of the transmission"
+      D: "Disconnect the aircraft battery"
+    answer: C
+    explanation: "Accidental ELT activations must be switched off and reported to the nearest ATS unit or JRCC, giving the location, time and duration. If reported promptly there is no charge or penalty."
+    source: "TC AIM SAR 3.4, 3.7"
+  - id: GKQ-0274
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "A 406 MHz ELT has a major advantage over an older 121.5 MHz-only ELT because:"
+    choices:
+      A: "It needs no battery"
+      B: "It transmits only when switched on manually"
+      C: "It can be heard on any VHF frequency"
+      D: "Its signal is detected by COSPAS-SARSAT satellites and identifies the aircraft"
+    answer: D
+    explanation: "Since February 2009 the satellites detect only 406 MHz signals. A 406 MHz beacon is registered to a unique user, so its position and identity reach the JRCC quickly."
+    source: "TC AIM SAR 3.1"
+  - id: GKQ-0275
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "Under CAR 605.38, an ELT carried by an aircraft that requires one must transmit simultaneously on:"
+    choices:
+      A: "406 MHz and 121.5 MHz"
+      B: "121.5 MHz and 243 MHz"
+      C: "406 MHz only"
+      D: "126.7 MHz and 121.5 MHz"
+    answer: A
+    explanation: "CAR 605.38(1) requires ELTs that transmit simultaneously on 406 MHz and 121.5 MHz. The 121.5 MHz signal is used for homing by search crews."
+    source: "CAR 605.38(1)"
+  - id: GKQ-0276
+    area: "Flight operations"
+    lesson: GK-014
+    prompt: "The most common ELT type in general aviation, Type F or AF, must have its function switch in which position to activate automatically in a crash?"
+    choices:
+      A: "ON"
+      B: "OFF"
+      C: "TEST"
+      D: "ARM"
+    answer: D
+    explanation: "The TC AIM notes that Type F/AF ELTs must have the switch in ARM to operate automatically. After a crash, the pilot should also select ON as soon as practical."
+    source: "TC AIM SAR 3.2, 3.5"

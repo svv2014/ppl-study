@@ -1,0 +1,182 @@
+subject: general-knowledge
+questions:
+  - id: GKQ-0001
+    area: "Airframe, landing gear, flaps, controls and trim"
+    lesson: GK-001
+    prompt: "In a semi-monocoque fuselage, the flight loads are carried by:"
+    choices:
+      A: "The skin together with internal formers, bulkheads and stringers"
+      B: "The skin alone, with no internal structure"
+      C: "A welded steel-tube truss, with fabric covering carrying no load"
+      D: "The wing spars, which run the full length of the fuselage"
+    answer: A
+    explanation: "A semi-monocoque structure shares the load between the stressed skin and an internal framework of formers, bulkheads and stringers. A pure monocoque relies on the skin alone, and a truss fuselage carries the load in its tubes."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0002
+    area: "Airframe, landing gear, flaps, controls and trim"
+    lesson: GK-001
+    prompt: "Which wing component carries most of the bending load and runs spanwise from root to tip?"
+    choices:
+      A: "The rib"
+      B: "The stringer"
+      C: "The spar"
+      D: "The aileron hinge"
+    answer: C
+    explanation: "Spars are the main spanwise members that take the bending loads from lift. Ribs give the wing its aerofoil shape and pass loads to the spars; stringers stiffen the skin."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0003
+    area: "Airframe, landing gear, flaps, controls and trim"
+    lesson: GK-001
+    prompt: "A pilot moves the control column to the left. The left aileron will:"
+    choices:
+      A: "Move up, and the right aileron will move down"
+      B: "Move down, and the right aileron will move up"
+      C: "Move up, and the right aileron will also move up"
+      D: "Stay neutral while the right aileron moves down"
+    answer: A
+    explanation: "Rolling left needs less lift on the left wing, so the left aileron rises and the right aileron goes down to increase lift on the right wing. Ailerons always move in opposite directions."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0004
+    area: "Airframe, landing gear, flaps, controls and trim"
+    lesson: GK-001
+    prompt: "During a turn entry to the right using ailerons alone, the nose first yaws to the left. The best correction is to:"
+    choices:
+      A: "Apply left rudder to increase the bank"
+      B: "Pull back on the control column"
+      C: "Reduce power until the yaw stops"
+      D: "Apply right rudder together with the aileron"
+    answer: D
+    explanation: "This is adverse yaw: the down-going left aileron creates more induced drag and pulls the nose left. Rudder applied in the direction of the turn keeps the turn coordinated."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0005
+    area: "Airframe, landing gear, flaps, controls and trim"
+    lesson: GK-001
+    prompt: "Frise-type ailerons and differential aileron travel are both designed to:"
+    choices:
+      A: "Increase the rate of roll at high speed"
+      B: "Reduce adverse yaw"
+      C: "Lower the stalling speed of the wing"
+      D: "Prevent aileron flutter"
+    answer: B
+    explanation: "Both designs add drag on the up-going aileron side, which offsets the extra induced drag of the down-going aileron and so reduces adverse yaw. Flutter is controlled by mass balancing."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0006
+    area: "Airframe, landing gear, flaps, controls and trim"
+    lesson: GK-001
+    prompt: "Weights placed ahead of the hinge line of a control surface (mass balance) are fitted mainly to:"
+    choices:
+      A: "Reduce the stick force needed in a turn"
+      B: "Prevent control surface flutter"
+      C: "Move the aircraft centre of gravity forward"
+      D: "Hold the surface in the trimmed position"
+    answer: B
+    explanation: "Mass balancing places the control surface's centre of gravity at or ahead of the hinge line, which prevents the oscillation called flutter. Aerodynamic balance and tabs are what reduce control forces."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0007
+    area: "Airframe, landing gear, flaps, controls and trim"
+    lesson: GK-001
+    prompt: "A pilot trims for nose-up in a light aeroplane with a trim tab on the elevator. The trim tab itself moves:"
+    choices:
+      A: "Up, which forces the elevator up"
+      B: "Down, which forces the elevator down"
+      C: "Down, which forces the elevator up"
+      D: "It does not move; only the elevator moves"
+    answer: C
+    explanation: "A trim tab moves opposite to the surface it trims. The tab moves down, the airflow pushes the elevator trailing edge up, and the nose-up attitude is held without stick pressure."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0008
+    area: "Airframe, landing gear, flaps, controls and trim"
+    lesson: GK-001
+    prompt: "After the aeroplane is properly trimmed for level flight, the main purpose of the trim has been to:"
+    choices:
+      A: "Change the pitch attitude without moving the controls"
+      B: "Relieve the pilot of holding a steady control pressure"
+      C: "Increase the elevator's effective range of travel"
+      D: "Reduce the stalling speed for the current configuration"
+    answer: B
+    explanation: "Trim removes the need to hold steady control pressure. The pilot sets the attitude with the controls first, then trims off the pressure."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0009
+    area: "Airframe, landing gear, flaps, controls and trim"
+    lesson: GK-001
+    prompt: "A stabilator differs from a conventional tailplane in that:"
+    choices:
+      A: "It has a fixed stabilizer with a separate hinged elevator"
+      B: "It controls both roll and yaw"
+      C: "It is mounted on top of the vertical fin"
+      D: "The whole horizontal tail surface pivots to control pitch"
+    answer: D
+    explanation: "A stabilator (all-moving tail) moves as one piece in place of a fixed stabilizer plus elevator. It normally has an anti-servo tab to give the pilot proper control feel."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0010
+    area: "Airframe, landing gear, flaps, controls and trim"
+    lesson: GK-001
+    prompt: "Which type of flap increases both wing camber and wing area by moving rearward on tracks as it extends?"
+    choices:
+      A: "Plain flap"
+      B: "Fowler flap"
+      C: "Split flap"
+      D: "Leading-edge slot"
+    answer: B
+    explanation: "A Fowler flap slides aft and then down, adding both area and camber, which gives the largest lift increase. Plain and split flaps add camber only."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0011
+    area: "Airframe, landing gear, flaps, controls and trim"
+    lesson: GK-001
+    prompt: "On final approach, a pilot extends full flap and keeps the same airspeed. Compared with no flap, the aeroplane will:"
+    choices:
+      A: "Descend on a steeper path with a lower nose attitude"
+      B: "Descend on a shallower path with a higher nose attitude"
+      C: "Need a higher approach speed because stall speed rises"
+      D: "Show no change in descent angle, only in drag"
+    answer: A
+    explanation: "Flaps add lift and a large amount of drag. At the same airspeed the aeroplane flies a steeper approach with a lower nose attitude, which also improves the view of the runway."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0012
+    area: "Airframe, landing gear, flaps, controls and trim"
+    lesson: GK-001
+    prompt: "Why is an aeroplane with conventional (tailwheel) landing gear more prone to a ground loop than one with tricycle gear?"
+    choices:
+      A: "Its centre of gravity is ahead of the main wheels, so it tends to nose over"
+      B: "Its rudder is less effective because it sits lower"
+      C: "Its centre of gravity is behind the main wheels, so any swing tends to increase"
+      D: "Its main wheels have no brakes"
+    answer: C
+    explanation: "With the centre of gravity behind the main gear, a swing makes the tail want to swap ends, so a small yaw can grow into a ground loop. Tricycle gear has the centre of gravity ahead of the mains, which tends to straighten a swing."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0013
+    area: "Airframe, landing gear, flaps, controls and trim"
+    lesson: GK-014
+    prompt: "The oleo-pneumatic shock strut on a nosewheel absorbs landing loads by:"
+    choices:
+      A: "Compressing a block of rubber discs"
+      B: "Bending a flat spring-steel leg"
+      C: "Tightening a bungee cord"
+      D: "Forcing hydraulic fluid through an orifice against compressed air or nitrogen"
+    answer: D
+    explanation: "An oleo strut uses compressed gas as the spring and fluid forced through a small orifice as the damper. Spring-steel legs and bungee cords are other, simpler gear types."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0014
+    area: "Airframe, landing gear, flaps, controls and trim"
+    lesson: GK-014
+    prompt: "Rapid side-to-side oscillation of the nosewheel during the takeoff or landing roll is called shimmy. It is normally controlled by:"
+    choices:
+      A: "Holding full forward elevator"
+      B: "Reducing tire pressure below the POH value"
+      C: "A shimmy damper on the nose gear"
+      D: "Using differential braking only"
+    answer: C
+    explanation: "A shimmy damper is fitted to the nose gear to damp the oscillation. A worn or empty damper is a pre-flight item to check."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0015
+    area: "Airframe, landing gear, flaps, controls and trim"
+    lesson: GK-001
+    prompt: "Movement of the rudder causes the aeroplane to rotate around its:"
+    choices:
+      A: "Longitudinal axis"
+      B: "Lateral axis"
+      C: "Propeller axis"
+      D: "Vertical (normal) axis"
+    answer: D
+    explanation: "The rudder yaws the aeroplane around the vertical axis. Ailerons roll it around the longitudinal axis and the elevator pitches it around the lateral axis."
+    source: "TP 1102 (Flight Training Manual)"

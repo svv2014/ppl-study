@@ -1,0 +1,422 @@
+subject: general-knowledge
+questions:
+  - id: GKQ-0202
+    area: "Performance and weight and balance"
+    lesson: GK-010
+    prompt: "Density altitude is:"
+    choices:
+      A: "The height shown on the altimeter with the local setting applied"
+      B: "Pressure altitude corrected for non-standard temperature"
+      C: "True altitude corrected for wind"
+      D: "Height above the aerodrome"
+    answer: B
+    explanation: "Density altitude is the altitude in the standard atmosphere that has the same air density as the actual air. It is pressure altitude corrected for temperature, and it decides how the aeroplane performs."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0203
+    area: "Performance and weight and balance"
+    lesson: GK-010
+    prompt: "Which combination gives the highest density altitude?"
+    choices:
+      A: "High elevation, high temperature, high humidity"
+      B: "Low elevation, low temperature, low humidity"
+      C: "High elevation, low temperature, low humidity"
+      D: "Low elevation, high temperature, low humidity"
+    answer: A
+    explanation: "Density falls with height, heat and moisture. Water vapour is lighter than dry air, so humid air is less dense."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0204
+    area: "Performance and weight and balance"
+    lesson: GK-010
+    prompt: "A high density altitude affects a light aeroplane's takeoff by:"
+    choices:
+      A: "Increasing engine power but reducing lift"
+      B: "Reducing engine power, propeller efficiency and lift, so the takeoff run gets longer and the climb weaker"
+      C: "Reducing the indicated lift-off speed"
+      D: "Shortening the takeoff run because there is less drag"
+    answer: B
+    explanation: "Thin air cuts power from a normally aspirated engine, makes the propeller less effective and needs a higher true airspeed for the same lift. The takeoff roll is longer and the climb rate is lower."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0205
+    area: "Performance and weight and balance"
+    lesson: GK-010
+    prompt: "Pressure altitude is 3 000 ft and the outside air temperature is +25°C. Using the approximation of 120 ft of density altitude per °C above standard, the density altitude is about:"
+    choices:
+      A: "3 000 ft"
+      B: "4 920 ft"
+      C: "6 000 ft"
+      D: "1 080 ft"
+    answer: B
+    explanation: "Standard temperature at 3 000 ft is 15 - (2 x 3) = 9°C. The air is 16°C warmer than standard: 16 x 120 = 1 920 ft. 3 000 + 1 920 = 4 920 ft."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0206
+    area: "Performance and weight and balance"
+    lesson: GK-010
+    prompt: "An aerodrome is at 2 000 ft elevation with an altimeter setting of 29.62 in Hg and a temperature of +30°C. Using 120 ft per °C, the density altitude is about:"
+    choices:
+      A: "4 650 ft"
+      B: "4 350 ft"
+      C: "2 300 ft"
+      D: "1 700 ft"
+    answer: A
+    explanation: "Pressure altitude = 2 000 + (29.92 - 29.62) x 1 000 = 2 300 ft. Standard temperature there is 15 - 4.6 = 10.4°C; 30 - 10.4 = 19.6°C warmer. 19.6 x 120 = 2 352 ft. 2 300 + 2 352 = about 4 650 ft. Starting from elevation instead of pressure altitude gives the wrong 4 350 ft."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0207
+    area: "Performance and weight and balance"
+    lesson: GK-010
+    prompt: "On a very cold winter day at an aerodrome near sea level, the density altitude will be:"
+    choices:
+      A: "Higher than the pressure altitude, reducing performance"
+      B: "Equal to the pressure altitude"
+      C: "Equal to the field elevation regardless of pressure"
+      D: "Lower than the pressure altitude, improving performance"
+    answer: D
+    explanation: "Colder than standard air is denser, so density altitude falls below pressure altitude and the aeroplane performs better than on a standard day."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0208
+    area: "Performance and weight and balance"
+    lesson: GK-010
+    prompt: "Performance charts in the POH normally require which two atmospheric inputs?"
+    choices:
+      A: "Field elevation and dew point"
+      B: "Pressure altitude and outside air temperature"
+      C: "Indicated altitude and wind speed only"
+      D: "True altitude and relative humidity"
+    answer: B
+    explanation: "Takeoff, climb and cruise charts are entered with pressure altitude and temperature, which together define density. Wind and runway corrections are then applied."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0209
+    area: "Performance and weight and balance"
+    lesson: GK-011
+    prompt: "Compared with a takeoff in calm wind, a takeoff into a headwind:"
+    choices:
+      A: "Lengthens the ground roll, because of more drag"
+      B: "Requires a higher indicated lift-off speed"
+      C: "Shortens the ground roll, because the lift-off airspeed is reached at a lower groundspeed"
+      D: "Has no effect on the ground roll"
+    answer: C
+    explanation: "The wing needs a certain airspeed. A headwind supplies part of it, so the groundspeed at lift-off, and the distance needed, are lower. A tailwind does the opposite and increases the distance a lot."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0210
+    area: "Performance and weight and balance"
+    lesson: GK-011
+    prompt: "Which runway condition will increase the takeoff distance?"
+    choices:
+      A: "An upslope, tall grass or soft ground"
+      B: "A downslope with a dry, paved surface"
+      C: "A strong headwind"
+      D: "A cold, dry day"
+    answer: A
+    explanation: "An upslope makes the aeroplane accelerate against gravity, and grass, snow or soft ground add rolling resistance. All lengthen the takeoff roll."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0211
+    area: "Performance and weight and balance"
+    lesson: GK-011
+    prompt: "An aeroplane lands with an approach speed 10% higher than recommended. Since landing distance varies roughly with the square of the touchdown speed, the landing distance increases by about:"
+    choices:
+      A: "10%"
+      B: "5%"
+      C: "100%"
+      D: "21%"
+    answer: D
+    explanation: "1.1 squared = 1.21, so about 21% more distance. Holding the correct approach speed matters, especially on short or slippery runways."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0212
+    area: "Performance and weight and balance"
+    lesson: GK-011
+    prompt: "The best angle of climb speed (Vx) is used:"
+    choices:
+      A: "For a normal climb to cruise altitude, because it gives the most height per minute"
+      B: "To clear an obstacle after takeoff, because it gives the most height in the shortest distance"
+      C: "In cruise, for best fuel economy"
+      D: "On final approach"
+    answer: B
+    explanation: "Vx gives the greatest gain in height per distance flown, which is what is needed to clear obstacles. Vy gives the greatest gain per unit of time. Vx is lower than Vy."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0213
+    area: "Performance and weight and balance"
+    lesson: GK-011
+    prompt: "As an aeroplane climbs toward its absolute ceiling, Vx and Vy:"
+    choices:
+      A: "Move farther apart"
+      B: "Converge, becoming equal at the absolute ceiling"
+      C: "Both stay constant"
+      D: "Swap places, with Vx becoming higher"
+    answer: B
+    explanation: "Vx rises and Vy falls with altitude until they meet at the absolute ceiling, where the aeroplane can no longer climb."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0214
+    area: "Performance and weight and balance"
+    lesson: GK-011
+    prompt: "The CRFI scale runs from 0 to 1. A CRFI of about 0.8 or above indicates:"
+    choices:
+      A: "Braking on bare ice"
+      B: "Nil braking"
+      C: "A runway that is closed"
+      D: "Braking similar to a dry runway"
+    answer: D
+    explanation: "The TC AIM says small numbers mean low braking coefficients and numbers of about 0.8 and above are what can be expected on dry runways."
+    source: "TC AIM AIR 1.6.3"
+  - id: GKQ-0215
+    area: "Performance and weight and balance"
+    lesson: GK-011
+    prompt: "Runway condition codes (RWYCC) reported for each third of a runway use a scale of:"
+    choices:
+      A: "0 to 6, where 6 is the most slippery"
+      B: "0 to 1, where 1 is dry"
+      C: "1 to 5, where 5 is the most slippery"
+      D: "0 to 6, where 0 is the most slippery and 6 is dry runway performance"
+    answer: D
+    explanation: "The TC AIM gives RWYCC on a 0 to 6 scale, with 0 the most slippery and 6 equal to dry runway performance. CRFI is the separate 0 to 1 decelerometer scale."
+    source: "TC AIM AIR 1.6.5"
+  - id: GKQ-0216
+    area: "Performance and weight and balance"
+    lesson: GK-011
+    prompt: "A pilot finds no RSC NOTAM for a winter aerodrome. According to the TC AIM, this means:"
+    choices:
+      A: "The runway is bare and dry"
+      B: "The runway has been cleared within the last 8 hours"
+      C: "The CRFI is at least 0.4"
+      D: "Nothing about whether runway conditions are acceptable"
+    answer: D
+    explanation: "The TC AIM states that the absence of an RSC NOTAM in no way indicates that runway conditions are acceptable for operations. The pilot must seek current information."
+    source: "TC AIM AIR 1.6.5"
+  - id: GKQ-0217
+    area: "Performance and weight and balance"
+    lesson: GK-011
+    prompt: "In which conditions is a CRFI reading NOT taken and provided, according to the TC AIM?"
+    choices:
+      A: "Compacted snow"
+      B: "Dry snow less than 2.5 cm (1 in.) deep"
+      C: "Frost"
+      D: "A wet runway in rain with no ice or snow"
+    answer: D
+    explanation: "Runway friction readings are not provided in summer or when it is raining, because decelerometer readings are unreliable on wet surfaces. CRFI is given for ice, compacted snow, thin dry snow, frost and similar winter conditions."
+    source: "TC AIM AIR 1.6.4, 1.6.6"
+  - id: GKQ-0218
+    area: "Performance and weight and balance"
+    lesson: GK-011
+    prompt: "Using the TC AIM formula, the minimum hydroplaning speed for a rotating tire inflated to 36 psi is about:"
+    choices:
+      A: "54 kt"
+      B: "46 kt"
+      C: "36 kt"
+      D: "63 kt"
+    answer: A
+    explanation: "For a rotating tire, multiply the square root of the tire pressure by 9: 9 x 6 = 54 kt. For a non-rotating tire the factor is 7.7, giving about 46 kt."
+    source: "TC AIM AIR 1.6.6"
+  - id: GKQ-0219
+    area: "Performance and weight and balance"
+    lesson: GK-011
+    prompt: "Why is hydroplaning a greater risk on landing than on takeoff on the same wet runway?"
+    choices:
+      A: "A non-rotating tire at touchdown begins to hydroplane at a lower speed than a rotating one"
+      B: "Tire pressure rises on landing"
+      C: "Water on the runway is deeper at the landing end"
+      D: "Brakes are not used on landing"
+    answer: A
+    explanation: "The TC AIM explains that water builds up under a non-rotating tire, so it starts to hydroplane at a lower speed (7.7 times the square root of tire pressure, versus 9 times for a rotating tire)."
+    source: "TC AIM AIR 1.6.6"
+  - id: GKQ-0220
+    area: "Performance and weight and balance"
+    lesson: GK-011
+    prompt: "The TC AIM says light aircraft built in the United States are designed to withstand 90-degree crosswinds on landing up to 0.2 times the stalling speed. For an aeroplane stalling at 55 kt, that crosswind is:"
+    choices:
+      A: "20 kt"
+      B: "5.5 kt"
+      C: "11 kt"
+      D: "15 kt"
+    answer: C
+    explanation: "0.2 x 55 = 11 kt. The POH may give a different demonstrated or limiting crosswind."
+    source: "TC AIM AIR 2.2"
+  - id: GKQ-0221
+    area: "Performance and weight and balance"
+    lesson: GK-011
+    prompt: "The landing distances published in an aircraft flight manual are normally based on:"
+    choices:
+      A: "A wet runway, so they are conservative in winter"
+      B: "A runway with a CRFI of 0.4"
+      C: "A bare, dry runway, so contamination will lengthen them"
+      D: "Any runway condition, as they include a winter factor"
+    answer: C
+    explanation: "The TC AIM notes that AFM distances are demonstrated on bare, dry runways with high friction and are valid only for similar conditions. Water, snow or ice reduces friction and increases the landing distance."
+    source: "TC AIM AIR 1.6.2"
+  - id: GKQ-0222
+    area: "Performance and weight and balance"
+    lesson: GK-009
+    prompt: "In weight and balance, the moment of an item is its:"
+    choices:
+      A: "Weight divided by its arm"
+      B: "Arm divided by its weight"
+      C: "Weight plus its arm"
+      D: "Weight multiplied by its arm"
+    answer: D
+    explanation: "Moment = weight x arm. The centre of gravity is found by dividing the total moment by the total weight."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0223
+    area: "Performance and weight and balance"
+    lesson: GK-009
+    prompt: "The datum used for weight and balance calculations is:"
+    choices:
+      A: "Always the tip of the propeller spinner"
+      B: "An imaginary vertical plane chosen by the manufacturer, from which all arms are measured"
+      C: "Always the leading edge of the wing"
+      D: "The point where the CG is located when the aeroplane is empty"
+    answer: B
+    explanation: "The manufacturer chooses the datum, often the firewall or a point ahead of the nose. Arms are measured from it, positive aft and negative forward."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0224
+    area: "Performance and weight and balance"
+    lesson: GK-009
+    prompt: "Using 6 lb per US gallon for AVGAS, how much does 40 US gallons of fuel weigh?"
+    choices:
+      A: "180 lb"
+      B: "240 lb"
+      C: "288 lb"
+      D: "120 lb"
+    answer: B
+    explanation: "40 x 6 = 240 lb. The 288 lb figure would come from using the weight of an imperial gallon by mistake."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0225
+    area: "Performance and weight and balance"
+    lesson: GK-009
+    prompt: "An aeroplane is loaded as follows: empty 1 400 lb at 38 in; front seats 340 lb at 37 in; rear seat 170 lb at 73 in; fuel 180 lb at 48 in; baggage 50 lb at 95 in. What is the CG?"
+    choices:
+      A: "45.2 in"
+      B: "38.0 in"
+      C: "58.2 in"
+      D: "42.8 in"
+    answer: D
+    explanation: "Moments: 53 200 + 12 580 + 12 410 + 8 640 + 4 750 = 91 580 lb-in. Total weight = 2 140 lb. CG = 91 580 / 2 140 = 42.8 in aft of datum."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0226
+    area: "Performance and weight and balance"
+    lesson: GK-009
+    prompt: "An aeroplane has a maximum takeoff weight of 2 300 lb and a basic empty weight of 1 450 lb. With two people totalling 360 lb and 40 lb of baggage, how much fuel can be carried at 6 lb per US gallon without exceeding maximum weight?"
+    choices:
+      A: "141 US gal"
+      B: "67 US gal"
+      C: "75 US gal"
+      D: "82 US gal"
+    answer: C
+    explanation: "Useful load = 2 300 - 1 450 = 850 lb. 850 - 360 - 40 = 450 lb left for fuel. 450 / 6 = 75 US gal (tank capacity and CG limits must still be checked)."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0227
+    area: "Performance and weight and balance"
+    lesson: GK-009
+    prompt: "An aeroplane weighs 2 400 lb. A 60 lb bag is moved from a station at 100 in to a station at 40 in. How far does the CG move?"
+    choices:
+      A: "1.5 in forward"
+      B: "1.5 in aft"
+      C: "2.5 in forward"
+      D: "60 in forward"
+    answer: A
+    explanation: "Change in CG = weight moved x distance moved / total weight = 60 x 60 / 2 400 = 1.5 in. The bag moved forward, so the CG moves forward. Total weight does not change."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0228
+    area: "Performance and weight and balance"
+    lesson: GK-009
+    prompt: "An aeroplane weighs 2 200 lb with its CG at 46.0 in, but the aft limit is 45.0 in. Baggage can be moved from a station at 95 in to one at 35 in. What is the minimum weight that must be moved?"
+    choices:
+      A: "About 22 lb"
+      B: "About 60 lb"
+      C: "About 37 lb"
+      D: "About 15 lb"
+    answer: C
+    explanation: "Weight to move = total weight x CG change / distance moved = 2 200 x 1.0 / 60 = 36.7 lb, so at least about 37 lb."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0229
+    area: "Performance and weight and balance"
+    lesson: GK-009
+    prompt: "An aeroplane weighs 2 200 lb with a total moment of 92 480 lb-in (CG 42.0 in). In flight it burns 120 lb of fuel from tanks at 48 in. What is the CG at landing?"
+    choices:
+      A: "42.0 in"
+      B: "42.3 in"
+      C: "44.5 in"
+      D: "41.7 in"
+    answer: D
+    explanation: "New weight = 2 200 - 120 = 2 080 lb. New moment = 92 480 - (120 x 48) = 92 480 - 5 760 = 86 720 lb-in. CG = 86 720 / 2 080 = 41.7 in. Fuel aft of the CG was burned, so the CG moved forward."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0230
+    area: "Performance and weight and balance"
+    lesson: GK-009
+    prompt: "Why must the CG be checked for both the start and the end of a flight?"
+    choices:
+      A: "Passengers usually change seats during flight"
+      B: "Burning fuel changes the weight and can move the CG, sometimes outside the limits"
+      C: "The datum moves as fuel is burned"
+      D: "The CG limits get wider as the aeroplane becomes lighter in every aeroplane"
+    answer: B
+    explanation: "Unless the fuel tanks are right at the CG, burning fuel moves the CG. An aeroplane can be in limits at takeoff and out of limits for landing."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0231
+    area: "Performance and weight and balance"
+    lesson: GK-009
+    prompt: "Taking off over maximum gross weight will result in:"
+    choices:
+      A: "A higher stall speed, longer takeoff run and reduced climb, with possible structural overstress"
+      B: "Better stability and a shorter landing roll"
+      C: "Lower stall speed because of the extra lift needed"
+      D: "No effect if the CG is within limits"
+    answer: A
+    explanation: "Extra weight needs more lift, so stall speed rises, acceleration and climb suffer, and the design load factors can be exceeded in turbulence or manoeuvres. It is also contrary to the aircraft's operating limitations."
+    source: "TP 1102 (Flight Training Manual); CAR 602.07"
+  - id: GKQ-0232
+    area: "Performance and weight and balance"
+    lesson: GK-009
+    prompt: "An aeroplane's CG is found to be aft of the aft limit. The most serious handling risk is:"
+    choices:
+      A: "Inability to raise the nose for landing"
+      B: "A higher stall speed"
+      C: "Reduced longitudinal stability and possibly no recovery from a stall or spin"
+      D: "Excessive elevator forces in cruise"
+    answer: C
+    explanation: "An aft CG reduces stability and the elevator's restoring moment. Past the aft limit, the aeroplane may be unstable in pitch and stall or spin recovery may be impossible. Nose-heaviness and higher stall speed come with a forward CG."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0233
+    area: "Performance and weight and balance"
+    lesson: GK-009
+    prompt: "Under CAR 602.07, an aeroplane must be operated within the operating limitations, including weight and CG limits, set out in:"
+    choices:
+      A: "The pilot's own experience"
+      B: "The aircraft flight manual, markings and placards"
+      C: "The flight school's advertising"
+      D: "The current GFA"
+    answer: B
+    explanation: "CAR 602.07 requires operation within the limits in the aircraft flight manual (where one is required), in authorized documents, on required markings and placards, and those set by the state of registry."
+    source: "CAR 602.07"
+  - id: GKQ-0234
+    area: "Performance and weight and balance"
+    lesson: GK-010
+    prompt: "A takeoff chart gives 1 200 ft ground roll at 2 000 ft pressure altitude and 1 400 ft at 4 000 ft, at the same temperature. By interpolation, the ground roll at 3 000 ft pressure altitude is:"
+    choices:
+      A: "1 200 ft"
+      B: "1 300 ft"
+      C: "1 400 ft"
+      D: "1 350 ft"
+    answer: B
+    explanation: "3 000 ft is halfway between 2 000 and 4 000 ft, so take the value halfway between 1 200 and 1 400 ft: 1 300 ft."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0235
+    area: "Performance and weight and balance"
+    lesson: GK-011
+    prompt: "A pilot plans to land on a grass strip that is wet. Compared with the POH paved, dry runway figure, the landing roll will be:"
+    choices:
+      A: "Longer, because braking on wet grass is poor"
+      B: "Shorter, because grass gives more friction"
+      C: "The same, because only takeoff is affected by surface"
+      D: "Shorter, because wet grass slows the wheels"
+    answer: A
+    explanation: "Wet grass gives very poor braking, so the landing roll can be much longer than the dry paved figure. POH notes often give a correction for grass, and wet grass needs further margin."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0236
+    area: "Performance and weight and balance"
+    lesson: GK-011
+    prompt: "In the CRFI example in the TC AIM, a 13-kt crosswind needs a minimum CRFI of 0.35. A pilot is told the CRFI is 0.30 with a 13-kt crosswind. The TC AIM warns that a takeoff or landing could result in:"
+    choices:
+      A: "No problem, as CRFI affects only stopping distance"
+      B: "Uncontrollable drifting and yawing"
+      C: "A shorter landing roll because of the headwind"
+      D: "Hydroplaning in all cases"
+    answer: B
+    explanation: "The TC AIM example states that with a CRFI of .3 for a 13-kt crosswind that needs .35, a takeoff or landing could result in uncontrollable drifting and yawing."
+    source: "TC AIM AIR 1.6.7"

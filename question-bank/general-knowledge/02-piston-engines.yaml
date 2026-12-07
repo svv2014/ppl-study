@@ -1,0 +1,422 @@
+subject: general-knowledge
+questions:
+  - id: GKQ-0016
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "What is the correct order of the four strokes in a four-stroke piston engine?"
+    choices:
+      A: "Intake, power, compression, exhaust"
+      B: "Compression, intake, power, exhaust"
+      C: "Intake, compression, power, exhaust"
+      D: "Intake, compression, exhaust, power"
+    answer: C
+    explanation: "The fuel-air charge is drawn in, compressed, ignited to drive the piston down on the power stroke, and then pushed out on the exhaust stroke."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0017
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "How many revolutions of the crankshaft does it take for one cylinder of a four-stroke engine to complete one full cycle?"
+    choices:
+      A: "One"
+      B: "Four"
+      C: "One-half"
+      D: "Two"
+    answer: D
+    explanation: "Each stroke is half a revolution, so the four strokes take two crankshaft revolutions. Each cylinder therefore fires once every two revolutions."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0018
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "During which stroke are both the intake and exhaust valves closed and the fuel-air mixture squeezed into the top of the cylinder?"
+    choices:
+      A: "Intake"
+      B: "Compression"
+      C: "Exhaust"
+      D: "Power, just before the exhaust valve opens"
+    answer: B
+    explanation: "On the compression stroke both valves are closed while the piston rises and compresses the charge. The spark fires near the top of this stroke."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0019
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "The spark plugs are timed to fire:"
+    choices:
+      A: "Exactly at bottom dead centre on the intake stroke"
+      B: "Shortly after the exhaust valve opens"
+      C: "At top dead centre on the exhaust stroke"
+      D: "Shortly before the piston reaches top dead centre on the compression stroke"
+    answer: D
+    explanation: "The charge takes a short time to burn, so ignition is timed slightly before top dead centre. That way peak pressure arrives just as the piston starts down on the power stroke."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0020
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "Aircraft piston engines are fitted with two magnetos mainly because:"
+    choices:
+      A: "Two plugs per cylinder give better combustion, and either system can keep the engine running if the other fails"
+      B: "One magneto is needed for starting and the other for cruise"
+      C: "The battery needs two magnetos to recharge it"
+      D: "Two magnetos let the engine run without fuel for a short time"
+    answer: A
+    explanation: "Dual ignition gives two flame fronts per cylinder for more complete burning, and it adds redundancy because each magneto is self-contained."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0021
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "In flight, the aircraft battery and alternator both fail completely. The engine will:"
+    choices:
+      A: "Stop within a few minutes when the ignition coils lose power"
+      B: "Keep running, because the magnetos generate their own ignition current"
+      C: "Run only on the left magneto"
+      D: "Keep running only if the master switch is turned off"
+    answer: B
+    explanation: "Magnetos are engine-driven generators that produce their own high-voltage spark, so the ignition does not depend on the aircraft electrical system."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0022
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "An engine was shut down with the magneto switch. Later, when the propeller is moved by hand, the engine kicks over. The most likely cause is:"
+    choices:
+      A: "A fouled spark plug in one cylinder"
+      B: "A discharged battery"
+      C: "An over-rich mixture during shutdown"
+      D: "A broken or disconnected P-lead, leaving a magneto 'hot'"
+    answer: D
+    explanation: "Turning a magneto off grounds it through the P-lead. If that wire is broken, the magneto stays live even with the switch off, and turning the propeller can start the engine. Always treat a propeller as live."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0023
+    area: "Piston engines"
+    lesson: GK-008
+    prompt: "During the run-up, selecting a single magneto gives a small, smooth RPM drop within POH limits. Selecting the other magneto gives no RPM drop at all. This most likely means:"
+    choices:
+      A: "Both magnetos are in perfect condition"
+      B: "The mixture is too lean for the run-up"
+      C: "The carburettor heat is still on"
+      D: "The ignition switch or P-lead is faulty, so a magneto is not being grounded"
+    answer: D
+    explanation: "Running on one magneto should always cause a small drop, because only one plug per cylinder is firing. No drop at all suggests the other magneto is not actually being switched off, which points to a grounding fault."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0024
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "Why can carburettor ice form when the outside air temperature is well above freezing?"
+    choices:
+      A: "Avgas freezes at temperatures close to +10°C"
+      B: "Fuel vaporization and the pressure drop in the venturi cool the air sharply"
+      C: "The engine draws cold air from the cowling at high altitude"
+      D: "Moist air always freezes when it touches metal"
+    answer: B
+    explanation: "Fuel evaporating and the air expanding through the venturi can drop the temperature in the carburettor well below the outside air temperature, so moisture freezes there even on a warm day."
+    source: "TC AIM AIR 2.3"
+  - id: GKQ-0025
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "According to the TC AIM, most engine failures caused by carburettor icing happen during:"
+    choices:
+      A: "The takeoff roll"
+      B: "Engine start"
+      C: "The run-up"
+      D: "Normal cruise"
+    answer: D
+    explanation: "The TC AIM says most carburettor-icing engine failures happen in normal cruise, possibly because pilots are less aware that carburettor ice can form at high power settings as well as in reduced-power descents."
+    source: "TC AIM AIR 2.3"
+  - id: GKQ-0026
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "On a carburetted engine with a fixed-pitch propeller, the first sign of carburettor ice is usually:"
+    choices:
+      A: "A gradual loss of RPM"
+      B: "A rise in oil pressure"
+      C: "A sudden increase in RPM"
+      D: "A rise in cylinder head temperature"
+    answer: A
+    explanation: "Ice narrows the intake passage and reduces the airflow to the engine, so with a fixed-pitch propeller the RPM slowly falls. Rough running may follow."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0027
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "A pilot suspects carburettor ice and applies full carburettor heat. The RPM drops, the engine runs rough for a short time, then the RPM rises above the reading taken just after heat was applied. This indicates:"
+    choices:
+      A: "No ice was present; the drop was caused by the warmer air alone"
+      B: "The heat is causing ice to form faster"
+      C: "The mixture has become too lean and should be enriched"
+      D: "Ice was present and is being melted and drawn through the engine"
+    answer: D
+    explanation: "Warm air first reduces power, and the melting ice briefly makes the engine run rough. The TC AIM says the pilot must accept rough running for a minute or so while the ice melts. The RPM then rises as the passage clears."
+    source: "TC AIM AIR 2.3"
+  - id: GKQ-0028
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "When carburettor heat is applied, the fuel-air mixture becomes:"
+    choices:
+      A: "Leaner, because warm air carries more oxygen"
+      B: "Unchanged, because the carburettor compensates"
+      C: "Leaner, because the heat vaporizes more fuel"
+      D: "Richer, because warm air is less dense"
+    answer: D
+    explanation: "Heated air is less dense, so the same fuel flow mixes with less mass of air and the mixture gets richer. That, plus less dense air, causes the power loss."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0029
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "Why should carburettor heat normally not be used during the takeoff roll and on the ground for long periods?"
+    choices:
+      A: "It makes the mixture too lean for full power"
+      B: "The heated air is unfiltered and reduces power"
+      C: "It shuts off the magnetos' cooling air"
+      D: "It drains the battery"
+    answer: B
+    explanation: "In most installations the carburettor heat air bypasses the intake filter, so dust and grit can enter the engine, and the hot, less dense air cuts the power available for takeoff."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0030
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "Compared with AVGAS, using MOGAS in an approved aircraft makes carburettor icing:"
+    choices:
+      A: "Less likely, because MOGAS contains anti-icing additives"
+      B: "More likely, and possible at temperatures up to about 20°C higher"
+      C: "Equally likely; fuel type has no effect"
+      D: "Impossible above 0°C"
+    answer: B
+    explanation: "The TC AIM notes that MOGAS is more volatile and more prone to carburettor icing, and that in severe cases ice may form at outside air temperatures up to 20°C higher than with AVGAS."
+    source: "TC AIM AIR 2.3"
+  - id: GKQ-0031
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "Compared with carburetted engines, fuel-injected engines:"
+    choices:
+      A: "Cannot suffer any form of induction icing"
+      B: "Have very few induction system icing accidents"
+      C: "Need carburettor heat applied before every descent"
+      D: "Are more prone to carburettor ice because of the injector nozzles"
+    answer: B
+    explanation: "The TC AIM says fuel-injected engines have very few induction icing accidents, because there is no venturi with evaporating fuel. Impact ice can still block the air intake, which is why they have an alternate air source."
+    source: "TC AIM AIR 2.3"
+  - id: GKQ-0032
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "A disadvantage of many fuel-injected engines is that they can be:"
+    choices:
+      A: "Prone to carburettor ice in cruise"
+      B: "Hard to restart when hot, because fuel vaporizes in the lines"
+      C: "Unable to use a mixture control"
+      D: "Dependent on the battery to keep running"
+    answer: B
+    explanation: "Heat soaked into the engine after shutdown can vaporize fuel in the injector lines, making a hot start difficult. The POH gives a hot-start procedure."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0033
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "As an aeroplane climbs without any mixture adjustment, the fuel-air mixture:"
+    choices:
+      A: "Becomes leaner, because the fuel flow increases"
+      B: "Stays the same, because the carburettor meters by volume"
+      C: "Becomes richer, because the air gets less dense"
+      D: "Becomes leaner, because the air gets colder"
+    answer: C
+    explanation: "The carburettor meters fuel by volume of air, but the air at altitude has less mass. The same fuel mixes with less air, so the mixture gets richer unless the pilot leans it."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0034
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "A pilot cruises at 8 000 ft with the mixture still at full rich. The most likely result is:"
+    choices:
+      A: "Detonation and high cylinder head temperatures"
+      B: "Rough running, higher fuel burn and possible spark plug fouling"
+      C: "Higher power than with a leaned mixture"
+      D: "Carburettor ice, because rich mixtures cool the venturi"
+    answer: B
+    explanation: "An over-rich mixture wastes fuel, lowers power and can foul the plugs with carbon. Detonation and high temperatures are the risks of an over-lean mixture."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0035
+    area: "Piston engines"
+    lesson: GK-008
+    prompt: "As a pilot leans the mixture slowly, the exhaust gas temperature (EGT) rises and then begins to fall. The point of highest EGT corresponds to:"
+    choices:
+      A: "The richest usable mixture"
+      B: "The idle cut-off position"
+      C: "The point at which carburettor ice is most likely"
+      D: "About the chemically correct mixture, the reference from which cruise mixture is set per the POH"
+    answer: D
+    explanation: "EGT peaks at about the chemically correct mixture. The POH then tells the pilot how far rich or lean of peak to set the mixture for cruise."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0036
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "Detonation is best described as:"
+    choices:
+      A: "Ignition of the charge by a hot spot before the spark plug fires"
+      B: "Failure of the charge to ignite at all"
+      C: "Explosive, uncontrolled burning of the charge after normal spark ignition"
+      D: "Burning of fuel in the exhaust system"
+    answer: C
+    explanation: "In detonation the remaining charge explodes instead of burning smoothly after the spark, causing sharp pressure spikes. Ignition by a hot spot before the spark is pre-ignition."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0037
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "Which combination is most likely to cause detonation?"
+    choices:
+      A: "Low power, a rich mixture and a cool engine"
+      B: "Full carburettor heat at idle power"
+      C: "A rich mixture with a higher-grade fuel than required"
+      D: "High power, an over-lean mixture and high cylinder head temperature"
+    answer: D
+    explanation: "Detonation is promoted by high cylinder temperatures and pressures: high power, lean mixture, poor cooling (for example a long, slow climb) and fuel of too low a grade."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0038
+    area: "Piston engines"
+    lesson: GK-008
+    prompt: "During a long climb on a hot day the cylinder head temperature approaches the red line. A suitable action is to:"
+    choices:
+      A: "Lean the mixture and raise the nose to climb faster"
+      B: "Close the cowl flaps to keep the engine warm"
+      C: "Apply carburettor heat"
+      D: "Enrich the mixture and lower the nose to increase airspeed"
+    answer: D
+    explanation: "A richer mixture cools the cylinders, and a higher airspeed increases cooling airflow. Leaning, pitching up or closing cowl flaps would all make the engine hotter."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0039
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "Pre-ignition is usually caused by:"
+    choices:
+      A: "A broken P-lead"
+      B: "Using fuel of a higher grade than required"
+      C: "A mixture that is too rich"
+      D: "Glowing carbon deposits or other hot spots in the cylinder"
+    answer: D
+    explanation: "Pre-ignition occurs when a hot spot, such as a glowing carbon deposit or overheated plug electrode, ignites the charge before the spark plug fires."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0040
+    area: "Piston engines"
+    lesson: GK-004
+    prompt: "The grade of fuel specified for an engine is not available. Which choice is acceptable?"
+    choices:
+      A: "The next lower grade, if the mixture is kept rich"
+      B: "Jet A-1, mixed with an equal amount of AVGAS"
+      C: "Only a fuel grade the aircraft is approved to use"
+      D: "Any automotive gasoline, if the engine is leaned"
+    answer: C
+    explanation: "Using an aviation fuel other than the one specified is contrary to a condition of the Certificate of Airworthiness. A lower grade can cause detonation. MOGAS may be used only where it is specifically approved."
+    source: "TC AIM AIR 1.3.1"
+  - id: GKQ-0041
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "Which of the following is NOT a function of engine oil?"
+    choices:
+      A: "Raising the octane rating of the fuel"
+      B: "Lubricating moving parts"
+      C: "Helping to cool the engine"
+      D: "Helping to seal the piston rings and carry away contaminants"
+    answer: A
+    explanation: "Oil lubricates, cools, seals and cleans. It has nothing to do with the fuel's anti-knock rating."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0042
+    area: "Piston engines"
+    lesson: GK-008
+    prompt: "After a cold engine start, oil pressure does not rise into the normal range within the time given in the POH. The pilot should:"
+    choices:
+      A: "Increase power to raise the oil pressure"
+      B: "Take off and monitor the gauge in the climb"
+      C: "Apply carburettor heat to warm the oil"
+      D: "Shut the engine down"
+    answer: D
+    explanation: "Without oil pressure the engine is not being lubricated and can be damaged within seconds. The engine should be shut down and the problem found."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0043
+    area: "Piston engines"
+    lesson: GK-008
+    prompt: "In cruise, the oil temperature rises steadily while oil pressure falls. The most likely meaning and best action are:"
+    choices:
+      A: "Normal warming of the oil; continue to destination"
+      B: "Carburettor ice; apply full carburettor heat"
+      C: "Possible oil loss or an engine problem; land at the nearest suitable aerodrome"
+      D: "An over-rich mixture; lean the mixture"
+    answer: C
+    explanation: "High oil temperature with falling pressure suggests low oil quantity or an internal problem. Engine failure may follow, so plan to land soon."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0044
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "Most light aircraft piston engines are cooled mainly by:"
+    choices:
+      A: "A liquid coolant pumped through a radiator"
+      B: "Air directed over finned cylinders by baffles, plus heat carried away by the oil"
+      C: "Fuel flowing around the cylinders"
+      D: "The propeller slipstream on the exhaust pipes only"
+    answer: B
+    explanation: "Light aircraft engines are air cooled. Baffles direct ram air over the cylinder fins, and the oil carries further heat to the oil cooler."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0045
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "On an aeroplane with cowl flaps, they should normally be:"
+    choices:
+      A: "Closed for takeoff and climb to keep the engine warm"
+      B: "Open only during the descent"
+      C: "Closed at all times except in an emergency"
+      D: "Open for ground operations, takeoff and climb"
+    answer: D
+    explanation: "Cowl flaps are opened when airspeed is low and power is high, on the ground and in the climb, to increase cooling airflow. They are usually closed in cruise and descent."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0046
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "Engine cooling is poorest in which phase?"
+    choices:
+      A: "A prolonged climb at high power and low airspeed"
+      B: "Cruise at normal power"
+      C: "A glide at idle power"
+      D: "A high-speed descent at reduced power"
+    answer: A
+    explanation: "High power produces more heat while low airspeed reduces cooling airflow, so prolonged climbs are when cylinder temperatures are most likely to get high."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0047
+    area: "Piston engines"
+    lesson: GK-008
+    prompt: "In an aeroplane with a fixed-pitch propeller, engine power is set and monitored using the:"
+    choices:
+      A: "Tachometer"
+      B: "Manifold pressure gauge"
+      C: "Oil pressure gauge"
+      D: "Suction gauge"
+    answer: A
+    explanation: "With a fixed-pitch propeller, RPM changes directly with throttle position, so the tachometer is the power instrument. Manifold pressure is used with a constant-speed propeller."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0048
+    area: "Piston engines"
+    lesson: GK-008
+    prompt: "With the engine stopped on the ground, the manifold pressure gauge of a normally aspirated engine should read approximately:"
+    choices:
+      A: "Zero"
+      B: "29.92 inches of mercury at every aerodrome"
+      C: "The local atmospheric pressure"
+      D: "The redline value"
+    answer: C
+    explanation: "With the engine stopped, the intake manifold is at outside air pressure, so the gauge shows the local station pressure. It drops when the engine runs at less than full throttle."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0049
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "Why does a normally aspirated engine produce less power as density altitude increases?"
+    choices:
+      A: "Each intake stroke draws in a smaller mass of air"
+      B: "The magnetos produce a weaker spark at altitude"
+      C: "The fuel becomes more volatile and burns too quickly"
+      D: "The oil thickens in the colder air"
+    answer: A
+    explanation: "Thinner air means less air mass per intake stroke, so less fuel can be burned and less power is produced. This is why takeoff and climb performance suffer at high density altitude."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0050
+    area: "Piston engines"
+    lesson: GK-003
+    prompt: "To stop an engine with a mixture control, the normal method in a light aeroplane is to:"
+    choices:
+      A: "Switch the magnetos off at high RPM, then move the mixture to idle cut-off"
+      B: "Turn the master switch off, which stops the ignition"
+      C: "Move the mixture to idle cut-off, then switch the magnetos off when the engine stops"
+      D: "Close the fuel selector and wait for the engine to run dry"
+    answer: C
+    explanation: "Idle cut-off stops the fuel so the cylinders are left without a combustible charge, which makes an accidental start less likely if the propeller is later moved. The magnetos are switched off once the engine stops."
+    source: "TP 1102 (Flight Training Manual)"

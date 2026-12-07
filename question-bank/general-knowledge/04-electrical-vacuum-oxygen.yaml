@@ -1,0 +1,242 @@
+subject: general-knowledge
+questions:
+  - id: GKQ-0066
+    area: "Electrical, vacuum and oxygen systems"
+    lesson: GK-005
+    prompt: "In flight, the ammeter shows a steady discharge and the low-voltage light comes on. The most likely cause is:"
+    choices:
+      A: "The battery is being overcharged"
+      B: "One magneto has failed"
+      C: "The alternator has stopped charging and the battery is supplying all electrical loads"
+      D: "The vacuum pump has failed"
+    answer: C
+    explanation: "A discharge reading means current is flowing out of the battery, so the alternator is no longer carrying the load. The battery will run down."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0067
+    area: "Electrical, vacuum and oxygen systems"
+    lesson: GK-005
+    prompt: "After an alternator failure that cannot be reset, the pilot should:"
+    choices:
+      A: "Continue normally; the battery will recharge from the magnetos"
+      B: "Switch to one magneto to reduce the electrical load"
+      C: "Turn off non-essential electrical equipment and plan to land as soon as practical"
+      D: "Increase engine RPM to restore charging"
+    answer: C
+    explanation: "The battery has a limited capacity. Shedding loads stretches the time available for radios and essential equipment while the pilot heads for a landing. The engine keeps running on its magnetos."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0068
+    area: "Electrical, vacuum and oxygen systems"
+    lesson: GK-005
+    prompt: "A circuit breaker pops in flight. The generally accepted practice is to:"
+    choices:
+      A: "Reset it repeatedly until it holds"
+      B: "Hold it in by hand until landing"
+      C: "Replace it with a higher-rated breaker in flight"
+      D: "Wait a short time and reset it once; if it trips again, leave it out"
+    answer: D
+    explanation: "A breaker trips to protect the wiring from overheating. One reset is reasonable; a second trip points to a real fault, and forcing it can start an electrical fire."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0069
+    area: "Electrical, vacuum and oxygen systems"
+    lesson: GK-005
+    prompt: "In most light aeroplanes, the split master switch controls:"
+    choices:
+      A: "The left and right magnetos"
+      B: "The avionics and the starter only"
+      C: "The fuel pump and the landing light"
+      D: "The battery side and the alternator field side"
+    answer: D
+    explanation: "The battery side connects the battery to the electrical bus, and the alternator side energizes the alternator field. The magnetos are on a separate ignition switch."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0070
+    area: "Electrical, vacuum and oxygen systems"
+    lesson: GK-005
+    prompt: "Smoke and the smell of burning insulation appear in the cockpit. The usual first action, per the POH, is to:"
+    choices:
+      A: "Turn the master switch off"
+      B: "Turn the magnetos off"
+      C: "Open the fuel selector to both tanks"
+      D: "Apply carburettor heat"
+    answer: A
+    explanation: "Removing electrical power stops current flowing to the fault. The engine keeps running on its magnetos. Equipment can then be restored one item at a time if it is needed."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0071
+    area: "Electrical, vacuum and oxygen systems"
+    lesson: GK-005
+    prompt: "A fire in electrical equipment is a Class C fire. The most important property of the extinguishing agent is that it:"
+    choices:
+      A: "Contains a large percentage of water"
+      B: "Produces a visible stream"
+      C: "Does not conduct electricity"
+      D: "Freezes at a low temperature"
+    answer: C
+    explanation: "The TC AIM says that on Class C fires, using a nonconducting agent is of first importance. Water is the agent for Class A fires in ordinary combustibles."
+    source: "TC AIM AIR 1.4.2"
+  - id: GKQ-0072
+    area: "Electrical, vacuum and oxygen systems"
+    lesson: GK-005
+    prompt: "Which hand fire extinguisher type does the TC AIM describe as acceptable for Class A, B and C fires?"
+    choices:
+      A: "Dry chemical using all-purpose monoammonium phosphate"
+      B: "Water"
+      C: "Carbon dioxide"
+      D: "Dry chemical using sodium bicarbonate"
+    answer: A
+    explanation: "Monoammonium phosphate dry chemical is listed as acceptable where the hazard includes Class A as well as B and C. CO2 and sodium bicarbonate are listed for B and C, and water for A."
+    source: "TC AIM AIR 1.4.3"
+  - id: GKQ-0073
+    area: "Electrical, vacuum and oxygen systems"
+    lesson: GK-005
+    prompt: "A light aeroplane has an alternator rather than a generator. A key advantage is that the alternator:"
+    choices:
+      A: "Can start the engine without a battery"
+      B: "Produces useful output even at low engine RPM"
+      C: "Needs no voltage regulator"
+      D: "Keeps working with the master switch off"
+    answer: B
+    explanation: "Alternators give useful output at low RPM, including idle, while older generators often could not charge at low RPM. Most alternators still need some battery voltage to excite the field."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0074
+    area: "Electrical, vacuum and oxygen systems"
+    lesson: GK-005
+    prompt: "After engine start, the starter warning light stays on. This indicates:"
+    choices:
+      A: "The starter is still engaged; shut down the engine to avoid damage"
+      B: "The battery is fully charged"
+      C: "The alternator is supplying normal current"
+      D: "Normal operation for the first few minutes"
+    answer: A
+    explanation: "A starter that stays engaged after the engine is running can be badly damaged and draw large currents. The engine should be shut down."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0075
+    area: "Electrical, vacuum and oxygen systems"
+    lesson: GK-007
+    prompt: "In a typical light training aeroplane, the attitude indicator and heading indicator are driven by:"
+    choices:
+      A: "The pitot-static system"
+      B: "The alternator, through an inverter"
+      C: "The engine-driven vacuum (suction) system"
+      D: "The magnetos"
+    answer: C
+    explanation: "In most light aeroplanes, air drawn through the gyro instruments by the vacuum pump spins the attitude and heading indicator rotors. The turn coordinator is usually electric."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0076
+    area: "Electrical, vacuum and oxygen systems"
+    lesson: GK-007
+    prompt: "In cruise, the suction gauge reads well below the green range. Which instruments become unreliable?"
+    choices:
+      A: "The airspeed indicator and altimeter"
+      B: "The turn coordinator and magnetic compass"
+      C: "The vertical speed indicator only"
+      D: "The attitude indicator and heading indicator"
+    answer: D
+    explanation: "Low suction means the vacuum-driven gyros slow down, so the attitude and heading indicators will gradually become unreliable. The electric turn coordinator, the compass and the pitot-static instruments are not affected."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0077
+    area: "Electrical, vacuum and oxygen systems"
+    lesson: GK-007
+    prompt: "Why is the turn coordinator in many light aeroplanes electrically powered while the attitude indicator is vacuum powered?"
+    choices:
+      A: "Because the turn coordinator needs more power than a vacuum system can supply"
+      B: "Because electric gyros do not precess"
+      C: "To save weight"
+      D: "So that a single power-source failure does not take out all the gyro instruments"
+    answer: D
+    explanation: "Using two different power sources gives redundancy: if the vacuum pump fails, the electric turn coordinator still works, and the reverse."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0078
+    area: "Electrical, vacuum and oxygen systems"
+    lesson: GK-015
+    prompt: "Under the CARs, crew members of an unpressurized aircraft must use supplemental oxygen when cabin-pressure-altitude is above 10 000 ft ASL but not above 13 000 ft ASL for any part of the flight at those altitudes lasting more than:"
+    choices:
+      A: "15 minutes"
+      B: "60 minutes"
+      C: "30 minutes"
+      D: "2 hours"
+    answer: C
+    explanation: "CAR 605.32(1) requires each crew member to wear a mask and use oxygen for any part of the flight between 10 000 and 13 000 ft cabin altitude that lasts more than 30 minutes."
+    source: "CAR 605.32(1)"
+  - id: GKQ-0079
+    area: "Electrical, vacuum and oxygen systems"
+    lesson: GK-015
+    prompt: "Above what cabin-pressure-altitude must every person on board wear an oxygen mask and use supplemental oxygen for the whole time at that altitude?"
+    choices:
+      A: "13 000 ft ASL"
+      B: "10 000 ft ASL"
+      C: "12 500 ft ASL"
+      D: "15 000 ft ASL"
+    answer: A
+    explanation: "CAR 605.32(2) applies above 13 000 ft cabin altitude to everyone on board. The 12 500 ft and 15 000 ft figures come from the US rules."
+    source: "CAR 605.32(2)"
+  - id: GKQ-0080
+    area: "Electrical, vacuum and oxygen systems"
+    lesson: GK-015
+    prompt: "A pilot plans a 20-minute crossing of a ridge at 11 500 ft ASL in an unpressurized aeroplane, then a descent below 10 000 ft. Under CAR 605.32, supplemental oxygen for the crew is:"
+    choices:
+      A: "Required for the whole flight"
+      B: "Required for passengers only"
+      C: "Required because the flight goes above 10 000 ft"
+      D: "Not required by that section, because the time above 10 000 ft is not more than 30 minutes"
+    answer: D
+    explanation: "Between 10 000 and 13 000 ft cabin altitude, crew oxygen is required only for any part of the flight there that exceeds 30 minutes. The TC AIM still recommends oxygen above 10 000 ft to avoid hypoxia."
+    source: "CAR 605.32(1); TC AIM AIR 3.2.1"
+  - id: GKQ-0081
+    area: "Electrical, vacuum and oxygen systems"
+    lesson: GK-015
+    prompt: "Before a flight in an unpressurized aeroplane where passengers may need oxygen, the PIC must brief them on:"
+    choices:
+      A: "How to calculate their oxygen duration"
+      B: "The symptoms of decompression sickness"
+      C: "The location and means of operation of the oxygen equipment"
+      D: "Nothing; oxygen briefings are needed only in pressurized aircraft"
+    answer: C
+    explanation: "CAR 602.89(1)(e) requires a pre-takeoff briefing on the location and use of oxygen equipment when the aircraft is unpressurized and passengers may need oxygen."
+    source: "CAR 602.89(1)(e)"
+  - id: GKQ-0082
+    area: "Electrical, vacuum and oxygen systems"
+    lesson: GK-005
+    prompt: "Shortly after engine start, the ammeter shows a noticeable charge, which slowly decreases over the next few minutes. This is:"
+    choices:
+      A: "Normal; the alternator is recharging the battery after the start"
+      B: "A sign of alternator failure"
+      C: "A sign that the battery is discharging"
+      D: "A sign that the starter is still engaged and the engine must be shut down at once"
+    answer: A
+    explanation: "Starting draws heavily on the battery, so the alternator recharges it at a high rate at first. The charge rate tapers off as the battery recovers."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0083
+    area: "Electrical, vacuum and oxygen systems"
+    lesson: GK-005
+    prompt: "Most light aircraft alternators need some battery voltage to energize their field. As a result, with a completely dead battery:"
+    choices:
+      A: "The alternator will charge the battery normally once the engine runs"
+      B: "The magnetos will not work"
+      C: "The alternator may not come on line even after the engine is started by other means"
+      D: "The engine cannot be started by hand-propping"
+    answer: C
+    explanation: "Without field current from the battery, the alternator may produce no output. Starting with a dead battery is a POH and maintenance matter, not something to fix by hand-propping."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0084
+    area: "Electrical, vacuum and oxygen systems"
+    lesson: GK-005
+    prompt: "In flight, the alternator suddenly goes off line and a high-voltage warning comes on. The most likely cause is:"
+    choices:
+      A: "A magneto has failed"
+      B: "Overvoltage protection has tripped the alternator because of a voltage regulator fault"
+      C: "The vacuum pump has failed"
+      D: "The battery is fully charged"
+    answer: B
+    explanation: "An overvoltage relay protects the electrical equipment by taking a faulty, over-charging alternator off line. The battery then carries the load, so the pilot sheds non-essential equipment per the POH."
+    source: "TP 1102 (Flight Training Manual)"
+  - id: GKQ-0085
+    area: "Electrical, vacuum and oxygen systems"
+    lesson: GK-007
+    prompt: "On some older light aircraft, the gyro instruments are driven by a venturi tube mounted outside the fuselage. A drawback of this system is that:"
+    choices:
+      A: "It gives no suction until the aeroplane is moving fast enough, and it can be blocked by ice"
+      B: "It needs a large battery"
+      C: "It works only with the engine at full power"
+      D: "It also powers the airspeed indicator"
+    answer: A
+    explanation: "A venturi needs airflow to create suction, so the gyros are not up to speed until after takeoff, and ice on the venturi can stop them. Engine-driven vacuum pumps avoid these problems."
+    source: "TP 1102 (Flight Training Manual)"
