@@ -6,7 +6,7 @@ slug: vfr-weather-minimums
 title: "VFR Weather Minimums"
 duration_min: 20
 status: complete
-audio: https://media.suprun.workers.dev/ppl/lessons/air-law/003-vfr-weather-minimums.m4a
+audio: https://media.suprun.workers.dev/ppl/lessons/air-law/003-vfr-weather-minimums.m4a?v=2
 visual: /visuals/al003-vfr-weather-minimums.html
 sources:
   - CARs 602.114-602.117

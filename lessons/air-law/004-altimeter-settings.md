@@ -6,7 +6,7 @@ slug: altimeter-settings
 title: "Altimeter Settings"
 duration_min: 20
 status: published
-audio: https://media.suprun.workers.dev/ppl/lessons/air-law/004-altimeter-settings.m4a
+audio: https://media.suprun.workers.dev/ppl/lessons/air-law/004-altimeter-settings.m4a?v=2
 visual: /visuals/al004-altimeter-settings.html
 sources:
   - CARs 602.35

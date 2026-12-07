@@ -37,15 +37,10 @@ const RERECORD_NOTE =
  * rule that is wrong, so it is withheld until re-recorded (docs/EXAM-READINESS-REVIEW-2026-12.md).
  */
 const AUDIO_OUTDATED: string[] = [
-  // Air Law: FAA rules and wrong CAR figures corrected 2026-12-06.
-  'AL-001', 'AL-002', 'AL-003', 'AL-004', 'AL-005', 'AL-006', 'AL-007', 'AL-008', 'AL-009',
-  'AL-010', 'AL-011', 'AL-012', 'AL-014', 'AL-015', 'AL-016', 'AL-017', 'AL-018',
-  // Navigation and General Knowledge, corrected 2026-12-06.
-  'NAV-001', 'NAV-003', 'NAV-005', 'NAV-007', 'NAV-008', 'NAV-010', 'NAV-011', 'NAV-012',
-  'NAV-013', 'NAV-014',
+  // Re-recording in progress after the 2026-12-06 corrections; remove ids as each new file
+  // is published (docs/audio-standards.md, "Re-recording after a content correction").
   'GK-002', 'GK-003', 'GK-004', 'GK-006', 'GK-007', 'GK-008', 'GK-010', 'GK-011', 'GK-012',
   'GK-014',
-  // Meteorology and radio (ROC-A), corrected 2026-12-06.
   'MET-001', 'MET-002', 'MET-003', 'MET-004', 'MET-005', 'MET-006', 'MET-007', 'MET-008',
   'MET-009', 'MET-010', 'MET-011', 'MET-012', 'MET-014',
   'ROC-001', 'ROC-002', 'ROC-003', 'ROC-004', 'ROC-005', 'ROC-006', 'ROC-007', 'ROC-008',

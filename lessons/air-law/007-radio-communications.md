@@ -6,7 +6,7 @@ slug: radio-communications
 title: "Radio Communications"
 duration_min: 20
 status: published
-audio: https://media.suprun.workers.dev/ppl/lessons/air-law/007-radio-communications.m4a
+audio: https://media.suprun.workers.dev/ppl/lessons/air-law/007-radio-communications.m4a?v=2
 visual: /visuals/al007-radio-communications.html
 sources:
   - CARs 602.31

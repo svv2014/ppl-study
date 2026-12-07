@@ -6,7 +6,7 @@ slug: atc-services-clearances
 title: "ATC Services and Clearances"
 duration_min: 20
 status: published
-audio: https://media.suprun.workers.dev/ppl/lessons/air-law/008-atc-services-clearances.m4a
+audio: https://media.suprun.workers.dev/ppl/lessons/air-law/008-atc-services-clearances.m4a?v=2
 visual: /visuals/al008-atc-services-clearances.html
 sources:
   - CARs 601.05-601.09

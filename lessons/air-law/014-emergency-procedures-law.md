@@ -6,7 +6,7 @@ slug: emergency-procedures-law
 title: "Emergency Procedures (Legal) — Distress and Urgency"
 duration_min: 20
 status: complete
-audio: https://media.suprun.workers.dev/ppl/lessons/air-law/014-emergency-procedures-law.m4a
+audio: https://media.suprun.workers.dev/ppl/lessons/air-law/014-emergency-procedures-law.m4a?v=2
 visual: /visuals/al014-emergency-procedures-law.html
 sources:
   - CAR 602.01.3

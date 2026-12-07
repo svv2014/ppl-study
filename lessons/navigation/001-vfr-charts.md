@@ -6,7 +6,7 @@ slug: vfr-charts
 title: "VFR Aeronautical Charts — Reading the Map"
 duration_min: 20
 status: complete
-audio: https://media.suprun.workers.dev/ppl/lessons/navigation/001-vfr-charts.m4a
+audio: https://media.suprun.workers.dev/ppl/lessons/navigation/001-vfr-charts.m4a?v=2
 visual: /visuals/nav001-vfr-charts.html
 sources:
   - TP 12880E
@@ -109,7 +109,7 @@ The chart uses colours and contour lines to show terrain. Brown and green tones 
 
 Aerodromes on VNCs are shown with symbols that depend on their type — land aerodromes, heliports and water aerodromes each have their own. The legend printed on every VNC sheet explains each symbol; learn them from a current chart rather than from memory aids.
 
-Next to each aerodrome symbol you'll see a text block. It typically shows the airport's elevation in feet, the length of the longest runway, and a frequency — usually the CTAF (Common Traffic Advisory Frequency) or the tower frequency.
+Next to each aerodrome symbol you'll see a text block. It typically shows the airport's elevation in feet, the length of the longest runway, and a frequency — the tower frequency, or at an uncontrolled aerodrome its MF or ATF (mandatory or aerodrome traffic frequency). The Canada Flight Supplement has the full details.
 
 ---
 

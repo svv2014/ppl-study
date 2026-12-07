@@ -75,3 +75,21 @@ The script:
 **2026-04-21 cutoff — narration-extraction backfill:** Audio generated before 2026-04-21 was produced from the full lesson body, not the `## Narration Script` section. All 15 lessons existing on that date (AL-001 through AL-013, NAV-001, NAV-002) were regenerated with narration-only extraction as part of issue #141. Their `audio:` fields were nulled and re-set during that backfill. Any audio URL already present for these lessons after 2026-04-21 is considered authoritative under the narration-extraction standard.
 
 To force regeneration of a lesson that already has an audio URL, delete or null out the `audio:` field before running the script.
+
+## Re-recording after a content correction
+
+When a lesson's text is corrected and its old narration states something wrong:
+
+1. While the new recording is pending, list the lesson id in `AUDIO_OUTDATED`
+   (`web-app/src/lib/lesson-loader.ts`) so the web app withholds the old audio.
+2. Null the `audio:` field (idempotency rule above) and run `scripts/generate-lesson-audio.sh`.
+   It overwrites the same R2 key.
+3. Append a version query to the frontmatter URL, e.g. `…/003-vfr-weather-minimums.m4a?v=2`
+   (next re-record: `?v=3`). The worker ignores the query, but browsers have the old file
+   cached for a year under the bare URL; the query makes them fetch the new one.
+4. Check the published file: it plays at its URL and its length fits the script (roughly
+   2.5–5 words per second at speed 1.1; a full lesson is never under a minute).
+5. Update `web-app/src/data/narration-seconds.json`, remove the id from `AUDIO_OUTDATED`.
+
+The December 2026 batch (60 lessons) was done this way; see
+`docs/EXAM-READINESS-REVIEW-2026-12.md`.

@@ -6,7 +6,7 @@ slug: airspace-classifications
 title: "Canadian Airspace Classifications"
 duration_min: 20
 status: complete
-audio: https://media.suprun.workers.dev/ppl/lessons/air-law/001-airspace-classifications.m4a
+audio: https://media.suprun.workers.dev/ppl/lessons/air-law/001-airspace-classifications.m4a?v=2
 visual: /visuals/al001-airspace-classifications.html
 sources:
   - CARs 601.01–601.09

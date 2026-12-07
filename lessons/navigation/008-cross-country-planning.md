@@ -6,7 +6,7 @@ slug: cross-country-planning
 title: "Cross-Country Planning"
 duration_min: 20
 status: complete
-audio: https://media.suprun.workers.dev/ppl/lessons/navigation/008-cross-country-planning.m4a
+audio: https://media.suprun.workers.dev/ppl/lessons/navigation/008-cross-country-planning.m4a?v=2
 visual: /visuals/nav008-cross-country-planning.html
 sources:
   - TP 12880E
@@ -89,7 +89,7 @@ The Transport Canada written exam tests whether you know the planning process. Y
 
 Open your VFR Navigation Chart (VNC) and identify:
 
-- **Departure aerodrome** — note its CTAF or tower frequency
+- **Departure aerodrome** — note its tower, MF or ATF frequency (from the Canada Flight Supplement)
 - **Destination aerodrome** — note its frequency and elevation
 - **Alternate aerodrome** (optional for VFR but wise to identify)
 - **Route** — draw a straight line or a series of legs that avoid controlled airspace you don't need
