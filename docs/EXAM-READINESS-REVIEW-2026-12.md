@@ -174,3 +174,16 @@ Effort: S < 1 h, M 1–3 h, L > 3 h. "Now" = done in this round.
   recovery wording (no Canadian source found); Super Heavy "(S)" letter; Oshawa used as a
   tower + ground example; Standard 625 Appendix B wording; current ISED radio-licence policy
   for international flights; CPL/ATPL hours removed from AL-012 pending a check.
+
+## Follow-up, 2026-12-07 (Vadim approved both recommendations)
+
+- **Question bank shipped:** 1,259 original questions in `question-bank/` — Air Law 300,
+  Navigation 309, Meteorology 337, General Knowledge 313 — each cited and explained, each
+  subject independently fact-checked before shipping (0 rejected; 61 fixed in total). The
+  mock exam draws Air Law 20 / Navigation 20 / Meteorology 30 / General Knowledge 30 from the
+  bank plus lesson questions. Items that could not be confirmed are listed in
+  `docs/question-bank-human-check.md` and are not in the bank.
+- **Narration re-recorded** for the 60 withheld lessons (same voice and settings), shipped
+  subject by subject; see `docs/audio-standards.md` for the procedure.
+- PPL-A track now lists only the four PPAER subjects (P2 item 24 done). Lesson pages hide the
+  production header (item 23 done, web only).
