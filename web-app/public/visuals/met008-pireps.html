@@ -33,7 +33,7 @@
   <style>.container{padding-top:56px!important;}@media(max-width:480px){.container{padding-top:60px!important;}}</style>
 <div class="container">
   <h1>MET-008 — PIREPs &amp; Advisories</h1>
-  <p class="subtitle">Transport Canada · TP 12880E · AIM MET 3.8 · Pilot Reports in the NAV CANADA network</p>
+  <p class="subtitle">Transport Canada · TP 12880E · TC AIM MET 2, 5, 6 · Pilot Reports in the NAV CANADA network</p>
 
   <div class="section-title" style="margin-top: 0;">Annotated PIREP</div>
   <div class="pirep-sample">
@@ -52,7 +52,7 @@
   <table>
     <thead><tr><th>Field</th><th>Meaning</th></tr></thead>
     <tbody>
-      <tr><td><code>UA</code> / <code>UUA</code></td><td>UA = routine report; UUA = <strong>urgent</strong> (SEV TURB, SEV ICE, LLWS, volcanic ash, tornadoes).</td></tr>
+      <tr><td><code>UA</code> / <code>UUA</code></td><td>UA = routine report; UUA = <strong>urgent</strong> — conditions that are an immediate hazard for all aviation users.</td></tr>
       <tr><td><code>/OV YYZ 090025</code></td><td>Over a point: 25 NM on the 090° bearing from YYZ.</td></tr>
       <tr><td><code>/TM 1745</code></td><td>Time of report — 1745 UTC.</td></tr>
       <tr><td><code>/FL080</code></td><td>Flight level 080 (8,000 ft). <code>DURC</code> = during climb, <code>DURD</code> = during descent.</td></tr>
@@ -80,12 +80,7 @@
     <div class="int-card sev">
       <div class="int-code">SEV</div>
       <div class="int-name">Severe</div>
-      <div class="int-eff">Large, abrupt changes in attitude/altitude; momentary loss of control. <strong>UUA</strong>.</div>
-    </div>
-    <div class="int-card ext">
-      <div class="int-code">EXTRM</div>
-      <div class="int-name">Extreme</div>
-      <div class="int-eff">Aircraft violently tossed; practically impossible to control; structural damage possible.</div>
+      <div class="int-eff">Large, abrupt changes in altitude/attitude; large airspeed changes; aircraft may be momentarily out of control (TC AIM MET 2.2.2).</div>
     </div>
   </div>
 
@@ -117,21 +112,21 @@
   <div class="advisory-grid">
     <div class="adv-card">
       <h3>SIGMET</h3>
-      <p>Hazards affecting all aircraft: severe/extreme turb, severe icing, widespread TS, volcanic ash, heavy squall lines, severe mountain waves. Valid ≤ 4 hr.</p>
+      <p>Frequent or squall-line TS, severe turbulence, severe icing (incl. FZRA), severe mountain wave, LLWS, heavy dust/sand storm, volcanic ash, tropical cyclone, radioactive cloud. Valid 4 hr (6 hr for volcanic ash and tropical cyclone). TC AIM MET 6.2, 6.6.</p>
     </div>
     <div class="adv-card">
       <h3>AIRMET</h3>
-      <p>Hazards to light aircraft: moderate turb, moderate icing, extensive surface winds ≥ 20 kt, vis &lt; 3 SM over wide areas, mountain obscuration. Valid ≤ 6 hr.</p>
+      <p>Weather not already in the GFA, below SIGMET level: widespread surface wind &gt; 30 kt, vis &lt; 3 SM or BKN/OVC &lt; 1,000 ft AGL over wide areas, isolated/occasional TS, TCU, moderate turbulence, icing or mountain wave. Valid 4 hr. TC AIM MET 5.2, 5.6.</p>
     </div>
     <div class="adv-card">
       <h3>Urgent PIREP (UUA)</h3>
-      <p>Triggered by: tornado / funnel cloud, hail ≥ ¾ in, severe turbulence, severe icing, LLWS, volcanic ash, any condition beyond forecast.</p>
+      <p>Issued for atmospheric conditions that are an immediate hazard for all aviation users. PIREPs of hazardous conditions may trigger a SIGMET. TC AIM MET 2.1.</p>
     </div>
   </div>
 
   <div class="memory-hook">
     <span class="badge">EXAM HOOK</span><br>
-    PIREPs are the <strong>only real-time, in-cloud truth</strong> you have — forecasts lag. File one whenever conditions differ from the forecast. <strong>UUA</strong> triggers: severe turb/ice, LLWS, tornado/funnel, hail ≥ ¾ in, volcanic ash. <strong>SIGMETs</strong> amend the GFA for hazards threatening all aircraft; <strong>AIRMETs</strong> target light aircraft.
+    PIREPs are the <strong>only real-time, in-cloud truth</strong> you have — forecasts lag. File one whenever conditions differ from the forecast. After landing, a toll-free call to a FIC still gets it out. <strong>SIGMETs</strong> and <strong>AIRMETs</strong> both amend the GFA.
   </div>
 </div>
 </body>

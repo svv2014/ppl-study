@@ -10,7 +10,7 @@ audio: https://media.suprun.workers.dev/ppl/lessons/meteorology/004-fog-types.m4
 visual: /visuals/met004-fog-types.html
 sources:
   - TP 12880E Chapter 8
-  - AIM MET 1.7
+  - TC AIM MET 8.2
 questions:
   - id: q1
     prompt: "Radiation fog is most likely to form under which set of conditions?"
@@ -47,7 +47,7 @@ questions:
       C: "Warm air advects over a mountain range and descends on the lee side"
       D: "Moisture evaporates from the ground after rainfall and condenses at low levels"
     answer: B
-    explanation: "Upslope fog (orographic fog) forms when moist air is forced up terrain (hills, mountains, or a plateau) and cools adiabatically until it reaches its dewpoint. Common on the windward slopes of the Prairies as air flows eastward onto the plains from higher terrain. Source: TP 12880E Chapter 8."
+    explanation: "Upslope fog (orographic fog) forms when moist air is forced up terrain (hills, mountains, or a plateau) and cools adiabatically until it reaches its dewpoint. On the Prairies it happens when moist easterly air flows westward up the long, gentle slope toward the Rockies. Source: TP 12880E Chapter 8."
   - id: q5
     prompt: "Radiation fog typically dissipates in the morning because:"
     choices:
@@ -59,12 +59,12 @@ questions:
     explanation: "After sunrise, solar radiation heats the ground, which in turn warms the bottom of the fog layer. The fog 'burns off' from the ground upward as the temperature rises above the dewpoint. The process typically takes 1–3 hours after sunrise, depending on sun angle and humidity. Overcast skies can prevent dissipation for most of the day. Source: TP 12880E Chapter 8."
 ---
 
-# Lesson MET-009: Fog
+# Lesson MET-004: Fog
 
 **Section:** Meteorology  
-**Lesson number:** 009  
+**Lesson number:** 004  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 8, AIM MET 1.7
+**Source:** TP 12880E Chapter 8, TC AIM MET 8.2
 
 ---
 
@@ -76,7 +76,7 @@ Fog is among the most common weather hazards for general aviation in Canada. It 
 
 **What Is Fog**
 
-Fog is simply a cloud whose base is at the surface, reducing visibility to less than 1 statute mile (1.6 km). When the reduced visibility is 1 to 6 statute miles, it is called **mist** (or haze if dry particles are the cause). The distinction matters in weather reports: METAR codes `FG` for fog (visibility < 1 SM), and `BR` for mist (1–6 SM visibility).
+Fog is simply a cloud whose base is at the surface. In Canadian METARs, `FG` (fog) is reported when the visibility is less than 5/8 statute mile. When the visibility is 5/8 SM or more, up to 6 SM, the same water-droplet obstruction is reported as `BR`, **mist**. If dry particles are the cause, it is haze, `HZ` (TC AIM MET 8.2).
 
 The physical process is the same as cloud formation: air is cooled to its dewpoint (or moisture is added until saturation). The difference is location — fog is at the surface.
 
@@ -135,8 +135,8 @@ Key indicators that fog may develop overnight:
 If the spread is 2°C or less at sunset with clear skies and calm winds, radiation fog is virtually certain.
 
 In METARs, fog is coded:
-- `FG` — Fog (visibility < 1 SM)
-- `MIFG` — Shallow fog (surface-based, tops < 6 feet — aircraft can often see above it)
+- `FG` — Fog (visibility < 5/8 SM)
+- `MIFG` — Shallow fog (a thin surface layer — you can often see over it)
 - `BCFG` — Patchy fog
 - `FZFG` — Freezing fog (fog at or below 0°C, deposits rime ice on aircraft)
 
@@ -158,7 +158,7 @@ VFR pilots cannot fly in fog — it immediately reduces visibility below VFR min
 
 ## Key Points
 
-- Fog = cloud with base at the surface, visibility < 1 SM; Mist (`BR`) = 1–6 SM
+- Fog (`FG`) = visibility < 5/8 SM; Mist (`BR`) = 5/8 SM up to 6 SM (TC AIM MET 8.2)
 - **Radiation fog**: clear sky, calm winds, high humidity, long night — dissipates from **bottom up** after sunrise
 - **Advection fog**: warm moist air over cold surface — can persist in moderate winds through daytime
 - **Steam fog**: cold air over warm water — shallow, over water only
@@ -168,4 +168,4 @@ VFR pilots cannot fly in fog — it immediately reduces visibility below VFR min
 
 ---
 
-*End of Lesson MET-009.*
+*End of Lesson MET-004.*

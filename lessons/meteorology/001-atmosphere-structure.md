@@ -10,7 +10,7 @@ audio: https://media.suprun.workers.dev/ppl/lessons/meteorology/001-atmosphere-s
 visual: /visuals/met001-atmosphere-structure.html
 sources:
   - TP 12880E Chapter 8
-  - AIM MET 1.0
+  - CARs 605.32
 questions:
   - id: q1
     prompt: "The layer of the atmosphere in which most weather occurs and in which VFR pilots operate is the:"
@@ -47,7 +47,7 @@ questions:
       C: "Oxygen levels drop to zero above this altitude"
       D: "All winds above the tropopause flow from west to east without variation"
     answer: B
-    explanation: "At the tropopause the temperature stops decreasing with altitude and begins to stabilize or increase slightly. This inversion acts as a cap that confines most weather (including thunderstorm tops) to the troposphere. The height of the tropopause varies from roughly 25,000 ft at the poles to 55,000 ft over the tropics. Source: TP 12880E Chapter 8, AIM MET 1.1."
+    explanation: "At the tropopause the temperature stops decreasing with altitude and begins to stabilize or increase slightly. This inversion acts as a cap that confines most weather (including thunderstorm tops) to the troposphere. The height of the tropopause varies from roughly 25,000 ft at the poles to 55,000 ft over the tropics. Source: TP 12880E Chapter 8."
   - id: q5
     prompt: "Atmospheric pressure decreases with altitude because:"
     choices:
@@ -64,7 +64,7 @@ questions:
 **Section:** Meteorology  
 **Lesson number:** 001  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 8, AIM MET 1.0
+**Source:** TP 12880E Chapter 8, CARs 605.32
 
 ---
 
@@ -110,7 +110,7 @@ This is directly relevant to your altimeter, which is essentially a pressure gau
 
 **Composition of the Atmosphere**
 
-Air is approximately 78% nitrogen, 21% oxygen, and 1% argon and other trace gases. The oxygen fraction stays roughly constant up through the useful range of general aviation operations. What changes with altitude is the pressure — there are fewer molecules per cubic metre of air at altitude, so even though the percentage of oxygen is the same, each breath delivers less oxygen. This leads to hypoxia at higher altitudes. For unpressurized piston aircraft, supplemental oxygen is required above 13,000 feet ASL for prolonged flight under CARs.
+Air is approximately 78% nitrogen, 21% oxygen, and 1% argon and other trace gases. The oxygen fraction stays roughly constant up through the useful range of general aviation operations. What changes with altitude is the pressure — there are fewer molecules per cubic metre of air at altitude, so even though the percentage of oxygen is the same, each breath delivers less oxygen. This leads to hypoxia at higher altitudes. CAR 605.32 sets the oxygen rules: at cabin-pressure altitudes above 10,000 feet and up to 13,000 feet ASL, each crew member must use supplemental oxygen for any part of the flight longer than 30 minutes; above 13,000 feet ASL, everyone on board must use it for the whole time spent there.
 
 ---
 
@@ -127,7 +127,7 @@ Exam questions on the atmosphere test whether you know the ISA values, the stand
 - ISA sea-level values: **15°C**, **1013.25 hPa (29.92 inHg)**
 - The **tropopause** caps weather systems — thunderstorm tops anvil out at this boundary
 - Atmospheric **pressure decreases with altitude** — the altimeter is a pressure instrument
-- Air composition is ~78% N₂, ~21% O₂; hypoxia risk increases above 13,000 feet ASL (CARs 605.31)
+- Air composition is ~78% N₂, ~21% O₂; supplemental oxygen: crew above 10,000 ft ASL for more than 30 minutes, everyone above 13,000 ft ASL (CAR 605.32)
 
 ---
 

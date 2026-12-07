@@ -10,17 +10,18 @@ audio: https://media.suprun.workers.dev/ppl/lessons/meteorology/002-temp-pressur
 visual: /visuals/met002-temp-pressure-humidity.html
 sources:
   - TP 12880E Chapter 8
-  - AIM MET 1.0
+  - CARs 602.35–602.37
+  - TC AIM RAC 9.17.1
 questions:
   - id: q1
-    prompt: "If the outside air temperature (OAT) at 6,000 feet ASL is –3°C, and the ISA temperature at that altitude is –3°C, the atmosphere at that level is:"
+    prompt: "If the outside air temperature (OAT) at 6,000 feet ASL is +3°C, the atmosphere at that level is:"
     choices:
-      A: "Warmer than ISA by 3°C"
-      B: "Colder than ISA by 3°C"
+      A: "Warmer than ISA by 6°C"
+      B: "Colder than ISA by 6°C"
       C: "Exactly ISA standard"
       D: "Unstable"
     answer: C
-    explanation: "ISA temperature at 6,000 feet = 15°C – (2°C × 6) = 3°C. Wait — the question states OAT is –3°C and ISA is –3°C, so they match: the atmosphere is at standard ISA conditions. To compute ISA at any altitude: start at 15°C at sea level and subtract 2°C per 1,000 feet. Source: TP 12880E Chapter 8."
+    explanation: "ISA temperature at 6,000 feet = 15°C – (2°C × 6) = +3°C. An OAT of +3°C matches it exactly, so the air at that level is at ISA standard. To compute ISA at any altitude: start at 15°C at sea level and subtract 2°C per 1,000 feet. Source: TP 12880E Chapter 8."
   - id: q2
     prompt: "A high-pressure system (anticyclone) in the Northern Hemisphere produces surface winds that flow:"
     choices:
@@ -38,7 +39,7 @@ questions:
       C: "The altimeter is set to standard pressure regardless of local conditions"
       D: "The altimeter reads height above the tropopause"
     answer: B
-    explanation: "QNH is the local altimeter setting corrected to sea level. When QNH is set, the altimeter reads the aircraft's altitude above mean sea level (AMSL). On the ground at the reporting station, it will indicate the aerodrome elevation. Standard pressure (29.92 / 1013.25 hPa) is used above the transition altitude for pressure altitude. Source: TP 12880E Chapter 8, CARs 605.14."
+    explanation: "QNH is the local altimeter setting corrected to sea level. When QNH is set, the altimeter reads the aircraft's altitude above mean sea level (AMSL). On the ground at the reporting station, it will indicate the aerodrome elevation. Standard pressure (29.92 inHg / 1013.2 hPa) is set only in the standard pressure region. Source: TP 12880E Chapter 8, CARs 602.35–602.37."
   - id: q4
     prompt: "A trough of low pressure is associated with:"
     choices:
@@ -64,7 +65,7 @@ questions:
 **Section:** Meteorology  
 **Lesson number:** 002  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 8, AIM MET 1.0
+**Source:** TP 12880E Chapter 8, CARs 602.35–602.37, TC AIM RAC 9.17.1
 
 ---
 
@@ -124,9 +125,9 @@ There are three altimeter setting types:
 
 - **QFE** — The actual pressure at the aerodrome. When set to QFE, the altimeter reads zero on the runway. Rarely used in Canada.
 
-- **Standard (1013.25 hPa / 29.92 inHg)** — Used above the transition altitude (18,000 feet ASL in Canada). Above this level, all aircraft use standard pressure so that relative altitudes are consistent regardless of local pressure variations. Altimeter readings in standard are called "flight levels" (FL180 = 18,000 feet on standard).
+- **Standard (1013.2 hPa / 29.92 inHg)** — Used in the standard pressure region (at and above 18,000 feet ASL in southern Canada; CARs 602.36–602.37). Above this level, all aircraft use standard pressure so that relative altitudes are consistent regardless of local pressure variations. Altimeter readings in standard are called "flight levels" (FL180 = 18,000 feet on standard).
 
-**Cold temperature correction:** In cold weather, the altimeter over-reads — the aircraft is lower than indicated. This is because cold air is denser than ISA, so the pressure levels are compressed closer to the ground. In Canada, ATC provides cold temperature corrections at certain airports when temperatures are very low. This is a Canadian exam topic.
+**Cold temperature correction:** In cold weather, the altimeter over-reads — the aircraft is lower than indicated. This is because cold air is denser than ISA, so the pressure levels are compressed closer to the ground. In Canada, the pilot is the one who applies cold temperature corrections to published minimum IFR altitudes, using the correction table in TC AIM RAC 9.17.1. This is a Canadian exam topic.
 
 ---
 
@@ -137,7 +138,7 @@ There are three altimeter setting types:
 - **Low-pressure** = rising air, counterclockwise inflow (Northern Hemisphere), unsettled weather
 - **Isobars** connect points of equal sea-level pressure; closely-spaced = strong winds
 - **QNH** is the standard Canadian altimeter setting; reads AMSL altitude
-- In **cold temperatures**, the altimeter over-reads — actual altitude is lower than indicated (Source: TP 12880E Chapter 8, CARs 605.14)
+- In **cold temperatures**, the altimeter over-reads — actual altitude is lower than indicated (Source: TP 12880E Chapter 8, TC AIM RAC 9.17.1)
 
 ---
 

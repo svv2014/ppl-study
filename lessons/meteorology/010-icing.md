@@ -10,17 +10,18 @@ audio: https://media.suprun.workers.dev/ppl/lessons/meteorology/010-icing.m4a
 visual: /visuals/met010-icing.html
 sources:
   - TP 12880E Chapter 8
-  - AIM MET 1.6
+  - TC AIM MET 2.4
+  - CARs 602.11, 605.30
 questions:
   - id: q1
-    prompt: "The temperature range most conducive to structural icing is:"
+    prompt: "Structural icing from supercooled water droplets can occur in cloud at temperatures from:"
     choices:
       A: "0°C to –10°C"
       B: "0°C to –40°C"
       C: "–20°C to –40°C"
       D: "–40°C to –60°C"
     answer: B
-    explanation: "Structural icing can occur in any cloud containing supercooled liquid water. This condition exists from 0°C down to approximately –40°C, where droplets spontaneously freeze (homogeneous nucleation). The most severe icing, with the highest liquid water content, typically occurs between 0°C and –20°C. Below –40°C, clouds are composed almost entirely of ice crystals, which generally do not adhere to airframes. Source: TP 12880E Chapter 8, AIM MET 1.6."
+    explanation: "Structural icing can occur in any cloud containing supercooled liquid water. This condition exists from 0°C down to approximately –40°C, where droplets spontaneously freeze (homogeneous nucleation). The most severe icing, with the highest liquid water content, typically occurs between 0°C and –20°C. Below –40°C, clouds are composed almost entirely of ice crystals, which generally do not adhere to airframes. Source: TP 12880E Chapter 8."
   - id: q2
     prompt: "Rime ice is characterized by:"
     choices:
@@ -29,7 +30,7 @@ questions:
       C: "A transparent glaze that runs back along the chord before freezing"
       D: "A feathery crystalline deposit formed by sublimation on cold surfaces on the ground"
     answer: B
-    explanation: "Rime ice forms when small supercooled droplets freeze instantly on contact with the airframe. The rapid freezing traps air, producing a rough, white, opaque accumulation on leading edges. While less aerodynamically harmful than clear ice, it still disrupts airflow and adds weight. Source: TP 12880E Chapter 8."
+    explanation: "Rime ice is rough, milky, opaque ice formed by the instantaneous freezing of small supercooled water droplets. Clear ice is glossy, clear or translucent ice formed by the slower freezing of large droplets. Source: TC AIM MET 2.4 (Table 2.4)."
   - id: q3
     prompt: "The most hazardous form of structural icing for aircraft performance is:"
     choices:
@@ -59,12 +60,12 @@ questions:
     explanation: "As temperature decreases below about –20°C, the liquid water content of clouds decreases because more droplets have frozen. Below –40°C almost all cloud is ice crystals. If icing is decreasing, it likely means the temperature is dropping and the supercooled liquid water content is lower. Climbing to escape icing may work if a colder, drier layer is above — but descending to warmer temperatures above 0°C is usually more predictable. Source: TP 12880E Chapter 8."
 ---
 
-# Lesson MET-008: Icing
+# Lesson MET-010: Icing
 
 **Section:** Meteorology  
-**Lesson number:** 008  
+**Lesson number:** 010  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 8, AIM MET 1.6
+**Source:** TP 12880E Chapter 8, TC AIM MET 2.4, CARs 602.11, 605.30
 
 ---
 
@@ -110,7 +111,7 @@ Visible moisture is required for significant structural icing. You can fly throu
 - Forms by sublimation — water vapour deposits directly as ice on surfaces that are below 0°C
 - Occurs on the ground overnight, on cold-soaked aircraft arriving from high altitude
 - Feathery, crystalline appearance
-- **Critical point:** Even a thin layer of frost on wings before takeoff must be removed. It disrupts boundary layer airflow over the wing, significantly reducing the coefficient of lift and increasing stall speed. CARs 602.11 prohibits flight takeoff with frost, ice, or snow on critical surfaces.
+- **Critical point:** Even a thin layer of frost on wings before takeoff must be removed. It disrupts boundary layer airflow over the wing, significantly reducing the coefficient of lift and increasing stall speed. CAR 602.11(2) prohibits a takeoff with frost, ice or snow adhering to any critical surface.
 
 ---
 
@@ -125,7 +126,7 @@ Ice accumulation affects every aspect of performance:
 - **Propeller efficiency decreases** — Ice on propeller blades reduces thrust and can cause vibration if asymmetric. Propeller ice shedding can strike the fuselage violently.
 - **Engine induction icing** — Ice can block air inlets, reducing manifold pressure.
 
-**Tailplane stall** is a particularly dangerous form of icing where ice accumulates on the horizontal tail faster than on the wing (the tail has a smaller chord and higher angle of attack relative to the downwash). At a critical point, extending flaps increases downwash on the tail, which combined with the degraded iced surface, causes the tail to stall — manifesting as a sudden pitch-down. Recovery requires reducing flaps and forward pressure. This behaviour is opposite to a normal wing stall recovery.
+**Tailplane stall** is a particularly dangerous form of icing where ice accumulates on the horizontal tail faster than on the wing (the tail has a smaller chord and higher angle of attack relative to the downwash). At a critical point, extending flaps increases downwash on the tail, which combined with the degraded iced surface, causes the tail to stall — manifesting as a sudden pitch-down. Because the tail, not the wing, has stalled, the normal wing-stall reflex of pushing forward makes it worse. The recovery is the opposite: return the flaps to the previous setting and apply back pressure, as your aircraft flight manual directs.
 
 ---
 
@@ -144,18 +145,18 @@ Signs of carb icing in fixed-pitch aircraft: unexplained drop in RPM, rough runn
 **Icing in Weather Forecasts**
 
 Icing conditions are highlighted in:
-- **GFA** (Graphical Forecast for Aviation) — shows icing areas by altitude
-- **AIRMET** (Sierra series) — issued for moderate icing affecting light aircraft
-- **SIGMET** — issued for severe icing
+- **GFA** (Graphic Area Forecast) — shows icing areas by altitude
+- **AIRMET** — issued for moderate icing not already in the GFA (TC AIM MET 5.2)
+- **SIGMET** — issued for severe icing, including severe icing in freezing rain (TC AIM MET 6.2)
 - **PIREPs** — real-time pilot reports; most valuable for icing intensity
 
-**Icing intensity:**
-- **Trace** — Ice detectable, does not require deicing equipment
-- **Light** — Ice accumulates; periodic deicing cycling necessary
-- **Moderate** — Short encounter hazardous; deicing may not keep up
-- **Severe** — Equipment overwhelmed; immediate exit from conditions required
+**Icing intensity** (TC AIM MET 2.4):
+- **Trace** — Ice becomes perceptible; not hazardous unless encountered for over an hour
+- **Light** — May become a problem if flight is prolonged (over an hour)
+- **Moderate** — Even short encounters are potentially hazardous; de-icing/anti-icing equipment or diversion is necessary
+- **Severe** — De-icing/anti-icing equipment fails to control the hazard; immediate diversion is necessary
 
-Aircraft without de-/anti-icing equipment should treat moderate or severe icing forecasts as no-go conditions. Under CARs, only aircraft with appropriate certification may operate in **known icing conditions**.
+The legal rule is CAR 605.30: no one may take off or continue a flight where icing conditions are reported to exist or are forecast along the route, unless the pilot-in-command determines the aircraft is adequately equipped for icing under its type certificate standards, or current weather reports or PIREPs show the icing no longer exists. That applies to **any** reported or forecast icing — not just moderate or severe.
 
 ---
 
@@ -164,11 +165,11 @@ Aircraft without de-/anti-icing equipment should treat moderate or severe icing 
 - Structural icing requires **supercooled liquid water**: temperature range **0°C to –40°C**
 - **Clear (glaze) ice** is most hazardous — from large droplets near 0°C, dense, hard, alters airfoil shape
 - **Rime ice** — small droplets, rough white accumulation, less aerodynamically harmful
-- **Frost before takeoff must be removed** — reduces lift, raises stall speed (CARs 602.11)
+- **Frost before takeoff must be removed** — reduces lift, raises stall speed (CAR 602.11)
 - **Carburetor icing** can occur at OAT up to +35°C in humid conditions — apply carb heat at first sign of power loss
 - **Tailplane stall** — iced horizontal stabilizer can pitch the nose down on flap extension
-- Only aircraft certified for known icing may legally enter known icing conditions (CARs)
+- CAR 605.30: no flight into reported or forecast icing unless the aircraft is equipped for it, or reports show the icing has gone
 
 ---
 
-*End of Lesson MET-008.*
+*End of Lesson MET-010.*

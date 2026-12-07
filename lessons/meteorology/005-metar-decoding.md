@@ -10,213 +10,220 @@ audio: https://media.suprun.workers.dev/ppl/lessons/meteorology/005-metar-decodi
 visual: /visuals/met005-metar-decoding.html
 sources:
   - TP 12880E Chapter 8
-  - AIM MET 2.1
+  - TC AIM MET 8.0–8.3
+  - NAV CANADA Aviation Weather Services Guide
 questions:
   - id: q1
     prompt: "In a METAR, the sky condition group 'BKN015CB' means:"
     choices:
-      A: "Broken clouds at 1,500 feet with cumulonimbus present"
+      A: "Broken clouds at 1,500 feet AGL, with cumulonimbus in that layer"
       B: "Broken clouds at 15,000 feet, clear below"
-      C: "Below cloud is obscured at 150 feet"
+      C: "Sky obscured, vertical visibility 150 feet"
       D: "Scattered cumulonimbus at 1,500 feet"
     answer: A
-    explanation: "In a METAR sky condition group, the cloud amount prefix (FEW/SCT/BKN/OVC) is followed by a three-digit height in hundreds of feet AGL. BKN015 = broken cloud layer at 1,500 feet AGL. The suffix CB means cumulonimbus is present in that layer. BKN = 5–7 eighths coverage = ceiling. Source: AIM MET 2.1."
+    explanation: "The cloud amount (FEW/SCT/BKN/OVC) is followed by the base height in hundreds of feet above the station: BKN015 = broken layer at 1,500 feet AGL. CB is appended when cumulonimbus is the cloud type in that layer. BKN is 5/8 to less than 8/8 of the sky and forms a ceiling. Source: TC AIM MET 8.2."
   - id: q2
-    prompt: "A METAR reports visibility as '1SM'. This means:"
+    prompt: "In a Canadian METAR, the surface wind group '24015G22KT' gives the wind direction in degrees:"
     choices:
-      A: "Visibility is 1 nautical mile"
-      B: "Visibility is 1 statute mile"
-      C: "Visibility is 1,000 metres"
-      D: "Visibility is 1 kilometre"
+      A: "Magnetic, because pilots fly magnetic headings"
+      B: "True"
+      C: "Relative to the active runway"
+      D: "Grid"
     answer: B
-    explanation: "In Canadian METARs (following North American standard), visibility is reported in statute miles (SM). '1SM' = 1 statute mile. In ICAO format used in many other countries, visibility is in metres. Canadian PPL candidates must know that METAR visibility in Canada is in statute miles. Source: AIM MET 2.1."
+    explanation: "METAR winds are the 2-minute mean direction in degrees true, rounded to the nearest 10°, with speed in knots. Winds broadcast by ATIS or given by the tower for takeoff and landing are magnetic — so expect a difference when you compare the two. Source: TC AIM MET 8.2."
   - id: q3
-    prompt: "The METAR remark 'RVR28 1200FT' refers to:"
+    prompt: "A Canadian METAR contains the group 'R28/1200FT/D'. This means:"
     choices:
-      A: "Runway 28 has a landing distance available of 1,200 feet"
-      B: "Runway Visual Range on runway 28 is 1,200 feet"
-      C: "Visibility reported 2,800 feet above the runway at 1,200 feet altitude"
-      D: "Wind on runway 28 is gusting to 1,200 feet per minute"
+      A: "Runway 28 has 1,200 feet of landing distance remaining"
+      B: "The runway visual range for Runway 28 is 1,200 feet, with a downward trend"
+      C: "Wind shear on Runway 28 below 1,200 feet"
+      D: "Runway 28 is closed until 1200Z"
     answer: B
-    explanation: "RVR = Runway Visual Range — an instrument measurement of visibility along the runway axis, critical for low-visibility operations. RVR28 1200FT means the runway visual range on Runway 28 is 1,200 feet. RVR is used when prevailing visibility is less than 1 SM and is assessed by transmissometers. Source: AIM MET 2.1."
+    explanation: "R + runway designator / RVR value in feet + trend (/U up, /D down, /N no change). RVR is reported when the prevailing visibility is 1 SM or less and/or the RVR is 6,000 feet or less. Source: TC AIM MET 8.2."
   - id: q4
-    prompt: "In a METAR, temperature and dewpoint are reported as '15/12'. The relative humidity can be determined as approximately:"
+    prompt: "A Canadian METAR reports '1/2SM FG'. Fog (FG) rather than mist (BR) is reported because the visibility is:"
     choices:
-      A: "12%"
-      B: "80%"
-      C: "15%"
-      D: "25%"
-    answer: B
-    explanation: "Temperature is 15°C and dewpoint is 12°C, giving a spread of 3°C. A small spread indicates the air is near saturation. Relative humidity with a 3°C spread is approximately 80%. The dewpoint represents the temperature at 100% RH; each degree of spread reduces RH by roughly 5%. Source: TP 12880E Chapter 8, AIM MET 2.1."
+      A: "Less than 5/8 SM"
+      B: "Less than 3 SM"
+      C: "Less than 6 SM"
+      D: "Less than 1 SM"
+    answer: A
+    explanation: "In Canadian METARs, FG is used when the visibility is less than 5/8 SM; BR (mist) is used when it is 5/8 SM or more, up to 6 SM. Source: TC AIM MET 8.2 (Table 8.1)."
   - id: q5
-    prompt: "A METAR includes the group 'TSRA' in the weather field. This indicates:"
+    prompt: "A METAR ends with 'RMK SC6AC2 SLP136'. The remark SC6AC2 means:"
     choices:
-      A: "Trace amounts of rain expected in the area"
-      B: "Thunderstorm with rain at the station"
-      C: "Temporary showers reported by air traffic control"
-      D: "Turbulence and shear advisory with rain"
-    answer: B
-    explanation: "In METAR weather coding, TS = thunderstorm, RA = rain. TSRA = thunderstorm with rain. The thunderstorm descriptor (TS) always precedes the precipitation type. Intensity modifiers: -TSRA = light thunderstorm with rain; +TSRA = heavy thunderstorm with rain. Source: AIM MET 2.1."
+      A: "Stratocumulus covering 6/8 of the sky, with altocumulus adding 2/8 (summation)"
+      B: "Six layers of stratocumulus and two of altocumulus"
+      C: "Stratocumulus at 600 feet and altocumulus at 200 feet"
+      D: "Surface conditions 6, air conditions 2"
+    answer: A
+    explanation: "Canadian METAR remarks give the cloud type and amount in oktas for each reported layer, from the lowest up. SC6 = stratocumulus, 6 oktas; AC2 = altocumulus, 2 more oktas. SLP136 = sea-level pressure 1013.6 hPa. Source: TC AIM MET 8.2."
 ---
 
-# Lesson MET-010: METAR — Aviation Routine Weather Report
+# Lesson MET-005: METAR — Aerodrome Routine Meteorological Report
 
 **Section:** Meteorology  
-**Lesson number:** 010  
+**Lesson number:** 005  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 8, AIM MET 2.1
+**Source:** TP 12880E Chapter 8, TC AIM MET 8.0–8.3, NAV CANADA Aviation Weather Services Guide
 
 ---
 
 ## Narration Script
 
-The METAR is the standardized weather observation report used at airports worldwide. Every preflight weather briefing in Canadian aviation includes METARs for the departure airport, destination, and alternates. Being able to decode a METAR quickly and accurately is not just an exam skill — it is a direct flight safety skill.
+The METAR is the standard weather observation for an aerodrome. Every preflight weather briefing in Canada includes METARs for the departure airport, destination, and alternates. Being able to decode one quickly and accurately is not just an exam skill — it is a flight safety skill.
 
 ---
 
 **METAR Structure**
 
-A METAR is a coded alphanumeric string. Let's decode a complete example:
+A METAR is a coded string. Let's decode a Canadian example, built on the one in the TC AIM:
 
 ```
-METAR CYYZ 211400Z 24018G28KT 200V280 4SM -TSRA BKN012 OVC030CB 16/14 A2992 RMK CB8 BINOVC SLP136
+METAR CYXE 292000Z 30015G25KT 3/4SM R33/4000FT/D -RA BR BKN008 OVC040 21/19 A2992 WS RWY33 RMK SF5NS3 VIS NW 3/8 SLP134
 ```
 
-We'll work through this field by field.
+We'll work through it field by field.
 
 ---
 
 **Field 1: Report Type**
 
-`METAR` — Routine observation, issued hourly (or on the hour at reporting stations).
-`SPECI` — Special observation, issued when conditions change significantly between hourly reports (e.g., sudden drop in visibility, wind shift, thunderstorm onset).
+`METAR` — Routine observation, taken on the hour.
+`SPECI` — Special observation, taken between the hourly reports when the weather changes significantly.
 
 ---
 
 **Field 2: Station Identifier**
 
-`CYYZ` — The ICAO four-letter identifier for the airport. Canadian stations start with `CY`. CYYZ = Toronto Pearson. Other examples: CYVR (Vancouver), CYUL (Montréal-Trudeau), CYYC (Calgary).
+`CYXE` — The four-letter ICAO identifier, here Saskatoon. Canadian identifiers begin with C (most with CY, but also CZ, CW and others).
 
 ---
 
 **Field 3: Date/Time**
 
-`211400Z` — Day 21, time 1400 UTC (Zulu). All aviation weather times are in UTC. Remember: UTC = local time + time zone offset. Eastern Standard Time is UTC–5; Eastern Daylight Time is UTC–4. Convert correctly when planning flights across time zones or when interpreting weather charts.
+`292000Z` — Day 29, 2000 UTC. All aviation weather times are in UTC. Eastern Standard Time is UTC–5; Eastern Daylight Time is UTC–4.
 
 ---
 
 **Field 4: Wind**
 
-`24018G28KT` — Wind from 240° magnetic at 18 knots, gusting to 28 knots.
-- Direction: in hundreds of degrees magnetic, three digits (so 240 = from the southwest)
-- Speed: in knots (KT). Canada reports in knots.
-- Gusts: G followed by the gust speed in knots
-- `VRB` prefix means variable direction (used when speed ≤ 6 knots or direction varies > 60°)
-- `200V280` following the wind group means the direction is varying between 200° and 280°
+`30015G25KT` — Wind from 300° **true** at 15 knots, gusting to 25 knots.
+- Direction is the 2-minute mean, in degrees **true**, rounded to the nearest 10°. (ATIS and tower winds are magnetic — don't mix them up.)
+- Speed is in knots (KT). Calm is `00000KT`.
+- `G` shows gusts; `Q` shows squalls.
+- `VRB` is used when the wind speed is less than 3 knots and the direction varies, or when the direction varies by 180° or more.
+- A group like `260V340` after the wind is added when the direction varies by 60° or more but less than 180° and the speed is more than 3 knots.
+
+(TC AIM MET 8.2)
 
 ---
 
 **Field 5: Prevailing Visibility**
 
-`4SM` — Visibility is 4 statute miles. In Canada, visibility in METARs is in statute miles. Key values to know:
-- `P6SM` = greater than 6 statute miles
-- `6SM` = exactly 6 statute miles
-- `M1/4SM` = less than ¼ statute mile (minimum reportable)
-- When visibility is < 1 SM, **Runway Visual Range (RVR)** may also be reported
+`3/4SM` — Visibility three-quarters of a statute mile. Canadian METARs report visibility in statute miles and fractions, and there is **no maximum value** — a clear day might read `15SM` or `30SM`. (`P6SM`, "more than 6 SM", is a forecast code used in TAFs and the GFA, not in METARs.) Lower visibility in one sector can appear in remarks, such as `VIS NW 3/8`.
 
 ---
 
-**Field 6: Present Weather**
+**Field 6: Runway Visual Range**
 
-`-TSRA` — Light thunderstorm with rain.
+`R33/4000FT/D` — RVR for Runway 33 is 4,000 feet with a downward trend. RVR is included when the prevailing visibility is 1 SM or less and/or the RVR is 6,000 feet or less. The trend is `/U` (up), `/D` (down) or `/N` (no change). (TC AIM MET 8.2)
 
-Weather codes are constructed from:
-| Prefix (Intensity) | Descriptor | Phenomenon |
+---
+
+**Field 7: Present Weather**
+
+`-RA BR` — Light rain and mist.
+
+Weather codes are built from:
+| Intensity / Proximity | Descriptor | Phenomenon |
 |---|---|---|
 | `-` = light | `TS` = thunderstorm | `RA` = rain |
 | (none) = moderate | `SH` = showers | `SN` = snow |
-| `+` = heavy | `FZ` = freezing | `FG` = fog |
-| `VC` = vicinity | `BL` = blowing | `BR` = mist |
+| `+` = heavy | `FZ` = freezing | `FG` = fog (visibility < 5/8 SM) |
+| `VC` = vicinity | `BL` = blowing | `BR` = mist (visibility 5/8 SM or more) |
 | | `DR` = drifting | `HZ` = haze |
 | | `MI` = shallow | `GR` = hail |
 | | `BC` = patches | `PL` = ice pellets |
 | | `PR` = partial | `DZ` = drizzle |
 
-Examples: `FZRA` = freezing rain; `+RASN` = heavy rain and snow; `VCSH` = showers in the vicinity.
+The intensity sign describes the precipitation, not the thunderstorm: `-TSRA` is a thunderstorm with light rain. Freezing rain or drizzle (`FZRA`, `FZDZ`) is always reported in its own group. (TC AIM MET 8.2)
 
 ---
 
-**Field 7: Sky Condition**
+**Field 8: Sky Condition**
 
-`BKN012 OVC030CB`
+`BKN008 OVC040`
 
-Format: coverage + height (in hundreds of feet AGL) + cloud type (if applicable)
+Format: amount + base height in hundreds of feet above the station + `CB` or `TCU` if applicable.
 
-Cloud coverage codes:
-- `FEW` — 1–2 eighths (oktas) — not a ceiling
-- `SCT` (Scattered) — 3–4 eighths — not a ceiling
-- `BKN` (Broken) — 5–7 eighths — **ceiling**
-- `OVC` (Overcast) — 8 eighths — **ceiling**
+Amounts are **summation** amounts — each layer includes everything below it:
+- `FEW` — less than 1/8 to 2/8
+- `SCT` — 3/8 to 4/8
+- `BKN` — 5/8 to less than 8/8
+- `OVC` — 8/8
 
-Height: three digits × 100 = feet AGL. `012` = 1,200 feet AGL.
+So `BKN008 OVC040` means a broken layer at 800 feet, and at 4,000 feet the sky, counting the lower layer too, becomes overcast.
 
-Cloud type suffixes: `CB` = cumulonimbus; `TCU` = towering cumulus.
+**Ceiling:** the lowest layer reported as `BKN` or `OVC`, or a vertical visibility. Here the ceiling is 800 feet.
 
-So `BKN012 OVC030CB` = broken cloud at 1,200 feet, overcast at 3,000 feet with cumulonimbus.
-
-**Ceiling:** The lowest BKN or OVC layer is the ceiling. In this example, ceiling is 1,200 feet.
-
-When the sky is obscured (e.g., by heavy fog or snow), the sky condition is reported as `VV` (vertical visibility) followed by the depth: `VV004` = sky obscured, vertical visibility 400 feet.
+When the sky is hidden by a surface-based layer such as fog or heavy snow, you'll see `VV` (vertical visibility): `VV004` = sky obscured, vertical visibility 400 feet — an obscured ceiling.
 
 ---
 
-**Field 8: Temperature / Dewpoint**
+**Field 9: Temperature / Dewpoint**
 
-`16/14` — Temperature 16°C / Dewpoint 14°C. Spread is 2°C — very near saturation. Negative temperatures are prefixed with `M`: `M05/M08` = –5°C / –8°C.
-
----
-
-**Field 9: Altimeter Setting**
-
-`A2992` — Altimeter setting 29.92 inHg (the altimeter format used in Canada and the US). Some ICAO METARs use `Q` prefix with hPa: `Q1013`. Set this value in your altimeter Kollsman window before takeoff and update as instructed by ATC.
+`21/19` — Temperature 21°C, dewpoint 19°C. A 2-degree spread: the air is close to saturation. Negative values take an `M`: `M05/M08`.
 
 ---
 
-**Field 10: Remarks (RMK)**
+**Field 10: Altimeter Setting**
 
-`RMK CB8 BINOVC SLP136`
+`A2992` — 29.92 inches of mercury. Set it before takeoff and keep it current as you fly.
 
-- `CB8` — cumulonimbus covering 8 eighths (full overcast of CB)
-- `BINOVC` — sky partially obscured (binoculars needed to see through overcast — indicates varying conditions)
-- `SLP136` — sea level pressure 1013.6 hPa
+---
 
-Remarks contain additional information beyond the coded fields, including: precipitation type at the station, sea-level pressure, significant weather in the vicinity, and plain language additions.
+**Field 11: Wind Shear**
+
+`WS RWY33` — Low-level wind shear (within 1,500 feet AGL) reported in the takeoff or approach path of Runway 33.
+
+---
+
+**Field 12: Remarks (RMK)**
+
+`RMK SF5NS3 VIS NW 3/8 SLP134`
+
+Canadian remarks are rich, and one part is unique: **cloud type and opacity**.
+- `SF5NS3` — the lowest layer is stratus fractus, 5 oktas; the next layer is nimbostratus, 3 oktas. The layers are listed from the bottom up, in the same order as the sky condition group. (TC AIM lists the cloud abbreviations: CI, CS, CC, AS, AC, ACC, NS, ST, SF, SC, CU, CF, TCU, CB.)
+- `VIS NW 3/8` — visibility to the northwest is 3/8 SM.
+- `SLP134` — sea-level pressure 1013.4 hPa. If the code starts with 0–3, put "10" in front; if it starts with 7–9, put "9" in front.
+- A density altitude remark is added when the density altitude is 200 feet or more above the aerodrome elevation.
 
 ---
 
 **SPECI**
 
-A SPECI is a special METAR issued between routine observations when:
-- Visibility falls to or below a threshold (e.g., 3 SM)
-- Ceiling descends to or below a threshold (e.g., 3,000 feet)
-- Wind shifts significantly
-- Thunderstorm begins or ends
-- Temperature/dewpoint changes significantly
+A SPECI is a special report taken between the hourly METARs when the weather crosses set thresholds. Examples from TC AIM MET 8.3.1:
+- Ceiling falls below (or rises to) 1,500, 1,000 or 500 feet, or the lowest published minimum
+- Visibility falls below (or rises to) 3, 1½ or 1 SM, or ½ SM, or the lowest published minimum
+- A thunderstorm begins, becomes heavy, or ends
+- Freezing rain, freezing drizzle, or other precipitation begins or ends
+- A sudden increase in wind speed, or a wind shift
 
-When planning a flight in marginal conditions, check for recent SPECIs — they indicate rapidly changing weather.
+When conditions are marginal, check for recent SPECIs — they tell you the weather is changing.
 
 ---
 
 ## Key Points
 
-- METAR = hourly surface weather observation; SPECI = special ob when conditions change significantly
-- Time is always **UTC (Zulu)**
-- Visibility in Canadian METARs = **statute miles** (SM)
-- Wind direction = **magnetic**; speed = **knots**
-- Cloud ceiling = lowest **BKN or OVC** layer
-- Temperature / Dewpoint spread ≤ 2°C = very high fog/low cloud risk
-- Altimeter setting in Canada: `A` prefix (inHg) — set before flight and update as instructed
+- METAR = routine observation on the hour; SPECI = special observation when conditions change significantly
+- Time is always **UTC**
+- Wind direction is in degrees **true**; speed in knots
+- Visibility in statute miles, no maximum value; `P6SM` belongs to TAFs and the GFA
+- `FG` = visibility < 5/8 SM; `BR` = 5/8 SM or more
+- Ceiling = lowest **BKN** or **OVC** layer, or vertical visibility (`VV`)
+- Canadian remarks give cloud type and opacity layer by layer (e.g. `SC6AC2`) and sea-level pressure (`SLP`)
 
 ---
 
-*End of Lesson MET-010.*
+*End of Lesson MET-005.*

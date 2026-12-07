@@ -40,7 +40,7 @@
   <style>.container{padding-top:56px!important;}@media(max-width:480px){.container{padding-top:60px!important;}}</style>
 <div class="container">
   <h1>MET-006 — TAF Decoding</h1>
-  <p class="subtitle">Transport Canada · TP 12880E · AIM MET 3.7 · 5 NM / 24 h aerodrome forecast</p>
+  <p class="subtitle">Transport Canada · TP 12880E · TC AIM MET 7 · 5 NM aerodrome forecast, up to 30 h</p>
 
   <div class="section-title" style="margin-top: 0;">Annotated TAF</div>
   <div class="taf-sample">
@@ -69,7 +69,7 @@
       <tr><td><code>BECMG 1220/1222</code></td><td><strong>Becoming</strong> — permanent change happening gradually between 2000Z and 2200Z. After the period, use the new conditions.</td></tr>
       <tr><td><code>TEMPO 1300/1306</code></td><td><strong>Temporary</strong> — fluctuations expected for &lt; 1 hour at a time within the window (day 13, 0000Z–0600Z). Base conditions resume between bursts.</td></tr>
       <tr><td><code>FM130900</code></td><td><strong>From</strong> — rapid, permanent change starting at day 13 / 0900Z. Replaces all prior base conditions.</td></tr>
-      <tr><td><code>PROB30 1312/1316</code></td><td><strong>30% probability</strong> of TSRA between 1200Z and 1600Z. Rarely &lt; PROB30 or &gt; PROB40.</td></tr>
+      <tr><td><code>PROB30 1312/1316</code></td><td><strong>30% probability</strong> of TSRA between 1200Z and 1600Z. Only PROB30 and PROB40 are used; PROB is reserved for aviation hazards.</td></tr>
     </tbody>
   </table>
 
@@ -106,7 +106,7 @@
 
   <div class="memory-hook">
     <span class="badge">EXAM HOOK</span><br>
-    <strong>FM</strong> = from, rapid &amp; certain, <em>replaces</em> everything prior. <strong>BECMG</strong> = gradual &amp; certain. <strong>TEMPO</strong> = brief fluctuations, base still applies between. <strong>PROB30/40</strong> = chance only, never combined with FM. TAFs cover a 5-NM radius around the aerodrome for 24 hours (30 hrs for major sites) and are issued four times daily.
+    <strong>FM</strong> = from, rapid &amp; certain, <em>replaces</em> everything prior. <strong>BECMG</strong> = gradual &amp; certain. <strong>TEMPO</strong> = brief fluctuations, base still applies between. <strong>PROB30/40</strong> = chance of occurrence, used only for hazards; a PROB must sit entirely inside or outside a TEMPO period, and TEMPO, PROB and BECMG may not all be combined. TAFs cover 5 NM around the runway complex and are valid for up to 30 hours (TC AIM MET 7.2–7.3).
   </div>
 </div>
 </body>

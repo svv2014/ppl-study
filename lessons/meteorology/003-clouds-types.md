@@ -10,7 +10,8 @@ audio: https://media.suprun.workers.dev/ppl/lessons/meteorology/003-clouds-types
 visual: /visuals/met003-clouds-types.html
 sources:
   - TP 12880E Chapter 8
-  - AIM MET 1.2
+  - TC AIM MET 8.2
+  - CARs 602.114
 questions:
   - id: q1
     prompt: "The dewpoint is defined as:"
@@ -33,7 +34,7 @@ questions:
   - id: q3
     prompt: "The estimated height of the cloud base above ground level can be calculated using the surface temperature and dewpoint by:"
     choices:
-      A: "Dividing the temperature/dewpoint spread by 2.5°C and multiplying by 1,000 feet"
+      A: "Multiplying the temperature/dewpoint spread by 1,000 feet per degree"
       B: "Dividing the temperature/dewpoint spread by 4°C and multiplying by 1,000 feet"
       C: "Multiplying the temperature/dewpoint spread by 400 feet per degree"
       D: "Subtracting the dewpoint from the temperature, then multiplying by 200 feet"
@@ -59,12 +60,12 @@ questions:
     explanation: "Stratus forms when a moist, stable air mass is slowly lifted (e.g., up a gentle slope, over a front) or cooled from below (e.g., advected over cold water or cold ground). Stable air resists vertical mixing, so moisture condenses in horizontal layers rather than vertical columns. Source: TP 12880E Chapter 8."
 ---
 
-# Lesson MET-004: Moisture and Clouds
+# Lesson MET-003: Moisture and Clouds
 
 **Section:** Meteorology  
-**Lesson number:** 004  
+**Lesson number:** 003  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 8, AIM MET 1.2
+**Source:** TP 12880E Chapter 8, TC AIM MET 8.2, CARs 602.114
 
 ---
 
@@ -89,7 +90,7 @@ The **temperature-dewpoint spread** (T – Td) tells you how close the air is to
 Clouds form when moist air is cooled to its dewpoint. The main cooling mechanisms are:
 
 1. **Lifting** — Air forced upward over terrain (orographic lifting), along a frontal surface, or by convective thermals cools as it expands. This is the most common cloud-forming process.
-2. **Radiation cooling** — The surface cools at night by emitting heat. Air in contact with the cooled surface also cools; if it cools below its dewpoint, radiation fog forms (covered in MET-009).
+2. **Radiation cooling** — The surface cools at night by emitting heat. Air in contact with the cooled surface also cools; if it cools below its dewpoint, radiation fog forms (covered in MET-004).
 3. **Advection** — Warm, moist air moves over a cold surface and is cooled from below.
 
 As air rises, it cools at the **dry adiabatic lapse rate (DALR)** of approximately 3°C per 1,000 feet until saturation is reached. Once saturated, condensation releases latent heat, slowing the cooling to the **saturated adiabatic lapse rate (SALR)** of roughly 1.5°C to 2°C per 1,000 feet. This is why rising moist air in an unstable atmosphere can continue rising vigorously — latent heat release keeps the parcel warmer than the surrounding air.
@@ -129,10 +130,10 @@ Clouds are reported in METARs using these descriptors (from lowest to highest co
 - **BKN** (Broken) — 5–7 eighths — constitutes a **ceiling**
 - **OVC** (Overcast) — 8 eighths — constitutes a **ceiling**
 
-A ceiling is the lowest layer reported as BKN or OVC. VFR cloud clearance requirements apply to ceiling height. Under CARs 602.114–602.115, in controlled airspace the VFR ceiling minimum is generally 1,500 feet AGL.
+A ceiling is the lowest layer reported as BKN or OVC, or the vertical visibility (VV) into a surface-based layer that hides the whole sky (TC AIM MET 8.2). The VFR weather minima in CARs 602.114 and 602.115 are written as flight visibility and distance from cloud, not as a ceiling. In controlled airspace, for example, CAR 602.114 requires at least 3 miles flight visibility and at least 500 feet vertically and 1 mile horizontally from cloud — and inside a control zone you must also stay at least 500 feet above the surface except when taking off or landing.
 
 **Special designators:**
-- **CB** — Cumulonimbus embedded or towering
+- **CB** — Cumulonimbus
 - **TCU** — Towering Cumulus; precursor to Cb development
 - **VV** — Vertical Visibility; used when the sky is obscured (as in fog or heavy precipitation)
 
@@ -155,9 +156,9 @@ A ceiling is the lowest layer reported as BKN or OVC. VFR cloud clearance requir
 - Convective cloud base (feet AGL) ≈ **(T – Td) × 400**
 - **Cumulus** = unstable air, showery precip; **Stratus** = stable air, steady precip or drizzle
 - **Cumulonimbus** is the most hazardous cloud: severe icing, extreme turbulence, hail
-- In METARs: **BKN** or **OVC** = ceiling; **FEW/SCT** = not a ceiling
+- In METARs: **BKN**, **OVC** or **VV** = ceiling; **FEW/SCT** = not a ceiling
 - Supercooled liquid water in clouds below 0°C causes structural icing
 
 ---
 
-*End of Lesson MET-004.*
+*End of Lesson MET-003.*

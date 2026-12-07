@@ -10,7 +10,6 @@ audio: https://media.suprun.workers.dev/ppl/lessons/meteorology/013-fronts.m4a
 visual: /visuals/met013-fronts.html
 sources:
   - TP 12880E Chapter 8
-  - AIM MET 1.4
 questions:
   - id: q1
     prompt: "A maritime tropical (mT) air mass affecting Canada would be characterized by:"
@@ -20,7 +19,7 @@ questions:
       C: "Cold, moist air from Arctic ocean surfaces"
       D: "Warm, dry air from continental desert regions"
     answer: B
-    explanation: "Air mass classification uses two letters: the first indicates temperature/source (c=continental, m=maritime; A=Arctic, P=Polar, T=Tropical) and the second (not always used) indicates stability relative to the surface it moves over. Maritime tropical (mT) originates over warm subtropical oceans and is warm and moist — bringing humid conditions, fog, and potential thunderstorm activity when it moves over Canada. Source: TP 12880E Chapter 8."
+    explanation: "Air mass classification uses a lowercase letter for the moisture of the source region (c = continental, dry; m = maritime, moist) and a capital letter for its temperature (A = Arctic, P = Polar, T = Tropical). Maritime tropical (mT) originates over warm subtropical oceans and is warm and moist — bringing humid conditions, fog, and potential thunderstorm activity when it moves over Canada. Source: TP 12880E Chapter 8."
   - id: q2
     prompt: "As a cold front passes, a pilot on the ground should expect:"
     choices:
@@ -59,12 +58,12 @@ questions:
     explanation: "As a warm front approaches, the sequence of clouds from furthest ahead to nearest: Cirrus → Cirrostratus → Altostratus → Nimbostratus. High cirrus may appear 600–1,000 km ahead of the surface front. This progression is a classic indicator of an approaching warm front. Source: TP 12880E Chapter 8."
 ---
 
-# Lesson MET-006: Air Masses and Fronts
+# Lesson MET-013: Air Masses and Fronts
 
 **Section:** Meteorology  
-**Lesson number:** 006  
+**Lesson number:** 013  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 8, AIM MET 1.4
+**Source:** TP 12880E Chapter 8
 
 ---
 
@@ -169,4 +168,4 @@ On surface analysis charts:
 
 ---
 
-*End of Lesson MET-006.*
+*End of Lesson MET-013.*

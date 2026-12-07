@@ -10,18 +10,18 @@ audio: https://media.suprun.workers.dev/ppl/lessons/meteorology/014-wx-decision-
 visual: /visuals/met014-wx-decision-making.html
 sources:
   - TP 12880E Chapter 8
-  - AIM MET 3.0
-  - CARs 602.71
+  - CARs 602.72, 605.30
+  - TC AIM MET 1.1.3, 1.3.1
 questions:
   - id: q1
-    prompt: "Under CARs 602.71, before commencing a VFR flight, the pilot-in-command must:"
+    prompt: "Under CAR 602.72, before commencing a flight, the pilot-in-command must:"
     choices:
       A: "File a flight plan only if flying more than 25 nm from the departure aerodrome"
-      B: "Obtain available weather information for the route and destination"
+      B: "Be familiar with the available weather information appropriate to the intended flight"
       C: "Obtain an official clearance from a NAV CANADA Flight Information Centre"
       D: "Contact Transport Canada to confirm the aircraft is airworthy for the forecast conditions"
     answer: B
-    explanation: "CARs 602.71 requires the pilot-in-command to obtain available weather information for the route, including the destination and alternates, before commencing VFR flight. This is a legal requirement, not just a recommendation. The standard is 'available' — the pilot must make a reasonable effort to obtain weather, not merely accept that no information is available. Source: CARs 602.71."
+    explanation: "CAR 602.72 requires the pilot-in-command, before commencing a flight, to be familiar with the available weather information appropriate to the intended flight. (CAR 602.71 is the broader rule to be familiar with all available information for the flight.) It is a legal requirement, not just good practice. Source: CARs 602.71, 602.72."
   - id: q2
     prompt: "The concept of 'personal minimums' in weather decision making refers to:"
     choices:
@@ -39,7 +39,7 @@ questions:
       C: "Depart immediately before conditions deteriorate, planning to land short of the destination if necessary"
       D: "Request a special VFR clearance from ATC for the destination"
     answer: B
-    explanation: "Sound weather decision making means gathering more information rather than committing early to a marginal plan. Delaying for updated observations, having a clear alternate, identifying a personal go/no-go time gate, and knowing the en route picture are all elements of a safe pre-flight decision process. Accepting marginal legal minimums at the destination without margin or alternates is poor airmanship. Source: TP 12880E Chapter 8, AIM MET 3.0."
+    explanation: "Sound weather decision making means gathering more information rather than committing early to a marginal plan. Delaying for updated observations, having a clear alternate, identifying a personal go/no-go time gate, and knowing the en route picture are all elements of a safe pre-flight decision process. Accepting marginal legal minimums at the destination without margin or alternates is poor airmanship. Source: TP 12880E Chapter 8."
   - id: q4
     prompt: "Which of the following weather phenomena should result in an automatic no-go decision for a VFR pilot in a basic trainer aircraft not certified for flight in known icing?"
     choices:
@@ -48,7 +48,7 @@ questions:
       C: "Freezing rain (FZRA) forecast anywhere along the route at the planned altitude"
       D: "Scattered cumulus clouds at 4,000 feet along the route"
     answer: C
-    explanation: "Freezing rain is a no-go condition for aircraft not certified for flight in known icing (FIKI). It produces clear ice extremely rapidly, overwhelming any deicing equipment and being structurally catastrophic for unequipped aircraft. Under CARs, flight into known icing in a non-FIKI aircraft is prohibited. Light turbulence and scattered cumulus are normal conditions; wind gusts of 15 knots are well within normal operating parameters. Source: CARs 602.11, TP 12880E Chapter 8."
+    explanation: "Freezing rain is a no-go condition for aircraft not certified for flight in known icing (FIKI). It produces clear ice extremely rapidly, overwhelming any deicing equipment and being structurally catastrophic for unequipped aircraft. Under CAR 605.30, no one may take off or continue a flight where icing is reported or forecast along the route unless the aircraft is adequately equipped for icing, or reports show the icing no longer exists. Light turbulence and scattered cumulus are normal conditions; wind gusts of 15 knots are well within normal operating parameters. Source: CARs 605.30, TP 12880E Chapter 8."
   - id: q5
     prompt: "The 'get-there-itis' hazardous attitude in aviation weather decision making refers to:"
     choices:
@@ -65,7 +65,7 @@ questions:
 **Section:** Meteorology  
 **Lesson number:** 014  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 8, AIM MET 3.0, CARs 602.71
+**Source:** TP 12880E Chapter 8, CARs 602.72, 605.30, TC AIM MET 1.1.3
 
 ---
 
@@ -77,7 +77,7 @@ You've spent thirteen lessons learning the science and products of aviation mete
 
 **The Legal Requirement**
 
-CARs 602.71 is clear: before commencing VFR flight, the pilot-in-command **must** obtain available weather information for the route, including the destination. This is a legal requirement. "Available" means you must make a genuine effort to obtain weather information — you cannot simply claim the phone was unavailable or the internet was down if standard weather resources were accessible.
+CAR 602.72 is clear: before commencing a flight, the pilot-in-command **must** be familiar with the available weather information appropriate to that flight. This is a legal requirement. "Available" means you make a genuine effort to get it — you cannot simply say the phone was busy if the usual weather sources were there to use.
 
 The minimum weather briefing for a VFR cross-country includes:
 1. **METARs** for departure, significant en route points, and destination
@@ -87,7 +87,7 @@ The minimum weather briefing for a VFR cross-country includes:
 5. **PIREPs** for the area if available
 6. **NOTAMs** (including weather-related NOTAMs)
 
-Briefings are available from **NAV CANADA** via the aviation weather website, the 1800wxbrief service, or directly through a FIC (Flight Information Centre).
+Briefings are available from **NAV CANADA**: self-briefing on its collaborative flight planning and weather website (CFPS, plan.navcanada.ca), or a full briefing from a Flight Information Centre (FIC) at 1-866-WXBRIEF (TC AIM MET 1.1.3, 1.3.1).
 
 ---
 
@@ -183,7 +183,7 @@ If any one box reveals a condition that meets your automatic no-go criteria, the
 
 ## Key Points
 
-- CARs 602.71 requires obtaining available weather before VFR flight — it's a legal requirement
+- CAR 602.72 requires being familiar with the available weather information before every flight — it's a legal requirement
 - **Personal minimums** should be more conservative than legal minimums; set on the ground
 - Automatic no-go conditions: FZRA, active TS within 20 nm of route, conditions below VFR minimums at destination with no alternate
 - **VFR-into-IMC** is the leading cause of fatal GA accidents in Canada — the 180° turn is always acceptable

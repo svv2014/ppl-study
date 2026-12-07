@@ -10,204 +10,163 @@ audio: https://media.suprun.workers.dev/ppl/lessons/meteorology/006-taf-decoding
 visual: /visuals/met006-taf-decoding.html
 sources:
   - TP 12880E Chapter 8
-  - AIM MET 2.2
+  - TC AIM MET 7.0–7.5
+  - NAV CANADA Aviation Weather Services Guide
 questions:
   - id: q1
-    prompt: "A TAF is issued for how long a period of validity, at most reporting stations in Canada?"
+    prompt: "What is the maximum period of validity of a Canadian TAF?"
     choices:
       A: "6 hours"
       B: "12 hours"
       C: "24 hours"
       D: "30 hours"
-    answer: C
-    explanation: "Standard TAFs in Canada are valid for 24 hours and are issued four times daily (00Z, 06Z, 12Z, 18Z). Some major hub airports may issue 30-hour TAFs. The TAF is the primary weather forecast product for departure and destination aerodromes during flight planning. Source: AIM MET 2.2."
+    answer: D
+    explanation: "Canadian TAFs have various validity periods; the maximum is 30 hours. Many are 24 hours and some are shorter, and some sites have staggered issue times. The next issue time is given in the remarks (e.g. NXT FCST BY 281800Z). Source: TC AIM MET 7.3."
   - id: q2
-    prompt: "In a TAF, the change group 'TEMPO 1416 3SM -SHRA OVC015' means:"
+    prompt: "In a Canadian TAF, the group 'TEMPO 2114/2116 3SM -SHRA OVC015' means:"
     choices:
-      A: "Temporarily from 1400 to 1600 UTC, conditions will be: visibility 3 SM, light rain showers, broken cloud at 1,500 feet"
-      B: "Temporary conditions from 1400 to 1600 local time: 3 SM visibility, light rain showers, overcast at 1,500 feet, expected to last less than an hour at a time"
-      C: "Temperature will be –14°C to –16°C with 3 SM visibility"
-      D: "From time 1400, temporarily expect visibility 3 SM with overcast at 1,500 feet persisting until 1600"
+      A: "From 1400 to 1600 UTC on the 21st, conditions will gradually and permanently change to 3 SM, light rain showers, overcast 1,500 feet"
+      B: "Between 1400 and 1600 UTC on the 21st, temporary fluctuations to 3 SM, light rain showers and overcast 1,500 feet, each lasting less than an hour"
+      C: "Between 1400 and 1600 local time, temporary fluctuations to 3 SM, light rain showers and overcast 1,500 feet"
+      D: "There is a 30% chance of 3 SM in light rain showers between 1400 and 1600 UTC"
     answer: B
-    explanation: "TEMPO indicates temporary fluctuations expected to last less than one hour at a time and collectively less than half the time period. 1416 = from 1400 to 1600 UTC. 3SM = 3 statute miles visibility. -SHRA = light rain showers. OVC015 = overcast at 1,500 feet AGL. The TEMPO conditions replace the prevailing forecast during the valid period. Source: AIM MET 2.2."
+    explanation: "TEMPO is a temporary fluctuation: each occurrence lasts less than one hour and, in total, covers less than half of the period. 2114/2116 = day 21, 1400 to 1600 UTC (all TAF times are UTC). Elements not repeated after TEMPO stay as previously forecast. Source: TC AIM MET 7.3."
   - id: q3
-    prompt: "The change group 'BECMG 1820 VRB05KT 9999 SKC' in a TAF indicates:"
+    prompt: "The TAF group 'BECMG 2118/2120 VRB03KT P6SM SKC' indicates:"
     choices:
-      A: "Becoming: between 1800 and 2000 UTC, conditions are expected to gradually improve to variable winds 5 knots, visibility greater than 9,999 metres, sky clear"
-      B: "By 1820 UTC, conditions will rapidly change to 5-knot winds"
-      C: "Beginning at 1820 UTC, expect variable weather with clear skies through 9,999 feet"
-      D: "Becoming conditions: 18 to 20 local time with turbulence below 5,000 feet"
+      A: "A gradual, permanent change between 1800 and 2000 UTC on the 21st to variable wind at 3 knots, visibility more than 6 SM and sky clear"
+      B: "A rapid change at exactly 1820 UTC"
+      C: "Temporary periods of clear sky between 1800 and 2000 UTC"
+      D: "Visibility of 6 SM or less with variable winds"
     answer: A
-    explanation: "BECMG (becoming) indicates a gradual, permanent change in conditions expected to occur during the specified time window. 1820 = change expected between 1800 and 2000 UTC. The new conditions persist for the rest of the TAF after the change is complete. 9999 = visibility 9,999 metres or more (maximum). SKC = sky clear. Source: AIM MET 2.2."
+    explanation: "BECMG is a permanent change expected to happen gradually during the period given (normally one to two hours, never more than four). VRB03KT = variable at 3 kt; P6SM = more than 6 statute miles; SKC = sky clear. Source: TC AIM MET 7.3."
   - id: q4
-    prompt: "Which TAF change group indicates conditions that are expected to last more than one hour but during which the prevailing conditions also still apply intermittently?"
+    prompt: "A forecaster expects a change in conditions that will last more than one hour. Which change group cannot be used?"
     choices:
-      A: "BECMG"
-      B: "FM (from)"
+      A: "FM"
+      B: "BECMG"
       C: "TEMPO"
-      D: "PROB30"
+      D: "Either FM or BECMG may be used"
     answer: C
-    explanation: "TEMPO (temporary) conditions last less than one hour at a time and occur less than half the time. The prevailing conditions still apply for more than half the period. BECMG = gradual permanent change. FM = abrupt, complete change from the specified time. PROB30 = 30% probability of the stated conditions. Source: AIM MET 2.2."
+    explanation: "TEMPO is only used when the modified condition is expected to last less than one hour in each instance. When it is expected to last more than one hour, FM or BECMG must be used. Source: TC AIM MET 7.3."
   - id: q5
-    prompt: "In a TAF, the group 'PROB30 TSRA' indicates:"
+    prompt: "In a Canadian TAF, the group 'PROB30 2120/2122 TSRA' indicates:"
     choices:
-      A: "Thunderstorms with rain expected with 30% probability; conditions not included in TEMPO or BECMG"
-      B: "Thunderstorms are probable between 3:00 and the end of the TAF"
-      C: "30-minute warning for thunderstorm onset"
-      D: "Severe thunderstorm with probability 30 minutes after the preceding change group"
+      A: "A 30% probability of a thunderstorm with rain between 2000 and 2200 UTC on the 21st"
+      B: "Thunderstorms with rain for 30% of the time between 2000 and 2200 UTC"
+      C: "Thunderstorms expected for 30 minutes starting at 2120 UTC"
+      D: "A 30% chance of rain only, with no thunderstorm"
     answer: A
-    explanation: "PROB30 indicates a 30% probability of the stated conditions occurring. It is used for conditions that are not expected (< 50% likely) but possible. PROB30 is not used for conditions > 50% likely (those would be in BECMG or TEMPO). In Canada, PROB40 (40% probability) is also used. Source: AIM MET 2.2."
+    explanation: "PROB30 or PROB40 gives the probability that the weather will occur during the period — not the fraction of time it lasts. A probability under 30% does not justify a PROB group, and 50% or more is shown with BECMG, TEMPO or FM. Source: TC AIM MET 7.3."
 ---
 
-# Lesson MET-011: TAF — Terminal Aerodrome Forecast
+# Lesson MET-006: TAF — Aerodrome Forecast
 
 **Section:** Meteorology  
-**Lesson number:** 011  
+**Lesson number:** 006  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 8, AIM MET 2.2
+**Source:** TP 12880E Chapter 8, TC AIM MET 7.0–7.5, NAV CANADA Aviation Weather Services Guide
 
 ---
 
 ## Narration Script
 
-The TAF — Terminal Aerodrome Forecast — is the authoritative weather forecast for a specific airport. Where the METAR tells you what the weather IS right now, the TAF tells you what the weather is EXPECTED to be over the next 24 hours. Every cross-country flight plan in Canada should include a TAF review for the departure airport, destination, and alternates.
+The TAF — the aerodrome forecast — is the forecast for one specific airport. Where the METAR tells you what the weather is right now, the TAF tells you what it is expected to be over the coming hours. Every cross-country flight plan in Canada should include a TAF check for the departure airport, the destination, and alternates.
 
 ---
 
 **What Is a TAF**
 
-A TAF is a coded forecast for conditions at a specific aerodrome, valid for a specific period. In Canada:
-- Standard TAFs are valid for **24 hours**
-- Issued **four times daily** at 0000Z, 0600Z, 1200Z, and 1800Z
-- Issued approximately 30 minutes before the valid period begins
-- Covers a radius of roughly 8 km (5 SM) from the aerodrome
-- Only issued for airports with a full-time meteorological observation program
+A TAF is a coded description of the most probable weather at an aerodrome, and when it is expected. In Canada (TC AIM MET 7.2–7.3):
+- Validity periods vary; the maximum is **30 hours**. Some TAFs have staggered issue times and more frequent updates.
+- TAFs are issued about 20 minutes before the validity period begins, and the next issue time is given in the remarks.
+- A TAF covers the area within **5 nautical miles** of the centre of the runway complex. Significant weather such as thunderstorms within 5 to 10 NM is also included.
+- A TAF needs a full observation program — regular METARs and SPECIs — at the site.
 
-Not every airport has a TAF. Smaller airports may have only a METAR, or no weather reporting at all. When planning to an airport without a TAF, check area forecasts and adjacent airports.
+Not every airport has a TAF. When planning to an airport without one, use the GFA and nearby TAFs and METARs.
 
 ---
 
 **TAF Structure**
 
-Let's decode a complete example:
+Let's decode the example from the TC AIM:
 
 ```
-TAF
-CYEG 211130Z 2112/2212 28015KT P6SM SKC
-     BECMG 2116/2118 27025G35KT 6SM -TSRA OVC020CB
-     TEMPO 2118/2124 3SM +TSRA OVC010CB
-     FM220000 25012KT P6SM BKN030
+TAF CYXE 281139Z 2812/2912 24010G25KT WS011/27050KT 3SM -SN BKN010 OVC040
+TEMPO 2818/2901 1 1/2SM -SN BLSN BKN008
+PROB30 2820/2822 1/2SM SN VV005
+FM290130 28010KT 5SM -SN BKN020
+BECMG 2906/2908 00000KT P6SM SKC
+RMK NXT FCST BY 281800Z
 ```
 
 ---
 
 **Header Fields**
 
-`TAF` — Identifies the message type.
+`TAF` — Message type. `TAF AMD` means an amended forecast.
 
-`CYEG` — Station identifier (ICAO). CYEG = Edmonton International.
+`CYXE` — Saskatoon.
 
-`211130Z` — Issue time: day 21, 1130 UTC.
+`281139Z` — Issued on the 28th at 1139 UTC.
 
-`2112/2212` — Valid period: day 21, 1200 UTC to day 22, 1200 UTC (24 hours).
+`2812/2912` — Valid from the 28th at 1200 UTC to the 29th at 1200 UTC.
 
 ---
 
-**Base (Prevailing) Conditions**
+**Opening Conditions**
 
-`28015KT P6SM SKC`
+`24010G25KT WS011/27050KT 3SM -SN BKN010 OVC040`
 
-This is the forecast for the beginning of the valid period. Format is identical to METAR fields:
-- `28015KT` — Wind 280° at 15 knots
-- `P6SM` — Visibility greater than 6 statute miles
-- `SKC` — Sky clear (no significant cloud)
-
-The base conditions represent the expected prevailing conditions at the start of the TAF valid period.
+- `24010G25KT` — Wind 240° **true** at 10 knots, gusting 25. `VRB` is normally used only when the speed is 3 knots or less.
+- `WS011/27050KT` — Low-level wind shear: from the surface to 1,100 feet AGL, with the wind at that height 270° true at 50 knots. The WS group is used when the forecaster expects significant non-convective wind shear within **1,500 feet AGL**.
+- `3SM -SN` — Visibility 3 statute miles in light snow. Visibility greater than 6 SM is coded `P6SM`.
+- `BKN010 OVC040` — Broken at 1,000 feet, overcast at 4,000 feet AGL. Only `CB` is added as a cloud type in a TAF.
 
 ---
 
 **Change Groups**
 
-**BECMG (Becoming)**
+**FM (From)** — `FM290130` means from the 29th at 0130 UTC. A rapid, permanent change. Everything before it is replaced, so all elements are listed after FM.
 
-`BECMG 2116/2118 27025G35KT 6SM -TSRA OVC020CB`
+**BECMG (Becoming)** — `BECMG 2906/2908` means a permanent change happening gradually between 0600 and 0800 UTC on the 29th — normally over one to two hours, never more than four. Only the elements that change are listed; anything not listed stays the same.
 
-BECMG indicates a **gradual, permanent** change in conditions expected to occur between the two time groups (2116 = day 21, 1600 UTC; 2118 = day 21, 1800 UTC). The change is completed by the end of the window. After the BECMG group, the new conditions persist for the rest of the TAF unless overridden by another change group.
+**TEMPO (Temporary)** — `TEMPO 2818/2901` means temporary fluctuations between 1800 UTC on the 28th and 0100 UTC on the 29th. TEMPO is only used when each fluctuation is expected to last **less than one hour**, and in total less than half of the period. If a change will last more than an hour, the forecaster must use FM or BECMG. The prevailing conditions still apply between the fluctuations.
 
-This BECMG means: between 1600 and 1800 UTC, conditions will gradually change to:
-- Wind 270° at 25 knots gusting 35 knots
-- Visibility 6 SM
-- Light thunderstorm with rain (`-TSRA`)
-- Overcast at 2,000 feet with cumulonimbus (`OVC020CB`)
-
-**TEMPO (Temporary)**
-
-`TEMPO 2118/2124 3SM +TSRA OVC010CB`
-
-TEMPO indicates **temporary fluctuations** expected during the specified period. Temporary means:
-- Each occurrence lasts **less than 1 hour**
-- The conditions occur **less than half the time** during the period
-
-Between 1800 and 2400 UTC, expect temporary periods with:
-- 3 SM visibility
-- Heavy thunderstorm with rain (`+TSRA`)
-- Overcast at 1,000 feet with cumulonimbus (`OVC010CB`)
-
-During TEMPO periods, the prevailing conditions (the BECMG conditions after 1800 UTC) still apply more than half the time. TEMPO conditions DO NOT replace the base — they oscillate with it.
-
-**FM (From)**
-
-`FM220000 25012KT P6SM BKN030`
-
-FM indicates an **abrupt, complete change** in conditions starting at the specified time. Format: `FM` + DDHHMM (day-hour-minute).
-
-`FM220000` = From day 22, 0000 UTC. At this time, ALL previous conditions are replaced by:
-- Wind 250° at 12 knots
-- Visibility greater than 6 SM
-- Broken clouds at 3,000 feet
-
-FM is the strongest change indicator — everything before the FM is discarded after that time.
-
-**PROB (Probability)**
-
-`PROB30` or `PROB40` — Used for conditions that are possible but not expected. PROB30 = 30% probability; PROB40 = 40% probability. Only PROB30 and PROB40 are used. If conditions are expected more than 50% of the time, TEMPO or BECMG is used instead.
-
-Example: `PROB40 2200/2204 1SM FZRA` — 40% probability between 2200 and 2204 UTC of 1 SM visibility with freezing rain.
+**PROB30 / PROB40 (Probability)** — `PROB30 2820/2822` means a 30% chance that the listed weather will occur between 2000 and 2200 UTC. It is a chance of occurrence, not a fraction of the time. Rules from TC AIM MET 7.3:
+- Only PROB30 and PROB40 are used. Less than 30% does not justify a PROB group; 50% or more is shown with BECMG, TEMPO or FM.
+- PROB is restricted to hazards to aviation — thunderstorms, freezing precipitation, low-level wind shear at or below 1,500 feet AGL, and ceiling or visibility values that matter for operations.
+- A PROB must fall entirely inside or entirely outside a TEMPO period and is written after it. TEMPO, PROB and BECMG may not all be combined.
 
 ---
 
 **Using the TAF for Flight Planning**
 
-1. **Check the valid time:** Is the TAF still valid for your planned arrival time? If not, wait for the next issuance.
-
-2. **Read the base conditions:** What are the conditions expected when the TAF begins?
-
-3. **Scan for change groups:** Are BECMG or FM groups changing conditions significantly during your flight window? Will conditions improve or deteriorate?
-
-4. **Identify TEMPO or PROB groups:** Are there temporary periods of IMC (instrument meteorological conditions) forecast? Even if TEMPO, if the periods involve conditions below your personal minimums, reconsider.
-
-5. **Check CB mentions:** Any `CB` in the sky condition means cumulonimbus activity is forecast. Plan accordingly.
-
-6. **Margin check:** For VFR flight, you need ceilings and visibility to remain above your minimums throughout the flight. If the TAF shows conditions approaching VFR minimums, plan an early departure or have a solid alternate.
+1. **Check the valid time** — does the TAF cover your arrival time?
+2. **Read the opening conditions.**
+3. **Scan the change groups** — will conditions improve or deteriorate during your flight window?
+4. **Look at TEMPO and PROB groups** — even temporary or possible conditions below your minimums deserve a plan.
+5. **Look for CB, WS, freezing precipitation.**
+6. **Margin check** — for VFR, you want the forecast to stay comfortably above your minimums for the whole flight.
 
 ---
 
 **TAF Amendments**
 
-A TAF can be amended (`TAF AMD`) when conditions change significantly from the forecast. Always check for amendments before departure, particularly in rapidly changing weather situations.
+A TAF is amended (`TAF AMD`) when the forecast is no longer representative — for better or worse weather. The amended TAF covers the rest of the original period. Always check for the latest issue before departure.
 
 ---
 
 ## Key Points
 
-- TAF = terminal aerodrome forecast; valid **24 hours**, issued **4× daily** (0000, 0600, 1200, 1800 UTC)
-- **BECMG** = gradual permanent change; conditions persist after the window
-- **TEMPO** = temporary fluctuations; last < 1 hour, occur < half the time; prevailing conditions still dominate
-- **FM** = abrupt complete change; all previous conditions replaced from that time
-- **PROB30/40** = 30%/40% probability of stated conditions
-- Visibility in TAFs: statute miles (SM); `P6SM` = greater than 6 SM
-- Scan for **CB** and icing conditions; check valid period covers your estimated arrival
+- TAF = aerodrome forecast for the area within **5 NM**; maximum validity **30 hours**; all times UTC
+- **FM** = rapid permanent change; everything before is replaced
+- **BECMG** = gradual permanent change (normally 1–2 hours, never more than 4)
+- **TEMPO** = fluctuations lasting less than 1 hour each, less than half the period in total
+- **PROB30/PROB40** = probability of occurrence; used only for aviation hazards
+- `WS` group = forecast non-convective wind shear within 1,500 feet AGL
+- Visibility in statute miles; `P6SM` = more than 6 SM
 
 ---
 
-*End of Lesson MET-011.*
+*End of Lesson MET-006.*

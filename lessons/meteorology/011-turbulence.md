@@ -10,7 +10,8 @@ audio: https://media.suprun.workers.dev/ppl/lessons/meteorology/011-turbulence.m
 visual: /visuals/met011-turbulence.html
 sources:
   - TP 12880E Chapter 8
-  - AIM MET 1.9
+  - TC AIM MET 2.2.2
+  - TC AIM AIR 2.10
 questions:
   - id: q1
     prompt: "Mechanical turbulence is caused primarily by:"
@@ -35,10 +36,10 @@ questions:
     choices:
       A: "Slight, intermittent bumpiness with no control difficulty"
       B: "Rapid bumps; occupants feel strain but control is maintained"
-      C: "Abrupt changes in attitude and altitude; control temporarily difficult; occupants may be injured if unrestrained"
-      D: "Aircraft momentarily out of control with structural damage possible"
+      C: "Large, abrupt changes in altitude and attitude, usually with large airspeed variations; occupants forced violently against their belts"
+      D: "Slight, rapid, rhythmic bumpiness without appreciable changes in altitude or attitude"
     answer: C
-    explanation: "Severe turbulence (SEV TURB) produces abrupt, large changes in altitude and attitude. Control is difficult to maintain; aircraft may temporarily deviate significantly from intended flight path. Unsecured objects are thrown about. Occupants risk injury if not strapped in. This is distinct from extreme turbulence (EXTRM), where the aircraft can momentarily be out of control. Source: AIM MET 1.9, TP 12880E Chapter 8."
+    explanation: "In the TC AIM reporting criteria, severe turbulence causes large, abrupt changes in altitude and/or attitude and usually large airspeed variations; the aircraft may be momentarily out of control, occupants are forced violently against their belts and unsecured objects are tossed about. A is light turbulence, B is moderate, D is light chop. Source: TC AIM MET 2.2.2."
   - id: q4
     prompt: "Clear air turbulence (CAT) is most likely to be encountered:"
     choices:
@@ -52,11 +53,11 @@ questions:
     prompt: "When encountering unexpected moderate or severe turbulence in flight, the recommended pilot action is:"
     choices:
       A: "Increase airspeed to climb above the turbulence as quickly as possible"
-      B: "Reduce airspeed to maneuvering speed (VA) and maintain altitude as closely as possible without over-controlling"
+      B: "Reduce to the recommended turbulence penetration speed (VA or below), hold the attitude and accept altitude changes without over-controlling"
       C: "Declare an emergency and request an immediate clearance to a lower altitude"
       D: "Apply full rudder deflection to stabilize the aircraft against yaw"
     answer: B
-    explanation: "The correct response to turbulence is to reduce airspeed to VA (maneuvering speed) or below. At or below VA, full deflection of a single control surface will not exceed the aircraft's structural limits. Maintain a wings-level attitude and accept altitude deviations rather than fighting them with large control inputs. Large, rapid control inputs in turbulence can be more structurally damaging than the turbulence itself. Source: TP 12880E Chapter 8."
+    explanation: "Slow to the turbulence penetration speed in your aircraft manual (at or below VA). Hold the attitude and let the aircraft ride the waves rather than fighting for a constant altitude — manoeuvring to hold altitude increases the stress on the airframe. Source: TC AIM AIR 2.7, TP 12880E Chapter 8."
 ---
 
 # Lesson MET-011: Turbulence
@@ -64,7 +65,7 @@ questions:
 **Section:** Meteorology  
 **Lesson number:** 011  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 8, AIM MET 1.9
+**Source:** TP 12880E Chapter 8, TC AIM MET 2.2.2, TC AIM AIR 2.10
 
 ---
 
@@ -132,16 +133,15 @@ For PPL operations in piston aircraft at typical altitudes (below 10,000 feet AS
 
 **Turbulence Intensity Scale**
 
-Aviation uses a standard four-level intensity scale for turbulence:
+The TC AIM reporting criteria use three intensities (TC AIM MET 2.2.2):
 
-| Intensity | Occupant Effect | Aircraft Reaction |
+| Intensity | Inside the Aircraft | Aircraft Reaction |
 |---|---|---|
-| **Light** | Slight strain on seatbelts; drinks may spill | Minor altitude/attitude changes |
-| **Moderate** | Definite strain; unsecured items move | Significant altitude/attitude deviations; control maintained |
-| **Severe** | Occupants thrown against restraints; possible injury | Large deviations; control difficult temporarily |
-| **Extreme** | Occupants may be injured; structural damage possible | Aircraft momentarily out of control |
+| **Light** | Slight strain against belts; little or no difficulty walking | Slight, erratic changes in altitude or attitude ("light chop": slight, rhythmic bumpiness) |
+| **Moderate** | Definite strain against belts; unsecured objects dislodged | Changes in altitude or attitude, aircraft remains in positive control; usually airspeed variations |
+| **Severe** | Forced violently against belts; unsecured objects tossed about | Large, abrupt changes in altitude or attitude, large airspeed variations; aircraft may be momentarily out of control |
 
-Light turbulence is routine; moderate is uncomfortable but manageable; severe requires immediate action; extreme is rare and dangerous.
+Report it as occasional (less than 1/3 of the time), intermittent (1/3 to 2/3) or continuous (more than 2/3).
 
 ---
 
@@ -151,8 +151,8 @@ Turbulence is reported and forecast through:
 
 - **PIREPs** — Pilot Reports: Real-time reports from pilots in the air. The most current and accurate turbulence data available. File a PIREP whenever you encounter moderate or greater turbulence.
 - **GFA (Icing/Turbulence/Freezing Level chart)** — Forecasts turbulence areas with intensity (LGT, MOD, SEV) and altitude range.
-- **SIGMETs** — Issued for severe or extreme turbulence affecting all aircraft.
-- **AIRMETs** — Issued for moderate turbulence affecting light aircraft.
+- **SIGMETs** — Issued for severe turbulence and severe mountain wave (TC AIM MET 6.2).
+- **AIRMETs** — Issued for moderate turbulence or moderate mountain wave not already in the GFA (TC AIM MET 5.2).
 
 ---
 
@@ -180,7 +180,7 @@ Turbulence is reported and forecast through:
 - **Mechanical turbulence**: wind over terrain or obstructions; scales with wind speed; worst on the lee side
 - **Mountain wave turbulence**: severe; extends well downwind of terrain; rotor zone is most dangerous
 - **Clear air turbulence (CAT)**: near jet streams; no visual warning; not detectable by weather radar
-- Turbulence intensity: **Light → Moderate → Severe → Extreme**
+- Turbulence reporting criteria: **Light → Moderate → Severe** (severe: aircraft may be momentarily out of control)
 - In turbulence: reduce to **VA (maneuvering speed)** and maintain wings-level attitude; accept altitude deviations
 - File a **PIREP** after encountering moderate or greater turbulence
 

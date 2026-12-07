@@ -10,7 +10,8 @@ audio: https://media.suprun.workers.dev/ppl/lessons/meteorology/012-wind-shear-m
 visual: /visuals/met012-wind-shear-microburst.html
 sources:
   - TP 12880E Chapter 8
-  - AIM MET 1.11
+  - TC AIM AIR 2.8
+  - TC AIM MET 2.3, 6.2, 7.3, 8.2
 questions:
   - id: q1
     prompt: "Low-level wind shear (LLWS) is most hazardous during which phase of flight?"
@@ -20,7 +21,7 @@ questions:
       C: "Descent from cruise altitude through 10,000 feet"
       D: "Ground roll before rotation speed"
     answer: B
-    explanation: "Low-level wind shear (LLWS) is most dangerous during takeoff and landing because the aircraft is slow (near stall speed), close to terrain, and has little time or altitude to recover from a sudden airspeed change. A sudden headwind loss or tailwind gain of even 10–15 knots can reduce lift below that required to maintain the approach or climbout. Source: TP 12880E Chapter 8, AIM MET 1.11."
+    explanation: "Low-level wind shear (LLWS) is most dangerous during takeoff and landing because the aircraft is slow (near stall speed), close to terrain, and has little time or altitude to recover from a sudden airspeed change. The TC AIM notes wind shear may be a severe hazard within 1,000 ft AGL, particularly on approach and takeoff. Source: TC AIM AIR 2.8."
   - id: q2
     prompt: "A microburst is best described as:"
     choices:
@@ -29,7 +30,7 @@ questions:
       C: "A rotating vortex associated with a tornado"
       D: "A gust front that moves ahead of a cold front at 30–50 knots"
     answer: B
-    explanation: "A microburst is a concentrated, intense downdraft (typically 4 km or less in diameter) that descends from a convective storm cell, hits the ground, and diverges outward in all directions. Wind speed changes of 60+ knots can occur across the microburst footprint. Duration is typically less than 10 minutes, but it can be fatal to aircraft on approach or departure. Source: TP 12880E Chapter 8, AIM MET 1.11."
+    explanation: "A microburst is a small-scale, intense downdraft that spreads outward on reaching the surface. The TC AIM gives about 1 NM diameter at 2,000 ft AGL and 2 to 2½ NM at the surface, downdrafts up to 6,000 ft/min, surface winds up to 45 kt (a 90-kt shear), and a life cycle seldom longer than 15 minutes. Source: TC AIM AIR 2.8."
   - id: q3
     prompt: "An aircraft on approach encounters a microburst. The correct sequence of wind effects is:"
     choices:
@@ -38,7 +39,7 @@ questions:
       C: "Turbulence → airspeed increase → stable flight path"
       D: "Wind shift to crosswind, then calm, then headwind"
     answer: B
-    explanation: "Flying through a microburst on approach: the outflow initially presents an increasing headwind (airspeed and lift increase — aircraft may go high on the glidepath), then the aircraft passes through the downdraft core (strong downward push), then exits into the tailwind outflow (airspeed and lift suddenly decrease — aircraft sinks rapidly below the glidepath). The tailwind phase is where the accident risk is highest. Source: TP 12880E Chapter 8, AIM MET 1.11."
+    explanation: "Flying through a microburst on approach: the outflow initially presents an increasing headwind (airspeed and lift increase — aircraft may go high on the glidepath), then the aircraft passes through the downdraft core (strong downward push), then exits into the tailwind outflow (airspeed and lift suddenly decrease — aircraft sinks rapidly below the glidepath). The tailwind phase is where the accident risk is highest. Source: TC AIM AIR 2.8."
   - id: q4
     prompt: "Which weather condition is most likely to produce a microburst?"
     choices:
@@ -47,16 +48,16 @@ questions:
       C: "Advection fog along a warm coastline"
       D: "A stationary front with light rain"
     answer: B
-    explanation: "Microbursts are most commonly associated with convective activity (thunderstorms, strong cumulus showers). Virga — precipitation that evaporates before reaching the ground — is a particularly hazardous indicator: the evaporating precipitation cools the air dramatically, accelerating the downdraft and creating an intense microburst at the surface even though rain is not reaching the ground. Source: TP 12880E Chapter 8."
+    explanation: "Microbursts are most commonly associated with convective activity (thunderstorms, strong cumulus showers). Virga — precipitation that evaporates before reaching the ground — is a particularly hazardous indicator: the evaporating precipitation cools the air dramatically, accelerating the downdraft and creating an intense microburst at the surface even though rain is not reaching the ground. Source: TC AIM AIR 2.8."
   - id: q5
-    prompt: "A SIGMET or AIRMET for LLWS indicates low-level wind shear at or below:"
+    prompt: "In a Canadian TAF, the wind shear group (e.g. WS011/27050KT) is included when significant non-convective wind shear is expected within:"
     choices:
       A: "500 feet AGL"
       B: "1,000 feet AGL"
-      C: "2,000 feet AGL"
+      C: "1,500 feet AGL"
       D: "5,000 feet AGL"
     answer: C
-    explanation: "In Canadian aviation, low-level wind shear (LLWS) is defined as wind shear occurring at or below 2,000 feet AGL. AIRMETs for LLWS are issued when significant low-level wind shear is forecast within this altitude band, which covers the approach, departure, and initial climb/descent phases of flight. Source: AIM MET 2.6."
+    explanation: "The TAF WS group is used when the forecaster expects significant non-convective wind shear within 1,500 ft AGL; WS011/27050KT means shear from the surface to 1,100 ft AGL, with the wind at that height 270° true at 50 kt. A METAR 'WS RWY33' group also refers to shear within 1,500 ft AGL. Low-level wind shear is a SIGMET (not AIRMET) criterion. Source: TC AIM MET 7.3, 8.2, 6.2."
 ---
 
 # Lesson MET-012: Wind Shear and Microburst
@@ -64,7 +65,7 @@ questions:
 **Section:** Meteorology  
 **Lesson number:** 012  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 8, AIM MET 1.11
+**Source:** TP 12880E Chapter 8, TC AIM AIR 2.8, TC AIM MET 2.3, 6.2, 7.3, 8.2
 
 ---
 
@@ -92,7 +93,7 @@ Conversely, flying into an increasing headwind causes a temporary airspeed incre
 
 **Low-Level Wind Shear (LLWS)**
 
-Low-level wind shear (LLWS) is defined as wind shear occurring at or below 2,000 feet AGL — the critical band covering approach, landing, takeoff, and initial climbout.
+Low-level wind shear is shear near the ground, where you're slow and have little height to recover. In Canadian TAFs and METARs, wind shear groups refer to shear within 1,500 feet AGL (TC AIM MET 7.3, 8.2), and the TC AIM warns that wind shear may be a severe hazard within 1,000 feet AGL on approach and takeoff (TC AIM AIR 2.8). There are no ground-based wind shear detectors at Canadian aerodromes, so PIREPs are often the only warning (TC AIM MET 2.3).
 
 **Causes of LLWS:**
 
@@ -119,12 +120,12 @@ Low-level wind shear (LLWS) is defined as wind shear occurring at or below 2,000
 
 A microburst is an intense, small-scale downdraft produced by a convective storm (thunderstorm or strong shower). The downdraft descends rapidly, strikes the surface, and diverges outward in all directions in a radial burst — hence the name.
 
-**Size and duration:**
-- Typically 2–4 km in diameter (sometimes up to 8 km — a "macroburst")
-- Core downdraft can reach 6,000 feet per minute
-- Outflow winds at the surface may exceed 60 knots
-- Duration: 2–5 minutes (most intense phase), up to 15 minutes total
-- Moves with the parent storm at typically 5–20 knots
+**Size and duration** (TC AIM AIR 2.8):
+- About 1 NM across at 2,000 feet AGL, spreading 2 to 2½ NM at the surface
+- Downdrafts as strong as 6,000 feet per minute
+- Surface winds up to 45 knots — a 90-knot shear from one side to the other
+- Seldom lasts more than 15 minutes, with the strongest winds for about 2–4 minutes
+- Where microbursts start, expect more in the same area — activity can continue for up to an hour
 
 **The Microburst Hazard on Approach**
 
@@ -134,7 +135,7 @@ The reason microbursts are so dangerous is that an aircraft flying through one o
 
 2. **Downdraft core** — The aircraft passes through the descending core air. The downward air movement pushes the aircraft toward the ground.
 
-3. **Increasing tailwind** — The aircraft exits the near side of the outflow into a tailwind. Airspeed decreases rapidly. The aircraft loses lift just as it is close to the ground — with reduced power (from phase 1) and a sudden airspeed deficit.
+3. **Increasing tailwind** — The aircraft exits the far side of the outflow into a tailwind. Airspeed decreases rapidly. The aircraft loses lift just as it is close to the ground — with reduced power (from phase 1) and a sudden airspeed deficit.
 
 The result: a sudden, uncontrolled descent into the ground. This three-phase sequence has been the cause of multiple fatal approach accidents.
 
@@ -168,10 +169,9 @@ A virga-producing shower below a storm cell is a high-risk microburst indicator.
 
 **Weather Products for LLWS and Microbursts**
 
-- **AIRMET** — Issued for significant LLWS at or below 2,000 feet AGL
-- **SIGMET** — Issued for severe LLWS
-- **TAF remarks** — Gust fronts (GF) and LLWS may appear in remarks: `LLWS –5KT/2000FT`
-- **METAR** — Wind shift and sudden gust increase indicate a passing gust front or LLWS
+- **SIGMET** — Low-level wind shear is a SIGMET criterion (TC AIM MET 6.2)
+- **TAF** — The `WS` group, e.g. `WS011/27050KT`, forecasts non-convective shear within 1,500 feet AGL (TC AIM MET 7.3)
+- **METAR** — `WS RWY33` reports wind shear within 1,500 feet AGL in the takeoff or approach path; a sudden wind shift or gust increase also hints at a gust front
 - **PIREP** — Most current indicator; file one if you encounter airspeed fluctuations on approach
 - **Radar** — Convective cells near the airport visible on weather radar are a LLWS/microburst risk
 
@@ -179,8 +179,8 @@ A virga-producing shower below a storm cell is a high-risk microburst indicator.
 
 ## Key Points
 
-- **Wind shear** = abrupt change in wind speed/direction; most hazardous on approach and takeoff (LLWS ≤ 2,000 feet AGL)
-- **Microburst** = intense localized downdraft that diverges at the surface; typical diameter 2–4 km; lasts < 15 minutes
+- **Wind shear** = abrupt change in wind speed/direction; most hazardous on approach and takeoff; Canadian TAF/METAR `WS` groups cover shear within 1,500 feet AGL
+- **Microburst** = intense localized downdraft that spreads out at the surface; about 2–2½ NM across at the surface; seldom lasts more than 15 minutes (TC AIM AIR 2.8)
 - Approach through a microburst: **headwind gain → downdraft → sudden tailwind** = catastrophic airspeed and lift loss
 - **Virga** (precipitation evaporating before reaching the ground) is a high-risk microburst indicator
 - **LLWS indicators**: unexpected airspeed swings >10 knots, unusual glidepath deviations, PIREPs, rapidly changing surface winds

@@ -39,7 +39,7 @@
   <style>.container{padding-top:56px!important;}@media(max-width:480px){.container{padding-top:60px!important;}}</style>
 <div class="container">
   <h1>MET-005 — METAR Decoding</h1>
-  <p class="subtitle">Transport Canada · TP 12880E · AIM MET 3.0 · Hourly aerodrome observation</p>
+  <p class="subtitle">Transport Canada · TP 12880E · TC AIM MET 8 · Hourly aerodrome observation</p>
 
   <div class="section-title" style="margin-top: 0;">Annotated METAR — CYYZ</div>
   <div class="metar-sample">
@@ -62,7 +62,7 @@
       <tr><td><code>CYYZ</code></td><td>ICAO station identifier (Toronto/Pearson).</td></tr>
       <tr><td><code>121700Z</code></td><td>Day 12, 1700 UTC ("Z" = Zulu / UTC).</td></tr>
       <tr><td><code>24015G22KT</code></td><td>Wind from 240° true at 15 kt, gusting 22 kt. Prefix <code>VRB</code> = variable; <code>00000KT</code> = calm.</td></tr>
-      <tr><td><code>6SM</code></td><td>Prevailing visibility 6 statute miles. <code>1/2SM</code>, <code>P6SM</code> (&gt; 6), <code>M1/4SM</code> (&lt; 1/4).</td></tr>
+      <tr><td><code>6SM</code></td><td>Prevailing visibility 6 statute miles. Fractions such as <code>1/2SM</code> are used; there is no maximum value in a Canadian METAR (e.g. <code>15SM</code>). <code>P6SM</code> is a TAF/GFA code only.</td></tr>
       <tr><td><code>-SHRA</code></td><td>Light rain showers. Intensity: <code>-</code> light, (blank) moderate, <code>+</code> heavy. Descriptors: <code>SH</code> shower, <code>TS</code> thunderstorm, <code>FZ</code> freezing.</td></tr>
       <tr><td><code>BKN025 OVC080</code></td><td>Broken layer at 2,500 ft AGL; overcast at 8,000 ft AGL.</td></tr>
       <tr><td><code>18/14</code></td><td>Temperature 18 °C / dew point 14 °C. Prefix <code>M</code> = minus (e.g., <code>M05/M08</code>).</td></tr>

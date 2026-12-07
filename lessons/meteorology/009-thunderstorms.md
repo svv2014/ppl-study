@@ -10,7 +10,8 @@ audio: https://media.suprun.workers.dev/ppl/lessons/meteorology/009-thunderstorm
 visual: /visuals/met009-thunderstorms.html
 sources:
   - TP 12880E Chapter 8
-  - AIM MET 1.5
+  - TC AIM AIR 2.7–2.8
+  - TC AIM MET 5.2, 6.2
 questions:
   - id: q1
     prompt: "The three conditions necessary for thunderstorm development are:"
@@ -38,7 +39,7 @@ questions:
       C: "At least 20 nautical miles"
       D: "At least 50 nautical miles"
     answer: C
-    explanation: "Transport Canada and TP 12880E recommend a minimum of 20 nautical miles lateral separation from a severe thunderstorm cell. Hail, severe turbulence, and lightning can extend well beyond the visible cloud boundary. Even 20 nm may be insufficient near extreme storms. Source: TP 12880E Chapter 8, AIM MET 1.5."
+    explanation: "The TC AIM says to avoid by at least 20 NM any thunderstorm identified as severe or giving intense radar returns, including the anvil of a large cumulonimbus. Severe turbulence may extend up to 20 NM from severe thunderstorms. Source: TC AIM AIR 2.7."
   - id: q4
     prompt: "A microburst is particularly hazardous to aircraft on approach because:"
     choices:
@@ -47,7 +48,7 @@ questions:
       C: "It produces a rotating vortex that induces a roll the aircraft cannot recover from"
       D: "It causes static on all communication radios, preventing contact with ATC"
     answer: B
-    explanation: "A microburst produces a strong downdraft that hits the surface and spreads outward. An aircraft flying through it on approach first encounters an increasing headwind (gains speed and lift), then passes through the core downdraft, then hits an increasing tailwind (loses speed and lift rapidly). The sudden airspeed loss in the tailwind phase can cause the aircraft to undershoot the runway. Source: TP 12880E Chapter 8, AIM MET 1.11."
+    explanation: "A microburst produces a strong downdraft that hits the surface and spreads outward. An aircraft flying through it on approach first encounters an increasing headwind (gains speed and lift), then passes through the core downdraft, then hits an increasing tailwind (loses speed and lift rapidly). The sudden airspeed loss in the tailwind phase can cause the aircraft to undershoot the runway. Source: TC AIM AIR 2.8."
   - id: q5
     prompt: "Embedded thunderstorms are particularly dangerous because:"
     choices:
@@ -56,15 +57,15 @@ questions:
       C: "Their lightning is more powerful than isolated thunderstorms"
       D: "They only develop at night when pilots cannot see them"
     answer: B
-    explanation: "Embedded thunderstorms are cumulonimbus cells hidden within widespread cloud layers (often nimbostratus or altostratus). They cannot be seen visually until the aircraft enters the cloud. Airborne weather radar or pilot avoidance of large cloud masses is essential. METARs note embedded CB with 'CB' added to the cloud group. Source: TP 12880E Chapter 8."
+    explanation: "Embedded thunderstorms are cumulonimbus cells hidden within widespread cloud layers (often nimbostratus or altostratus). They cannot be seen visually until the aircraft enters the cloud. The TC AIM advises not to fly into a cloud mass containing embedded thunderstorms without airborne radar. In Canadian METARs, CB of any amount is always reported in the remarks, even if only embedded or distant. Source: TC AIM AIR 2.7, MET 8.2."
 ---
 
-# Lesson MET-007: Thunderstorms
+# Lesson MET-009: Thunderstorms
 
 **Section:** Meteorology  
-**Lesson number:** 007  
+**Lesson number:** 009  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 8, AIM MET 1.5
+**Source:** TP 12880E Chapter 8, TC AIM AIR 2.7–2.8, TC AIM MET 5.2, 6.2
 
 ---
 
@@ -114,19 +115,19 @@ A thunderstorm passes through three stages:
 
 **Thunderstorm Hazards**
 
-**Turbulence** — The most consistent hazard. Inside a mature Cb, turbulence can be extreme to catastrophic. Outside the cloud, clear air turbulence can extend 20+ nm from the storm. Vertical gusts of 50+ knots can exceed aircraft structural limits.
+**Turbulence** — The most consistent hazard. Inside a mature Cb, turbulence can be extreme to catastrophic. Outside the cloud, severe turbulence may extend up to 20 NM from a severe thunderstorm (TC AIM AIR 2.7). Turbulence beneath the storm is especially dangerous.
 
-**Hail** — Hailstones form in strong updrafts. They can be thrown ahead of the storm or fall from the anvil area. Hail can be encountered in apparently clear air 10–20 nm ahead of a storm. Even small hailstones can shatter windshields and damage leading edges in seconds.
+**Hail** — Hailstones form in strong updrafts. They can be thrown ahead of the storm or fall from the anvil area. Hail can be met in apparently clear air near a storm. Even small hailstones can shatter windshields and damage leading edges in seconds.
 
-**Lightning** — Strikes can temporarily blind the pilot, damage avionics, and cause structural damage. Avoid flight in or near thunderstorms at night — lightning does not provide adequate warning, and dark adaptation is lost with each flash. If unavoidable, turn up cockpit lighting to maintain dark adaptation.
+**Lightning** — Strikes can temporarily blind the pilot, damage avionics, and cause structural damage. Lightning can also strike in clear air near a storm, and strikes are most likely where the temperature is between −5°C and +5°C. If you can't avoid a storm area, turn the cockpit lights up to their highest intensity — it reduces the temporary blindness from a nearby flash (TC AIM AIR 2.7).
 
 **Icing** — Severe icing from supercooled large droplets exists throughout the cloud. The mixed-phase zone (0°C to –40°C) is most dangerous.
 
-**Microburst** — A downdraft descending from the storm base that hits the surface and spreads outward as an intense horizontal outflow. A microburst is typically 4 km in diameter and lasts less than 10 minutes but can produce wind changes of 60+ knots. On approach: initial headwind gain → core downdraft → sudden tailwind → aircraft sinks below glidepath. Has caused numerous fatal accidents worldwide.
+**Microburst** — A downdraft descending from the storm base that hits the surface and spreads outward as an intense horizontal outflow. The TC AIM describes it as about 1 NM across at 2,000 feet AGL, spreading 2 to 2½ NM at the surface, with downdrafts up to 6,000 feet per minute and surface winds up to 45 knots — a 90-knot shear. It seldom lasts more than 15 minutes (TC AIM AIR 2.8). On approach: initial headwind gain → core downdraft → sudden tailwind → aircraft sinks below glidepath. Has caused numerous fatal accidents worldwide.
 
 **Tornadoes** — Rare in Canada compared to the US, but possible, especially over the Prairies. All tornadoes are associated with severe thunderstorms.
 
-**Pressure waves** — Thunderstorms can generate atmospheric pressure waves that affect altimeter readings by 10–20 feet temporarily.
+**Rapid pressure changes** — Pressure can change quickly as a storm passes. The METAR remarks PRESFR and PRESRR warn of rapid pressure falls and rises — get the latest altimeter setting (TC AIM MET 8.2).
 
 ---
 
@@ -136,7 +137,7 @@ A thunderstorm passes through three stages:
 
 **Frontal thunderstorms** — Triggered by frontal lifting. Can be embedded in cloud, making visual avoidance impossible. More severe, longer lasting, and organized in lines. A squall line ahead of a cold front can be hundreds of kilometres long.
 
-**Orographic thunderstorms** — Triggered by lifting over mountains. Common in the Western Cordillera and along the Laurentian Highlands. Can form quickly in stable conditions aloft.
+**Orographic thunderstorms** — Triggered by lifting over mountains. Common in the Western Cordillera and along the Laurentian Highlands.
 
 **Embedded thunderstorms** — Hidden inside nimbostratus or extensive stratiform cloud layers. No visual warning. Require airborne weather radar for detection. These are especially dangerous because pilots can inadvertently enter them while flying through seemingly unremarkable cloud.
 
@@ -146,11 +147,11 @@ A thunderstorm passes through three stages:
 
 The only safe strategy for light aircraft is avoidance. Specific guidelines:
 
-- **Minimum 20 nm lateral separation** from a severe or unknown thunderstorm
+- **Avoid by at least 20 NM** any thunderstorm identified as severe or giving intense radar returns, including the anvil (TC AIM AIR 2.7)
 - **Do not fly under the anvil** — hail falls from the anvil and turbulence beneath is severe
 - **Do not fly between closely-spaced cells** — the interstitial area between storms is not safe
-- **Do not attempt to outclimb a rapidly building Cb** — tops can rise 3,000 feet per minute
-- **Do not attempt to fly through a line of thunderstorms** unless a radar-confirmed gap of at least 40 nm exists
+- **Avoid any area where thunderstorms cover 5/8 or more** of the area
+- **No path between strong radar echoes 40 NM or less apart** can be considered free of severe turbulence (TC AIM AIR 2.7)
 - If caught near a thunderstorm, reduce airspeed to maneuvering speed (VA) to reduce structural stress from turbulence
 
 **Navigation note:** During lightning, ADF (automatic direction finder) navigation is unreliable — lightning causes needle deflections toward the storm. GPS is unaffected.
@@ -159,9 +160,9 @@ The only safe strategy for light aircraft is avoidance. Specific guidelines:
 
 **Weather Products for Thunderstorm Avoidance**
 
-- **GFA** (Graphical Forecast for Aviation) — Shows convective activity areas
-- **SIGMET** — Issued for severe or extreme turbulence associated with thunderstorms
-- **Convective SIGMET** — Issued for severe thunderstorm activity
+- **GFA** (Graphic Area Forecast) — Shows convective activity areas
+- **AIRMET** — Issued for isolated or occasional thunderstorms not already in the GFA (TC AIM MET 5.2)
+- **SIGMET** — Issued for frequent or squall-line thunderstorms; a thunderstorm implies severe icing and turbulence, so no separate SIGMET is issued for those (TC AIM MET 6.2)
 - **PIREPs** — Real-time pilot reports of turbulence and thunderstorm conditions
 - **Radar** — Weather radar imagery from Environment and Climate Change Canada (ECCC) is available online; airborne weather radar is the best real-time tool
 
@@ -171,7 +172,7 @@ The only safe strategy for light aircraft is avoidance. Specific guidelines:
 
 - Thunderstorms require **moisture + instability + lifting**
 - Mature stage = most hazardous: simultaneous updrafts and downdrafts, hail, lightning, icing
-- **Minimum 20 nm** lateral separation from a severe thunderstorm
+- Avoid severe thunderstorms by **at least 20 NM** (TC AIM AIR 2.7)
 - **Microburst** hazard on approach: headwind gain → sudden tailwind → aircraft sinks
 - **Embedded Cb** hidden in stratus/nimbostratus — cannot be avoided visually
 - Do not fly under the anvil or between cells; reduce to VA if caught in turbulence
@@ -179,4 +180,4 @@ The only safe strategy for light aircraft is avoidance. Specific guidelines:
 
 ---
 
-*End of Lesson MET-007.*
+*End of Lesson MET-009.*
