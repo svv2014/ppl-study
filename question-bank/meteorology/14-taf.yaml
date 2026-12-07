@@ -1,0 +1,266 @@
+subject: meteorology
+questions:
+  - id: MTQ-0273
+    area: "TAF"
+    lesson: MET-006
+    prompt: "TAF CYOW 141140Z 1412/1512 18012G24KT P6SM SCT030 BKN080 ... What is the period of validity of this TAF?"
+    choices:
+      A: "From 1200Z on the 14th for 12 hours"
+      B: "From 1200Z on the 14th to 1200Z on the 15th"
+      C: "From 1412Z to 1512Z on the same day"
+      D: "From 1140Z on the 14th to 1140Z on the 15th"
+    answer: B
+    explanation: "The validity group gives start and end day and hour: 1412/1512 is the 14th at 1200Z to the 15th at 1200Z. 141140Z is the issue time."
+    source: "TC AIM MET 7.3"
+  - id: MTQ-0274
+    area: "TAF"
+    lesson: MET-006
+    prompt: "A TAF has a validity period of 1100Z to 2300Z and was issued at 1040Z. From what time is it considered valid?"
+    choices:
+      A: "1100Z"
+      B: "1040Z, the moment it is issued"
+      C: "1200Z"
+      D: "Only after the previous TAF expires at 1200Z"
+    answer: B
+    explanation: "A TAF is considered valid from the moment it is issued until it is amended, replaced by the next scheduled TAF, or its period ends with no new TAF."
+    source: "TC AIM MET 7.3"
+  - id: MTQ-0275
+    area: "TAF"
+    lesson: MET-006
+    prompt: "What is the maximum period of validity of a Canadian TAF?"
+    choices:
+      A: "24 hours"
+      B: "30 hours"
+      C: "12 hours"
+      D: "36 hours"
+    answer: B
+    explanation: "The maximum validity is 30 hours; staggered issue times and more frequent updates at some sites affect the periods."
+    source: "TC AIM MET 7.3, MET 1.3.3"
+  - id: MTQ-0276
+    area: "TAF"
+    lesson: MET-006
+    prompt: "A Canadian TAF is intended to describe the weather within what distance of the centre of the runway complex?"
+    choices:
+      A: "1.6 NM"
+      B: "5 NM, depending on local terrain"
+      C: "10 NM"
+      D: "25 NM"
+    answer: B
+    explanation: "TAFs relate to conditions within 5 NM of the runway complex centre; significant weather such as thunderstorms within 5 to 10 NM is also included. 1.6 NM is the distance for a representative observation."
+    source: "TC AIM MET 7.2"
+  - id: MTQ-0277
+    area: "TAF"
+    lesson: MET-006
+    prompt: "In a TAF, the abbreviation VCSH means showers forecast:"
+    choices:
+      A: "Between 5 and 10 NM from the centre of the runway complex"
+      B: "Within 5 SM but not at the station"
+      C: "At the aerodrome"
+      D: "More than 25 NM away"
+    answer: A
+    explanation: "In a TAF, VC means between 5 and 10 NM from the runway complex centre. In a METAR it means within 5 SM but not at the station."
+    source: "TC AIM MET 7.3 (Note)"
+  - id: MTQ-0278
+    area: "TAF"
+    lesson: MET-006
+    prompt: "A TAF wind group reads 22015G28KT. When is the G (gust) value added in a TAF?"
+    choices:
+      A: "When gusts exceed the mean by 5 kt or more"
+      B: "When the maximum gust is forecast to exceed the mean speed by 10 kt or more"
+      C: "Whenever the mean wind is above 15 kt"
+      D: "Only when thunderstorms are forecast"
+    answer: B
+    explanation: "In a TAF, G and the gust speed are added if the maximum gust is forecast to exceed the mean speed by 10 kt or more. (The METAR observation threshold is 5 kt.)"
+    source: "TC AIM MET 7.3"
+  - id: MTQ-0279
+    area: "TAF"
+    lesson: MET-006
+    prompt: "A TAF contains WS015/25045KT. This means:"
+    choices:
+      A: "Wind shear at 15 000 ft with a 250° wind at 45 kt"
+      B: "Non-convective wind shear is forecast from the surface to 1 500 ft AGL, with a wind of 250° true at 45 kt at that height"
+      C: "Surface wind 250° at 45 kt, gusting 15"
+      D: "Wind shear reported by a pilot at 1 500 ft ASL"
+    answer: B
+    explanation: "The WS group gives the top of the shear layer in hundreds of feet AGL, then the forecast wind at that height. It is used for significant non-convective shear within 1 500 ft AGL."
+    source: "TC AIM MET 7.3"
+  - id: MTQ-0280
+    area: "TAF"
+    lesson: MET-006
+    prompt: "Which forecast wind difference meets a guideline for including a low-level wind shear group in a TAF?"
+    choices:
+      A: "A vector difference of more than 25 kt within 500 ft AGL"
+      B: "A vector difference of 10 kt within 1 500 ft AGL"
+      C: "A vector difference of 30 kt within 1 500 ft AGL"
+      D: "A vector difference of 20 kt within 1 000 ft AGL"
+    answer: A
+    explanation: "Guidelines are a vector magnitude exceeding 25 kt within 500 ft, 40 kt within 1 000 ft or 50 kt within 1 500 ft AGL, or a PIREP of 20 kt or more IAS loss or gain within 1 500 ft."
+    source: "TC AIM MET 7.3"
+  - id: MTQ-0281
+    area: "TAF"
+    lesson: MET-006
+    prompt: "A TAF forecasts visibility of P6SM. This means visibility is forecast to be:"
+    choices:
+      A: "Exactly 6 SM"
+      B: "Greater than 6 NM"
+      C: "Greater than 6 SM"
+      D: "Up to 6 SM"
+    answer: C
+    explanation: "Visibilities greater than 6 SM are coded as P6SM in TAFs."
+    source: "TC AIM MET 7.3"
+  - id: MTQ-0282
+    area: "TAF"
+    lesson: MET-006
+    prompt: "Can 'CAVOK' appear in a Canadian TAF?"
+    choices:
+      A: "Yes, whenever there is no cloud below 5 000 ft"
+      B: "Only in an amended TAF"
+      C: "No; CAVOK is not authorized in Canadian TAFs"
+      D: "Yes, but only at international airports"
+    answer: C
+    explanation: "CAVOK is a national variation: it is not authorized in Canadian TAFs, while RMK is used although it is not part of the international code."
+    source: "TC AIM MET 7.3"
+  - id: MTQ-0283
+    area: "TAF"
+    lesson: MET-006
+    prompt: "In a TAF, which cloud type is the only one ever identified in the sky condition group?"
+    choices:
+      A: "Altocumulus castellanus (ACC)"
+      B: "Cumulonimbus (CB)"
+      C: "Stratus (ST)"
+      D: "Towering cumulus (TCU)"
+    answer: B
+    explanation: "CB layers are the only forecast layers with the cloud type identified, e.g. BKN040CB. TCU can be appended in METARs but not in TAFs."
+    source: "TC AIM MET 7.3"
+  - id: MTQ-0284
+    area: "TAF"
+    lesson: MET-006
+    prompt: "TAF ... 18012KT P6SM SCT030 FM142200 27015KT P6SM SCT040 ... What does FM142200 mean?"
+    choices:
+      A: "From 2200Z on the 14th, a rapid permanent change; all conditions before are replaced by those that follow"
+      B: "A gradual change over the next 4 hours"
+      C: "A 22% probability of change on the 14th"
+      D: "A temporary fluctuation starting at 2200Z"
+    answer: A
+    explanation: "FM introduces a rapid, permanent change; a complete new forecast follows and supersedes everything before it, including elements that do not change."
+    source: "TC AIM MET 7.3"
+  - id: MTQ-0285
+    area: "TAF"
+    lesson: MET-006
+    prompt: "A TAF reads: VRB03KT 1/4SM -RA FG BKN003 OVC007 BECMG 3012/3014 4SM -DZ BR OVC007. What is the forecast wind after 1400Z?"
+    choices:
+      A: "Unknown; the TAF is incomplete"
+      B: "Whatever the latest METAR shows"
+      C: "Variable at 3 kt, unchanged because wind is not mentioned after BECMG"
+      D: "Calm, because no wind is given"
+    answer: C
+    explanation: "Any element not indicated in the BECMG group remains as in the previous period. Here only visibility, weather and sky change; the BKN003 layer no longer exists after 1400Z."
+    source: "TC AIM MET 7.3"
+  - id: MTQ-0286
+    area: "TAF"
+    lesson: MET-006
+    prompt: "Over what period does a BECMG change normally occur?"
+    choices:
+      A: "Any period up to 12 hours"
+      B: "Normally 1 to 2 hours, but not more than 4 hours"
+      C: "Exactly 6 hours"
+      D: "Less than 30 minutes"
+    answer: B
+    explanation: "BECMG is used for a permanent change occurring gradually over normally one to two hours, but not more than four."
+    source: "TC AIM MET 7.3"
+  - id: MTQ-0287
+    area: "TAF"
+    lesson: MET-006
+    prompt: "A TAF forecasts SCT030 followed by BECMG 2808/2810 OVC012. For flight planning, from what time should the lower ceiling be assumed?"
+    choices:
+      A: "0800Z, the start of the change period, because conditions are deteriorating"
+      B: "Only after the next METAR confirms it"
+      C: "0900Z, the middle of the period"
+      D: "1000Z, the end of the change period"
+    answer: A
+    explanation: "If conditions are deteriorating, the new conditions apply at the beginning of the BECMG period; if improving, they apply when the change period is complete."
+    source: "TC AIM MET 7.3"
+  - id: MTQ-0288
+    area: "TAF"
+    lesson: MET-006
+    prompt: "TEMPO may be used only when each instance of the modified condition is expected to last:"
+    choices:
+      A: "More than one hour"
+      B: "Exactly 30 minutes"
+      C: "Less than four hours"
+      D: "Less than one hour, and in total less than half of the TEMPO period"
+    answer: D
+    explanation: "TEMPO is used only when each fluctuation is expected to last less than one hour and, if recurring, the total does not cover more than half of the period. Longer changes require FM or BECMG."
+    source: "TC AIM MET 7.3"
+  - id: MTQ-0289
+    area: "TAF"
+    lesson: MET-006
+    prompt: "A TAF contains PROB30 1418/1420 1SM TSRA BKN020CB. This means:"
+    choices:
+      A: "Thunderstorms will start at 1830Z"
+      B: "Thunderstorms are certain, with 30% coverage"
+      C: "Thunderstorms will occur for 30% of the time between 1800Z and 2000Z"
+      D: "There is a 30% probability of these conditions occurring between 1800Z and 2000Z on the 14th"
+    answer: D
+    explanation: "PROB30 gives a 30% probability that the conditions will occur within the period; it does not mean they occur 30% of the time."
+    source: "TC AIM MET 7.3; NAV CANADA Aviation Weather Services Guide (TAF change groups)"
+  - id: MTQ-0290
+    area: "TAF"
+    lesson: MET-006
+    prompt: "A forecaster believes there is a 50% chance of freezing rain during a period. How must this be shown in the TAF?"
+    choices:
+      A: "With PROB40"
+      B: "With PROB50"
+      C: "With BECMG, TEMPO or FM, not with PROB"
+      D: "In remarks only"
+    answer: C
+    explanation: "Only PROB30 and PROB40 are used. Below 30% does not justify PROB; at 50% or more the change must be shown with BECMG, TEMPO or FM as appropriate."
+    source: "TC AIM MET 7.3"
+  - id: MTQ-0291
+    area: "TAF"
+    lesson: MET-006
+    prompt: "A TAF begins TAF AMD CYXE ... What does AMD indicate?"
+    choices:
+      A: "A forecast based on automated observations"
+      B: "An amended forecast covering the remaining period of the original TAF"
+      C: "An advisory forecast based on offsite observations"
+      D: "A routine TAF issued every 6 hours"
+    answer: B
+    explanation: "An amended TAF is identified by TAF AMD and covers the remaining period of the original forecast; amendments are issued for weather both better and worse than forecast."
+    source: "TC AIM MET 7.5"
+  - id: MTQ-0292
+    area: "TAF"
+    lesson: MET-006
+    prompt: "A TAF ends with RMK FCST BASED ON AUTO OBS. This tells the pilot that:"
+    choices:
+      A: "The TAF is not valid for flight planning"
+      B: "The forecast was produced entirely by computer with no forecaster"
+      C: "The forecast was developed partly from METAR AUTO observations made by an AWOS at the aerodrome"
+      D: "No observations are available at the aerodrome"
+    answer: C
+    explanation: "The remark is the only visible difference from a TAF based on human observations; pilots should know METAR AUTO characteristics, such as ceilometers under-reading in precipitation."
+    source: "TC AIM MET 7.4"
+  - id: MTQ-0293
+    area: "TAF"
+    lesson: MET-006
+    prompt: "An aerodrome forecast reads 'TAF CYXX 151140Z ADVISORY OFFSITE ...'. Why is it issued as an advisory?"
+    choices:
+      A: "It is a test message"
+      B: "The forecaster expects severe weather"
+      C: "It is based on observations not taken at or near the aerodrome, which may not represent conditions there"
+      D: "The aerodrome is closed"
+    answer: C
+    explanation: "Advisories replace TAFs when the observing prerequisites are not met; OFFSITE means the observations are taken away from the aerodrome (more than 1.6 NM) and may not reflect conditions there."
+    source: "TC AIM MET 7.2, MET 1.3.4"
+  - id: MTQ-0294
+    area: "TAF"
+    lesson: MET-006
+    prompt: "For TAF amendment purposes, what are the VFR minima below which ceiling and visibility changes need not trigger an amendment (if both forecast and observed values are below them)?"
+    choices:
+      A: "Ceiling less than 500 ft and/or visibility less than 1 SM"
+      B: "Ceiling less than 1 500 ft and/or visibility less than 6 SM"
+      C: "Ceiling less than 3 000 ft and/or visibility less than 5 SM"
+      D: "Ceiling less than 1 000 ft and/or visibility less than 3 SM"
+    answer: D
+    explanation: "The VFR minima for TAF amendment purposes are a ceiling below 1 000 ft and/or ground visibility below 3 SM (or the lowest instrument landing minima if lower)."
+    source: "TC AIM MET 7.5"

@@ -1,0 +1,266 @@
+subject: meteorology
+questions:
+  - id: MTQ-0209
+    area: "Thunderstorms and other hazards"
+    lesson: MET-009
+    prompt: "Which set of ingredients is needed to produce a thunderstorm?"
+    choices:
+      A: "A strong surface inversion and light winds"
+      B: "Unstable air, moisture in the low levels and a trigger such as daytime heating"
+      C: "Cold, dry air and a high pressure ridge"
+      D: "Stable air, dry low levels and subsidence"
+    answer: B
+    explanation: "Thunderstorms need an unstable air mass, low-level moisture and a trigger (daytime heating, upper-level cooling and so on); severe storms also need wind shear."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Thunderstorms)"
+  - id: MTQ-0210
+    area: "Thunderstorms and other hazards"
+    lesson: MET-009
+    prompt: "The cumulus stage of a thunderstorm cell is marked by:"
+    choices:
+      A: "Downdrafts only"
+      B: "An anvil of ice crystals detaching downwind"
+      C: "Updrafts only"
+      D: "Both updrafts and downdrafts with heavy rain at the surface"
+    answer: C
+    explanation: "The cumulus stage has updrafts only, up to about 3 000 ft/min, building the cloud rapidly; it lasts about 20 minutes on average."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (The Life Cycle of a Thunderstorm)"
+  - id: MTQ-0211
+    area: "Thunderstorms and other hazards"
+    lesson: MET-009
+    prompt: "What marks the start of the mature stage of a thunderstorm cell?"
+    choices:
+      A: "Precipitation falling from the base and the development of a downdraft"
+      B: "The first appearance of cumulus cloud"
+      C: "The cloud top falling below the freezing level"
+      D: "The end of all updrafts"
+    answer: A
+    explanation: "The mature stage begins when precipitation appears below the base and a downdraft develops. It is the most violent stage and usually lasts 20 to 30 minutes."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (The Life Cycle of a Thunderstorm)"
+  - id: MTQ-0212
+    area: "Thunderstorms and other hazards"
+    lesson: MET-009
+    prompt: "A thunderstorm cell with downdrafts only and gradually tapering rain is in which stage?"
+    choices:
+      A: "Cumulus"
+      B: "Mature"
+      C: "Dissipating"
+      D: "Supercell"
+    answer: C
+    explanation: "The dissipating stage is marked by downdrafts only; with no inflow of moisture the rain tapers off and the cell may dissipate in 15 to 30 minutes."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (The Life Cycle of a Thunderstorm)"
+  - id: MTQ-0213
+    area: "Thunderstorms and other hazards"
+    lesson: MET-009
+    prompt: "Some thunderstorms persist for several hours and produce the most severe weather, including tornadoes. This is usually because:"
+    choices:
+      A: "They form only at night"
+      B: "The cell has no updraft"
+      C: "They are embedded in stable layer cloud"
+      D: "Upper winds increasing strongly with height tilt the cell, so precipitation does not choke off the updraft"
+    answer: D
+    explanation: "When upper winds increase strongly with height, the cell tilts and precipitation falls through only part of it, allowing the updraft to persist; these steady-state storms can last hours."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (The Life Cycle of a Thunderstorm; Severe Thunderstorms)"
+  - id: MTQ-0214
+    area: "Thunderstorms and other hazards"
+    lesson: MET-009
+    prompt: "Air mass thunderstorms caused by daytime heating of land usually:"
+    choices:
+      A: "Are isolated, peak in late afternoon and dissipate soon after sunset"
+      B: "Are always embedded in layer cloud"
+      C: "Are most frequent just before dawn"
+      D: "Form long lines ahead of cold fronts"
+    answer: A
+    explanation: "Heating-driven air mass thunderstorms tend to be isolated, reach maximum strength in the late afternoon, are seldom violent and usually dissipate quickly after sunset."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Types of Thunderstorms)"
+  - id: MTQ-0215
+    area: "Thunderstorms and other hazards"
+    lesson: MET-009
+    prompt: "A severe thunderstorm has tops near FL350 with 40 kt winds at the cloud top. Following the TC AIM, by how much should the pilot clear the top?"
+    choices:
+      A: "At least 4 000 ft"
+      B: "At least 1 000 ft"
+      C: "At least 400 ft"
+      D: "At least 10 000 ft"
+    answer: A
+    explanation: "Clear the top of a known or suspected severe thunderstorm by at least 1 000 ft for each 10 kt of wind at the cloud top: 40 kt ÷ 10 × 1 000 = 4 000 ft."
+    source: "TC AIM AIR 2.7.2"
+  - id: MTQ-0216
+    area: "Thunderstorms and other hazards"
+    lesson: MET-009
+    prompt: "By what minimum distance does the TC AIM recommend avoiding a thunderstorm identified as severe or giving intense radar returns?"
+    choices:
+      A: "20 NM"
+      B: "5 NM"
+      C: "10 NM"
+      D: "2 NM"
+    answer: A
+    explanation: "Avoid by at least 20 NM any thunderstorm identified as severe or giving intense radar returns, including the anvil. Severe turbulence may extend up to 20 NM from severe storms."
+    source: "TC AIM AIR 2.7.1, AIR 2.7.2"
+  - id: MTQ-0217
+    area: "Thunderstorms and other hazards"
+    lesson: MET-009
+    prompt: "A pilot can see light through to the other side beneath a thunderstorm. Is it reasonable to fly under it?"
+    choices:
+      A: "No; turbulence under the storm could be disastrous"
+      B: "Yes, if the radar shows only light echoes"
+      C: "Yes, if the base is above 1 000 ft"
+      D: "Yes, if no lightning is seen"
+    answer: A
+    explanation: "The TC AIM warns never to fly under a thunderstorm even when you can see through it; turbulence beneath the storm, especially in dry air, can be severe with little warning."
+    source: "TC AIM AIR 2.7.1, AIR 2.7.2"
+  - id: MTQ-0218
+    area: "Thunderstorms and other hazards"
+    lesson: MET-009
+    prompt: "According to the TC AIM, any thunderstorm with tops reaching what height should be considered severe?"
+    choices:
+      A: "25 000 ft or higher"
+      B: "20 000 ft or higher"
+      C: "35 000 ft or higher"
+      D: "45 000 ft or higher"
+    answer: C
+    explanation: "Vivid, frequent lightning indicates severe activity, and any thunderstorm with tops of 35 000 ft or higher is severe."
+    source: "TC AIM AIR 2.7.2"
+  - id: MTQ-0219
+    area: "Thunderstorms and other hazards"
+    lesson: MET-009
+    prompt: "Lightning strikes to aircraft are most likely at altitudes where the temperature is between:"
+    choices:
+      A: "-40°C and -60°C"
+      B: "-20°C and -40°C"
+      C: "+10°C and +20°C"
+      D: "-5°C and +5°C"
+    answer: D
+    explanation: "The probability of lightning strikes is greatest at temperatures between -5°C and +5°C; lightning can also strike aircraft in clear air near a storm."
+    source: "TC AIM AIR 2.7.1"
+  - id: MTQ-0220
+    area: "Thunderstorms and other hazards"
+    lesson: MET-009
+    prompt: "A pilot has inadvertently entered a thunderstorm. Which action is recommended?"
+    choices:
+      A: "Turn back immediately to exit the way you came"
+      B: "Maintain heading and let the aircraft ride the vertical currents rather than holding a rigid altitude"
+      C: "Look outside to keep visual references"
+      D: "Increase power to climb above the storm"
+    answer: B
+    explanation: "Don't turn back; holding heading gets you out faster. Don't chase altitude; let the aircraft ride the waves at turbulence penetration speed, and concentrate on instruments to reduce lightning blindness."
+    source: "TC AIM AIR 2.7.2"
+  - id: MTQ-0221
+    area: "Thunderstorms and other hazards"
+    lesson: MET-009
+    prompt: "Under a thunderstorm, a downburst with an outflow diameter of less than 2.2 NM and peak winds lasting 2 to 5 minutes is called:"
+    choices:
+      A: "A gust front"
+      B: "A microburst"
+      C: "A tornado"
+      D: "A macroburst"
+    answer: B
+    explanation: "A microburst has an outflow diameter under 2.2 NM with peak winds lasting 2 to 5 minutes; a macroburst is 2.2 NM or larger with damaging winds lasting 5 to 20 minutes."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Downburst, Macroburst and Microburst)"
+  - id: MTQ-0222
+    area: "Thunderstorms and other hazards"
+    lesson: MET-009
+    prompt: "Taxiing for take-off, a pilot sees a thunderstorm approaching about 10 miles away. Why is it dangerous to take off now, even under a clear sky?"
+    choices:
+      A: "Gust fronts always trail behind the storm"
+      B: "The only risk is lightning on the ramp"
+      C: "Thunderstorms only affect aircraft inside the cloud"
+      D: "The gust front can run well ahead of the storm, with sudden wind shifts of up to 180° and strong gusts"
+    answer: D
+    explanation: "The gust front, the leading edge of the outflow, can extend 10 to 15 miles or more ahead of the storm; winds can shift up to 180° with gusts approaching 100 kt. The TC AIM advises not to land or take off as a storm approaches."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Thunderstorm Hazards - The Gust Front); TC AIM AIR 2.7.2"
+  - id: MTQ-0223
+    area: "Thunderstorms and other hazards"
+    lesson: MET-009
+    prompt: "A rotating funnel extends from the base of a cumulonimbus but does not reach the ground. It is called:"
+    choices:
+      A: "A tornado"
+      B: "A waterspout"
+      C: "A funnel cloud"
+      D: "A dust devil"
+    answer: C
+    explanation: "A funnel that does not reach the ground is a funnel cloud; if it reaches the ground it is a tornado, and if it touches water it is a waterspout."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Funnel Cloud, Tornado and Waterspout)"
+  - id: MTQ-0224
+    area: "Thunderstorms and other hazards"
+    lesson: MET-009
+    prompt: "A tropical cyclone with maximum sustained winds of 64 kt or more is classified as:"
+    choices:
+      A: "A tropical storm"
+      B: "A tropical depression"
+      C: "A polar low"
+      D: "A hurricane"
+    answer: D
+    explanation: "Tropical depressions have sustained winds of 20 to 33 kt, tropical storms 34 to 63 kt, and hurricanes 64 kt or more."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 3 (Tropical Depressions, Tropical Storms and Hurricanes)"
+  - id: MTQ-0225
+    area: "Thunderstorms and other hazards"
+    lesson: MET-009
+    prompt: "Flying at night downwind of a recently erupted volcano, a pilot sees St. Elmo's fire and engine problems begin. Volcanic ash is suspected. Which statement is correct?"
+    choices:
+      A: "Ash is not detectable on radar; exit the cloud expeditiously and file an urgent PIREP"
+      B: "Ash shows clearly on weather radar, so ATC will vector you around it"
+      C: "Ash never rises above FL200"
+      D: "Ash is harmless to piston engines"
+    answer: A
+    explanation: "Volcanic ash is not detectable on radar and can rise above FL600; St. Elmo's fire is a telltale sign at night. Exit expeditiously following the flight manual, and report eruptions or ash with an urgent PIREP."
+    source: "TC AIM AIR 2.6; TC AIM MET 2.5"
+  - id: MTQ-0226
+    area: "Thunderstorms and other hazards"
+    lesson: MET-009
+    prompt: "A uniform overcast layer lies over an extensive snow-covered frozen lake. Shadows disappear and the horizon cannot be seen. This whiteout condition is dangerous mainly because:"
+    choices:
+      A: "Depth perception is lost and pilots may descend into the surface while believing they can see it"
+      B: "It interferes with radio communications"
+      C: "It causes severe icing"
+      D: "It produces strong wind shear"
+    answer: A
+    explanation: "Light diffused through the cloud and reflected by the snow eliminates shadows; depth perception and the horizon are lost and dark objects seem to float. Pilots have flown into the surface unaware they were descending."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Whiteout); TC AIM AIR 2.12.7"
+  - id: MTQ-0227
+    area: "Thunderstorms and other hazards"
+    lesson: MET-009
+    prompt: "In flat light conditions, a pilot may experience which illusion?"
+    choices:
+      A: "Flying level while actually climbing or descending"
+      B: "Seeing two horizons"
+      C: "The aircraft appearing to roll"
+      D: "The ground appearing much closer than it is because of strong shadows"
+    answer: A
+    explanation: "Flat light removes shadows and contrast; the reflected light can give pilots the illusion of flying level when ascending or descending."
+    source: "TC AIM AIR 2.12.7"
+  - id: MTQ-0228
+    area: "Thunderstorms and other hazards"
+    lesson: MET-009
+    prompt: "In a METAR, the code PO indicates:"
+    choices:
+      A: "Funnel cloud"
+      B: "Dust or sand whirls (dust devils)"
+      C: "Smoke"
+      D: "Ice pellets"
+    answer: B
+    explanation: "PO is dust/sand whirls (dust devils). Ice pellets are PL, smoke is FU and funnel cloud is FC."
+    source: "TC AIM MET 8.2 (Table 8.1)"
+  - id: MTQ-0229
+    area: "Thunderstorms and other hazards"
+    lesson: MET-009
+    prompt: "Ground-based weather radar shows two strong echoes 30 NM apart. Is the gap between them a safe route?"
+    choices:
+      A: "Yes; turbulence only occurs inside the echoes"
+      B: "Yes, because radar shows turbulence directly and none is shown"
+      C: "No; no path between strong echoes separated by 40 NM or less can be considered free of severe turbulence"
+      D: "Yes, if the pilot stays at least 5 NM from each echo"
+    answer: C
+    explanation: "The TC AIM states that no flight path through strong or very strong echoes separated by 40 NM or less can be considered free of severe turbulence. Weather radar detects precipitation, not turbulence."
+    source: "TC AIM AIR 2.7.1; TC AIM MET 1.3.9.1"
+  - id: MTQ-0230
+    area: "Thunderstorms and other hazards"
+    lesson: MET-009
+    prompt: "Thunderstorms that form when cold air moves over warm water differ from those caused by daytime heating of land in that they:"
+    choices:
+      A: "Form only in the late afternoon"
+      B: "Never produce lightning"
+      C: "Form only in summer"
+      D: "Can form at any time of day or night"
+    answer: D
+    explanation: "Air mass thunderstorms from cold air over warm water are driven by constant heating from below, so they can form at any time of day or night."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Types of Thunderstorms)"

@@ -1,0 +1,182 @@
+subject: meteorology
+questions:
+  - id: MTQ-0036
+    area: "Temperature, lapse rates, inversions"
+    lesson: MET-002
+    prompt: "The term 'lapse rate' refers to:"
+    choices:
+      A: "The rate of change of an atmospheric variable, usually temperature, with height"
+      B: "The rate at which dew point changes during the day"
+      C: "The rate at which a front moves"
+      D: "The rate at which pressure changes along the ground"
+    answer: A
+    explanation: "Lapse rate is the rate of change of an atmospheric variable, usually temperature, with height."
+    source: "NAV CANADA LAKP British Columbia, Glossary (lapse rate)"
+  - id: MTQ-0037
+    area: "Temperature, lapse rates, inversions"
+    lesson: MET-002
+    prompt: "A layer of air in which temperature increases with height is called:"
+    choices:
+      A: "A normal lapse rate"
+      B: "An unstable layer"
+      C: "An isothermal layer"
+      D: "An inversion"
+    answer: D
+    explanation: "An inversion is an increase of temperature with height, the reverse of the normal decrease. An isothermal layer has constant temperature with height."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Temperature Structure of the Atmosphere)"
+  - id: MTQ-0038
+    area: "Temperature, lapse rates, inversions"
+    lesson: MET-002
+    prompt: "A radiosonde shows -2°C at 4 000 ft and -2°C at 7 000 ft. The layer between is:"
+    choices:
+      A: "A normal lapse rate layer"
+      B: "An inversion"
+      C: "A superadiabatic layer"
+      D: "Isothermal"
+    answer: D
+    explanation: "Temperature that stays constant with height defines an isothermal layer. If it had increased with height it would be an inversion."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Temperature Structure of the Atmosphere)"
+  - id: MTQ-0039
+    area: "Temperature, lapse rates, inversions"
+    lesson: MET-002
+    prompt: "The temperature lapse rate of the atmosphere is important to pilots mainly because it is a direct measure of the atmosphere's:"
+    choices:
+      A: "Pressure"
+      B: "Wind speed"
+      C: "Density altitude"
+      D: "Stability"
+    answer: D
+    explanation: "The LAKP describes the temperature lapse rate as a direct measurement of the stability of the atmosphere, which in turn controls cloud type, precipitation and turbulence."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Temperature Structure of the Atmosphere)"
+  - id: MTQ-0040
+    area: "Temperature, lapse rates, inversions"
+    lesson: MET-002
+    prompt: "On a clear evening with light winds, the ground cools after sunset. What usually happens near the surface?"
+    choices:
+      A: "The air becomes unstable and thunderstorms develop"
+      B: "The lapse rate steepens and cumulus clouds form"
+      C: "Convective mixing increases and surface winds become gusty"
+      D: "A temperature inversion develops and surface winds slacken"
+    answer: D
+    explanation: "Surface cooling after sunset cools the air in contact with it, forming an inversion that ends convective mixing, so surface winds become lighter."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Stability and the Diurnal Variation in Wind)"
+  - id: MTQ-0041
+    area: "Temperature, lapse rates, inversions"
+    lesson: MET-002
+    prompt: "Assuming the ICAO standard lapse rate, if the surface temperature at a sea level aerodrome is 20°C, the temperature expected at 6 000 ft ASL is about:"
+    choices:
+      A: "-2°C"
+      B: "2°C"
+      C: "14°C"
+      D: "8°C"
+    answer: D
+    explanation: "20°C - (6 × 1.98°C) = 20 - 11.9 = 8.1°C, or about 8°C."
+    source: "TC AIM AIR 1.5.2"
+  - id: MTQ-0042
+    area: "Temperature, lapse rates, inversions"
+    lesson: MET-002
+    prompt: "A pilot climbing out of an airport at 1 000 ft ASL notes 4°C on the ground and 8°C at 3 500 ft ASL. This indicates:"
+    choices:
+      A: "A normal lapse rate"
+      B: "Very unstable air near the surface"
+      C: "An inversion, typically associated with stable air"
+      D: "An isothermal layer"
+    answer: C
+    explanation: "Temperature rising with height is an inversion. Air cooled from below in this way is stable, which suppresses vertical motion."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Temperature Structure of the Atmosphere; Stability)"
+  - id: MTQ-0043
+    area: "Temperature, lapse rates, inversions"
+    lesson: MET-002
+    prompt: "Air descending the lee side of a mountain range or sinking in a high pressure area becomes:"
+    choices:
+      A: "Warmer and moister, due to compression"
+      B: "Colder and moister, due to expansion"
+      C: "Colder and drier, due to expansion"
+      D: "Warmer and relatively drier, due to compression"
+    answer: D
+    explanation: "Descending air is subjected to increasing pressure and compresses, which raises its temperature and lowers its relative humidity."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Subsidence)"
+  - id: MTQ-0044
+    area: "Temperature, lapse rates, inversions"
+    lesson: MET-002
+    prompt: "Low-level temperature inversions are especially common in Canada:"
+    choices:
+      A: "Only over the Great Lakes in spring"
+      B: "In summer afternoons, due to strong surface heating"
+      C: "In fall and winter, due to cold outbreaks and strong radiational cooling"
+      D: "Only when a cold front is passing"
+    answer: C
+    explanation: "Low-level inversions are common in most areas during the fall and winter because of very cold outbreaks and strong radiational cooling."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Cold Weather Operations)"
+  - id: MTQ-0045
+    area: "Temperature, lapse rates, inversions"
+    lesson: MET-002
+    prompt: "In very cold conditions, a pilot sees distant objects that are normally below the horizon appearing above it. This mirage, called looming, is caused by:"
+    choices:
+      A: "A flat light condition under uniform overcast"
+      B: "Reflection of light from ice crystals in cirrus cloud"
+      C: "Blowing snow scattering light near the surface"
+      D: "Bending of low-angle light rays passing through a temperature inversion"
+    answer: D
+    explanation: "Looming is a mirage produced when low-angle light rays bend as they pass through an inversion, making objects beyond the horizon appear above it."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Cold Weather Operations - Looming)"
+  - id: MTQ-0046
+    area: "Temperature, lapse rates, inversions"
+    lesson: MET-002
+    prompt: "In winter, when strong low-level inversions are likely and terrain clearance is marginal, the TC AIM suggests that a pilot should:"
+    choices:
+      A: "Ignore temperature error, since inversions cancel it"
+      B: "Set 29.92 in. Hg to remove the error"
+      C: "Reduce the calculated altimeter error by half"
+      D: "Increase the altimeter error calculated from the flight level temperature by 50%"
+    answer: D
+    explanation: "With strong winter inversions altimeters habitually over-read, so the TC AIM advises increasing the error found from flight level temperature by 50% when ground separation is marginal."
+    source: "TC AIM AIR 1.5.4"
+  - id: MTQ-0047
+    area: "Temperature, lapse rates, inversions"
+    lesson: MET-002
+    prompt: "Over the Great Lakes in summer, air cooled from below by the lakes often forms an inversion. What visibility problem does this typically produce?"
+    choices:
+      A: "Steam fog over the lakes all summer"
+      B: "Haze trapped below the inversion, sometimes up to about 8 000 ft ASL, with visibility of 2 to 3 SM"
+      C: "Blowing dust reducing visibility below 1/2 SM"
+      D: "Ice fog reducing visibility to near zero"
+    answer: B
+    explanation: "Cooling from the lakes forms a haze-trapping inversion; the haze layer can extend as high as about 8 000 ft ASL and lower visibility to 2 to 3 SM."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 4 (Ontario)"
+  - id: MTQ-0048
+    area: "Temperature, lapse rates, inversions"
+    lesson: MET-002
+    prompt: "A NAV CANADA AWOS reports a cloud layer on a clear night with no cloud visible. One known cause, according to the TC AIM, is that the ceilometer may detect:"
+    choices:
+      A: "A high altimeter setting"
+      B: "A strong temperature inversion aloft"
+      C: "Lightning"
+      D: "Wind shear near the surface"
+    answer: B
+    explanation: "The ceilometer may occasionally detect ice crystals, smoke aloft or a strong temperature inversion aloft and report them as cloud layers."
+    source: "TC AIM MET 8.4.4"
+  - id: MTQ-0049
+    area: "Temperature, lapse rates, inversions"
+    lesson: MET-002
+    prompt: "At several major Canadian airports, a SPECI is issued for a temperature change when the temperature:"
+    choices:
+      A: "Reaches the dew point"
+      B: "Changes by 1°C or more"
+      C: "Decreases to 0°C or lower only"
+      D: "Decreases to a reported value of 2°C or lower"
+    answer: D
+    explanation: "At the listed airports, a SPECI is taken when the temperature increases by 5°C or more from a previous value of 20°C or higher, or decreases to a reported value of 2°C or lower."
+    source: "TC AIM MET 8.3.1(i)"
+  - id: MTQ-0050
+    area: "Temperature, lapse rates, inversions"
+    lesson: MET-002
+    prompt: "Why are daytime surface winds in a stable weather pattern usually stronger and gustier than at night?"
+    choices:
+      A: "Inversions form during the day and accelerate the wind"
+      B: "Friction is greater at night"
+      C: "The pressure gradient always increases during the day"
+      D: "Solar heating causes convective mixing that brings stronger winds from aloft down to the surface"
+    answer: D
+    explanation: "Daytime heating sets up convective mixing that carries stronger winds aloft down to the surface, making it windier and gusty; at night an inversion ends this mixing."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Stability and the Diurnal Variation in Wind)"

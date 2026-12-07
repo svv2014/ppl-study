@@ -1,0 +1,266 @@
+subject: meteorology
+questions:
+  - id: MTQ-0166
+    area: "Turbulence, wind shear, mountain wave"
+    lesson: MET-011
+    prompt: "In turbulence, altitude and attitude change and airspeed varies, but the aircraft remains in positive control at all times. Occupants feel definite strain against their belts. This should be reported as:"
+    choices:
+      A: "Severe turbulence"
+      B: "Light turbulence"
+      C: "Light chop"
+      D: "Moderate turbulence"
+    answer: D
+    explanation: "Moderate turbulence causes changes in altitude or attitude, usually with airspeed variations, while the aircraft stays in positive control; occupants feel definite strain and walking is difficult."
+    source: "TC AIM MET 2.2.2 (Table 2.2)"
+  - id: MTQ-0167
+    area: "Turbulence, wind shear, mountain wave"
+    lesson: MET-011
+    prompt: "Turbulence that causes large, abrupt changes in altitude and attitude, large airspeed variations, and may make the aircraft momentarily out of control is reported as:"
+    choices:
+      A: "Intermittent"
+      B: "Moderate"
+      C: "Severe"
+      D: "Moderate chop"
+    answer: C
+    explanation: "Severe turbulence causes large, abrupt changes, large airspeed variations, and the aircraft may be momentarily out of control; occupants are forced violently against their belts."
+    source: "TC AIM MET 2.2.2 (Table 2.2)"
+  - id: MTQ-0168
+    area: "Turbulence, wind shear, mountain wave"
+    lesson: MET-011
+    prompt: "Slight, rapid and somewhat rhythmic bumpiness with no appreciable change in altitude or attitude should be reported as:"
+    choices:
+      A: "Light turbulence"
+      B: "Moderate turbulence"
+      C: "Light chop"
+      D: "Moderate chop"
+    answer: C
+    explanation: "Light chop is slight, rapid, somewhat rhythmic bumpiness without appreciable changes in altitude or attitude. Light turbulence involves slight, erratic changes in altitude or attitude."
+    source: "TC AIM MET 2.2.2 (Table 2.2)"
+  - id: MTQ-0169
+    area: "Turbulence, wind shear, mountain wave"
+    lesson: MET-011
+    prompt: "During a 20-minute leg, a pilot meets turbulence for about 9 minutes in total. In a PIREP this turbulence would be described as:"
+    choices:
+      A: "Isolated"
+      B: "Intermittent"
+      C: "Occasional"
+      D: "Continuous"
+    answer: B
+    explanation: "9 of 20 minutes is 45% of the time, between 1/3 and 2/3, which is intermittent. Less than 1/3 is occasional and more than 2/3 is continuous."
+    source: "TC AIM MET 2.2.2"
+  - id: MTQ-0170
+    area: "Turbulence, wind shear, mountain wave"
+    lesson: MET-011
+    prompt: "High-level turbulence, normally above 15 000 ft ASL, that is not associated with cumuliform clouds should be reported as:"
+    choices:
+      A: "Wake turbulence"
+      B: "CAT, preceded by the intensity or chop type"
+      C: "Convective turbulence"
+      D: "Mountain wave"
+    answer: B
+    explanation: "High-level turbulence not associated with cumuliform clouds, including thunderstorms, is reported as clear air turbulence (CAT), preceded by the intensity or chop type."
+    source: "TC AIM MET 2.2.2"
+  - id: MTQ-0171
+    area: "Turbulence, wind shear, mountain wave"
+    lesson: MET-011
+    prompt: "For a strong westerly jet stream (core over 110 kt), where is clear air turbulence most likely relative to the core?"
+    choices:
+      A: "Far from the jet, near the surface"
+      B: "On the low-pressure (north) side, in the sloping tropopause above and the frontal zone below the core"
+      C: "Only directly in the core"
+      D: "Only on the high-pressure (south) side"
+    answer: B
+    explanation: "Jets stronger than 110 kt have significant turbulence in the sloping tropopause above the core, in the jet stream front below it and on the low-pressure side, normally the north side."
+    source: "TC AIM AIR 2.10"
+  - id: MTQ-0172
+    area: "Turbulence, wind shear, mountain wave"
+    lesson: MET-011
+    prompt: "Upper wind forecasts show 40 kt at 18 000 ft and 76 kt at 24 000 ft along the same direction. Using the TC AIM rule of thumb, is CAT likely?"
+    choices:
+      A: "No; CAT needs at least 20 kt per 1 000 ft"
+      B: "No; vertical shear does not cause CAT"
+      C: "Yes; the vertical shear is about 6 kt per 1 000 ft, above the 5 kt guideline"
+      D: "Yes, but only if the wind is from the east"
+    answer: C
+    explanation: "36 kt change over 6 000 ft = 6 kt per 1 000 ft. Turbulence is likely when vertical shear is greater than 5 kt per 1 000 ft."
+    source: "TC AIM AIR 2.10"
+  - id: MTQ-0173
+    area: "Turbulence, wind shear, mountain wave"
+    lesson: MET-011
+    prompt: "A pilot in a crosswind situation encounters jet stream CAT and notices the outside air temperature rising. To leave the turbulent area quickly, the TC AIM recommends:"
+    choices:
+      A: "Climbing"
+      B: "Holding altitude and slowing down only"
+      C: "Turning north"
+      D: "Descending"
+    answer: A
+    explanation: "In a crosswind jet encounter, climb if the temperature is rising and descend if it is falling, so as not to follow the sloping tropopause or frontal surface."
+    source: "TC AIM AIR 2.10"
+  - id: MTQ-0174
+    area: "Turbulence, wind shear, mountain wave"
+    lesson: MET-011
+    prompt: "Jet stream turbulence is encountered with a direct headwind. According to the TC AIM, which change will usually help most in the Northern Hemisphere?"
+    choices:
+      A: "A change of flight level or a turn to the south"
+      B: "Increasing speed to cross the area faster"
+      C: "Maintaining course and altitude, since the turbulent area is very wide"
+      D: "A turn to the north"
+    answer: A
+    explanation: "Turbulent areas are elongated with the wind but shallow and narrow, so change level or course; a turn to the south places the aircraft in a more favourable area."
+    source: "TC AIM AIR 2.10"
+  - id: MTQ-0175
+    area: "Turbulence, wind shear, mountain wave"
+    lesson: MET-011
+    prompt: "The intensity of mechanical turbulence over rough terrain depends on:"
+    choices:
+      A: "Only the amount of cloud"
+      B: "Wind speed, the roughness of the obstruction and the stability of the air"
+      C: "Only the temperature"
+      D: "Only the time of day"
+    answer: B
+    explanation: "Mechanical turbulence is shear caused when a rough surface disrupts the wind; the amount and depth depend on wind speed, roughness and air stability."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Wind Shear)"
+  - id: MTQ-0176
+    area: "Turbulence, wind shear, mountain wave"
+    lesson: MET-012
+    prompt: "A pilot flies through a known shear zone and finds it smooth. What is the correct conclusion?"
+    choices:
+      A: "There can be no wind shear without turbulence"
+      B: "Wind shear only exists in cloud"
+      C: "The shear zone has dissipated"
+      D: "Absence of turbulence does not mean there is no wind shear"
+    answer: D
+    explanation: "Turbulence results from wind shear, but not all shear zones are turbulent, so the absence of turbulence does not imply the absence of shear."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (The Relationship Between Wind Shear and Turbulence)"
+  - id: MTQ-0177
+    area: "Turbulence, wind shear, mountain wave"
+    lesson: MET-012
+    prompt: "While the main effect of turbulence is erratic changes in altitude or attitude, the main effect of wind shear on an aircraft is:"
+    choices:
+      A: "Loss of radio communications"
+      B: "Structural icing"
+      C: "A rapid gain or, more critically, loss of airspeed"
+      D: "Compass errors"
+    answer: C
+    explanation: "The TC AIM notes that wind shear's main effect is a rapid gain or, more critically, loss of airspeed."
+    source: "TC AIM MET 7.3"
+  - id: MTQ-0178
+    area: "Turbulence, wind shear, mountain wave"
+    lesson: MET-012
+    prompt: "On take-off into a microburst, an aircraft typically meets the following sequence:"
+    choices:
+      A: "Tailwind, then updraft, then headwind"
+      B: "Downdraft, then headwind, then calm"
+      C: "Headwind (performance increasing), then downdraft, then tailwind (both performance decreasing)"
+      D: "Crosswind only"
+    answer: C
+    explanation: "The TC AIM figure shows a headwind first (performance increasing), followed by a downdraft and a tailwind (both performance decreasing)."
+    source: "TC AIM AIR 2.8"
+  - id: MTQ-0179
+    area: "Turbulence, wind shear, mountain wave"
+    lesson: MET-012
+    prompt: "According to the TC AIM, a microburst can produce vertical winds as high as 6 000 ft/min and horizontal surface winds of about:"
+    choices:
+      A: "45 kt, giving a total shear of about 90 kt"
+      B: "15 kt, giving a total shear of about 30 kt"
+      C: "100 kt, giving a total shear of about 200 kt"
+      D: "25 kt, with no reversal across the burst"
+    answer: A
+    explanation: "Horizontal winds can reach about 45 kt at the surface; with outflow in opposite directions on either side, the shear across the microburst is about 90 kt."
+    source: "TC AIM AIR 2.8"
+  - id: MTQ-0180
+    area: "Turbulence, wind shear, mountain wave"
+    lesson: MET-012
+    prompt: "Because ground-based wind shear detection instruments are not installed at Canadian aerodromes, the presence of low-level wind shear is normally known only from:"
+    choices:
+      A: "The TAF"
+      B: "The surface analysis chart"
+      C: "The FB forecast"
+      D: "Pilot weather reports (PIREPs)"
+    answer: D
+    explanation: "Since ground-based wind shear instruments are not installed in Canada, low-level wind shear can normally be deduced only from PIREPs; a previous pilot's report may be the only warning."
+    source: "TC AIM MET 2.3; TC AIM AIR 2.8"
+  - id: MTQ-0181
+    area: "Turbulence, wind shear, mountain wave"
+    lesson: MET-012
+    prompt: "A pilot of a light aircraft without a flight management system encounters wind shear on final approach. The PIREP should state:"
+    choices:
+      A: "The loss or gain of airspeed and the altitude at which it was encountered"
+      B: "Only the aircraft registration"
+      C: "The vertical speed at touchdown"
+      D: "The wind velocity above and below the shear layer from the FMS"
+    answer: A
+    explanation: "Pilots without FMS wind data should report wind shear by stating the loss or gain of airspeed and the altitude at which it was met; failing that, its general effect on the aircraft."
+    source: "TC AIM MET 2.3"
+  - id: MTQ-0182
+    area: "Turbulence, wind shear, mountain wave"
+    lesson: MET-011
+    prompt: "Which set of conditions favours the formation of lee (mountain) waves?"
+    choices:
+      A: "Wind parallel to the ridge, decreasing with height, unstable air at all levels"
+      B: "Calm winds and a strong surface inversion"
+      C: "Wind perpendicular to the ridge at less than 5 kt"
+      D: "Wind within 30° of perpendicular to the ridge, increasing with height, stable air near the peaks and less stable air below"
+    answer: D
+    explanation: "Lee waves need wind within 30° of perpendicular, speed above about 15 kt for small hills or 30 kt for ridges, constant direction increasing with height, and stable air near the peaks with less stable air below."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (The Formation of Lee Waves)"
+  - id: MTQ-0183
+    area: "Turbulence, wind shear, mountain wave"
+    lesson: MET-011
+    prompt: "Flying downwind of a high ridge in strong wave conditions, where is the strongest downdraft usually found?"
+    choices:
+      A: "Upwind of the ridge"
+      B: "Far downstream in the last wave"
+      C: "Near the height of the summit on the downwind side"
+      D: "High above the mountain at twice the summit height"
+    answer: C
+    explanation: "Downdrafts on the lee side typically reach 2 000 ft/min and have been reported up to 5 000 ft/min; the strongest is usually near the summit height and could force an aircraft into the ground."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Characteristics of Lee Waves); TC AIM AIR 1.5.7"
+  - id: MTQ-0184
+    area: "Turbulence, wind shear, mountain wave"
+    lesson: MET-011
+    prompt: "In a train of lee waves downstream of a ridge, which wave is normally the strongest?"
+    choices:
+      A: "The third wave"
+      B: "The wave farthest downstream"
+      C: "The wave closest to the ridge"
+      D: "All waves are equal"
+    answer: C
+    explanation: "The wave closest to the obstruction is the strongest; waves farther downstream get progressively weaker."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Characteristics of Lee Waves)"
+  - id: MTQ-0185
+    area: "Turbulence, wind shear, mountain wave"
+    lesson: MET-011
+    prompt: "An aircraft flying parallel to a ridge on the lee side enters a smooth mountain wave downdraft. Why may the pilot not notice the descent at first?"
+    choices:
+      A: "The pressure drop in the wave makes the altimeter and VSI lag, and they may even show a climb"
+      B: "The aircraft's airspeed increases so much that it climbs"
+      C: "The downdraft always causes severe turbulence that masks the instruments"
+      D: "Downdrafts only occur at night"
+    answer: A
+    explanation: "Because of the local pressure drop in the wave, the altimeter and rate of climb indicator will not show a descent until the aircraft descends through a layer equal to the altimeter error, and may show a climb during part of it."
+    source: "TC AIM AIR 1.5.7"
+  - id: MTQ-0186
+    area: "Turbulence, wind shear, mountain wave"
+    lesson: MET-011
+    prompt: "Winds of about 50 kt blow perpendicular to a major mountain range. How far downwind can the mountain wave effect extend, according to the TC AIM?"
+    choices:
+      A: "No more than 5 NM"
+      B: "Only to the base of the lee slope"
+      C: "As far as 100 NM"
+      D: "About 20 NM"
+    answer: C
+    explanation: "Winds over about 50 kt within 30° of perpendicular often create standing waves whose effect can extend as far as 100 NM downwind and to altitudes many times the mountain height."
+    source: "TC AIM AIR 1.5.6"
+  - id: MTQ-0187
+    area: "Turbulence, wind shear, mountain wave"
+    lesson: MET-012
+    prompt: "A pilot is taking off just as a cold front passes overhead at low level. Why should extra caution be taken?"
+    choices:
+      A: "Fronts never produce shear below 5 000 ft"
+      B: "Cold frontal zones can be as thin as 200 ft, producing abrupt shear near the ground"
+      C: "The frontal surface always produces fog"
+      D: "Cold fronts always have calm winds at the surface"
+    answer: B
+    explanation: "Frontal zones are usually thick enough for the change to be gradual, but cold frontal zones as thin as 200 ft have been measured; take-offs or approaches through a frontal surface just above the ground call for caution."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Wind Shear)"

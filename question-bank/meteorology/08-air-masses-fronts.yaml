@@ -1,0 +1,302 @@
+subject: meteorology
+questions:
+  - id: MTQ-0141
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "An air mass is best defined as:"
+    choices:
+      A: "A narrow band of strong winds near the tropopause"
+      B: "The zone where two different bodies of air meet"
+      C: "An extensive body of air with fairly uniform temperature and moisture in the horizontal"
+      D: "Any area of low pressure"
+    answer: C
+    explanation: "An air mass is a large body of air, hundreds of miles across, with uniform temperature and moisture horizontally, acquired from its source region. The meeting zone between air masses is a front."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Air Masses); LAKP British Columbia, Glossary (air mass)"
+  - id: MTQ-0142
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "Which of the following is NOT one of the typical air mass source regions described in the NAV CANADA LAKP manuals?"
+    choices:
+      A: "Ice- or snow-covered polar regions"
+      B: "A mountain valley"
+      C: "Tropical oceans"
+      D: "Large desert areas"
+    answer: B
+    explanation: "Source regions are large areas of uniform surface: ice or snow covered polar regions, cold northern oceans, tropical oceans or large deserts. A valley is far too small and varied."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Air Masses)"
+  - id: MTQ-0143
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "A pilot sees clear skies at one station and thunderstorms at another, though both are in the same air mass. This is:"
+    choices:
+      A: "Impossible, because weather is uniform throughout an air mass"
+      B: "Only possible at a front"
+      C: "Possible, because different processes acting on the air mass can produce different weather"
+      D: "Only possible if one report is in error"
+    answer: C
+    explanation: "Temperature and moisture are fairly uniform in an air mass, but weather varies with local processes such as heating, lifting and terrain; one area may be clear while another has widespread thunderstorms."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Air Masses)"
+  - id: MTQ-0144
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "A cold front is:"
+    choices:
+      A: "A boundary where neither air mass is advancing"
+      B: "The leading edge of an advancing cold air mass, undercutting the warm air"
+      C: "A trough of warm air aloft"
+      D: "The trailing edge of retreating cold air"
+    answer: B
+    explanation: "At a cold front the cold air advances and undercuts the warm air. The trailing edge of retreating cold air is a warm front."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Fronts)"
+  - id: MTQ-0145
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "A warm front is defined as:"
+    choices:
+      A: "A band of thunderstorms ahead of a cold front"
+      B: "A front that is no longer in contact with the surface"
+      C: "The leading edge of advancing cold air"
+      D: "The trailing edge of retreating cold air, which is being replaced by warm air"
+    answer: D
+    explanation: "At a warm front the cold air is retreating and being replaced by warm air; the front is the trailing edge of the cold air."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Fronts)"
+  - id: MTQ-0146
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "The abbreviation TROWAL means:"
+    choices:
+      A: "Tropical wave line"
+      B: "Trough of low pressure along a warm front only"
+      C: "A front that has stalled over water"
+      D: "Trough of warm air aloft, related to an occluded front"
+    answer: D
+    explanation: "A TROWAL is a trough of warm air aloft, related to the occluded front, where the warm sector has been lifted off the surface."
+    source: "NAV CANADA LAKP British Columbia, Glossary (trowal); TC AIM MET 10.0"
+  - id: MTQ-0147
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "On a colour surface weather map, a front drawn with alternating red and blue segments is a:"
+    choices:
+      A: "Cold front"
+      B: "Upper front"
+      C: "Stationary front"
+      D: "Occluded front"
+    answer: C
+    explanation: "Blue is a cold front, red a warm front, alternating red and blue a stationary front, and purple an occluded front. Dashed lines show upper-air fronts."
+    source: "TC AIM MET 10.0"
+  - id: MTQ-0148
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "What mainly determines how a front moves?"
+    choices:
+      A: "The direction of the surface winds in the warm sector"
+      B: "The motion of the warm air ahead of the front"
+      C: "The speed of the jet stream above it"
+      D: "The motion of the cold air nearly perpendicular to the front"
+    answer: D
+    explanation: "Frontal movement depends on the motion of the cold air nearly perpendicular to the front, at the surface and aloft. The motion of the warm air does not affect it; winds parallel to the front make it slow or quasi-stationary."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Fronts)"
+  - id: MTQ-0149
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "The winds on both sides of a front are blowing nearly parallel to it. The front is likely to:"
+    choices:
+      A: "Move slowly or become quasi-stationary"
+      B: "Accelerate rapidly"
+      C: "Turn into a squall line"
+      D: "Dissipate within the hour"
+    answer: A
+    explanation: "When winds blow across a front it moves with them; when they blow parallel to it, it moves slowly or becomes quasi-stationary."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Fronts)"
+  - id: MTQ-0150
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "A front passes a station with only a change in temperature, pressure and wind, and no cloud or precipitation. The most likely reason is that:"
+    choices:
+      A: "The front was a warm front, which never produces cloud"
+      B: "There was insufficient moisture, making it a 'dry' or inactive front"
+      C: "The air being lifted was very unstable"
+      D: "The front was moving too slowly"
+    answer: B
+    explanation: "Moisture is needed for cloud; with too little, a front may be marked only by changes of temperature, pressure and wind. Such a front can become active quickly if it meets moisture."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Frontal Weather)"
+  - id: MTQ-0151
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "The weather produced at a front depends on all of the following EXCEPT:"
+    choices:
+      A: "The stability of the air being lifted"
+      B: "The amount of moisture available"
+      C: "The slope and speed of the front"
+      D: "The motion of the warm air parallel to the front"
+    answer: D
+    explanation: "Frontal weather depends on moisture, the stability of the lifted air, the slope of the front and the speed of the front."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Frontal Weather)"
+  - id: MTQ-0152
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "A pilot is planning a long flight toward an approaching warm front with a shallow frontal surface. Which weather is most typical?"
+    choices:
+      A: "Widespread cloud and steady precipitation, with possible low stratus, fog and freezing precipitation"
+      B: "Isolated afternoon cumulus only"
+      C: "Clear skies with gusty winds"
+      D: "A narrow band of thunderstorms followed by rapid clearing"
+    answer: A
+    explanation: "A shallow frontal surface such as a warm front gives widespread cloud and steady precipitation; these areas are prone to low stratus and fog and may have freezing precipitation."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Frontal Weather)"
+  - id: MTQ-0153
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "After a typical warm front passes an aerodrome, the pilot would expect:"
+    choices:
+      A: "The start of steady precipitation"
+      B: "Dramatic clearing within minutes and a sharp temperature drop"
+      C: "The steady precipitation to end, followed by a slow reduction in cloud cover"
+      D: "A line of thunderstorms"
+    answer: C
+    explanation: "Passage of a shallow front such as a warm front is usually marked by the end of the steady precipitation followed by a slow reduction in cloud. Rapid, dramatic improvement is typical behind cold fronts."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Frontal Weather)"
+  - id: MTQ-0154
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "A steep cold front is approaching. Which weather pattern is most typical?"
+    choices:
+      A: "Gradual clearing over 24 hours"
+      B: "A narrow band of convective weather that is short-lived, with dramatic improvement behind the front"
+      C: "Hundreds of miles of steady rain ahead of the front"
+      D: "Extensive fog after the front passes"
+    answer: B
+    explanation: "A steep frontal surface, as with cold fronts, tends to produce a narrow band of convective weather; the bad weather is short-lived and improvement behind the front is dramatic."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Frontal Weather)"
+  - id: MTQ-0155
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "Why does a fast-moving cold front often produce more severe weather than a slow one?"
+    choices:
+      A: "It enhances vertical motion along the front, accentuating instability and favouring squall lines"
+      B: "It produces an inversion that traps moisture"
+      C: "It carries more moisture than a slow front"
+      D: "It lowers the tropopause"
+    answer: A
+    explanation: "A fast-moving cold front enhances vertical motion, which accentuates instability, producing more vigorous convection and the potential for squall lines and severe weather."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Frontal Weather)"
+  - id: MTQ-0156
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "Squall line thunderstorms are most often found:"
+    choices:
+      A: "Directly behind a warm front"
+      B: "In the centre of a high pressure area"
+      C: "50 to 300 miles ahead of a fast-moving cold front"
+      D: "Only over mountain ranges at night"
+    answer: C
+    explanation: "Squall lines are most often found 50 to 300 miles ahead of a fast-moving cold front, but can also form in troughs, convergence zones, along mountain ranges and along sea breeze fronts."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Squall Line Thunderstorms)"
+  - id: MTQ-0157
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "A frontal wave that moves rapidly along a front at 25 to 60 kt without developing into a deep low is called:"
+    choices:
+      A: "A deformation zone"
+      B: "A stable wave"
+      C: "A trowal"
+      D: "An occluding wave"
+    answer: B
+    explanation: "Stable waves move rapidly (25 to 60 kt) along the front with a local area of heavier cloud and precipitation that does not last long. Unstable waves deepen into lows and occlude."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Frontal Waves and Occlusions)"
+  - id: MTQ-0158
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "An occluded front forms when:"
+    choices:
+      A: "A sea breeze meets a land breeze"
+      B: "The cold front catches up with the warm front and lifts the warm sector off the surface"
+      C: "Two highs merge"
+      D: "A warm front overtakes a stationary front"
+    answer: B
+    explanation: "The cold air behind the cold front is colder and denser than the cool air ahead of the warm front, so it undercuts both, forcing the warm sector aloft; the low is then at maximum intensity."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Frontal Waves and Occlusions)"
+  - id: MTQ-0159
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "Flying through an occlusion, a pilot should expect:"
+    choices:
+      A: "A mix of layer cloud with steady precipitation and embedded convective cloud, with variable icing and turbulence"
+      B: "Only cirrus above 20 000 ft"
+      C: "Fog but no precipitation"
+      D: "Only clear air and smooth flight"
+    answer: A
+    explanation: "Weather along an occlusion combines warm and cold front features: layer cloud with steady precipitation and embedded convective cloud with showers; icing and turbulence can be quite variable."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Frontal Waves and Occlusions)"
+  - id: MTQ-0160
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "Which type of front is typically associated with the most extensive areas of freezing rain and freezing drizzle aloft?"
+    choices:
+      A: "Warm fronts and trowals, where warm air overlies cold air"
+      B: "Cold fronts, because of their steep slope"
+      C: "Dry fronts"
+      D: "Sea breeze fronts"
+    answer: A
+    explanation: "Classical freezing precipitation needs warm air over cold air, so it is typically found near warm fronts and trowals; it is less common at cold fronts and covers less area there because of the steeper slope."
+    source: "TC AIM AIR 2.12.3.5"
+  - id: MTQ-0161
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "Upper ridges and upper troughs moving in the upper flow are generally associated with:"
+    choices:
+      A: "Ridges: poor weather; troughs: good weather"
+      B: "Both produce clear skies"
+      C: "Ridges: good or improving weather; troughs: poor or deteriorating weather"
+      D: "Both produce widespread precipitation"
+    answer: C
+    explanation: "Upper ridges usually bring good or improving weather (and can trap haze under stagnant air); upper troughs usually bring poor or deteriorating weather."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 3 (Upper Troughs and Upper Ridges)"
+  - id: MTQ-0162
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "Alberta lows (Alberta clippers) form:"
+    choices:
+      A: "Over Hudson Bay in summer only"
+      B: "In the lee of the Rocky Mountains in Alberta"
+      C: "Off Cape Hatteras over the Gulf Stream"
+      D: "Over the Gulf of Mexico"
+    answer: B
+    explanation: "The Alberta low forms to the lee of the Rockies in Alberta and in winter often tracks southeast, then east across the Great Lakes and Quebec."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 3 (Alberta Lows)"
+  - id: MTQ-0163
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "Why are winter storms crossing Ontario and Quebec usually more intense than summer storms?"
+    choices:
+      A: "The air holds more moisture in winter"
+      B: "The north-south temperature gradient is stronger in winter"
+      C: "The jet stream is weaker in winter"
+      D: "Days are longer in winter"
+    answer: B
+    explanation: "Winter storms are more frequent and usually more intense because of the strong winter temperature gradient between northern and southern latitudes."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 3 (Winter Storms)"
+  - id: MTQ-0164
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "A cold (cut-off) low has become stationary over northern Quebec. Where is the icing hazard usually greatest?"
+    choices:
+      A: "At the centre, where skies are clear"
+      B: "In the northeast quadrant of the low, where enhanced lift gives thicker cloud and steady precipitation"
+      C: "In the southwest quadrant, where the air is sinking"
+      D: "Nowhere, because cold lows contain only ice crystals"
+    answer: B
+    explanation: "Cold lows are persistent and slow-moving; they favour icing, particularly in the northeast quadrant, where enhanced lift produces thicker cloud and more widespread steady precipitation."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 3 (Cold Lows)"
+  - id: MTQ-0165
+    area: "Air masses, fronts, depressions, troughs and ridges"
+    lesson: MET-013
+    prompt: "On a GFA clouds and weather chart, a front moving at less than 5 kt is labelled:"
+    choices:
+      A: "STNR"
+      B: "CALM"
+      C: "SLW"
+      D: "NC"
+    answer: A
+    explanation: "Motion of synoptic features at 5 kt or more is shown by an arrow and speed; for speeds below 5 kt the letters STNR (stationary) are used."
+    source: "TC AIM MET 4.11"

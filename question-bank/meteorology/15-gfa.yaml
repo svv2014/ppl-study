@@ -1,0 +1,218 @@
+subject: meteorology
+questions:
+  - id: MTQ-0295
+    area: "Graphic Area Forecast (GFA)"
+    lesson: MET-007
+    prompt: "GFA charts are issued four times daily. The issue valid at 1800Z is issued at approximately:"
+    choices:
+      A: "1730Z"
+      B: "1200Z"
+      C: "1740Z"
+      D: "1800Z"
+    answer: A
+    explanation: "GFAs are issued about 30 minutes before the forecast period: about 2330, 0530, 1130 and 1730Z, valid at 0000, 0600, 1200 and 1800Z."
+    source: "TC AIM MET 4.2"
+  - id: MTQ-0296
+    area: "Graphic Area Forecast (GFA)"
+    lesson: MET-007
+    prompt: "How many charts make up each GFA issue for a region?"
+    choices:
+      A: "Four: two for clouds and two for icing"
+      B: "Twelve, one for each hour"
+      C: "Three clouds and weather charts only"
+      D: "Six: clouds and weather plus icing, turbulence and freezing level, each valid at 0, 6 and 12 hours"
+    answer: D
+    explanation: "Each GFA issue has six charts: a clouds and weather chart and an icing, turbulence and freezing level chart for the start of the period, +6 hours and +12 hours."
+    source: "TC AIM MET 4.2"
+  - id: MTQ-0297
+    area: "Graphic Area Forecast (GFA)"
+    lesson: MET-007
+    prompt: "Where is the GFA IFR outlook found and what period does it cover?"
+    choices:
+      A: "In the title box of the first chart, covering 6 hours"
+      B: "In a separate text bulletin, covering 30 hours"
+      C: "In the comments box of the final (12-hour) clouds and weather chart, covering a further 12 hours"
+      D: "On the icing chart, covering 24 hours"
+    answer: C
+    explanation: "An IFR outlook for an additional 12-hour period is included in the comments box of the final clouds and weather chart."
+    source: "TC AIM MET 4.2, MET 4.9"
+  - id: MTQ-0298
+    area: "Graphic Area Forecast (GFA)"
+    lesson: MET-007
+    prompt: "For the GFA IFR outlook, which conditions are classed as IFR?"
+    choices:
+      A: "Ceiling less than 500 ft AGL and/or visibility less than 1 SM"
+      B: "Ceiling less than 3 000 ft AGL and/or visibility less than 5 SM"
+      C: "Any cloud below 10 000 ft"
+      D: "Ceiling less than 1 000 ft AGL and/or visibility less than 3 SM"
+    answer: D
+    explanation: "IFR is a ceiling below 1 000 ft AGL and/or visibility below 3 SM. MVFR is 1 000 to 3 000 ft and/or 3 to 5 SM; VFR is above 3 000 ft and above 5 SM. If no organized IFR is expected, NIL SIGWX is written."
+    source: "TC AIM MET 4.9 (Table 4.3)"
+  - id: MTQ-0299
+    area: "Graphic Area Forecast (GFA)"
+    lesson: MET-007
+    prompt: "On a GFA clouds and weather chart, a cloud label shows tops 80 over base 20 with BKN CU. Unless otherwise noted, these heights are:"
+    choices:
+      A: "Base 20 000 ft and tops 80 000 ft ASL"
+      B: "Base 2 000 ft and tops 8 000 ft above sea level"
+      C: "Base 200 ft and tops 800 ft ASL"
+      D: "Base 2 000 ft and tops 8 000 ft above ground level"
+    answer: B
+    explanation: "GFA heights are in hundreds of feet ASL unless otherwise noted (2 means 200 ft, 45 means 4 500 ft). AGL heights are marked with CIG or AGL."
+    source: "TC AIM MET 4.4, MET 4.11"
+  - id: MTQ-0300
+    area: "Graphic Area Forecast (GFA)"
+    lesson: MET-007
+    prompt: "A GFA comment reads PTCHY CIGS 5-10 AGL. The pilot should understand:"
+    choices:
+      A: "Local (25% or less) ceilings of 500 to 1 000 ft ASL"
+      B: "Extensive ceilings of 50 to 100 ft"
+      C: "Patchy ceilings of 5 000 to 10 000 ft above sea level"
+      D: "Patchy (26 to 50% coverage) ceilings of 500 to 1 000 ft above ground"
+    answer: D
+    explanation: "PTCHY means 26 to 50% coverage for non-convective phenomena; CIGS with AGL means ceilings in hundreds of feet above ground."
+    source: "TC AIM MET 4.11 (Table 4.5)"
+  - id: MTQ-0301
+    area: "Graphic Area Forecast (GFA)"
+    lesson: MET-007
+    prompt: "On the GFA, an area forecast to have OCNL TCU means towering cumulus covering:"
+    choices:
+      A: "26 to 50% of the area"
+      B: "More than 50% of the area"
+      C: "50 to 75% of the area"
+      D: "25% or less of the area"
+    answer: A
+    explanation: "For convective clouds and showers, ISOL is 25% or less, OCNL 26 to 50% and FRQ more than 50%. The 50 to 75% figure is the ICAO SIGWX chart definition."
+    source: "TC AIM MET 4.11 (Table 4.4); TC AIM MET 12.2"
+  - id: MTQ-0302
+    area: "Graphic Area Forecast (GFA)"
+    lesson: MET-007
+    prompt: "On a GFA, the term LYRS after a cloud amount indicates that:"
+    choices:
+      A: "The cloud is convective"
+      B: "The layers are more than 5 000 ft apart"
+      C: "Several cloud layers are less than 2 000 ft apart, and the amount describes them all together"
+      D: "Each layer is described separately with its own amount"
+    answer: C
+    explanation: "When significant layers are separated by less than 2 000 ft, one summed descriptor is used followed by LYRS; at 2 000 ft or more, each layer has its own descriptor."
+    source: "TC AIM MET 4.11"
+  - id: MTQ-0303
+    area: "Graphic Area Forecast (GFA)"
+    lesson: MET-007
+    prompt: "On a GFA clouds and weather chart, surface winds are shown with a wind barb when the sustained speed is forecast to be at least:"
+    choices:
+      A: "20 kt"
+      B: "15 kt"
+      C: "10 kt"
+      D: "30 kt"
+    answer: A
+    explanation: "Forecast surface winds with a sustained speed of at least 20 kt are shown by barbs; weaker winds may be shown at the forecaster's discretion when strong gusts are expected to cause moderate mechanical turbulence."
+    source: "TC AIM MET 4.11"
+  - id: MTQ-0304
+    area: "Graphic Area Forecast (GFA)"
+    lesson: MET-007
+    prompt: "Light icing forecast for a GFA region is:"
+    choices:
+      A: "Described in the comments box rather than depicted as an area"
+      B: "Shown only on the clouds and weather chart"
+      C: "Not forecast at all"
+      D: "Shown with dense blue stippling"
+    answer: A
+    explanation: "Icing areas are depicted when moderate or severe icing is forecast; areas of light icing are described in the comments box."
+    source: "TC AIM MET 4.12"
+  - id: MTQ-0305
+    area: "Graphic Area Forecast (GFA)"
+    lesson: MET-007
+    prompt: "On the GFA icing, turbulence and freezing level chart, freezing level contours are drawn at intervals of:"
+    choices:
+      A: "2 500 ft"
+      B: "1 000 ft"
+      C: "5 000 ft"
+      D: "500 ft"
+    answer: A
+    explanation: "Freezing level contours are dashed lines at the nearest multiple of 2 500 ft (SFC, 25, 50, 75, 100 = surface, 2 500, 5 000, 7 500, 10 000 ft ASL)."
+    source: "TC AIM MET 4.12"
+  - id: MTQ-0306
+    area: "Graphic Area Forecast (GFA)"
+    lesson: MET-007
+    prompt: "A closed area labelled AFL appears on a GFA icing, turbulence and freezing level chart. It depicts:"
+    choices:
+      A: "An area of fog"
+      B: "An above-freezing layer aloft, which may produce freezing precipitation below it"
+      C: "An area of light icing"
+      D: "An area forecast to have low-level turbulence"
+    answer: B
+    explanation: "AFL marks an above-freezing layer aloft, drawn as a closed area. Warm air over sub-freezing air is the classic setting for freezing rain below it."
+    source: "TC AIM MET 4.12, MET 15.0; TC AIM AIR 2.12.3.5"
+  - id: MTQ-0307
+    area: "Graphic Area Forecast (GFA)"
+    lesson: MET-007
+    prompt: "A low on the GFA is moving east at 15 kt. A pilot needs its approximate position 4 hours after the chart valid time. How far will it have moved?"
+    choices:
+      A: "15 NM east"
+      B: "60 NM east"
+      C: "90 NM east"
+      D: "30 NM east"
+    answer: B
+    explanation: "15 kt × 4 h = 60 NM. The TC AIM rule is that each 5 kt of motion is 30 NM in six hours, so features should be moved and interpolated between chart times."
+    source: "TC AIM MET 4.2"
+  - id: MTQ-0308
+    area: "Graphic Area Forecast (GFA)"
+    lesson: MET-007
+    prompt: "After a GFA is issued, an AIRMET is issued for moderate turbulence in the same region. What is the effect on the GFA?"
+    choices:
+      A: "The GFA is cancelled until the next issue"
+      B: "A new GFA is issued within 10 minutes"
+      C: "The AIRMET automatically amends the current, relevant GFA"
+      D: "Nothing; the AIRMET and GFA are unrelated"
+    answer: C
+    explanation: "Once issued, a SIGMET or AIRMET automatically amends the current and relevant GFA; the remark in the national message names the GFA region(s)."
+    source: "TC AIM MET 4.13"
+  - id: MTQ-0309
+    area: "Graphic Area Forecast (GFA)"
+    lesson: MET-007
+    prompt: "A GFA title box shows GFACN33 CWAO CCB. What does CCB indicate?"
+    choices:
+      A: "The second correction to the chart"
+      B: "Clouds, ceiling and broken cover"
+      C: "The first amendment by AIRMET"
+      D: "The chart covers region B"
+    answer: A
+    explanation: "When a corrected GFA is reissued, CCA marks the first correction, CCB the second, and so on; the nature of the correction is described in the comments box."
+    source: "TC AIM MET 4.14"
+  - id: MTQ-0310
+    area: "Graphic Area Forecast (GFA)"
+    lesson: MET-007
+    prompt: "The GFA comments box contains the standard phrase 'CB TCU AND ACC IMPLY SIG TURB AND ICE. CB IMPLIES L LVL WS'. A pilot should therefore assume that wherever CB are forecast:"
+    choices:
+      A: "Turbulence and icing will be shown separately on the icing chart"
+      B: "Significant turbulence, icing and low-level wind shear are implied even if not separately shown"
+      C: "Only light turbulence is expected"
+      D: "Wind shear is impossible"
+    answer: B
+    explanation: "The standard phrase means CB, TCU and ACC imply significant turbulence and icing, and CB implies low-level wind shear, so the pilot should assume these hazards wherever CB is forecast, whether or not they are also drawn on the icing and turbulence chart."
+    source: "TC AIM MET 4.9"
+  - id: MTQ-0311
+    area: "Graphic Area Forecast (GFA)"
+    lesson: MET-007
+    prompt: "Up to what altitude does the GFA depict forecast weather?"
+    choices:
+      A: "At or below 24 000 ft, though convective cloud tops are shown even above"
+      B: "At or below 18 000 ft"
+      C: "From the surface to FL450"
+      D: "At or below 12 500 ft"
+    answer: A
+    explanation: "The GFA depicts the most probable conditions at or below 24 000 ft; tops of convective clouds are indicated even if they extend above 24 000 ft."
+    source: "TC AIM MET 4.1, MET 4.11"
+  - id: MTQ-0312
+    area: "Graphic Area Forecast (GFA)"
+    lesson: MET-007
+    prompt: "Which GFA region covers Ontario and Quebec?"
+    choices:
+      A: "GFACN32"
+      B: "GFACN33"
+      C: "GFACN34"
+      D: "GFACN31"
+    answer: B
+    explanation: "GFACN31 is Pacific, GFACN32 Prairies, GFACN33 Ontario-Quebec, GFACN34 Atlantic, GFACN35 Yukon, GFACN36 Nunavut and GFACN37 Arctic."
+    source: "NAV CANADA Aviation Weather Services Guide (Graphic Weather Products); TC AIM MET 4.7"

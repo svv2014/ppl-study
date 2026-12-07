@@ -1,0 +1,277 @@
+subject: meteorology
+questions:
+  - id: MTQ-0116
+    area: "Wind"
+    prompt: "What fundamentally causes the wind to blow?"
+    choices:
+      A: "Friction with the earth's surface"
+      B: "Horizontal pressure differences, which result mainly from horizontal temperature differences"
+      C: "Vertical temperature differences only"
+      D: "The rotation of the earth alone"
+    answer: B
+    explanation: "Horizontal temperature differences create horizontal pressure differences, and air moves from high toward low pressure as the atmosphere tries to equalize them."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Wind)"
+  - id: MTQ-0117
+    area: "Wind"
+    prompt: "A METAR reports a wind of 27015KT. The wind is:"
+    choices:
+      A: "Blowing from 027° true at 15 kt"
+      B: "Blowing from 270° magnetic at 15 kt"
+      C: "Blowing from 270° true at 15 kt"
+      D: "Blowing toward 270° true at 15 kt"
+    answer: C
+    explanation: "Wind direction is always the direction from which the wind blows. METAR wind directions are in degrees true, to the nearest 10°."
+    source: "TC AIM MET 8.2; NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Wind)"
+  - id: MTQ-0118
+    area: "Wind"
+    prompt: "Close to the ground, how does surface friction affect the wind in the Northern Hemisphere?"
+    choices:
+      A: "It veers the wind toward lower pressure"
+      B: "It speeds up the wind and veers it toward higher pressure"
+      C: "It slows the wind but has no effect on direction"
+      D: "It slows the wind and backs it toward lower pressure"
+    answer: D
+    explanation: "Friction decreases wind speed and backs the wind (turns it counter-clockwise) toward lower pressure; a southerly wind becomes more southeasterly over rough ground."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Friction Effects)"
+  - id: MTQ-0119
+    area: "Wind"
+    prompt: "The surface wind is 180° at 10 kt over rough, wooded terrain. Climbing out of the friction layer, a pilot should expect the wind to:"
+    choices:
+      A: "Remain 180° at 10 kt"
+      B: "Back and increase in speed"
+      C: "Back (turn counter-clockwise) and decrease in speed"
+      D: "Veer (turn clockwise) and increase in speed"
+    answer: D
+    explanation: "Winds tend to veer and increase with altitude as friction decreases; above about 3 000 ft AGL they blow roughly parallel to the isobars."
+    source: "NAV CANADA Aviation Weather Services Guide (Surface Analysis Chart); LAKP Ontario-Quebec, Ch. 2 (Friction Effects)"
+  - id: MTQ-0120
+    area: "Wind"
+    prompt: "Using the Canadian definitions, a gust is reported in a METAR when the peak wind:"
+    choices:
+      A: "Exceeds the average by 5 kt or more and reaches at least 15 kt"
+      B: "Reaches 20 kt regardless of the average"
+      C: "Exceeds the average by 15 kt for at least 2 minutes"
+      D: "Exceeds the average by 10 kt or more and reaches at least 25 kt"
+    answer: A
+    explanation: "Gusts are included when 5-second peak speeds exceed the average by 5 kt or more in the 10 minutes before the observation and the peak reaches 15 kt or more. The 15 kt for 2 minutes figure belongs to the squall definition."
+    source: "TC AIM MET 8.2(a); NAV CANADA LAKP British Columbia, Glossary (gust)"
+  - id: MTQ-0121
+    area: "Wind"
+    prompt: "In Canada, a squall is reported when the wind:"
+    choices:
+      A: "Exceeds 30 kt for any duration"
+      B: "Increases by at least 15 kt over the average for at least 2 minutes and reaches at least 20 kt"
+      C: "Increases by 5 kt over the average for 5 seconds"
+      D: "Shifts direction by 45° in less than 15 minutes"
+    answer: B
+    explanation: "A squall is essentially a gust of longer duration: a rise of at least 15 kt above the average lasting at least 2 minutes, with the wind reaching at least 20 kt."
+    source: "NAV CANADA LAKP British Columbia, Glossary (squall)"
+  - id: MTQ-0122
+    area: "Wind"
+    prompt: "On a hot, sunny afternoon with light synoptic winds, a pilot at a coastal aerodrome notices a steady wind blowing in from the water. This is a:"
+    choices:
+      A: "Gradient wind around a high"
+      B: "Sea breeze, caused by the land heating faster than the water"
+      C: "Katabatic wind"
+      D: "Land breeze, caused by the land cooling faster than the water"
+    answer: B
+    explanation: "The land heats faster than the water, the warm air over land rises, and cooler air from the water flows onshore to replace it."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Sea and Land Breezes)"
+  - id: MTQ-0123
+    area: "Wind"
+    prompt: "By late afternoon, a well-developed sea breeze circulation typically:"
+    choices:
+      A: "Is strongest just before sunrise"
+      B: "Is less than 100 ft deep and stays within 1 NM of the shore"
+      C: "Is 1 500 to 3 000 ft deep, blows 10 to 15 kt and may extend up to 50 NM inland"
+      D: "Blows offshore at 30 to 40 kt"
+    answer: C
+    explanation: "At the time of maximum heating, the sea breeze may be 1 500 to 3 000 ft deep, reach 10 to 15 kt and extend as far as 50 NM inland."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Sea and Land Breezes)"
+  - id: MTQ-0124
+    area: "Wind"
+    prompt: "Which statement about land breezes is correct?"
+    choices:
+      A: "They blow from land to water at night and are generally weaker than sea breezes"
+      B: "They blow from water to land at night and are stronger than sea breezes"
+      C: "They occur only with strong synoptic winds"
+      D: "They blow from land to water during the afternoon"
+    answer: A
+    explanation: "At night the land cools and a land breeze flows from the land out over the water; it is generally not as strong as the sea breeze, though it can be gusty. Both occur only under light wind conditions."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Sea and Land Breezes)"
+  - id: MTQ-0125
+    area: "Wind"
+    prompt: "A daytime wind blowing up the sunlit slopes of a valley is called:"
+    choices:
+      A: "A foehn wind"
+      B: "A glacier wind"
+      C: "An anabatic wind"
+      D: "A katabatic wind"
+    answer: C
+    explanation: "Valley sides exposed to the sun warm more than the valley floor, so air flows up the slope; these daytime upslope winds are anabatic winds."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Anabatic and Katabatic Winds)"
+  - id: MTQ-0126
+    area: "Wind"
+    prompt: "Before dawn at a mountain valley aerodrome, a pilot finds a gusty wind flowing down the valley. Compared with the daytime upslope wind, this katabatic wind is usually:"
+    choices:
+      A: "Stronger and gustier"
+      B: "Absent unless a front is passing"
+      C: "The same strength but blowing up the valley"
+      D: "Weaker and smoother"
+    answer: A
+    explanation: "At night air cools over the slopes and drains to the valley floor and down-valley. Katabatic (drainage) winds are often gusty and usually stronger than anabatic winds."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Anabatic and Katabatic Winds)"
+  - id: MTQ-0127
+    area: "Wind"
+    prompt: "Over an underlying ice cap, katabatic flow can become a glacier wind. Such winds can:"
+    choices:
+      A: "Reach 80 kt or more and persist both day and night"
+      B: "Blow uphill toward the ice"
+      C: "Never exceed 15 kt"
+      D: "Only blow during the afternoon"
+    answer: A
+    explanation: "With ice providing continuous cooling, a shallow wind of 80 kt or more can form and persist day and night; it is easily funnelled into unexpected directions and strengths."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Glacier Winds)"
+  - id: MTQ-0128
+    area: "Wind"
+    prompt: "Wind forced through a narrow gap, such as a narrow section of a pass or valley, can:"
+    choices:
+      A: "Increase in speed and may even double"
+      B: "Stay unchanged in speed"
+      C: "Decrease to near calm"
+      D: "Reverse direction completely"
+    answer: A
+    explanation: "Funnelling through a narrow opening increases wind speed, sometimes doubling it, like pinching a water hose; it is observed in the St. Lawrence River valley."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Funnelled or Gap Winds)"
+  - id: MTQ-0129
+    area: "Wind"
+    prompt: "Topography forcing the wind to flow along the direction of a pass or strait, changing its direction, is called:"
+    choices:
+      A: "Funnelling"
+      B: "Divergence"
+      C: "Backing"
+      D: "Channelling"
+    answer: D
+    explanation: "Channelling is a change in wind direction as the flow is forced along a pass or strait. Funnelling is the speed increase through a narrow gap."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Channelled Winds)"
+  - id: MTQ-0130
+    area: "Wind"
+    prompt: "A pilot plans to land below a steep cliff while a strong wind blows over the cliff top. Close beneath the cliff, the wind is likely to be:"
+    choices:
+      A: "Calm and smooth"
+      B: "Gusty, and often blowing in nearly the opposite direction to the wind over the top"
+      C: "Exactly the same as the wind over the cliff top"
+      D: "Steady and laminar but faster"
+    answer: B
+    explanation: "Eddies form downwind of a cliff; beneath it the wind is usually gusty and often completely opposite in direction to the wind over the top, with smaller reverse eddies close to the cliff."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Lee Effects)"
+  - id: MTQ-0131
+    area: "Wind"
+    prompt: "A prevailing wind meets a headland and curls around it abruptly. What hazard should a floatplane pilot expect?"
+    choices:
+      A: "Calm air in the lee of the headland"
+      B: "Extreme turbulence from the corner wind"
+      C: "Freezing drizzle"
+      D: "Advection fog"
+    answer: B
+    explanation: "Wind tends to curl around a headland; if the change in direction is abrupt it can produce extreme turbulence."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Corner Winds)"
+  - id: MTQ-0132
+    area: "Wind"
+    prompt: "Along a coast, surface winds over land and water converge. The band of wind within a few miles of the shore is typically about:"
+    choices:
+      A: "25% stronger than the surrounding wind"
+      B: "Twice as strong as the surrounding wind"
+      C: "The same as the surrounding wind"
+      D: "50% weaker than the surrounding wind"
+    answer: A
+    explanation: "When two air streams converge a stronger wind results; along coasts this creates a band of wind about 25% stronger within a few miles of the shore."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Converging Winds)"
+  - id: MTQ-0133
+    area: "Wind"
+    prompt: "The chinook of southern Alberta is best described as:"
+    choices:
+      A: "A warm, dry foehn wind descending the lee of the Rockies, often from the southwest or west"
+      B: "A moist easterly upslope wind bringing fog"
+      C: "A cold drainage wind flowing down from glaciers at night"
+      D: "A sea breeze from the Pacific reaching the prairies"
+    answer: A
+    explanation: "The chinook is a foehn wind warmed and dried by descent off the Rockies, usually blowing from the southwest to west at 25 to 40 kt with gusts as high as 80 kt."
+    source: "NAV CANADA LAKP Prairies, Ch. 3 (Chinooks)"
+  - id: MTQ-0134
+    area: "Wind"
+    prompt: "During a chinook, a well-defined arch-shaped edge of high cloud is seen from the ground parallel to the Rockies. This chinook arch marks:"
+    choices:
+      A: "A line of thunderstorms"
+      B: "The boundary between subsiding air near the mountains, where cloud dissipates, and ascending air farther east"
+      C: "The top of a radiation inversion"
+      D: "The leading edge of an arctic cold front"
+    answer: B
+    explanation: "High cloud dissipates on the subsiding side of the lee trough, forming a clear area that parallels the mountains; its sharp edge appears as an arch."
+    source: "NAV CANADA LAKP Prairies, Ch. 3 (Chinooks)"
+  - id: MTQ-0135
+    area: "Wind"
+    prompt: "On a clear summer night over flat terrain, a pilot climbing out at 1 500 ft AGL suddenly meets a 35 kt wind although the surface wind is light. This is most likely:"
+    choices:
+      A: "The polar jet stream"
+      B: "A sea breeze"
+      C: "A frontal low-level jet ahead of a cold front"
+      D: "A low-level nocturnal jet just below the top of the nocturnal inversion"
+    answer: D
+    explanation: "The nocturnal low-level jet typically lies 700 to 2 000 ft AGL just below the top of the night-time inversion, with speeds of 20 to 40 kt. It forms mainly on clear summer nights and peaks a couple of hours after midnight."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Low-Level Jets - Nocturnal)"
+  - id: MTQ-0136
+    area: "Wind"
+    prompt: "In a developing low, a frontal low-level jet is most likely to cause wind shear and turbulence:"
+    choices:
+      A: "One to three hours before the cold front passes"
+      B: "Only behind the warm front in clear air"
+      C: "Only above 18 000 ft"
+      D: "Six to twelve hours after the cold front passes"
+    answer: A
+    explanation: "A narrow band of very strong winds (500 to 5 000 ft, up to about 100 kt) develops ahead of the cold front above the warm frontal zone; the critical period is one to three hours before the cold front passes."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Low-Level Jets - Frontal)"
+  - id: MTQ-0137
+    area: "Wind"
+    prompt: "A pilot on a grass strip with no windsock sees small trees in leaf beginning to sway and crested wavelets on a nearby pond. Using the Beaufort scale in the TC AIM, the wind is about:"
+    choices:
+      A: "17 to 21 kt"
+      B: "4 to 6 kt"
+      C: "28 to 33 kt"
+      D: "7 to 10 kt"
+    answer: A
+    explanation: "Small trees in leaf swaying and crested wavelets on inland waters correspond to Beaufort force 5, a fresh breeze of 17 to 21 kt."
+    source: "TC AIM MET 2.6 (Table 2.5)"
+  - id: MTQ-0138
+    area: "Wind"
+    prompt: "When a pilot estimates wind direction by facing into the wind, the estimate should be given to the nearest:"
+    choices:
+      A: "10°"
+      B: "Four quadrants only"
+      C: "Eight points of the compass (N, NE, E and so on)"
+      D: "1°"
+    answer: C
+    explanation: "Estimates should only be given to the nearest eight points of the compass, and users should be told the wind is estimated."
+    source: "TC AIM MET 2.6"
+  - id: MTQ-0139
+    area: "Wind"
+    prompt: "In hilly terrain, a pilot taking off from a valley airstrip should be aware that, near the top of the valley, changes in wind relative to the valley-floor wind of about:"
+    choices:
+      A: "180° and 100 kt are common every day"
+      B: "No change occurs because valleys shelter the wind"
+      C: "90° in direction and 25 kt in speed are reasonably common"
+      D: "5° in direction and 2 kt in speed are the most that occur"
+    answer: C
+    explanation: "Significant shear occurs where the wind along a valley differs from the free wind above it; direction changes of 90° and speed changes of 25 kt are reasonably common in hilly terrain."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Wind Shear)"
+  - id: MTQ-0140
+    area: "Wind"
+    prompt: "At an aerodrome with an operating control tower, ATC includes wind information with the take-off or landing clearance:"
+    choices:
+      A: "On every clearance regardless of speed"
+      B: "Only when the wind is gusting"
+      C: "Only when the crosswind exceeds 10 kt"
+      D: "Only when the wind speed is 15 kt or greater"
+    answer: D
+    explanation: "ATS procedures require wind information with landing and take-off clearances only when the wind speed is 15 kt or greater; current wind is given on initial contact unless the pilot already has it."
+    source: "TC AIM MET 1.1.5"

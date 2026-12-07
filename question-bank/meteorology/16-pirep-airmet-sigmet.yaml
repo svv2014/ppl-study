@@ -1,0 +1,172 @@
+subject: meteorology
+questions:
+  - id: MTQ-0313
+    area: "PIREP, AIRMET, SIGMET"
+    lesson: MET-008
+    prompt: "A PIREP is transmitted under the heading UACN01 (or UUA). This identifies it as:"
+    choices:
+      A: "A PIREP from a military aircraft"
+      B: "An urgent PIREP"
+      C: "A routine PIREP"
+      D: "A corrected PIREP"
+    answer: B
+    explanation: "Regular PIREPs are sent under UACN10 (designator UA); urgent PIREPs under UACN01 or UUA."
+    source: "TC AIM MET 1.1.6.1, MET 2.1.1"
+  - id: MTQ-0314
+    area: "PIREP, AIRMET, SIGMET"
+    lesson: MET-008
+    prompt: "A PIREP contains /SK 030BKN050 /TA -08 /IC LGT RIME 030-050. How should the heights be read?"
+    choices:
+      A: "Cloud at 300 ft AGL with tops at 500 ft AGL"
+      B: "Cloud at 3 000 ft AGL; icing at 30 to 50 ft"
+      C: "Cloud based at 3 000 ft with tops at 5 000 ft ASL; light rime icing between 3 000 and 5 000 ft ASL"
+      D: "Broken cloud from 30 000 to 50 000 ft"
+    answer: C
+    explanation: "PIREP heights are normally ASL, in hundreds of feet. The sky group gives base and top of the layer; the icing group gives intensity, type and the layer."
+    source: "TC AIM MET 2.1.1, MET 1.2.2"
+  - id: MTQ-0315
+    area: "PIREP, AIRMET, SIGMET"
+    lesson: MET-008
+    prompt: "A pilot reports winds aloft of 250° magnetic at 40 kt. In the disseminated PIREP, the wind direction will be shown in:"
+    choices:
+      A: "Degrees magnetic, as reported"
+      B: "Degrees true, after conversion"
+      C: "Compass points"
+      D: "Degrees grid"
+    answer: B
+    explanation: "Wind directions reported by pilots in degrees magnetic are converted to degrees true for inclusion in the PIREP."
+    source: "TC AIM MET 2.1.1"
+  - id: MTQ-0316
+    area: "PIREP, AIRMET, SIGMET"
+    lesson: MET-008
+    prompt: "Hazardous PIREPs less than one hour old are:"
+    choices:
+      A: "Held until the next GFA is issued"
+      B: "Discarded after 15 minutes"
+      C: "Broadcast immediately to aircraft in the affected area and included in subsequent scheduled broadcasts"
+      D: "Used only by forecasters and never broadcast"
+    answer: C
+    explanation: "PIREPs less than one hour old reporting hazards are broadcast immediately to aircraft in the area and included in later scheduled broadcasts; they can also trigger SIGMETs or TAF amendments."
+    source: "TC AIM MET 1.1.6.1, MET 2.1"
+  - id: MTQ-0317
+    area: "PIREP, AIRMET, SIGMET"
+    lesson: MET-008
+    prompt: "In a PIREP, the altitude field /FL DURD means the observation was made:"
+    choices:
+      A: "During the downwind leg"
+      B: "During descent"
+      C: "During climb"
+      D: "At an unknown altitude"
+    answer: B
+    explanation: "Altitude may be given as DURD (during descent), DURC (during climb) or UNKN (unknown)."
+    source: "TC AIM MET 2.1.1"
+  - id: MTQ-0318
+    area: "PIREP, AIRMET, SIGMET"
+    prompt: "Which phenomenon, if not already in the GFA, would trigger an AIRMET?"
+    choices:
+      A: "Widespread moderate icing outside convective cloud"
+      B: "Severe turbulence"
+      C: "Volcanic ash"
+      D: "Frequent thunderstorms"
+    answer: A
+    explanation: "AIRMET criteria include moderate icing and moderate turbulence (outside convective cloud), moderate mountain wave, widespread surface wind above 30 kt, widespread visibility below 3 SM or BKN/OVC cloud below 1 000 ft AGL, and isolated or occasional TS. Frequent TS, severe turbulence and volcanic ash are SIGMET criteria."
+    source: "TC AIM MET 5.2, MET 6.2"
+  - id: MTQ-0319
+    area: "PIREP, AIRMET, SIGMET"
+    prompt: "An AIRMET for surface wind is issued when unforecast widespread mean surface wind speed is:"
+    choices:
+      A: "Above 20 kt"
+      B: "Above 30 kt"
+      C: "Above 15 kt"
+      D: "Above 50 kt"
+    answer: B
+    explanation: "The AIRMET surface wind criterion is a widespread mean surface wind speed above 30 kt (SFC WSPD)."
+    source: "TC AIM MET 5.2(a)"
+  - id: MTQ-0320
+    area: "PIREP, AIRMET, SIGMET"
+    prompt: "AIRMETs describe potentially hazardous weather up to and including:"
+    choices:
+      A: "FL600"
+      B: "24 000 ft (FL240)"
+      C: "12 500 ft"
+      D: "18 000 ft"
+    answer: B
+    explanation: "An AIRMET describes potentially hazardous conditions up to and including 24 000 ft (FL240), the same ceiling as the GFA it amends."
+    source: "TC AIM MET 5.1"
+  - id: MTQ-0321
+    area: "PIREP, AIRMET, SIGMET"
+    prompt: "What is the period of validity of an AIRMET, and how far in advance may it be issued?"
+    choices:
+      A: "Valid 4 hours; may be issued up to 4 hours before the start of validity"
+      B: "Valid 6 hours; may be issued up to 12 hours before"
+      C: "Valid 12 hours; issued with the GFA"
+      D: "Valid 2 hours; issued only for observed events"
+    answer: A
+    explanation: "An AIRMET is valid for 4 hours and may be issued up to 4 hours before the start of the validity period. The 6-hour validity and 12-hour lead apply to volcanic ash and tropical cyclone SIGMETs."
+    source: "TC AIM MET 5.6, MET 6.6"
+  - id: MTQ-0322
+    area: "PIREP, AIRMET, SIGMET"
+    prompt: "An AIRMET reaches the end of its validity period, but no cancellation has been received. Which is true?"
+    choices:
+      A: "It is automatically cancelled at the end of its validity"
+      B: "It is converted into a SIGMET"
+      C: "It remains valid until the next day at 0000Z"
+      D: "An AIRMET does not cancel itself; a cancellation message (CNL) must be issued"
+    answer: D
+    explanation: "An AIRMET does not cancel itself automatically at the end of its validity period; a cancellation AIRMET with CNL must be issued. It is also cancelled if the phenomenon ends, worsens to SIGMET level or is included in a new GFA."
+    source: "TC AIM MET 5.13"
+  - id: MTQ-0323
+    area: "PIREP, AIRMET, SIGMET"
+    prompt: "Which of the following is a SIGMET criterion?"
+    choices:
+      A: "Isolated thunderstorms (ISOL TS)"
+      B: "Moderate icing (MOD ICE)"
+      C: "Occasional towering cumulus (OCNL TCU)"
+      D: "A squall line of thunderstorms (SQLN TS)"
+    answer: D
+    explanation: "SIGMETs are issued for frequent TS or squall lines (with or without hail or tornado), severe turbulence, severe icing, severe mountain wave, low-level wind shear, heavy dust or sand storms, radioactive cloud, volcanic ash and tropical cyclone. ISOL TS, MOD ICE and OCNL TCU are AIRMET criteria."
+    source: "TC AIM MET 6.2, MET 5.2"
+  - id: MTQ-0324
+    area: "PIREP, AIRMET, SIGMET"
+    prompt: "Why are separate SIGMETs for severe icing and severe turbulence not issued for thunderstorms?"
+    choices:
+      A: "Only AIRMETs cover thunderstorms"
+      B: "Thunderstorms are reported only in METARs"
+      C: "Icing never occurs in thunderstorms"
+      D: "TS implies severe icing and turbulence"
+    answer: D
+    explanation: "A SIGMET for thunderstorms implies severe icing and turbulence, so separate SIGMETs for these are not issued in connection with convective clouds."
+    source: "TC AIM MET 6.2 (Note 3)"
+  - id: MTQ-0325
+    area: "PIREP, AIRMET, SIGMET"
+    prompt: "A volcanic ash SIGMET (WV) is valid for:"
+    choices:
+      A: "4 hours, and may be issued up to 4 hours before"
+      B: "12 hours, issued with the GFA"
+      C: "6 hours, and may be issued up to 12 hours before the ash enters the FIR"
+      D: "24 hours"
+    answer: C
+    explanation: "Volcanic ash and tropical cyclone SIGMETs are valid for 6 hours and may be issued up to 12 hours before the phenomenon enters the FIR; other SIGMETs are valid 4 hours."
+    source: "TC AIM MET 6.6"
+  - id: MTQ-0326
+    area: "PIREP, AIRMET, SIGMET"
+    prompt: "A SIGMET identified as A4 was issued at 2225Z. After 0000Z the next update for the same event is identified as:"
+    choices:
+      A: "B5"
+      B: "B1"
+      C: "A5"
+      D: "A1, because numbering resets at 0000Z while the letter stays the same"
+    answer: D
+    explanation: "The letter attributed to an event does not change during its lifespan; the number increases by 1 with each update but is reset at 0000Z."
+    source: "TC AIM MET 6.4, MET 6.5, MET 6.16 (Example 1b)"
+  - id: MTQ-0327
+    area: "PIREP, AIRMET, SIGMET"
+    prompt: "The national (Canadian) version of an AIRMET or SIGMET differs from the ICAO version in that it:"
+    choices:
+      A: "Adds direction and distance from aviation reference sites and a remark naming the affected GFA region(s)"
+      B: "Uses statute miles instead of nautical miles"
+      C: "Gives heights in metres"
+      D: "Omits the validity period"
+    answer: A
+    explanation: "National messages give coordinate points with an equivalent direction and distance from a reference aerodrome, and include an RMK line that always names the GFA region(s) concerned."
+    source: "TC AIM MET 5.3, MET 5.11, MET 6.3, MET 6.11"

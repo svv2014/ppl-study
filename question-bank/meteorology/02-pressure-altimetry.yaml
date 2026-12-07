@@ -1,0 +1,218 @@
+subject: meteorology
+questions:
+  - id: MTQ-0018
+    area: "Pressure, isobars, highs and lows, altimetry errors"
+    lesson: MET-002
+    prompt: "On a surface weather map, isobars are lines joining points of equal:"
+    choices:
+      A: "Temperature"
+      B: "Height of a pressure surface"
+      C: "Mean sea level pressure"
+      D: "Station pressure"
+    answer: C
+    explanation: "Isobars join points of equal sea level pressure and outline highs and lows. Lines of equal height of a pressure level are contours, used on upper-level charts."
+    source: "TC AIM MET 10.0"
+  - id: MTQ-0019
+    area: "Pressure, isobars, highs and lows, altimetry errors"
+    lesson: MET-002
+    prompt: "On a surface analysis or GFA clouds and weather chart, isobars are normally drawn at what interval?"
+    choices:
+      A: "5 hPa, from a reference value of 1 000 hPa"
+      B: "10 hPa, from a reference value of 1 010 hPa"
+      C: "4 hPa, from a reference value of 1 000 hPa"
+      D: "2 hPa, from a reference value of 1 013 hPa"
+    answer: C
+    explanation: "Isobars are drawn at 4 hPa intervals from a reference value of 1 000 hPa (for example 996, 1 000, 1 004)."
+    source: "TC AIM MET 4.11; NAV CANADA Aviation Weather Services Guide (Surface Analysis Chart)"
+  - id: MTQ-0020
+    area: "Pressure, isobars, highs and lows, altimetry errors"
+    lesson: MET-002
+    prompt: "Two areas on a surface chart each have a 4 hPa pressure difference. In area X the difference occurs over 70 NM; in area Y it occurs over 200 NM. Which is true?"
+    choices:
+      A: "Area X will have light and variable winds"
+      B: "Winds are the same in both areas because the pressure difference is the same"
+      C: "Winds are stronger in area X, where the isobars are closer together"
+      D: "Winds are stronger in area Y, where the isobars are farther apart"
+    answer: C
+    explanation: "The larger the pressure change over a given distance, the stronger the wind. Closely spaced isobars mean moderate to strong winds; widely spaced isobars mean light winds."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Wind); TC AIM MET 10.0"
+  - id: MTQ-0021
+    area: "Pressure, isobars, highs and lows, altimetry errors"
+    lesson: MET-002
+    prompt: "In the Northern Hemisphere, winds at about 2 000 ft AGL blow:"
+    choices:
+      A: "Roughly parallel to the isobars, counter-clockwise around highs and clockwise around lows"
+      B: "Directly out of lows and into highs"
+      C: "Roughly parallel to the isobars, clockwise around highs and counter-clockwise around lows"
+      D: "Straight across the isobars from high to low pressure"
+    answer: C
+    explanation: "The TC AIM states that winds at 2 000 ft AGL blow roughly parallel to the isobars, clockwise around highs and counter-clockwise around lows."
+    source: "TC AIM MET 10.0"
+  - id: MTQ-0022
+    area: "Pressure, isobars, highs and lows, altimetry errors"
+    lesson: MET-002
+    prompt: "Why do areas of high pressure often bring thinning cloud and little precipitation?"
+    choices:
+      A: "Air rises within the high and cools until the moisture is used up"
+      B: "Winds in a high are too strong for cloud to persist"
+      C: "Air sinks within the high, is warmed by compression and its relative humidity falls"
+      D: "Highs always contain dry continental air that cannot form cloud"
+    answer: C
+    explanation: "Subsidence (downward motion) occurs in highs. Descending air is compressed and warmed, which lowers its relative humidity, so cloud layers tend to thin and break up."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Subsidence)"
+  - id: MTQ-0023
+    area: "Pressure, isobars, highs and lows, altimetry errors"
+    lesson: MET-002
+    prompt: "A low is described in a forecast as 'deepening'. This means that:"
+    choices:
+      A: "Its central pressure is falling and the low is developing"
+      B: "Its central pressure is rising and the low is weakening"
+      C: "Its cloud tops are getting higher while the pressure stays constant"
+      D: "It is moving into a valley"
+    answer: A
+    explanation: "Deepening is a decrease in the central pressure of a system, usually a low, and indicates development. The opposite, a rise in central pressure of a low, is called filling."
+    source: "NAV CANADA LAKP British Columbia, Glossary (deepening, filling)"
+  - id: MTQ-0024
+    area: "Pressure, isobars, highs and lows, altimetry errors"
+    lesson: MET-002
+    prompt: "An elongated area of relatively low atmospheric pressure is called a:"
+    choices:
+      A: "Ridge"
+      B: "Trough"
+      C: "Anticyclone"
+      D: "Col"
+    answer: B
+    explanation: "A trough is an elongated area of relatively low pressure; a ridge is an elongated area of relatively high pressure; an anticyclone is a high with a closed clockwise circulation."
+    source: "NAV CANADA LAKP British Columbia, Glossary (trough, ridge, anticyclone)"
+  - id: MTQ-0025
+    area: "Pressure, isobars, highs and lows, altimetry errors"
+    lesson: MET-002
+    prompt: "A pilot departs with the altimeter set to 29.95 in. Hg and does not reset it while flying toward an area where the altimeter setting is 29.65 in. Hg. If the altimeter shows 4 500 ft, the aircraft's actual altitude is about:"
+    choices:
+      A: "1 500 ft"
+      B: "4 800 ft"
+      C: "4 200 ft"
+      D: "4 500 ft"
+    answer: C
+    explanation: "The subscale is 0.30 in. Hg too high. Each 1 in. Hg of error displaces the altimeter about 1 000 ft, so it over-reads by about 300 ft: 4 500 - 300 = 4 200 ft. A too-high subscale setting gives a too-high reading."
+    source: "TC AIM AIR 1.5.3"
+  - id: MTQ-0026
+    area: "Pressure, isobars, highs and lows, altimetry errors"
+    lesson: MET-002
+    prompt: "A subscale setting that is lower than the correct altimeter setting will cause the altimeter to:"
+    choices:
+      A: "Read correctly, because the error cancels with altitude"
+      B: "Read too low, so the aircraft is lower than indicated"
+      C: "Read too low, so the aircraft is higher than indicated"
+      D: "Read too high, so the aircraft is lower than indicated"
+    answer: C
+    explanation: "A too-low subscale setting means a too-low altimeter reading; the aircraft is higher than indicated. The dangerous case is the reverse: a too-high setting makes the aircraft lower than indicated."
+    source: "TC AIM AIR 1.5.3"
+  - id: MTQ-0027
+    area: "Pressure, isobars, highs and lows, altimetry errors"
+    lesson: MET-002
+    prompt: "An aircraft flies at an indicated 3 000 ft above an aerodrome where the air column is about 22°C colder than standard. Using the TC AIM figure of about 4% per 11°C, the altimeter error is roughly:"
+    choices:
+      A: "240 ft, with the aircraft higher than indicated"
+      B: "660 ft, with the aircraft lower than indicated"
+      C: "240 ft, with the aircraft lower than indicated"
+      D: "120 ft, with the aircraft lower than indicated"
+    answer: C
+    explanation: "22°C is two steps of 11°C, so about 8% of 3 000 ft = 240 ft. In air colder than standard the altimeter over-reads, so the aircraft is lower than indicated."
+    source: "TC AIM AIR 1.5.4"
+  - id: MTQ-0028
+    area: "Pressure, isobars, highs and lows, altimetry errors"
+    lesson: MET-002
+    prompt: "In a cold, dry air mass the altimeter setting exceeds 31.00 in. Hg, but the aircraft's altimeter cannot be set above 31.00. The aircraft's true altitude will be:"
+    choices:
+      A: "The same as indicated"
+      B: "Lower than indicated"
+      C: "Higher than indicated only above 18 000 ft"
+      D: "Higher than indicated"
+    answer: D
+    explanation: "With 31.00 set when the true setting is higher, the subscale is too low, so the altimeter reads low and the aircraft is higher than indicated. Procedures are in AIP Canada ENR 1.7."
+    source: "TC AIM AIR 1.5.9"
+  - id: MTQ-0029
+    area: "Pressure, isobars, highs and lows, altimetry errors"
+    lesson: MET-002
+    prompt: "With the current aerodrome altimeter setting applied, a pilot checks the altimeter on the ramp against the known aerodrome elevation. Beyond what error should the altimeter be checked by maintenance?"
+    choices:
+      A: "±75 ft"
+      B: "±20 ft"
+      C: "±50 ft"
+      D: "±100 ft"
+    answer: C
+    explanation: "An altimeter with the current setting should not be in error by more than ±50 ft against a known aerodrome or runway elevation. The ±20 ft figure is the calibration tolerance at sea level, a different check."
+    source: "TC AIM AIR 1.5.1"
+  - id: MTQ-0030
+    area: "Pressure, isobars, highs and lows, altimetry errors"
+    lesson: MET-002
+    prompt: "According to the TC AIM, the combination of mountain wave and non-standard temperature can cause an altimeter to over-read by as much as:"
+    choices:
+      A: "10 000 ft"
+      B: "300 ft"
+      C: "1 000 ft"
+      D: "3 000 ft"
+    answer: D
+    explanation: "The pressure drop in a mountain wave combined with non-standard temperatures may result in an altimeter over-reading by as much as 3 000 ft, so ground clearance near ridges can be much less than indicated."
+    source: "TC AIM AIR 1.5.8"
+  - id: MTQ-0031
+    area: "Pressure, isobars, highs and lows, altimetry errors"
+    lesson: MET-002
+    prompt: "Wind accelerating around a large single mountain peak or through a valley affects a pressure altimeter because:"
+    choices:
+      A: "The faster airflow causes a local drop in pressure, increasing the altimeter error"
+      B: "The faster airflow raises the local pressure, so the altimeter under-reads"
+      C: "Wind has no effect on a pressure altimeter"
+      D: "The airflow cools the static port and freezes the instrument"
+    answer: A
+    explanation: "Wind deflected around peaks or through valleys speeds up, which lowers the local pressure (Bernoulli's principle). An altimeter in that airflow shows an increased error until the flow slows again downstream."
+    source: "TC AIM AIR 1.5.6"
+  - id: MTQ-0032
+    area: "Pressure, isobars, highs and lows, altimetry errors"
+    lesson: MET-002
+    prompt: "Why does the sea level pressure (SLP) in a METAR not directly correspond to the altimeter setting?"
+    choices:
+      A: "SLP is based on actual temperatures, while the altimeter setting is based on the ICAO standard atmosphere"
+      B: "SLP is forecast, while the altimeter setting is observed"
+      C: "SLP is in inches of mercury and the altimeter setting is in hectopascals"
+      D: "SLP is measured at the airport, while the altimeter setting is measured at sea level"
+    answer: A
+    explanation: "The TC AIM explains that SLP uses actual temperatures to reduce pressure to sea level, whereas the altimeter setting assumes the standard atmosphere, so the two values do not convert directly."
+    source: "TC AIM MET 8.2"
+  - id: MTQ-0033
+    area: "Pressure, isobars, highs and lows, altimetry errors"
+    lesson: MET-002
+    prompt: "A METAR includes the remark PRESFR. The pilot should understand that:"
+    choices:
+      A: "Pressure is falling rapidly, so the latest altimeter setting is especially important"
+      B: "Pressure is rising rapidly and the altimeter will over-read"
+      C: "Freezing rain is present at the station"
+      D: "The pressure sensor has failed"
+    answer: A
+    explanation: "PRESFR and PRESRR indicate rapid pressure changes (falling and rising). Pilots should be extra vigilant to have the most recent altimeter setting."
+    source: "TC AIM MET 8.2"
+  - id: MTQ-0034
+    area: "Pressure, isobars, highs and lows, altimetry errors"
+    lesson: MET-002
+    prompt: "Surface pressure patterns on a surface weather chart can be considered representative of the atmosphere up to about:"
+    choices:
+      A: "1 000 ft"
+      B: "10 000 ft"
+      C: "3 000 ft"
+      D: "18 000 ft"
+    answer: C
+    explanation: "The TC AIM notes that surface pressure patterns can be considered representative of the atmosphere up to 3 000 ft; higher up, upper-level charts are used."
+    source: "TC AIM MET 3.3"
+  - id: MTQ-0035
+    area: "Pressure, isobars, highs and lows, altimetry errors"
+    lesson: MET-002
+    prompt: "An aircraft holds a constant indicated altitude while flying into an area of very cold air with a strong low-level inversion. It then sets a higher altimeter setting from a valley airport deep in the cold air. What is the likely result?"
+    choices:
+      A: "The aircraft is already lower than indicated, and the higher setting may lead the pilot to descend further"
+      B: "The new setting fully corrects the cold-temperature error"
+      C: "The aircraft has climbed above its intended altitude"
+      D: "There is no error, because the altimeter compensates for temperature"
+    answer: A
+    explanation: "Following a constant pressure surface into cold, dense air, the aircraft actually descends. A higher setting from a site in the cold air raises the indicated altitude, so a pilot who descends to correct it compounds the error."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Altimetry Errors)"

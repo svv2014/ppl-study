@@ -1,0 +1,242 @@
+subject: meteorology
+questions:
+  - id: MTQ-0096
+    area: "Fog, haze, smoke, visibility"
+    lesson: MET-004
+    prompt: "Radiation fog most commonly forms:"
+    choices:
+      A: "Over the sea when warm air moves over cold water, at any time of day"
+      B: "Over land on clear nights with light winds, usually after midnight and peaking early in the morning"
+      C: "Ahead of a warm front when rain falls into cooler air"
+      D: "On cloudy, windy nights over open water"
+    answer: B
+    explanation: "Radiation fog forms over land usually under clear skies and light winds, typically after midnight, peaking early in the morning as the ground radiates heat away and cools the air above it."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Radiation Fog)"
+  - id: MTQ-0097
+    area: "Fog, haze, smoke, visibility"
+    lesson: MET-004
+    prompt: "After sunrise, radiation fog that has formed over land:"
+    choices:
+      A: "Begins to burn off from the edges, while any fog that drifted over water takes longer to clear"
+      B: "Always thickens until noon"
+      C: "Burns off first over water and last over land"
+      D: "Lifts only when a front passes"
+    answer: A
+    explanation: "Radiation fog burns off from the edges over land after sunrise; fog that has drifted over water takes longer to burn off."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Radiation Fog)"
+  - id: MTQ-0098
+    area: "Fog, haze, smoke, visibility"
+    lesson: MET-004
+    prompt: "Can radiation fog form before the temperature-dew point spread reaches zero?"
+    choices:
+      A: "Yes, but only over water"
+      B: "No, fog can only form at a spread of exactly zero"
+      C: "No, radiation fog requires the dew point to exceed the temperature"
+      D: "Yes, if an abundance of condensation nuclei is present"
+    answer: D
+    explanation: "The LAKP notes that with an abundance of condensation nuclei, radiation fog may develop before the temperature-dew point spread reaches zero."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Radiation Fog)"
+  - id: MTQ-0099
+    area: "Fog, haze, smoke, visibility"
+    lesson: MET-004
+    prompt: "Fog that forms when warm, moist air moves across a snow, ice or cold water surface is:"
+    choices:
+      A: "Radiation fog"
+      B: "Advection fog"
+      C: "Steam fog"
+      D: "Ice fog"
+    answer: B
+    explanation: "Advection fog forms when warm moist air moves horizontally over a colder surface such as snow, ice or cold water and is cooled to saturation."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Advection Fog)"
+  - id: MTQ-0100
+    area: "Fog, haze, smoke, visibility"
+    lesson: MET-004
+    prompt: "Fog forms ahead of a warm front as rain falls through a cooler layer of air near the ground. What usually happens during breaks in the precipitation?"
+    choices:
+      A: "The fog lifts into stratocumulus"
+      B: "The fog clears completely"
+      C: "The fog turns to ice fog"
+      D: "The fog becomes thicker"
+    answer: D
+    explanation: "Precipitation (frontal) fog forms when rain saturates the cool air near the surface; breaks in the precipitation usually result in the fog becoming thicker."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Precipitation or Frontal Fog)"
+  - id: MTQ-0101
+    area: "Fog, haze, smoke, visibility"
+    lesson: MET-004
+    prompt: "In early winter, very cold arctic air flows over a lake that is still open. Wisps that look like steam rise from the water. This steam fog (arctic sea smoke):"
+    choices:
+      A: "Is caused by warm air moving over the cold lake"
+      B: "Is usually several thousand feet thick and free of icing"
+      C: "Forms only in summer"
+      D: "Is usually no more than 50 to 100 ft thick but can produce significant icing"
+    answer: D
+    explanation: "Steam fog forms when very cold air moves over relatively warm water; it is usually 50 to 100 ft thick and can produce significant icing."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Steam Fog)"
+  - id: MTQ-0102
+    area: "Fog, haze, smoke, visibility"
+    lesson: MET-004
+    prompt: "At a northern aerodrome the temperature is -38°C with light winds. Exhaust from heating plants and aircraft engines causes visibility to drop to near zero. This is most likely:"
+    choices:
+      A: "Steam fog"
+      B: "Haze"
+      C: "Advection fog"
+      D: "Ice fog"
+    answer: D
+    explanation: "Ice fog forms when water vapour turns directly into ice crystals, typically in light winds at temperatures colder than about -30°C; man-made vapour sources can close an airport for hours or days."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Ice Fog)"
+  - id: MTQ-0103
+    area: "Fog, haze, smoke, visibility"
+    lesson: MET-004
+    prompt: "A pilot taxis and takes off in freezing fog at -4°C. What should be expected?"
+    choices:
+      A: "Only frost, which cannot form in fog"
+      B: "Clear icing only above 5 000 ft"
+      C: "Rime icing, because the fog contains supercooled droplets"
+      D: "No icing, because fog droplets are too small to freeze"
+    answer: C
+    explanation: "Fog is a cloud touching the ground; just below freezing it contains many supercooled droplets, so aircraft landing, taking off or taxiing in freezing fog should anticipate rime icing."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Freezing Fog)"
+  - id: MTQ-0104
+    area: "Fog, haze, smoke, visibility"
+    lesson: MET-004
+    prompt: "Prevailing visibility is defined as the ground-level visibility that is:"
+    choices:
+      A: "The lowest visibility in any direction"
+      B: "The visibility looking forward from the cockpit"
+      C: "Common to one-half or more of the horizon circle"
+      D: "The highest visibility in any quadrant"
+    answer: C
+    explanation: "Prevailing visibility is the ground-level visibility common to one-half or more of the horizon circle. Flight visibility is the forward visibility from the cockpit in flight."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Types of Visibility); TC AIM MET 8.4.4"
+  - id: MTQ-0105
+    area: "Fog, haze, smoke, visibility"
+    lesson: MET-004
+    prompt: "On final approach in haze, a pilot can see the runway when looking forward and down from the cockpit, though the reported surface visibility is poor. The visibility the pilot is using is called:"
+    choices:
+      A: "Slant visibility"
+      B: "Vertical visibility"
+      C: "Prevailing visibility"
+      D: "Runway visual range"
+    answer: A
+    explanation: "Slant visibility is the visibility observed by looking forward and downward from the cockpit. Prevailing visibility is a ground-level value, and vertical visibility looks straight up into an obscuring layer."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Types of Visibility)"
+  - id: MTQ-0106
+    area: "Fog, haze, smoke, visibility"
+    lesson: MET-004
+    prompt: "Haze, smoke, sand and dust are grouped together as lithometeors. Which two cause the most problems for aviation?"
+    choices:
+      A: "Sand and dust"
+      B: "Smoke and sand"
+      C: "Dust and haze"
+      D: "Smoke and haze"
+    answer: D
+    explanation: "Lithometeors are dry particles suspended in the air; of these, smoke and haze cause the most problems. Forest fires are the most common source of smoke."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Causes of Reduced Visibility)"
+  - id: MTQ-0107
+    area: "Fog, haze, smoke, visibility"
+    lesson: MET-004
+    prompt: "A pilot is flying toward a forest fire. How does smoke near the fire typically compare with smoke from a distant fire?"
+    choices:
+      A: "Near the fire smoke can reduce visibility significantly; distant smoke resembles haze"
+      B: "Smoke has no effect on visibility near the fire"
+      C: "Distant smoke is always thicker than smoke near the fire"
+      D: "Smoke only affects visibility above 10 000 ft"
+    answer: A
+    explanation: "Smoke from distant sources resembles haze, but near a fire it can reduce visibility significantly."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Causes of Reduced Visibility)"
+  - id: MTQ-0108
+    area: "Fog, haze, smoke, visibility"
+    lesson: MET-004
+    prompt: "Why is drizzle usually more effective than rain at reducing visibility?"
+    choices:
+      A: "Drizzle drops are larger than raindrops"
+      B: "Drizzle only occurs below freezing"
+      C: "There are many more drops in each volume of air"
+      D: "Drizzle always falls with thunderstorms"
+    answer: C
+    explanation: "Because of the greater number of drops per volume of air, drizzle usually reduces visibility more than rain, especially with fog. Rain seldom reduces visibility below about 1 mile except in the heaviest showers."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Causes of Reduced Visibility)"
+  - id: MTQ-0109
+    area: "Fog, haze, smoke, visibility"
+    lesson: MET-004
+    prompt: "In strong winds over fresh snow, a pilot has good visibility on approach. What may happen in the flare?"
+    choices:
+      A: "The snow will melt on the windshield and improve visibility"
+      B: "Visibility improves because blowing snow stays above 500 ft"
+      C: "Nothing, since blowing snow does not affect runway visibility"
+      D: "Horizontal visibility can drop abruptly as the aircraft descends into blowing snow"
+    answer: D
+    explanation: "Freshly fallen snow can be lifted a few hundred feet; cockpit visibility may be excellent on the approach until the flare, when horizontal visibility is abruptly reduced."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Causes of Reduced Visibility - Precipitation)"
+  - id: MTQ-0110
+    area: "Fog, haze, smoke, visibility"
+    lesson: MET-004
+    prompt: "In a Canadian METAR, an obscuration of water droplets is reported as FG rather than BR when the visibility is:"
+    choices:
+      A: "Less than 5/8 SM"
+      B: "6 SM or less"
+      C: "Less than 1 SM"
+      D: "Less than 3 SM"
+    answer: A
+    explanation: "FG (fog) is used when visibility is less than 5/8 SM; BR (mist) when visibility is 5/8 SM or more."
+    source: "TC AIM MET 8.2 (Table 8.1)"
+  - id: MTQ-0111
+    area: "Fog, haze, smoke, visibility"
+    lesson: MET-004
+    prompt: "In a METAR, which descriptors may be used only with fog (FG)?"
+    choices:
+      A: "MI (shallow), BC (patches) and PR (partial)"
+      B: "FZ (freezing) only"
+      C: "DR (drifting) and BL (blowing)"
+      D: "SH (showers) and TS (thunderstorm)"
+    answer: A
+    explanation: "MI, BC and PR are used only with FG (e.g. MIFG). DR and BL go with snow, dust and sand; FZ is used with DZ, RA and FG."
+    source: "TC AIM MET 8.2"
+  - id: MTQ-0112
+    area: "Fog, haze, smoke, visibility"
+    lesson: MET-004
+    prompt: "A METAR remark reads PRFG SE-N. This means:"
+    choices:
+      A: "Patches of freezing fog lie to the southeast and north only"
+      B: "Fog partially covers the aerodrome from the southeast clockwise to the north"
+      C: "Fog is forecast to move from the southeast to the north"
+      D: "Fog is present from the north counter-clockwise to the southeast"
+    answer: B
+    explanation: "Directions in remarks are applied in clockwise order, so SE-N runs from southeast round through south and west to north. PR is partial."
+    source: "TC AIM MET 8.2"
+  - id: MTQ-0113
+    area: "Fog, haze, smoke, visibility"
+    lesson: MET-004
+    prompt: "Summer haze in southern Ontario is usually at its worst:"
+    choices:
+      A: "After a prolonged period of high pressure, improving after a frontal passage"
+      B: "Immediately after a cold front passes"
+      C: "During strong northwesterly winds"
+      D: "In midwinter under arctic high pressure"
+    answer: A
+    explanation: "Haze develops under a persistent ridge when weak circulation lets pollutants pool in stable air; it is usually worst after prolonged high pressure and improves considerably after a front passes."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 4 (Southern Ontario)"
+  - id: MTQ-0114
+    area: "Fog, haze, smoke, visibility"
+    lesson: MET-004
+    prompt: "Flying in heavy rain at low level, a pilot sees a hilltop 1/2 NM ahead. Because of refraction through the wet windscreen, the hill may appear:"
+    choices:
+      A: "About 1 000 ft lower than it really is"
+      B: "About 260 ft lower than it really is"
+      C: "About 260 ft higher than it really is"
+      D: "Exactly where it is, since rain does not distort vision"
+    answer: B
+    explanation: "Rain on the windscreen causes a refraction error of about 5°, so a hilltop 1/2 NM ahead could appear about 260 ft lower than it is. Keep extra terrain clearance."
+    source: "TC AIM AIR 2.5"
+  - id: MTQ-0115
+    area: "Fog, haze, smoke, visibility"
+    lesson: MET-004
+    prompt: "A NAV CANADA AWOS can report which of the following obstructions to vision?"
+    choices:
+      A: "Only fog"
+      B: "Haze, mist, fog, freezing fog and blowing snow"
+      C: "Smoke, dust, sand and volcanic ash"
+      D: "Drizzle and freezing drizzle"
+    answer: B
+    explanation: "AWOS is able to report HZ, BR, FG, FZFG and BLSN. It does not report drizzle; drizzle usually appears as rain or unknown precipitation."
+    source: "TC AIM MET 8.4.3(g), 8.4.4"

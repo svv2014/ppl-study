@@ -1,0 +1,350 @@
+subject: meteorology
+questions:
+  - id: MTQ-0244
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "Decode the wind group in: METAR CYQR 151800Z 28018G29KT 250V310 15SM -SHRA BKN040 18/09 A2985 RMK CU5 SLP112"
+    choices:
+      A: "280° true at 18 kt, gusts to 29 kt, direction varying between 250° and 310°"
+      B: "250° to 310° true at 18 kt, no gusts"
+      C: "280° true at 29 kt, gusts to 18 kt"
+      D: "280° magnetic at 18 kt, gusts to 29 kt, direction varying between 250° and 310°"
+    answer: A
+    explanation: "The 2-minute mean wind is 280° true at 18 kt with a peak gust of 29 kt; 250V310 means the direction varied between 250° and 310°, listed clockwise."
+    source: "TC AIM MET 8.2"
+  - id: MTQ-0245
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "In a Canadian METAR, a variable wind direction group such as 250V310 is included only when, in the 10 minutes before the observation, the direction varies by:"
+    choices:
+      A: "30° or more at any speed"
+      B: "45° or more with gusts present"
+      C: "180° or more with a speed below 3 kt"
+      D: "60° or more but less than 180°, with a mean speed above 3 kt"
+    answer: D
+    explanation: "The variation group is used when the direction varies by 60° or more and less than 180° and the mean speed exceeds 3 kt. VRB is used for speeds under 3 kt, or when variation is 180° or more."
+    source: "TC AIM MET 8.2(b)"
+  - id: MTQ-0246
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "A METAR reports VRB02KT. This means:"
+    choices:
+      A: "The wind is variable between 020° and 200°"
+      B: "The wind is variable in direction at 2 kt"
+      C: "Gusts vary by 2 kt"
+      D: "The wind is calm"
+    answer: B
+    explanation: "VRB is coded when the wind speed is less than 3 kt (or at higher speeds when the variation is 180° or more). Calm is 00000KT."
+    source: "TC AIM MET 8.2"
+  - id: MTQ-0247
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "The group CCA appears after the date/time in a METAR. It indicates:"
+    choices:
+      A: "A special report issued off the hour"
+      B: "The first correction to the original report"
+      C: "That ceiling and visibility are OK"
+      D: "That the report was taken by an AWOS"
+    answer: B
+    explanation: "CCA marks the first correction, CCB the second and so on. AUTO in the same field indicates an automated report, and a SPECI is identified by its report type, not by CCA."
+    source: "TC AIM MET 8.2"
+  - id: MTQ-0248
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "Decode the temperature group M02/M06 in a METAR."
+    choices:
+      A: "Temperature -2°C, dew point 6°C"
+      B: "Temperature -2°C, dew point -6°C"
+      C: "Temperature 2°C, dew point 6°C"
+      D: "Temperature -6°C, dew point -2°C"
+    answer: B
+    explanation: "Temperature comes first, then dew point; M denotes a negative value."
+    source: "TC AIM MET 8.2"
+  - id: MTQ-0249
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "An observer measures a temperature of -0.5°C. How is it reported in the METAR?"
+    choices:
+      A: "M01"
+      B: "00"
+      C: "M05"
+      D: "M00"
+    answer: D
+    explanation: "Values with a tenths digit of exactly 5 are rounded to the warmer whole degree, so -0.5 becomes M00 (and -1.5 becomes M01, 2.5 becomes 03)."
+    source: "TC AIM MET 8.2"
+  - id: MTQ-0250
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "A METAR remark reads SLP984. The mean sea level pressure is:"
+    choices:
+      A: "1 098.4 hPa"
+      B: "1 009.84 hPa"
+      C: "984 hPa"
+      D: "998.4 hPa"
+    answer: D
+    explanation: "If the coded SLP starts with 9, 8 or 7, prefix 9: 984 becomes 998.4 hPa. If it starts with 0 to 3, prefix 10 (e.g. 134 becomes 1 013.4 hPa)."
+    source: "NAV CANADA Aviation Weather Services Guide (METAR Decode - SLP)"
+  - id: MTQ-0251
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "A METAR remark reads SLP027. The mean sea level pressure is:"
+    choices:
+      A: "1 027 hPa"
+      B: "902.7 hPa"
+      C: "1 000.27 hPa"
+      D: "1 002.7 hPa"
+    answer: D
+    explanation: "Coded values starting with 0, 1, 2 or 3 get a 10 prefix: 027 becomes 1 002.7 hPa."
+    source: "NAV CANADA Aviation Weather Services Guide (METAR Decode - SLP)"
+  - id: MTQ-0252
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "Decode the altimeter group A2968."
+    choices:
+      A: "968 hPa"
+      B: "2 968 hPa"
+      C: "29.68 in. Hg"
+      D: "296.8 in. Hg"
+    answer: C
+    explanation: "A is followed by four digits in inches of mercury; place a decimal after the second digit: 29.68."
+    source: "TC AIM MET 8.2"
+  - id: MTQ-0253
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "A METAR includes R24/2200FT/D. This means:"
+    choices:
+      A: "Visibility in the direction of runway 24 is 2 200 ft and decreasing"
+      B: "RVR for runway 24 is 2 200 m with no trend"
+      C: "The runway 24 threshold is displaced 2 200 ft"
+      D: "RVR for runway 24 is 2 200 ft with a downward trend"
+    answer: D
+    explanation: "R, runway designator, then the 10-minute mean RVR in feet; /D indicates a downward trend (/U upward, /N no change)."
+    source: "TC AIM MET 8.2"
+  - id: MTQ-0254
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "When is RVR included in a Canadian METAR?"
+    choices:
+      A: "When prevailing visibility is 1 SM or less and/or the RVR is 6 000 ft or less"
+      B: "Whenever visibility is less than 3 SM"
+      C: "Only at night"
+      D: "Only when the pilot requests it"
+    answer: A
+    explanation: "RVR is included if the prevailing visibility is 1 SM or less and/or the RVR is 6 000 ft or less."
+    source: "TC AIM MET 8.2, MET 1.1.5"
+  - id: MTQ-0255
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "A METAR reports VCSH. This means:"
+    choices:
+      A: "Showers between 5 and 10 NM from the runways"
+      B: "Showers at the station of unknown type"
+      C: "Very cold showers"
+      D: "Showers observed within 5 SM of the station but not at the station"
+    answer: D
+    explanation: "In a METAR, VC means within 5 SM but not at the station. With SH, type and intensity are not given because they cannot be determined. In a TAF, VC means 5 to 10 NM."
+    source: "TC AIM MET 8.2, MET 7.3"
+  - id: MTQ-0256
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "Snow is falling and strong winds are also lifting snow from the ground above 2 m. How is this coded in the present weather of a METAR?"
+    choices:
+      A: "BLSN only"
+      B: "DRSN SN"
+      C: "SNBL"
+      D: "SN BLSN, in separate groups"
+    answer: D
+    explanation: "When blowing snow and snow occur together, both are reported in separate present weather groups, e.g. SN BLSN. Snow raised less than 2 m is drifting (DR); 2 m or more is blowing (BL)."
+    source: "TC AIM MET 8.2"
+  - id: MTQ-0257
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "Light freezing drizzle and snow are falling together. How is this reported?"
+    choices:
+      A: "-FZDZSN in one group"
+      B: "FZ -DZ SN"
+      C: "-FZDZ SN, with the freezing precipitation in its own group"
+      D: "-SNFZDZ in one group"
+    answer: C
+    explanation: "Different precipitation types are normally combined in one group, but freezing precipitation (FZRA or FZDZ) is always reported in a separate present weather group."
+    source: "TC AIM MET 8.2"
+  - id: MTQ-0258
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "Why will you never see TSRA combined with SH (for example TSSHRA) in a METAR?"
+    choices:
+      A: "SH can only be used with drizzle"
+      B: "A present weather group can have only one descriptor, and both TS and SH are descriptors"
+      C: "TS must always be in the remarks only"
+      D: "Thunderstorms never produce showers"
+    answer: B
+    explanation: "No present weather group has more than one descriptor; TS and SH are both descriptors, so they are not used together."
+    source: "TC AIM MET 8.2"
+  - id: MTQ-0259
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "After the last thunder is heard at a station, when is the thunderstorm considered to have ended for reporting purposes?"
+    choices:
+      A: "Immediately"
+      B: "At the next hourly METAR"
+      C: "After 5 minutes with no lightning"
+      D: "After 15 minutes with no further thunder"
+    answer: D
+    explanation: "The end of a thunderstorm is the time the last thunder was heard followed by a 15-minute period with no further thunder; a SPECI is issued when the 15 minutes have elapsed."
+    source: "TC AIM MET 8.2, MET 8.3.1(e)"
+  - id: MTQ-0260
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "A METAR from a human-observed station reads: ... 6SM BR SCT010 BKN025 ... RMK SF3SC4 VIS N 2. The remark VIS N 2 tells the pilot that:"
+    choices:
+      A: "The visibility sensor is 2 NM north of the field"
+      B: "Visibility to the north is 2 SM better than prevailing"
+      C: "Visibility will be 2 SM in 2 hours"
+      D: "Visibility to the north is 2 SM, half or less of the prevailing visibility"
+    answer: D
+    explanation: "Sector visibilities that are half or less of the prevailing visibility are reported in remarks; here the north sector is 2 SM against a prevailing 6 SM."
+    source: "TC AIM MET 8.2"
+  - id: MTQ-0261
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "In the METAR remark section, the cloud opacity remark SC3AC6 sums to 9 oktas. Is this an error?"
+    choices:
+      A: "Yes; no remark may exceed 4 oktas per layer"
+      B: "Yes; the total of the remark must always equal the summation in the cloud group"
+      C: "No; remarks are in tenths, not oktas"
+      D: "No; remark amounts can exceed 8 oktas when a higher layer is seen through transparencies in a lower one"
+    answer: D
+    explanation: "Remarks give the type and amount of each layer in oktas; the total may exceed 8 if a higher layer is observed through transparencies in a lower layer."
+    source: "NAV CANADA Aviation Weather Services Guide (METAR Decode - remarks); TC AIM MET 8.2"
+  - id: MTQ-0262
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "An AWOS reports CLR in its METAR AUTO. This means:"
+    choices:
+      A: "The sky is completely clear at all levels"
+      B: "The ceilometer has failed"
+      C: "There is no cloud below 12 000 ft"
+      D: "No cloud was detected below 25 000 ft"
+    answer: D
+    explanation: "CLR means clear below 25 000 ft as interpreted by an AWOS; higher cloud may exist. A human observer would report SKC for no cloud."
+    source: "TC AIM MET 8.2 (Table 8.2), MET 8.4.4"
+  - id: MTQ-0263
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "Drizzle is falling at an aerodrome with a NAV CANADA AWOS. How is it likely to appear in the METAR AUTO?"
+    choices:
+      A: "As rain (RA) or unknown precipitation (UP)"
+      B: "As DZ"
+      C: "As BR"
+      D: "It will not appear at all; AWOS cannot detect precipitation"
+    answer: A
+    explanation: "AWOS does not report drizzle or freezing drizzle; they are usually reported as RA or FZRA, or as UP or FZUP (unknown precipitation)."
+    source: "TC AIM MET 8.4.3(c), MET 8.4.4"
+  - id: MTQ-0264
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "An AWOS within the lightning detection network detects lightning 8 SM from the site. How is this reported?"
+    choices:
+      A: "It is not reported"
+      B: "VCTS"
+      C: "LTNG DIST in remarks"
+      D: "TS"
+    answer: B
+    explanation: "AWOS reports TS for lightning at 6 SM or less, VCTS for more than 6 to 10 SM, and LTNG DIST with direction in remarks for more than 10 to 30 SM."
+    source: "TC AIM MET 8.4.3(a)"
+  - id: MTQ-0265
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "At a non-precision approach aerodrome, the ceiling drops from 1 200 ft to 900 ft between hourly reports. Is a SPECI required?"
+    choices:
+      A: "Only if the observer chooses"
+      B: "No; SPECIs are only for visibility changes"
+      C: "Yes; the ceiling has decreased below 1 000 ft"
+      D: "No; the change is less than 500 ft"
+    answer: C
+    explanation: "A SPECI is required when the ceiling decreases to less than (or increases to at least) 1 500, 1 000 or 500 ft, among other values. Falling below 1 000 ft crosses a criterion."
+    source: "TC AIM MET 8.3.1(a)"
+  - id: MTQ-0266
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "Which change in prevailing visibility requires a SPECI at any aerodrome?"
+    choices:
+      A: "A decrease from 4 SM to 2 1/2 SM"
+      B: "A decrease from 15 SM to 8 SM"
+      C: "An increase from 10 SM to 15 SM"
+      D: "A decrease from 6 SM to 4 SM"
+    answer: A
+    explanation: "SPECI visibility criteria include 3 SM, 1 1/2 SM, 1 SM and 1/2 SM (plus others at precision approach aerodromes). Going from 4 SM to 2 1/2 SM crosses 3 SM; the other changes cross no threshold."
+    source: "TC AIM MET 8.3.1(c)"
+  - id: MTQ-0267
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "Light rain changes to light rain showers between hourly observations. Is a SPECI required?"
+    choices:
+      A: "Yes, but only at night"
+      B: "Only if the intensity increases to heavy"
+      C: "No; the TC AIM gives -RA to -SHRA as an example where a SPECI is not required"
+      D: "Yes; any change in precipitation requires a SPECI"
+    answer: C
+    explanation: "SPECIs are taken when listed precipitation types begin, end or change intensity; the TC AIM example states that -RA to -SHRA does not require a SPECI."
+    source: "TC AIM MET 8.3.1(f)"
+  - id: MTQ-0268
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "A METAR ends with RMK ... SLP104 DENSITY ALTITUDE 3200FT. Under what condition does the density altitude remark appear?"
+    choices:
+      A: "When density altitude is 200 ft or more above the aerodrome elevation"
+      B: "Only at aerodromes above 3 000 ft"
+      C: "Whenever the temperature is above 25°C"
+      D: "When density altitude is below the aerodrome elevation"
+    answer: A
+    explanation: "Density altitude is added after SLP when it is 200 ft or more above the aerodrome elevation; values below aerodrome elevation are not reported."
+    source: "TC AIM MET 8.2, MET 8.4.3(d)"
+  - id: MTQ-0269
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "In a METAR AUTO, the wind field shows /////. This indicates:"
+    choices:
+      A: "Wind information is missing"
+      B: "Variable wind above 30 kt"
+      C: "Wind shear on all runways"
+      D: "Calm wind"
+    answer: A
+    explanation: "If wind information is missing, five forward slashes are placed in the wind field. Calm is 00000KT."
+    source: "TC AIM MET 8.4.4 (Table 8.3)"
+  - id: MTQ-0270
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "A METAR contains the group WS RWY 06. This tells the pilot that:"
+    choices:
+      A: "Low-level wind shear (within 1 500 ft AGL) exists along the take-off or approach path of runway 06"
+      B: "Runway 06 is wet and slippery"
+      C: "The wind is strong along runway 06"
+      D: "Wind shear is forecast within 5 NM of the airport"
+    answer: A
+    explanation: "The wind shear group reports low-level wind shear within 1 500 ft AGL along the take-off or approach path of the designated runway; WS ALL RWY covers all runways."
+    source: "TC AIM MET 8.2"
+  - id: MTQ-0271
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "Since the last report, frost has formed on the instrument at an observing site. Which remark appears in the METAR?"
+    choices:
+      A: "ICE PAST HR"
+      B: "FROIN"
+      C: "FRST"
+      D: "FZFG"
+    answer: B
+    explanation: "When observed to have occurred since the previous report, frost on the indicator is reported as FROIN."
+    source: "TC AIM MET 8.2"
+  - id: MTQ-0272
+    area: "METAR/SPECI decoding"
+    lesson: MET-005
+    prompt: "A NAV CANADA AWOS can report prevailing visibility up to a maximum of:"
+    choices:
+      A: "9 SM"
+      B: "There is no maximum"
+      C: "15 SM"
+      D: "6 SM"
+    answer: A
+    explanation: "METAR AUTO reports visibility in SM up to 9 miles; human observers report up to 15 SM and beyond as 15+."
+    source: "TC AIM MET 8.4.4 (Table 8.3)"

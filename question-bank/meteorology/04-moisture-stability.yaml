@@ -1,0 +1,302 @@
+subject: meteorology
+questions:
+  - id: MTQ-0051
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "The heat taken in or released when water changes from one state to another (for example, vapour to liquid) is called:"
+    choices:
+      A: "Latent heat"
+      B: "Sensible heat"
+      C: "Adiabatic heat"
+      D: "Specific heat"
+    answer: A
+    explanation: "Changes between solid, liquid and vapour are phase changes, and the heat absorbed or released during them is latent heat."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Heat Transfer and Water Vapour)"
+  - id: MTQ-0052
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "Which phase change releases latent heat into the surrounding air?"
+    choices:
+      A: "Sublimation of ice into vapour"
+      B: "Melting of ice into water"
+      C: "Evaporation of water into vapour"
+      D: "Condensation of water vapour into cloud droplets"
+    answer: D
+    explanation: "Condensation, freezing and deposition release latent heat; evaporation, melting and sublimation absorb it. Heat released by condensation fuels clouds and storms."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Fig. 1-1 Heat transfer and water vapour)"
+  - id: MTQ-0053
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "According to the NAV CANADA LAKP manuals, the severity of the weather is often a measure of:"
+    choices:
+      A: "How far the air mass has travelled"
+      B: "How high the station pressure is"
+      C: "How much latent heat is released"
+      D: "How cold the stratosphere is"
+    answer: C
+    explanation: "Most weather comes from converting water vapour back to liquid or solid, and the severity of the weather is often a measure of how much latent heat is released in the process."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Heat Transfer and Water Vapour)"
+  - id: MTQ-0054
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "How does the amount of water vapour air can contain relate to temperature?"
+    choices:
+      A: "Colder air can contain more water vapour than warmer air"
+      B: "Warmer air can contain more water vapour than colder air"
+      C: "It depends only on pressure, not temperature"
+      D: "The amount is the same at all temperatures"
+    answer: B
+    explanation: "The warmer the air, the more water vapour it can contain. Air holding its maximum amount for its temperature is saturated."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Heat Transfer and Water Vapour)"
+  - id: MTQ-0055
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "Two METARs report 18/16 and 18/02. What can be concluded?"
+    choices:
+      A: "The first station is reporting an error, since the dew point cannot be within 2°C of the temperature"
+      B: "The second station has more water vapour because its spread is larger"
+      C: "The first station has much more water vapour in the air and is closer to saturation"
+      D: "Both stations have the same moisture because the temperatures are equal"
+    answer: C
+    explanation: "A higher dew point means more water vapour. With 18/16 the temperature-dew point spread is only 2°C, so the air is near saturation; 18/02 is much drier."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Heat Transfer and Water Vapour); TC AIM MET 8.2"
+  - id: MTQ-0056
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "Saturation is the condition in which:"
+    choices:
+      A: "Relative humidity is 50%"
+      B: "Rain is falling at the station"
+      C: "The water vapour present is the maximum possible at the existing temperature"
+      D: "The dew point is higher than the temperature"
+    answer: C
+    explanation: "Air is saturated when the actual water vapour present is the maximum possible at the existing temperature."
+    source: "NAV CANADA LAKP British Columbia, Glossary (saturation)"
+  - id: MTQ-0057
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "What is the simplest and most common way water vapour is converted back into cloud droplets or ice crystals?"
+    choices:
+      A: "Subsidence, which warms the air"
+      B: "Increasing the air pressure at the surface"
+      C: "Lifting, which cools the air until it becomes saturated"
+      D: "Advection of dry air"
+    answer: C
+    explanation: "When air is lifted it cools until saturated; further lift cools it more and the excess water vapour condenses into cloud droplets or ice crystals."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Lifting Processes)"
+  - id: MTQ-0058
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "Which of the following is NOT one of the common lifting processes that produce cloud?"
+    choices:
+      A: "Convergence into a low pressure area"
+      B: "Orographic (upslope) lift"
+      C: "Subsidence in a high pressure area"
+      D: "Convection"
+    answer: C
+    explanation: "The common lifting methods are convection, orographic lift, frontal lift and convergence into an area of low pressure. Subsidence is downward motion and tends to dissipate cloud."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Lifting Processes; Subsidence)"
+  - id: MTQ-0059
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "Moist air is forced up the windward side of a mountain range and descends the lee side. The lee side typically experiences:"
+    choices:
+      A: "Less precipitation and thinning cloud, a 'rain shadow'"
+      B: "Persistent advection fog"
+      C: "Lower temperatures than the windward side at the same elevation"
+      D: "Heavier precipitation than the windward side"
+    answer: A
+    explanation: "The air loses moisture on the way up and is warmed and dried by compression on the way down, so the lee side gets less precipitation and cloud tends to break up."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Subsidence)"
+  - id: MTQ-0060
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "In meteorology, stability refers to:"
+    choices:
+      A: "The tendency of the wind to remain constant in direction"
+      B: "The ability of a front to remain stationary"
+      C: "How steady the barometric pressure is over 3 hours"
+      D: "The ability of a parcel of air to resist vertical motion"
+    answer: D
+    explanation: "Stability is the ability of an air parcel to resist vertical motion. Stable air returns to its original level when displaced."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Stability)"
+  - id: MTQ-0061
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "A parcel of air is pushed upward and released. It keeps rising on its own. The air is:"
+    choices:
+      A: "Neutral, because the parcel has the same temperature as its surroundings"
+      B: "Stable, because the parcel is warmer than the surrounding air"
+      C: "Unstable, because the parcel is warmer than the surrounding air"
+      D: "Stable, because the parcel is cooler than the surrounding air"
+    answer: C
+    explanation: "A displaced parcel that continues to ascend is warmer, and therefore lighter, than the surrounding air: the air is unstable."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Stability)"
+  - id: MTQ-0062
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "A lifted parcel of air stays at the level where it is released, neither rising nor sinking. This describes:"
+    choices:
+      A: "Neutral stability"
+      B: "Absolute instability"
+      C: "An inversion"
+      D: "Absolute stability"
+    answer: A
+    explanation: "If the parcel has the same temperature as the surrounding air after displacement, it remains at that level: the air is neutral."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Stability)"
+  - id: MTQ-0063
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "Moist unstable air that is lifted will tend to produce:"
+    choices:
+      A: "Convective (cumuliform) cloud and showery precipitation"
+      B: "Clear skies, since unstable air cannot form cloud"
+      C: "Fog with drizzle"
+      D: "Deep layer cloud and steady widespread precipitation"
+    answer: A
+    explanation: "Unstable air, when lifted, develops convective clouds and showery precipitation. Stable air produces layer cloud and steady, widespread precipitation."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Stability)"
+  - id: MTQ-0064
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "A forecast calls for a large area of nimbostratus with steady, continuous rain and little turbulence. What does this suggest about the air being lifted?"
+    choices:
+      A: "It is absolutely unstable near the surface"
+      B: "It is stable"
+      C: "It is unstable"
+      D: "It is completely dry"
+    answer: B
+    explanation: "Stable air, when lifted, produces deep layer cloud with widespread steady precipitation and little turbulence; unstable air gives convective cloud and showers."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Stability); Ch. 2 (Frontal Weather)"
+  - id: MTQ-0065
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "Neutral air that is lifted will initially produce stable-type weather. If the lifting continues, the weather is likely to:"
+    choices:
+      A: "Remain stable indefinitely"
+      B: "Turn into fog"
+      C: "Change to unstable-type weather"
+      D: "Clear completely"
+    answer: C
+    explanation: "The LAKP notes that neutral air produces stable-type weather that will change to unstable-type weather if the lifting continues."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Stability)"
+  - id: MTQ-0066
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "Which situation will make an air mass less stable?"
+    choices:
+      A: "Clear skies at night cooling the ground"
+      B: "Warm air moving over a snow-covered surface"
+      C: "Cold air moving over a warmer open lake in the fall"
+      D: "Air sinking in a high pressure area"
+    answer: C
+    explanation: "Heating air from below destabilizes it, for example when the sun heats the ground or cold air moves over warmer open water. Cooling from below, as with warm air over snow or night-time radiation, stabilizes it."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Stability)"
+  - id: MTQ-0067
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "On a typical summer day, cumulus build into showers during the afternoon. What normally happens after sunset?"
+    choices:
+      A: "The air becomes more unstable and the showers intensify"
+      B: "The surface cools, the air slowly stabilizes and the convective cloud dissipates"
+      C: "The cloud base lowers to the ground as fog every time"
+      D: "The cumulus change into cirrus"
+    answer: B
+    explanation: "After sunset the surface cools, the air mass stabilizes slowly, convective activity dies off and the clouds dissipate."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 1 (Stability)"
+  - id: MTQ-0068
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "Saturated air rising over a mountain cools at only about 1°C per 650 ft because:"
+    choices:
+      A: "Saturated air does not expand as it rises"
+      B: "The sun heats the air during the climb"
+      C: "The air is compressed as it rises"
+      D: "Condensation releases latent heat, which offsets part of the cooling"
+    answer: D
+    explanation: "As the parcel rises, water vapour condenses and falls as precipitation, releasing heat; this limits cooling to about 1°C for every 650 ft of rise."
+    source: "NAV CANADA LAKP Prairies, Ch. 3 (Chinooks)"
+  - id: MTQ-0069
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "Saturated air rises 3 250 ft up a slope, cooling at about 1°C per 650 ft. By about how much does it cool?"
+    choices:
+      A: "5°C"
+      B: "10°C"
+      C: "3°C"
+      D: "6.5°C"
+    answer: A
+    explanation: "3 250 ÷ 650 = 5, so the air cools about 5°C."
+    source: "NAV CANADA LAKP Prairies, Ch. 3 (Chinooks)"
+  - id: MTQ-0070
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "Dry air descending the lee side of a range warms at about twice the saturated rate of 1°C per 650 ft. Descending 6 500 ft, it would warm by about:"
+    choices:
+      A: "13°C"
+      B: "20°C"
+      C: "10°C"
+      D: "30°C"
+    answer: B
+    explanation: "Twice the saturated rate is 2°C per 650 ft. 6 500 ÷ 650 = 10 steps, × 2°C = 20°C."
+    source: "NAV CANADA LAKP Prairies, Ch. 3 (Chinooks)"
+  - id: MTQ-0071
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "Liquid water droplets existing at temperatures below 0°C are described as:"
+    choices:
+      A: "Deposited"
+      B: "Supercooled"
+      C: "Sublimated"
+      D: "Saturated"
+    answer: B
+    explanation: "Supercooled water is liquid water at temperatures below freezing; such droplets freeze when they strike an aircraft and cause icing."
+    source: "NAV CANADA LAKP British Columbia, Glossary (supercooled water)"
+  - id: MTQ-0072
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "Precipitation is seen falling in streaks from a cloud base but evaporating before reaching the ground. This is called:"
+    choices:
+      A: "Drizzle"
+      B: "Virga"
+      C: "Fallstreak fog"
+      D: "Graupel"
+    answer: B
+    explanation: "Virga is water or ice particles falling from a cloud in wisps or streaks and evaporating completely before reaching the ground. In dry areas it can accompany microbursts."
+    source: "NAV CANADA LAKP British Columbia, Glossary (virga); TC AIM AIR 2.8"
+  - id: MTQ-0073
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "A net horizontal inflow of air into an area (convergence) tends to produce:"
+    choices:
+      A: "Sinking air and clearing skies"
+      B: "A rise in surface pressure and calm winds"
+      C: "Rising air, cloud and precipitation"
+      D: "Fog only"
+    answer: C
+    explanation: "Convergence, a net inflow of air into an area, forces air upward and so creates lift; convergence into lows is one of the main lifting processes."
+    source: "NAV CANADA LAKP British Columbia, Glossary (convergence); LAKP Ontario-Quebec, Ch. 1 (Lifting Processes)"
+  - id: MTQ-0074
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "In late fall, arctic air crosses unfrozen Great Lakes. The resulting cloud looks like a layer cloud. What should a pilot expect inside it?"
+    choices:
+      A: "Only high cirrus with no low-level effects"
+      B: "Cloud made entirely of ice crystals with no icing risk"
+      C: "Convective cloud capped by an inversion, with relatively strong updrafts, icing and turbulence"
+      D: "Smooth, stable stratus with only trace icing"
+    answer: C
+    explanation: "Air crossing open lakes gains moisture and is heated from below, destabilizing rapidly; the cloud is really convective, capped by an inversion, with strong updrafts and many supercooled drops."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Icing - situations in which icing may be greater than expected)"
+  - id: MTQ-0075
+    area: "Moisture, dew point, latent heat, stability"
+    lesson: MET-002
+    prompt: "Snow squalls downwind of the Great Lakes before freeze-up form mainly because:"
+    choices:
+      A: "Cold arctic air gains heat and moisture from the warmer water and becomes unstable"
+      B: "Warm air overruns cold air along a warm front"
+      C: "Radiational cooling over the lakes forms an inversion"
+      D: "Air subsides over the lakes"
+    answer: A
+    explanation: "Cold arctic air passing over relatively warm water receives heat and moisture in its low levels, destabilizing it; convective cloud and heavy snow follow, often in streamers parallel to the flow."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Snow Squalls and Streamers)"

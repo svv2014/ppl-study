@@ -1,0 +1,206 @@
+subject: meteorology
+questions:
+  - id: MTQ-0001
+    area: "Atmosphere structure and ISA"
+    lesson: MET-001
+    prompt: "In the ICAO Standard Atmosphere used to calibrate pressure altimeters, the mean sea level temperature is:"
+    choices:
+      A: "0°C"
+      B: "10°C"
+      C: "15°C"
+      D: "20°C"
+    answer: C
+    explanation: "The ICAO Standard Atmosphere assumes a mean sea level temperature of 15°C, a sea level pressure of 29.92 in. Hg and a lapse rate of 1.98°C per 1 000 ft."
+    source: "TC AIM AIR 1.5.2"
+  - id: MTQ-0002
+    area: "Atmosphere structure and ISA"
+    lesson: MET-001
+    prompt: "What temperature lapse rate does the ICAO Standard Atmosphere assume below the level where the temperature reaches -56.5°C?"
+    choices:
+      A: "3°C per 1 000 ft"
+      B: "2.5°C per 1 000 ft"
+      C: "1.5°C per 1 000 ft"
+      D: "1.98°C per 1 000 ft"
+    answer: D
+    explanation: "The standard atmosphere decreases 1.98°C per 1 000 ft (about 2°C) up to the height where the temperature reaches -56.5°C, then stays constant. About 3°C per 1 000 ft is roughly the rate at which dry air warms or cools when it sinks or rises, which is a different thing."
+    source: "TC AIM AIR 1.5.2"
+  - id: MTQ-0003
+    area: "Atmosphere structure and ISA"
+    lesson: MET-001
+    prompt: "In the ICAO Standard Atmosphere, temperature stops decreasing with height and remains constant once it reaches:"
+    choices:
+      A: "-40°C"
+      B: "-45.5°C"
+      C: "-56.5°C"
+      D: "-65°C"
+    answer: C
+    explanation: "The standard atmosphere's temperature falls at 1.98°C per 1 000 ft until it reaches -56.5°C, and is then held constant above that level."
+    source: "TC AIM AIR 1.5.2"
+  - id: MTQ-0004
+    area: "Atmosphere structure and ISA"
+    lesson: MET-001
+    prompt: "Which statement about moisture is part of the ICAO Standard Atmosphere definition?"
+    choices:
+      A: "The air is saturated at all levels"
+      B: "The dew point is 10°C at sea level"
+      C: "The air is a perfectly dry gas"
+      D: "The air has a relative humidity of 50% at sea level"
+    answer: C
+    explanation: "One of the four standard atmosphere conditions listed in the TC AIM is that the air is a perfectly dry gas. Real air is never this dry, which is one reason real conditions differ from standard."
+    source: "TC AIM AIR 1.5.2"
+  - id: MTQ-0005
+    area: "Atmosphere structure and ISA"
+    lesson: MET-001
+    prompt: "Using the ICAO Standard Atmosphere lapse rate, what is the approximate standard temperature at 5 000 ft ASL?"
+    choices:
+      A: "0°C"
+      B: "10°C"
+      C: "-5°C"
+      D: "5°C"
+    answer: D
+    explanation: "15°C - (5 × 1.98°C) = 15 - 9.9 = 5.1°C, or about 5°C."
+    source: "TC AIM AIR 1.5.2"
+  - id: MTQ-0006
+    area: "Atmosphere structure and ISA"
+    lesson: MET-001
+    prompt: "Using the ICAO Standard Atmosphere, the approximate standard temperature at 10 000 ft ASL is:"
+    choices:
+      A: "5°C"
+      B: "-15°C"
+      C: "-5°C"
+      D: "0°C"
+    answer: C
+    explanation: "15°C - (10 × 1.98°C) = 15 - 19.8 = -4.8°C, or about -5°C. The tempting -15°C comes from using 3°C per 1 000 ft, which is not the standard lapse rate."
+    source: "TC AIM AIR 1.5.2"
+  - id: MTQ-0007
+    area: "Atmosphere structure and ISA"
+    lesson: MET-001
+    prompt: "The layer of the atmosphere from the surface up to the tropopause, in which temperature normally decreases with height and most water vapour and weather are found, is the:"
+    choices:
+      A: "Isothermal layer"
+      B: "Tropopause"
+      C: "Stratosphere"
+      D: "Troposphere"
+    answer: D
+    explanation: "The troposphere runs from the surface to the tropopause, has decreasing temperature with height and appreciable water vapour, and is often called the weather layer."
+    source: "NAV CANADA LAKP British Columbia, Glossary (troposphere)"
+  - id: MTQ-0008
+    area: "Atmosphere structure and ISA"
+    lesson: MET-001
+    prompt: "Which description best fits the stratosphere?"
+    choices:
+      A: "A layer where temperature falls at about 2°C per 1 000 ft"
+      B: "Unstable, moist and the region where most cloud and precipitation form"
+      C: "A thin transition layer marked by an abrupt change in lapse rate"
+      D: "Very stable, low moisture content, generally free of cloud, with a slight temperature increase from base to top"
+    answer: D
+    explanation: "The stratosphere lies above the tropopause; it is very stable, has little moisture and generally no cloud, and its temperature rises slightly with height. The thin transition layer described in another choice is the tropopause."
+    source: "NAV CANADA LAKP British Columbia, Glossary (stratosphere)"
+  - id: MTQ-0009
+    area: "Atmosphere structure and ISA"
+    lesson: MET-001
+    prompt: "Climbing through the upper troposphere, a pilot sees the outside air temperature stop falling and stay nearly constant. The aircraft has most likely reached the:"
+    choices:
+      A: "Base of the troposphere"
+      B: "Freezing level"
+      C: "Top of a frontal inversion"
+      D: "Tropopause"
+    answer: D
+    explanation: "The TC AIM notes that the tropopause is where the temperature stops decreasing; it is the transition to the stratosphere and is marked by an abrupt change in lapse rate."
+    source: "TC AIM AIR 2.10; NAV CANADA LAKP British Columbia, Glossary (tropopause)"
+  - id: MTQ-0010
+    area: "Atmosphere structure and ISA"
+    lesson: MET-001
+    prompt: "Where is the jet stream generally located?"
+    choices:
+      A: "In the lowest 5 000 ft of the troposphere"
+      B: "High in the stratosphere, well above the tropopause"
+      C: "Just below the tropopause"
+      D: "At the 850 hPa level"
+    answer: C
+    explanation: "A jet stream is a narrow band of strong, nearly horizontal wind generally located just below the tropopause; the TC AIM notes that wind speed is normally highest at the tropopause."
+    source: "NAV CANADA LAKP British Columbia, Glossary (jet stream); TC AIM MET 11.2"
+  - id: MTQ-0011
+    area: "Atmosphere structure and ISA"
+    lesson: MET-001
+    prompt: "Compared with summer, the jet stream over eastern Canada in winter is usually:"
+    choices:
+      A: "Farther north and stronger"
+      B: "Farther north and weaker"
+      C: "In the same position but weaker"
+      D: "Farther south and stronger"
+    answer: D
+    explanation: "In winter the polar air deepens and the polar-tropical temperature contrast increases, so the jet stream migrates south and strengthens; upper winds can be about 60% stronger than in summer."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 3 (Mean Atmospheric Circulation)"
+  - id: MTQ-0012
+    area: "Atmosphere structure and ISA"
+    lesson: MET-001
+    prompt: "An upper-level analysis chart for the 700 hPa level shows conditions at approximately what altitude?"
+    choices:
+      A: "5 000 ft"
+      B: "10 000 ft"
+      C: "34 000 ft"
+      D: "18 000 ft"
+    answer: B
+    explanation: "Canadian upper-level charts are prepared for 850 hPa (about 5 000 ft), 700 hPa (about 10 000 ft), 500 hPa (about 18 000 ft) and 250 hPa (about 34 000 ft)."
+    source: "TC AIM MET 11.1"
+  - id: MTQ-0013
+    area: "Atmosphere structure and ISA"
+    lesson: MET-001
+    prompt: "On a constant pressure chart, how does the height of the pressure level compare over a cold air mass and over a warm air mass?"
+    choices:
+      A: "It is lower over the warm air, because warm air rises"
+      B: "It is higher over the cold air, because cold air is denser"
+      C: "It is the same everywhere, because the pressure is constant"
+      D: "It is lower over the cold air, because cold air is denser"
+    answer: D
+    explanation: "Air contracts when cold and expands when heated, so a given pressure level sits lower where the air column is cold and dense and higher where it is warm."
+    source: "NAV CANADA Aviation Weather Services Guide (Upper Air Analysis Charts)"
+  - id: MTQ-0014
+    area: "Atmosphere structure and ISA"
+    lesson: MET-001
+    prompt: "Upper-air measurements used for Canadian upper-level analysis charts and FB forecasts are taken by radiosonde:"
+    choices:
+      A: "Four times a day, at 0000Z, 0600Z, 1200Z and 1800Z"
+      B: "Once a day at 1200Z"
+      C: "Twice a day, at 0000Z and 1200Z"
+      D: "Every hour on the hour"
+    answer: C
+    explanation: "Upper atmosphere parameters are measured twice a day, at 0000Z and 1200Z (32 sounding sites feed the FB forecasts)."
+    source: "TC AIM MET 11.1, MET 9.2"
+  - id: MTQ-0015
+    area: "Atmosphere structure and ISA"
+    lesson: MET-001
+    prompt: "A weather chart labelled in hectopascals shows a pressure of 1 008 hPa. Expressed in millibars, this is:"
+    choices:
+      A: "100.8 mb"
+      B: "10 080 mb"
+      C: "29.77 mb"
+      D: "1 008 mb"
+    answer: D
+    explanation: "One millibar equals one hectopascal, so the number is unchanged; charts are increasingly labelled in hPa rather than mb."
+    source: "TC AIM MET 3.3"
+  - id: MTQ-0016
+    area: "Atmosphere structure and ISA"
+    lesson: MET-001
+    prompt: "An aerodrome is at a pressure altitude of 2 000 ft and the temperature is 25°C. Using the TC AIM rule of thumb of 118.8 ft per °C above ISA, the density altitude is approximately:"
+    choices:
+      A: "3 700 ft"
+      B: "2 000 ft"
+      C: "2 900 ft"
+      D: "5 000 ft"
+    answer: A
+    explanation: "ISA at 2 000 ft is 15 - (2 × 1.98) ≈ 11°C, so it is about 14°C warmer than standard. 14 × 118.8 ≈ 1 660 ft, and 2 000 + 1 660 ≈ 3 700 ft."
+    source: "TC AIM MET 8.4.3(d); TC AIM AIR 1.5.2"
+  - id: MTQ-0017
+    area: "Atmosphere structure and ISA"
+    lesson: MET-001
+    prompt: "Which combination produces the highest density altitude at a given aerodrome?"
+    choices:
+      A: "High temperature and high humidity"
+      B: "Low temperature and high humidity"
+      C: "Low temperature and low humidity"
+      D: "High pressure and low temperature"
+    answer: A
+    explanation: "Air density decreases as temperature and humidity rise, and their effects add together, so hot humid air gives the highest density altitude and the poorest aircraft performance."
+    source: "NAV CANADA Aviation Weather Services Guide (Density Altitude)"

@@ -1,0 +1,254 @@
+subject: meteorology
+questions:
+  - id: MTQ-0188
+    area: "Icing, freezing rain, frost"
+    lesson: MET-010
+    prompt: "For structural ice to form on an aircraft in flight, which conditions must exist?"
+    choices:
+      A: "Any cloud, regardless of temperature"
+      B: "Outside air temperature at or below freezing and visible moisture"
+      C: "Clear air colder than -40°C"
+      D: "Temperature above freezing and high humidity"
+    answer: B
+    explanation: "For any ice to form, the OAT must be at or below freezing with visible moisture present. Aircraft icing occurs when supercooled droplets strike an aircraft colder than 0°C."
+    source: "TC AIM AIR 2.12.3.1; NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Icing)"
+  - id: MTQ-0189
+    area: "Icing, freezing rain, frost"
+    lesson: MET-010
+    prompt: "Which description fits rime ice?"
+    choices:
+      A: "Glossy and transparent, formed by large droplets that spread back before freezing"
+      B: "Ice that forms only in clear air"
+      C: "A feathery deposit formed only on parked aircraft"
+      D: "Opaque and brittle, formed by small droplets freezing almost instantly, building forward on leading edges"
+    answer: D
+    explanation: "Rime ice forms from small supercooled droplets that freeze before the next one hits; trapped air makes it opaque and brittle, it builds forward into the airstream and has low adhesion."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Types of Aircraft Ice); TC AIM MET 2.4 (Table 2.4)"
+  - id: MTQ-0190
+    area: "Icing, freezing rain, frost"
+    lesson: MET-010
+    prompt: "Clear ice is considered the most serious form of icing because it:"
+    choices:
+      A: "Adheres firmly, spreads back across the surface and is difficult to remove"
+      B: "Forms only on the windshield"
+      C: "Is brittle and sheds easily"
+      D: "Forms only below -40°C"
+    answer: A
+    explanation: "Clear ice forms from large supercooled droplets at or just below 0°C, spreads back from the impact area, adheres firmly and is difficult to remove."
+    source: "TC AIM AIR 2.12.3.1"
+  - id: MTQ-0191
+    area: "Icing, freezing rain, frost"
+    lesson: MET-010
+    prompt: "Clear ice is most commonly found in which type of cloud?"
+    choices:
+      A: "Cumuliform cloud"
+      B: "Cirrus"
+      C: "Fog"
+      D: "Stratiform cloud"
+    answer: A
+    explanation: "Clear ice is commonly found in cumuliform clouds, with their large droplets and high liquid water content; rime is commonly found in stratiform clouds."
+    source: "TC AIM AIR 2.12.3.1"
+  - id: MTQ-0192
+    area: "Icing, freezing rain, frost"
+    lesson: MET-010
+    prompt: "In general, the maximum potential for airframe icing occurs with:"
+    choices:
+      A: "Ice crystals at -45°C"
+      B: "Large droplets at temperatures just below 0°C"
+      C: "Dry snow at -20°C"
+      D: "Small droplets at -30°C"
+    answer: B
+    explanation: "With large droplets just below freezing, only part of each drop freezes on impact and the rest flows back, so ice builds fastest and spreads farthest."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (The Freezing Process)"
+  - id: MTQ-0193
+    area: "Icing, freezing rain, frost"
+    lesson: MET-010
+    prompt: "Within layer (stratiform) cloud, the most significant icing is generally confined to which temperature range?"
+    choices:
+      A: "-25°C to -40°C"
+      B: "0°C to -15°C"
+      C: "+5°C to 0°C"
+      D: "Below -40°C"
+    answer: B
+    explanation: "In layer cloud, the most significant icing layer is generally from 0°C to -15°C; the icing layers tend to be shallow but horizontally extensive."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Meteorological Factors Affecting Icing)"
+  - id: MTQ-0194
+    area: "Icing, freezing rain, frost"
+    lesson: MET-010
+    prompt: "Within large cumulus and cumulonimbus clouds, severe clear icing is likely at temperatures between:"
+    choices:
+      A: "-40°C and -60°C"
+      B: "+10°C and 0°C"
+      C: "-25°C and -40°C"
+      D: "0°C and -25°C"
+    answer: D
+    explanation: "In large convective clouds severe clear icing is likely between 0°C and -25°C; between -25°C and -40°C light rime is likely, and below -40°C there is little chance of icing."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Meteorological Factors Affecting Icing)"
+  - id: MTQ-0195
+    area: "Icing, freezing rain, frost"
+    lesson: MET-010
+    prompt: "Why does a thin wing strut or antenna often collect ice faster than a thick wing in the same cloud?"
+    choices:
+      A: "Thin components have a higher collection efficiency, because droplets are less easily carried around them"
+      B: "Ice only forms on metal"
+      C: "Thin components are warmer"
+      D: "Thick wings are always heated"
+    answer: A
+    explanation: "Large, thick components deflect the airflow and carry small droplets around them, so they collect ice less efficiently than thin components; higher speed and larger droplets also increase collection."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Aerodynamic Factors Affecting Icing)"
+  - id: MTQ-0196
+    area: "Icing, freezing rain, frost"
+    lesson: MET-010
+    prompt: "Ice pellets are reported at the surface. What does this imply about conditions aloft?"
+    choices:
+      A: "The whole atmosphere is below freezing and dry"
+      B: "Freezing rain is likely occurring aloft, with a warm layer above colder air"
+      C: "There is no icing risk aloft"
+      D: "Thunderstorms are overhead"
+    answer: B
+    explanation: "Rain falling from a warm layer supercools in colder air below; if the cold layer is deep the drops freeze into ice pellets before landing. Ice pellets at the surface therefore imply freezing rain aloft."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Other Forms of Icing - Freezing Rain and Ice Pellets)"
+  - id: MTQ-0197
+    area: "Icing, freezing rain, frost"
+    lesson: MET-010
+    prompt: "How does freezing drizzle differ from freezing rain in the way it can form?"
+    choices:
+      A: "Freezing drizzle forms only above 15 000 ft"
+      B: "Freezing drizzle can form with no above-freezing layer aloft; freezing rain normally requires warm air above cold air"
+      C: "Freezing drizzle always requires a warm layer aloft; freezing rain never does"
+      D: "Both form only in thunderstorms"
+    answer: B
+    explanation: "Freezing drizzle has smaller drops and may develop where the entire temperature profile is below freezing, especially in moist maritime air with upslope flow. Classic freezing rain needs warm overrunning air."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Freezing Drizzle or Snow Grains); TC AIM AIR 2.12.3.5"
+  - id: MTQ-0198
+    area: "Icing, freezing rain, frost"
+    lesson: MET-010
+    prompt: "A pilot encounters classical freezing rain below a warm front. Which action offers the escape route traditionally available?"
+    choices:
+      A: "Turning on the landing light"
+      B: "Descending into the colder air below"
+      C: "Holding altitude and slowing down"
+      D: "Climbing into the warmer air above"
+    answer: D
+    explanation: "Classical freezing rain involves warm air above cold air, so a climb into the warm air has always provided a possible escape. Even in non-classical freezing drizzle, climbing remains the preferred escape."
+    source: "TC AIM AIR 2.12.3.5"
+  - id: MTQ-0199
+    area: "Icing, freezing rain, frost"
+    lesson: MET-010
+    prompt: "Which clue suggests the aircraft is in supercooled large droplet (SLD) conditions?"
+    choices:
+      A: "St. Elmo's fire on the propeller"
+      B: "A thin frost layer on the windshield in clear air"
+      C: "Ice only on the leading edge of the antenna"
+      D: "Ice visible on the wing aft of the area protected by de-icing equipment"
+    answer: D
+    explanation: "SLD clues include ice aft of the protected area, ice farther aft than normal on unheated spinners, granular or opaque ice on side windows, and unusual ice coverage."
+    source: "TC AIM AIR 2.12.3.6"
+  - id: MTQ-0200
+    area: "Icing, freezing rain, frost"
+    lesson: MET-010
+    prompt: "An aircraft has a layer of wet snow on its wings at a subzero temperature. Why is a take-off attempt especially dangerous?"
+    choices:
+      A: "Wet snow improves lift by smoothing the wing"
+      B: "Wet snow always blows off on the take-off roll"
+      C: "Wet snow only affects the windshield"
+      D: "Evaporative cooling once the aircraft moves can freeze the wet snow hard, reducing lift"
+    answer: D
+    explanation: "Once the aircraft is in motion, evaporational cooling can freeze wet snow hard, drastically reducing lift and increasing weight and drag. Dry snow normally does not adhere."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Other Forms of Icing - Snow)"
+  - id: MTQ-0201
+    area: "Icing, freezing rain, frost"
+    lesson: MET-010
+    prompt: "Frost can form on an aircraft in flight when:"
+    choices:
+      A: "It flies through heavy rain at +10°C"
+      B: "It climbs through a cloud at +5°C"
+      C: "It descends from below-freezing air into a layer of warm, moist air"
+      D: "It flies in clear, dry air at -40°C"
+    answer: C
+    explanation: "Frost may form in flight when a cold-soaked aircraft descends into a layer of warm, moist air; it can restrict vision through the windshield or canopy."
+    source: "TC AIM AIR 2.12.3.1"
+  - id: MTQ-0202
+    area: "Icing, freezing rain, frost"
+    lesson: MET-010
+    prompt: "Test data show that frost, ice or snow with the roughness of medium or coarse sandpaper on a wing's leading edge and upper surface can:"
+    choices:
+      A: "Increase lift slightly"
+      B: "Affect drag but never lift"
+      C: "Reduce lift by about 1% only"
+      D: "Reduce lift by as much as 30% and increase drag by 40%"
+    answer: D
+    explanation: "Such contamination can reduce wing lift by as much as 30% and increase drag by 40%, raising stall speed and altering handling."
+    source: "TC AIM AIR 2.12.2"
+  - id: MTQ-0203
+    area: "Icing, freezing rain, frost"
+    lesson: MET-010
+    prompt: "A pilot finds a thin layer of frost on the wings after a clear, cold night. Under the clean aircraft concept, what is required?"
+    choices:
+      A: "Only the windshield must be cleared"
+      B: "Take-off is permitted if the frost is thinner than 1 mm"
+      C: "Take-off is permitted if the engine run-up is extended"
+      D: "The frost must be removed from the critical surfaces before take-off"
+    answer: D
+    explanation: "The CARs prohibit take-off with frost, ice or snow adhering to any critical surface; frost that forms overnight must be removed, for example in a heated hangar or by normal de-icing."
+    source: "TC AIM AIR 2.12.2"
+  - id: MTQ-0204
+    area: "Icing, freezing rain, frost"
+    lesson: MET-010
+    prompt: "An icing PIREP describes an accumulation rate such that even short encounters are potentially hazardous and de-icing equipment or diversion is necessary. The intensity is:"
+    choices:
+      A: "Moderate"
+      B: "Light"
+      C: "Trace"
+      D: "Severe"
+    answer: A
+    explanation: "Moderate icing means even short encounters become potentially hazardous and de-icing/anti-icing equipment or diversion is necessary. Severe means equipment fails to control it and immediate diversion is necessary."
+    source: "TC AIM MET 2.4 (Table 2.3)"
+  - id: MTQ-0205
+    area: "Icing, freezing rain, frost"
+    lesson: MET-010
+    prompt: "Trace icing is described as ice that becomes perceptible and is not hazardous without de-icing equipment unless encountered for:"
+    choices:
+      A: "More than 10 minutes"
+      B: "More than 1 minute"
+      C: "Any length of time"
+      D: "More than about 1 hour"
+    answer: D
+    explanation: "Trace icing is not hazardous even without de-icing or anti-icing equipment unless encountered for an extended period, over 1 hour."
+    source: "TC AIM MET 2.4 (Table 2.3)"
+  - id: MTQ-0206
+    area: "Icing, freezing rain, frost"
+    lesson: MET-010
+    prompt: "Why can an iced aircraft stall before its stall warning system activates?"
+    choices:
+      A: "Ice raises the stall speed and reduces the stalling angle of attack"
+      B: "Ice disables the battery"
+      C: "Ice lowers the stall speed"
+      D: "Ice increases lift at high angles of attack"
+    answer: A
+    explanation: "Ice on lifting surfaces reduces lift and increases drag and weight, raising stall speed and reducing the stalling angle of attack, so an aerodynamic stall can occur before the stall warning activates."
+    source: "TC AIM AIR 2.12.3"
+  - id: MTQ-0207
+    area: "Icing, freezing rain, frost"
+    lesson: MET-010
+    prompt: "If penetration of a thunderstorm area cannot be avoided, the TC AIM advises that the most critical icing areas can be avoided by penetrating:"
+    choices:
+      A: "Below the freezing level or above the -15°C level"
+      B: "Exactly at the freezing level"
+      C: "At the -10°C level"
+      D: "Between 0°C and -15°C"
+    answer: A
+    explanation: "To avoid the most critical icing, penetrate at an altitude below the freezing level or above the level of -15°C."
+    source: "TC AIM AIR 2.7.2"
+  - id: MTQ-0208
+    area: "Icing, freezing rain, frost"
+    lesson: MET-010
+    prompt: "An aircraft using MOGAS (automotive fuel) instead of AVGAS is more susceptible to carburetor icing. In severe cases ice may form at outside air temperatures up to:"
+    choices:
+      A: "The same temperatures as AVGAS"
+      B: "20°C lower than with AVGAS"
+      C: "2°C higher than with AVGAS"
+      D: "20°C higher than with AVGAS"
+    answer: D
+    explanation: "Because MOGAS is more volatile, it is more prone to carburetor icing; in severe cases ice may form at OATs up to 20°C higher than with AVGAS."
+    source: "TC AIM AIR 2.3"

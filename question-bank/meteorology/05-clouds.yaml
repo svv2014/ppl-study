@@ -1,0 +1,242 @@
+subject: meteorology
+questions:
+  - id: MTQ-0076
+    area: "Clouds: types, formation, lifting"
+    lesson: MET-003
+    prompt: "In the NAV CANADA cloud type grouping used for METAR remarks, nimbostratus (NS) is classed as a:"
+    choices:
+      A: "Cloud with vertical development only"
+      B: "Low cloud"
+      C: "Middle cloud"
+      D: "High cloud"
+    answer: B
+    explanation: "The Aviation Weather Services Guide lists CB, TCU, CU, CF, SC, NS, ST and SF as low clouds; AS, AC and ACC as middle clouds; and CI, CS and CC as high clouds."
+    source: "NAV CANADA Aviation Weather Services Guide (Cloud Type Abbreviations)"
+  - id: MTQ-0077
+    area: "Clouds: types, formation, lifting"
+    lesson: MET-003
+    prompt: "Which group lists only high clouds?"
+    choices:
+      A: "Cirrus, cirrostratus, cirrocumulus"
+      B: "Altocumulus castellanus, cirrocumulus, cirrus"
+      C: "Altostratus, altocumulus, cirrus"
+      D: "Stratocumulus, cirrostratus, cirrus"
+    answer: A
+    explanation: "CI, CS and CC are the high clouds. Altostratus, altocumulus and altocumulus castellanus are middle clouds, and stratocumulus is a low cloud."
+    source: "NAV CANADA Aviation Weather Services Guide (Cloud Type Abbreviations)"
+  - id: MTQ-0078
+    area: "Clouds: types, formation, lifting"
+    lesson: MET-003
+    prompt: "In a METAR remark, the abbreviation ACC stands for:"
+    choices:
+      A: "Area control centre cloud report"
+      B: "Accumulated cloud cover"
+      C: "Altocumulus castellanus"
+      D: "Altocumulus and cirrus"
+    answer: C
+    explanation: "ACC is altocumulus castellanus, a turreted middle cloud indicating instability aloft. The GFA states that CB, TCU and ACC imply significant turbulence and icing."
+    source: "TC AIM MET 8.2 (abbreviations for cloud types); TC AIM MET 4.9"
+  - id: MTQ-0079
+    area: "Clouds: types, formation, lifting"
+    lesson: MET-003
+    prompt: "The remark SF4 in a Canadian METAR describes:"
+    choices:
+      A: "Snow flurries for 4 minutes"
+      B: "Stratus fractus covering 4 oktas"
+      C: "Surface fog at 400 ft"
+      D: "Stratocumulus covering 4 oktas"
+    answer: B
+    explanation: "SF is stratus fractus; the number is the layer amount in oktas (eighths of sky). Stratocumulus is SC."
+    source: "TC AIM MET 8.2"
+  - id: MTQ-0080
+    area: "Clouds: types, formation, lifting"
+    lesson: MET-003
+    prompt: "Clouds described as 'cumuliform' are:"
+    choices:
+      A: "Clouds made only of ice crystals"
+      B: "Convective clouds showing vertical development"
+      C: "Flat clouds of extensive horizontal development"
+      D: "Only clouds above 20 000 ft"
+    answer: B
+    explanation: "Cumuliform describes all convective clouds with vertical development. Stratiform clouds are flat and horizontally extensive."
+    source: "NAV CANADA LAKP British Columbia, Glossary (cumuliform, stratiform)"
+  - id: MTQ-0081
+    area: "Clouds: types, formation, lifting"
+    lesson: MET-003
+    prompt: "Precipitation that begins and ends suddenly and changes rapidly in intensity is called a shower. Showers fall from:"
+    choices:
+      A: "Stratiform cloud"
+      B: "Cirrostratus"
+      C: "Cumuliform cloud"
+      D: "Fog"
+    answer: C
+    explanation: "A shower is precipitation from cumuliform cloud, marked by sudden beginning and ending and rapid changes in intensity."
+    source: "NAV CANADA LAKP British Columbia, Glossary (shower)"
+  - id: MTQ-0082
+    area: "Clouds: types, formation, lifting"
+    lesson: MET-003
+    prompt: "In the cloud group of a Canadian METAR, which cloud types are ever appended to a layer?"
+    choices:
+      A: "Any cloud type the observer identifies"
+      B: "Only stratus and nimbostratus"
+      C: "Only cumulonimbus (CB) and towering cumulus (TCU)"
+      D: "Only cumulus and altocumulus castellanus"
+    answer: C
+    explanation: "Only significant convective clouds, CB and TCU, are appended to the cloud group (e.g. SCT025TCU). Other types appear in the remarks."
+    source: "TC AIM MET 8.2"
+  - id: MTQ-0083
+    area: "Clouds: types, formation, lifting"
+    lesson: MET-003
+    prompt: "An individual cloud layer contains both CB and TCU with a common base. How is the type reported in the METAR cloud group?"
+    choices:
+      A: "As CB only"
+      B: "As TCU only"
+      C: "As CBTCU"
+      D: "The type is omitted"
+    answer: A
+    explanation: "When a layer is composed of CB and TCU with a common base, the type is reported as CB only."
+    source: "TC AIM MET 8.2"
+  - id: MTQ-0084
+    area: "Clouds: types, formation, lifting"
+    lesson: MET-003
+    prompt: "A stationary cloud sits over a mountain peak with a 'waterfall' appearance pouring down the lee side. This cap cloud often signifies:"
+    choices:
+      A: "Smooth air on the lee side"
+      B: "Fog forming in the valley"
+      C: "A warm front approaching"
+      D: "A strong downdraft just to the lee of the mountaintop"
+    answer: D
+    explanation: "The waterfall effect of a cap cloud is caused by subsidence and often signifies a strong downdraft just to the lee of the summit."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Clouds Associated with Lee Waves)"
+  - id: MTQ-0085
+    area: "Clouds: types, formation, lifting"
+    lesson: MET-003
+    prompt: "Smooth lens-shaped clouds, sometimes stacked like plates, forming downwind of a mountain range indicate:"
+    choices:
+      A: "Radiation fog lifting"
+      B: "The crests of lee (mountain) waves"
+      C: "An approaching cold front"
+      D: "A low-level nocturnal jet"
+    answer: B
+    explanation: "Lenticular clouds form at the crests of lee waves; they may be stacked several thousand feet apart, resembling a stack of plates."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Clouds Associated with Lee Waves)"
+  - id: MTQ-0086
+    area: "Clouds: types, formation, lifting"
+    lesson: MET-003
+    prompt: "A long line of ragged stratocumulus lies a few miles downwind of, and parallel to, a ridge, with its base below the ridge top. The greatest hazard associated with it is:"
+    choices:
+      A: "Dense fog"
+      B: "Hail"
+      C: "Severe turbulence in and near the rotor cloud"
+      D: "Freezing rain"
+    answer: C
+    explanation: "This is a rotor cloud. Turbulence within and near a rotor cloud is severe."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Clouds Associated with Lee Waves)"
+  - id: MTQ-0087
+    area: "Clouds: types, formation, lifting"
+    lesson: MET-003
+    prompt: "Strong winds blow across a ridge but the air is too dry for cloud, so no lenticular or rotor clouds are visible. What should the pilot conclude?"
+    choices:
+      A: "There are no lee waves, since they always produce cloud"
+      B: "Lee waves may still be present; the absence of wave clouds does not mean there are no waves"
+      C: "The wind must be parallel to the ridge"
+      D: "Only light turbulence is possible"
+    answer: B
+    explanation: "Signature wave clouds can be absent because the air is too dry or the clouds are embedded; their absence does not mean there are no lee waves."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Clouds Associated with Lee Waves); TC AIM AIR 2.10"
+  - id: MTQ-0088
+    area: "Clouds: types, formation, lifting"
+    lesson: MET-003
+    prompt: "Flying above a cloud deck, a pilot sees a coloured ring (glory) around the aircraft's shadow on the cloud top, and the air temperature is -6°C. This warns that:"
+    choices:
+      A: "The cloud contains liquid (supercooled) droplets and will cause icing"
+      B: "The cloud is made only of ice crystals and is safe to enter"
+      C: "There is a strong inversion at the cloud top with no moisture"
+      D: "A thunderstorm is developing below"
+    answer: A
+    explanation: "A glory is only visible when there are liquid water droplets in the cloud. If the temperature at cloud level is below freezing, icing will occur in that cloud."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (The Glory: A Warning Sign for Aircraft Icing)"
+  - id: MTQ-0089
+    area: "Clouds: types, formation, lifting"
+    lesson: MET-003
+    prompt: "What causes the flat anvil top of a mature cumulonimbus?"
+    choices:
+      A: "Downdrafts flatten the top of the cloud"
+      B: "The cloud reaches its condensation level"
+      C: "The freezing level stops all upward motion"
+      D: "The tropopause blocks the updraft and strong upper winds spread the outflow downwind"
+    answer: D
+    explanation: "When the cloud reaches the tropopause the updraft is blocked and spreads out horizontally; strong winds at that level stretch it downwind, producing the anvil."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (The Life Cycle of a Thunderstorm)"
+  - id: MTQ-0090
+    area: "Clouds: types, formation, lifting"
+    lesson: MET-003
+    prompt: "An AWOS reports METAR AUTO cloud layers. Which information will it NOT provide?"
+    choices:
+      A: "Vertical visibility in an obscured sky"
+      B: "Cloud base heights"
+      C: "Cloud types such as CB or TCU"
+      D: "Layer amounts such as SCT or BKN"
+    answer: C
+    explanation: "The AWOS cannot report cloud types, and clouds and obscuring phenomena are not described in METAR AUTO remarks. It does report bases, amounts and vertical visibility."
+    source: "TC AIM MET 8.2, MET 8.4.4"
+  - id: MTQ-0091
+    area: "Clouds: types, formation, lifting"
+    lesson: MET-003
+    prompt: "A METAR reports FEW008 SCT020 BKN045 OVC090. What is the ceiling?"
+    choices:
+      A: "800 ft AGL"
+      B: "4 500 ft AGL"
+      C: "9 000 ft AGL"
+      D: "2 000 ft AGL"
+    answer: B
+    explanation: "A ceiling exists at the height of the first layer reported as BKN or OVC, here BKN045, or 4 500 ft above ground."
+    source: "TC AIM MET 8.2"
+  - id: MTQ-0092
+    area: "Clouds: types, formation, lifting"
+    lesson: MET-003
+    prompt: "A METAR reports 1/4SM FG VV002. Which statement is correct?"
+    choices:
+      A: "Vertical visibility is 2 SM"
+      B: "There is no ceiling, because no BKN or OVC layer is reported"
+      C: "The sky is obscured and the ceiling is 200 ft"
+      D: "The ceiling is 2 000 ft"
+    answer: C
+    explanation: "VV is vertical visibility in hundreds of feet into a surface-based obscuring layer. A vertical visibility constitutes an obscured ceiling, here 200 ft."
+    source: "TC AIM MET 8.2"
+  - id: MTQ-0093
+    area: "Clouds: types, formation, lifting"
+    lesson: MET-003
+    prompt: "On sunny days, valley slopes heat and air flows up them. If this anabatic flow extends high enough, it will:"
+    choices:
+      A: "Create a temperature inversion at the ridge tops"
+      B: "Produce cloud over the slopes and ridges"
+      C: "Produce fog on the valley floor"
+      D: "Dissipate all cloud in the area"
+    answer: B
+    explanation: "Anabatic winds carry air up the slope; if the flow extends to sufficient height, the rising air cools and produces cloud."
+    source: "NAV CANADA LAKP Ontario-Quebec, Ch. 2 (Anabatic and Katabatic Winds)"
+  - id: MTQ-0094
+    area: "Clouds: types, formation, lifting"
+    lesson: MET-003
+    prompt: "On a GFA clouds and weather chart, which of the following is NOT depicted?"
+    choices:
+      A: "Convective cloud tops above 24 000 ft"
+      B: "Cirrus clouds"
+      C: "Towering cumulus"
+      D: "Bases and tops of cloud layers below 24 000 ft"
+    answer: B
+    explanation: "Cirrus is not depicted on the GFA. Convective cloud types (CU, TCU, ACC, CB) are always stated, and their tops are shown even above 24 000 ft."
+    source: "TC AIM MET 4.11"
+  - id: MTQ-0095
+    area: "Clouds: types, formation, lifting"
+    lesson: MET-003
+    prompt: "An observer sees stratocumulus covering 3/8 of the sky at 3 000 ft and altocumulus covering a further 5/8 at 9 000 ft, giving the remark SC3AC5. Using Canadian summation rules, the cloud group is coded:"
+    choices:
+      A: "SCT030 OVC090"
+      B: "BKN030 OVC090"
+      C: "SCT030 SCT090"
+      D: "SCT030 BKN090"
+    answer: A
+    explanation: "Layers are reported by summation from the surface up: 3/8 at 3 000 ft is SCT, and 3/8 + 5/8 = 8/8 at 9 000 ft is OVC. Coding the upper layer by its own amount (BKN) is the common mistake; the TC AIM example SF5NS3 becomes BKN008 OVC040 in the same way."
+    source: "TC AIM MET 8.2"

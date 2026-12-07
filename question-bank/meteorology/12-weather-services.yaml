@@ -1,0 +1,158 @@
+subject: meteorology
+questions:
+  - id: MTQ-0231
+    area: "Weather services: FIC, ATIS, AWOS/LWIS, CFPS, briefing"
+    lesson: MET-014
+    prompt: "A pilot anywhere in Canada calls 1-866-WXBRIEF. The call is:"
+    choices:
+      A: "Routed automatically to the FIC serving the area the call is made from"
+      B: "Routed to the nearest control tower"
+      C: "Answered by an automated recording only"
+      D: "Always answered by the Québec FIC"
+    answer: A
+    explanation: "Calls to 1-866-WXBRIEF (992-7433) are routed to the FIC serving the area of origin; 1-866-GOMÉTÉO goes to the Québec FIC for bilingual service."
+    source: "TC AIM MET 1.3.1; TC AIM RAC 3.2"
+  - id: MTQ-0232
+    area: "Weather services: FIC, ATIS, AWOS/LWIS, CFPS, briefing"
+    lesson: MET-014
+    prompt: "What are the hours of service of NAV CANADA Flight Information Centres?"
+    choices:
+      A: "24 hours a day"
+      B: "Daylight hours only"
+      C: "0600 to 2200 local time"
+      D: "As published for each FIC in the CFS, usually 12 hours"
+    answer: A
+    explanation: "All FICs provide 24-hour service; their telephone numbers are in the CFS."
+    source: "TC AIM MET 1.3.1"
+  - id: MTQ-0233
+    area: "Weather services: FIC, ATIS, AWOS/LWIS, CFPS, briefing"
+    lesson: MET-014
+    prompt: "Why are pilots discouraged from requesting an initial pilot briefing while airborne?"
+    choices:
+      A: "It is prohibited by the CARs"
+      B: "It leads to frequency congestion"
+      C: "Weather information is not available to FIC specialists in flight"
+      D: "FICs are not permitted to give briefings by radio"
+    answer: B
+    explanation: "Initial briefings from the air are not encouraged because the practice leads to frequency congestion; briefings are for pre-flight planning, with updates en route."
+    source: "TC AIM MET 1.1.4; TC AIM RAC 3.2"
+  - id: MTQ-0234
+    area: "Weather services: FIC, ATIS, AWOS/LWIS, CFPS, briefing"
+    lesson: MET-014
+    prompt: "At an aerodrome with an operational ATIS, which element of the latest METAR or SPECI is NOT included in the recorded message?"
+    choices:
+      A: "Altimeter setting"
+      B: "Surface wind"
+      C: "RVR"
+      D: "Temperature and dew point"
+    answer: C
+    explanation: "ATIS includes the full details of the most recent METAR or SPECI except RVR, which is passed by ATS when required."
+    source: "TC AIM MET 1.1.5; TC AIM RAC 1.3"
+  - id: MTQ-0235
+    area: "Weather services: FIC, ATIS, AWOS/LWIS, CFPS, briefing"
+    lesson: MET-014
+    prompt: "After listening to ATIS information 'Charlie', what should the pilot do on initial contact with ATC or the FSS?"
+    choices:
+      A: "Say nothing about the ATIS"
+      B: "Read back the entire ATIS"
+      C: "Request the ATIS again on the tower frequency"
+      D: "Report having information Charlie, repeating the code letter"
+    answer: D
+    explanation: "Pilots should inform ATC/FSS on initial contact that they have the information by repeating its code letter, so the controller need not repeat it."
+    source: "TC AIM RAC 1.3"
+  - id: MTQ-0236
+    area: "Weather services: FIC, ATIS, AWOS/LWIS, CFPS, briefing"
+    lesson: MET-014
+    prompt: "A Limited Weather Information System (LWIS) report contains only:"
+    choices:
+      A: "Ceiling, visibility, wind and altimeter setting"
+      B: "Wind, temperature, dew point and altimeter setting"
+      C: "Visibility, weather, temperature and dew point"
+      D: "Wind and altimeter setting only"
+    answer: B
+    explanation: "LWIS produces an hourly report of wind speed and direction, temperature, dew point and altimeter setting only; it does not report cloud or visibility."
+    source: "TC AIM MET 1.2.3(c), MET 8.4.2"
+  - id: MTQ-0237
+    area: "Weather services: FIC, ATIS, AWOS/LWIS, CFPS, briefing"
+    lesson: MET-014
+    prompt: "In the CFS, an aerodrome's weather service is listed as 'AUTO'. This means:"
+    choices:
+      A: "An automated system that does not meet the requirements for METAR AUTO or LWIS reports, and is not on the main telecommunications network"
+      B: "A human observer working limited hours"
+      C: "A system that produces TAFs automatically"
+      D: "A NAV CANADA AWOS producing full METAR AUTO reports"
+    answer: A
+    explanation: "AUTO describes an automated system that does not meet the requirements to produce METAR AUTO, SPECI AUTO or LWIS reports; its reports are not on the main network, so contact the aerodrome operator."
+    source: "TC AIM MET 1.2.3(d)"
+  - id: MTQ-0238
+    area: "Weather services: FIC, ATIS, AWOS/LWIS, CFPS, briefing"
+    lesson: MET-014
+    prompt: "An electronic flight bag shows a 'METAR' for a small aerodrome, but the CFS lists no METAR service for it. What should the pilot conclude?"
+    choices:
+      A: "The report can be used for an IFR approach"
+      B: "The aerodrome does not have a compliant METAR program"
+      C: "The CFS is out of date and the EFB is correct"
+      D: "The report is a valid METAR AUTO"
+    answer: B
+    explanation: "If the CFS does not list a METAR for an aerodrome, it does not have one; some EFBs label reports as METAR when they are not."
+    source: "TC AIM MET 1.2.4.2, MET 1.2.7"
+  - id: MTQ-0239
+    area: "Weather services: FIC, ATIS, AWOS/LWIS, CFPS, briefing"
+    lesson: MET-014
+    prompt: "A pilot with a VHF receiver should normally be able to receive an AWOS voice (VGSS) broadcast at what range?"
+    choices:
+      A: "10 NM at any altitude"
+      B: "75 NM at 10 000 ft AGL"
+      C: "25 NM at 3 000 ft AGL"
+      D: "150 NM at 5 000 ft AGL"
+    answer: B
+    explanation: "The VGSS transmission should be receivable at a range of 75 NM from the site at 10 000 ft AGL; the data is updated every minute."
+    source: "TC AIM MET 8.5"
+  - id: MTQ-0240
+    area: "Weather services: FIC, ATIS, AWOS/LWIS, CFPS, briefing"
+    lesson: MET-014
+    prompt: "An AWOS in the Southern Domestic Airspace broadcasts its wind by voice. In what reference is the wind direction given in the broadcast?"
+    choices:
+      A: "Degrees magnetic"
+      B: "Grid north"
+      C: "Degrees true"
+      D: "Points of the compass"
+    answer: A
+    explanation: "When a VGSS is installed, wind direction is broadcast in degrees magnetic if the AWOS is in SDA, and in degrees true elsewhere. The coded METAR AUTO always uses true."
+    source: "TC AIM MET 8.4.4, MET 1.2.5.2"
+  - id: MTQ-0241
+    area: "Weather services: FIC, ATIS, AWOS/LWIS, CFPS, briefing"
+    lesson: MET-014
+    prompt: "NAV CANADA weather camera (WxCam) images on the CFPS are updated every:"
+    choices:
+      A: "1 minute"
+      B: "30 minutes"
+      C: "10 minutes"
+      D: "Hour"
+    answer: C
+    explanation: "WxCam still images are transmitted to the CFPS at 10-minute intervals; most sites have four camera angles with reference images."
+    source: "TC AIM MET 1.2.3(e), MET 8.4.3(k)"
+  - id: MTQ-0242
+    area: "Weather services: FIC, ATIS, AWOS/LWIS, CFPS, briefing"
+    lesson: MET-014
+    prompt: "Which information do FICs broadcast on the FISE frequency and on 126.7 MHz as part of the aeronautical broadcast service?"
+    choices:
+      A: "TAFs for every aerodrome in the FIR"
+      B: "SIGMETs, urgent PIREPs and fuel dumping information"
+      C: "All METARs every hour"
+      D: "Routine PIREPs only"
+    answer: B
+    explanation: "The aeronautical broadcast service is the broadcast on the FISE frequency and 126.7 MHz of SIGMETs, urgent PIREPs and fuel dumping information."
+    source: "TC AIM RAC 1.1.2.1"
+  - id: MTQ-0243
+    area: "Weather services: FIC, ATIS, AWOS/LWIS, CFPS, briefing"
+    lesson: MET-014
+    prompt: "A pilot planning a VFR flight close to the Canada-US border wants the latest METARs and TAFs for US aerodromes. According to the TC AIM, these must be obtained from:"
+    choices:
+      A: "The FB forecast"
+      B: "The Canadian GFA"
+      C: "The US Aviation Digital Data Service (ADDS) at aviationweather.gov"
+      D: "The NAV CANADA CFPS"
+    answer: C
+    explanation: "Pilots operating near the border should note that US METAR, SPECI and TAF must be obtained through ADDS at aviationweather.gov."
+    source: "TC AIM MET 1.1.3"
