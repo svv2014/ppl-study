@@ -9,56 +9,56 @@ status: complete
 audio: https://media.suprun.workers.dev/ppl/lessons/air-law/015-transponder-codes.m4a
 visual: /visuals/al015-transponder-codes.html
 sources:
-  - CARs 601.03
-  - CARs 605.35
-  - AIM RAC 1.9
-  - TP 12880E Chapter 7
+  - CAR 601.03
+  - CAR 605.35
+  - TC AIM COM 7.4, 8.0
+  - TP 12880E
 questions:
   - id: q1
     prompt: "Mode C on a transponder provides ATC with:"
     choices:
       A: "The aircraft's GPS-derived position"
-      B: "The aircraft's pressure altitude encoded from the altimeter"
-      C: "The pilot's selected altitude in the flight management system"
+      B: "The aircraft's pressure altitude, from automatic pressure-altitude reporting equipment"
+      C: "The pilot's selected altitude in the autopilot"
       D: "The aircraft's magnetic heading"
     answer: B
-    explanation: "Mode C transmits pressure altitude information derived from the aircraft's encoding altimeter or blind encoder. This gives ATC an independent altitude readout alongside the radar return. It is pressure altitude — not indicated or corrected altitude. Source: AIM RAC 1.9, CARs 605.35."
+    explanation: "Mode C is automatic pressure-altitude reporting. It lets controllers see the aircraft's altitude alongside its radar return and quickly spot potential conflicts. The readout is referenced to standard pressure and corrected by the ground system. CAR 605.35 calls it 'automatic pressure-altitude reporting equipment'. Source: TC AIM COM 8.1; CAR 605.35."
   - id: q2
-    prompt: "Mode C equipment is required for flight in which of the following Canadian airspace?"
+    prompt: "Under CAR 601.03, which airspace is transponder airspace?"
     choices:
-      A: "Class G airspace below 10,000 feet ASL"
-      B: "Class E airspace below 3,000 feet AGL"
-      C: "Class C and Class B airspace"
-      D: "All controlled airspace regardless of altitude"
-    answer: C
-    explanation: "CARs 601.03 requires Mode C (altitude reporting) transponder equipment to enter Class B and Class C airspace. Mode C is also required when flying at or above 12,500 feet ASL in Class E airspace. Source: CARs 601.03, AIM RAC 1.9."
+      A: "All Class G airspace below 10,000 ft ASL"
+      D: "All Class A, B and C airspace, plus any Class D or E airspace specified as transponder airspace in the Designated Airspace Handbook"
+      C: "Only Class B and Class C airspace"
+      B: "All controlled airspace, regardless of class or altitude"
+    answer: D
+    explanation: "CAR 601.03: transponder airspace consists of (a) all Class A, B and C airspace as specified in the Designated Airspace Handbook, and (b) any Class D or E airspace specified as transponder airspace in the Designated Airspace Handbook. This includes all Class E airspace from 10,000 ft ASL up to and including 12,500 ft ASL within radar coverage. CAR 605.35 requires a transponder and automatic pressure-altitude reporting equipment in transponder airspace. Source: CAR 601.03, 605.35; TC AIM COM 8.2."
   - id: q3
-    prompt: "ATC instructs you to 'squawk 4521'. You should:"
+    prompt: "You are VFR, climbing through 12,500 ft ASL to cruise at 13,500 ft ASL, and ATC has not assigned you a code. What should you squawk once above 12,500 ft ASL?"
     choices:
-      A: "Set code 4521 only after receiving a radar service advisory"
-      B: "Set code 4521 on your transponder and activate Mode C"
-      C: "Set code 4521 and reply 'Roger' only after confirming on radar"
-      D: "Set code 4521 and advise ATC when you have done so"
+      A: "1200"
+      B: "1400"
+      C: "2000"
+      D: "7000"
     answer: B
-    explanation: "When ATC assigns a discrete squawk code, you set it immediately and ensure Mode C is also active. You readback the instruction and set the code — no need to wait for radar confirmation. The transponder operates continuously, not on-demand. Source: AIM COM 4.3, CARs 605.35."
+    explanation: "TC AIM COM 8.4: in VFR flight in low-level airspace, unless otherwise assigned, set Mode A Code 1200 for operation at or below 12,500 ft ASL, or Code 1400 for operation above 12,500 ft ASL. When climbing, keep 1200 until you leave 12,500 ft ASL, then select 1400; when descending, select 1200 on reaching 12,500 ft ASL. Code 2000 is for IFR in high-level airspace; 7000 is not a Canadian VFR code. Source: TC AIM COM 8.4."
   - id: q4
-    prompt: "You are flying VFR in uncontrolled airspace and have not been assigned a transponder code. What code should you squawk?"
+    prompt: "You are flying VFR at 4,500 ft ASL and have not been assigned a transponder code. What code should you squawk?"
     choices:
-      A: "1200 (standard VFR code in Canada and the US)"
+      A: "1200"
       B: "1000"
       C: "2000"
-      D: "0000"
+      D: "7600"
     answer: A
-    explanation: "In Canada, the standard VFR squawk code when no ATC code has been assigned is 1200. Canada uses 1200 in alignment with the North American standard — the same code used in the US. AIM RAC 1.9 specifies squawk 1200 for VFR operations. Squawk 2000 is the ICAO standard used in European/ICAO airspace for aircraft entering controlled airspace without an assigned code; it is not the Canadian domestic VFR default. Source: AIM RAC 1.9, CARs 601.03."
+    explanation: "TC AIM COM 8.4: during VFR flight in low-level airspace, use Mode A Code 1200 for operation at or below 12,500 ft ASL, unless otherwise assigned by ATS. Code 1000 is for IFR in low-level airspace with no assigned code (COM 8.3), 2000 is for IFR in high-level airspace (COM 8.2), and 7600 means communication failure. Pilots should also use Mode C when operating in Canadian airspace unless otherwise assigned. Source: TC AIM COM 8.2–8.4."
   - id: q5
     prompt: "When should a pilot squawk 7500?"
     choices:
-      A: "When experiencing radio failure"
+      A: "When experiencing a communication failure"
       B: "When declaring a general in-flight emergency"
-      C: "When the aircraft is subject to unlawful interference"
-      D: "When operating in Class A airspace without clearance"
+      C: "When the aircraft is subject to an act of unlawful interference"
+      D: "When operating in Class A airspace without a clearance"
     answer: C
-    explanation: "Squawk 7500 is reserved exclusively for unlawful interference — the international code for hijacking. It silently alerts ATC and security services without requiring a radio transmission. 7700 is for general emergency; 7600 is for radio failure. Source: AIM RAC 1.9, ICAO Annex 10."
+    explanation: "TC AIM COM 8.8: Canada has adopted SSR code 7500 for use by pilots of aircraft subjected to an act of unlawful interference. ATC does not assign this code unless the pilot informs ATC of an act of unlawful interference in progress. 7700 indicates an emergency (COM 8.6) and 7600 a communication failure (COM 8.7). Source: TC AIM COM 8.6–8.8."
 ---
 
 # Lesson AL-015: Transponder — Codes, Squawk 7700/7600/7500, Mode C Requirements
@@ -66,112 +66,124 @@ questions:
 **Section:** Air Law  
 **Lesson number:** 015  
 **Estimated time:** 20 minutes  
-**Source:** CARs 601.03, CARs 605.35, AIM RAC 1.9, TP 12880E Chapter 7
+**Source:** CAR 601.03, CAR 605.35, TC AIM COM 7.4 and 8.0, TP 12880E
 
 ---
 
 ## Narration Script
 
-Welcome to Lesson AL-015. This lesson covers the transponder — what it is, the modes it operates in, which airspace requires it, the discrete codes ATC assigns, and the three emergency codes every pilot must know without hesitation.
+Welcome to Lesson AL-015. This lesson covers the transponder — what it does, where it's required, the codes you set when ATC hasn't given you one, and the three emergency codes every pilot must know without hesitating.
 
 ---
 
 ### What Is a Transponder?
 
-A transponder is a radio receiver-transmitter that automatically replies to interrogation signals from ATC radar. When a secondary surveillance radar (SSR) interrogates your aircraft, your transponder responds with a coded signal that allows ATC to identify your aircraft on their radar display and, with Mode C, determine your altitude.
+A transponder is a radio receiver-transmitter that automatically replies when it's interrogated by secondary surveillance radar. The reply carries a four-digit code that lets ATC identify your aircraft on their display and, with Mode C, see your altitude.
 
-There are several transponder modes in use:
+The TC AIM puts it simply: transponders substantially increase ATS's ability to detect aircraft, and Mode C lets controllers quickly see where conflicts could occur.
 
-**Mode A** — Identification only. The transponder transmits a 4-digit octal code (0000–7777) assigned by ATC or set by the pilot. No altitude information is included.
+**Mode A** — the identity code. A four-digit octal code: each digit runs from 0 to 7.
 
-**Mode C** — Identification plus altitude. The transponder transmits the 4-digit code AND pressure altitude data from an encoding altimeter. This gives ATC your altitude readout alongside your radar return. Mode C uses the pressure altitude — the altitude at the standard altimeter setting of 29.92 in Hg — not your actual indicated altitude after setting local QNH. ATC applies the correction internally.
+**Mode C** — automatic pressure-altitude reporting. Along with the code, the transponder sends your pressure altitude — altitude referenced to the standard setting of 29.92 inches of mercury — from an encoding altimeter or a separate encoder. The ground system corrects it to show your altitude. The TC AIM considers a readout valid if it's within 200 ft of the altitude you report, and invalid if it's off by 300 ft or more.
 
-**Mode S** — A newer, more capable mode that allows individual aircraft interrogation and data link messaging. Mode S includes all the functionality of Modes A and C plus additional data exchange capabilities. Most modern transponders are Mode S-capable.
+**Mode S** — a newer mode where each aircraft has its own unique address, so it can be interrogated individually. A Mode S transponder also does everything Modes A and C do.
 
----
-
-### When Is a Transponder Required in Canada?
-
-The requirement to carry and operate a transponder in Canada is governed by CARs 601.03 and 605.35.
-
-**Transponder with Mode C (altitude-encoding) is required to enter:**
-- **Class B airspace** (12,500 to 18,000 feet ASL)
-- **Class C airspace** (the controlled airspace surrounding busy airports)
-- **Airspace at or above 12,500 feet ASL in Class E** (if applicable)
-
-**Transponder must be operating** whenever the aircraft is in flight in controlled airspace where it is installed and serviceable.
-
-In **Class D airspace**, a transponder is required if one is installed, but it is not required as a condition of entry the way it is for Class B and C.
-
-**Bottom line for the exam:** Mode C transponder = required for Class B and Class C. Know this cold.
+Source: TC AIM COM 8.1, 8.5.
 
 ---
 
-### Squawk Codes
+### Where Is a Transponder Required?
 
-A transponder code (squawk code) is a 4-digit octal number — each digit ranges from 0 to 7, giving 4,096 possible codes. ATC assigns discrete codes to individual aircraft to track them on radar.
+Two regulations work together.
 
-**Standard codes to know:**
+**CAR 601.03** defines transponder airspace:
 
-| Code | Meaning |
-|------|---------|
-| **1200** | VFR — no code assigned (Canadian and US standard) |
-| **7700** | Emergency (distress) |
-| **7600** | Radio/communications failure |
-| **7500** | Unlawful interference (hijacking) |
-| **2000** | ICAO standard for entering controlled airspace without assigned code (not the Canadian VFR default) |
+> *Transponder airspace consists of (a) all Class A, B and C airspace as specified in the Designated Airspace Handbook; and (b) any Class D or E airspace specified as transponder airspace in the Designated Airspace Handbook.*
 
-**Important fact for Canadian exam:** The VFR squawk in Canada when no code is assigned is **1200**. Canada uses the North American standard of 1200, the same code as the US. Squawk 2000 is the ICAO standard used in European/international airspace — it is not the Canadian domestic VFR default. Source: AIM RAC 1.9.
+The TC AIM points out that this includes all Class E airspace from 10,000 ft ASL up to and including 12,500 ft ASL within radar coverage.
+
+**CAR 605.35** then says no person shall operate an aircraft, other than a balloon or glider, in transponder airspace unless it is equipped with a transponder and automatic pressure-altitude reporting equipment.
+
+So the answer to "where is Mode C required?" is: **all Class A, B and C airspace, Class E from 10,000 to 12,500 ft ASL within radar coverage, and any other Class D or E airspace the Designated Airspace Handbook names as transponder airspace.**
+
+**If it fails.** If your transponder or Mode C fails in flight where it's required, you may continue to the next aerodrome of intended landing. After that, you may finish your planned flights or go to a maintenance base, in accordance with an ATC clearance (CAR 605.35(2)).
+
+**Flying without one.** ATC can authorize an aircraft without a working transponder or Mode C to enter transponder airspace, if you ask before you enter and safety isn't affected (CAR 605.35(3)). The AIM says to make the request in advance — including if you plan to take off from an airport inside that airspace.
+
+Source: CAR 601.03, 605.35; TC AIM COM 8.2.
+
+---
+
+### Codes to Set When ATC Hasn't Assigned One
+
+**VFR flight — TC AIM COM 8.4:**
+
+- **1200** — at or below 12,500 ft ASL
+- **1400** — above 12,500 ft ASL
+
+When climbing, keep 1200 until you leave 12,500 ft ASL, then select 1400. When descending, select 1200 when you reach 12,500 ft ASL. If you have Mode C, have it on when operating in Canadian airspace unless ATS tells you otherwise.
+
+Gliders with a transponder use **1202**.
+
+**IFR flight**, for comparison: **1000** in low-level airspace when no code is assigned, and **2000** in high-level airspace.
+
+When you leave an area where you were given a special code, it's your job to go back to the right VFR code, unless ATS gives you a new one.
+
+**Assigned codes.** When ATC says "squawk 4521", set 4521 and keep Mode C on. Operate the transponder as directed until you get further instructions or land — except in an emergency, a communication failure, or unlawful interference. If ATC tells you radar service is terminated, keep your assigned code; termination isn't an instruction to change codes.
+
+Source: TC AIM COM 8.1–8.4.
 
 ---
 
 ### The Three Emergency Codes
 
-You must know 7700, 7600, and 7500 instantly — no hesitation on the exam.
+You must know 7700, 7600, and 7500 instantly.
 
-**7700 — General Emergency**
+**7700 — Emergency**
 
-Set 7700 when you are declaring a MAYDAY (distress) or have any life-threatening emergency. This code triggers an alert on all ATC radar displays showing your aircraft. If you are already squawking an assigned discrete code and ATC knows your situation, you may not need to switch to 7700 — they can already track you. But if contact is lost or you want to ensure radar visibility, squawk 7700.
+If you're in an emergency and can't immediately establish communication with an ATC unit, set 7700 to alert ATC. After that, establish communication as soon as possible and operate the transponder as ATC directs.
 
-**7600 — Radio Failure (NORDO)**
+**7600 — Communication failure**
 
-If you lose two-way radio communication, squawk 7600. ATC will see the code and initiate lost-communications procedures. They will issue light signals at controlled aerodromes. After squawking 7600, if the radio failure is in receive only (you can transmit but not receive, or vice versa), continue operating and land at the nearest suitable aerodrome.
+If you lose communication, set 7600 to alert ATC. That doesn't relieve you of following the communication failure procedures for your flight.
 
-Lost communications procedures in controlled airspace: squawk 7600, maintain VFR, proceed to the destination or the nearest suitable aerodrome, and look for light gun signals from the tower on final.
+**7500 — Unlawful interference**
 
-**7500 — Unlawful Interference (Hijacking)**
+7500 is for an aircraft subjected to an act of unlawful interference. ATC doesn't assign it. If a controller sees 7500 and isn't sure it's real, they'll ask "confirm squawk seven five zero zero". If you don't answer, they'll take that as confirmation.
 
-7500 is a silent distress code used when the crew cannot safely make a voice communication. Setting 7500 alerts ATC and security agencies without requiring any radio transmission that might endanger the crew. Do not accidentally set 7500 — it triggers an immediate security response.
+**Avoid accidental alarms.** Selecting these codes sets off alarms at ATS. When changing codes, avoid passing through 7500, 7600 or 7700. For example, to go from 1700 to 7100, change to 1100 first, then to 7100. And don't select standby while changing codes — your target disappears from the display.
 
----
-
-### Operating the Transponder
-
-When should you turn the transponder on? The answer is: **before takeoff** and keep it on for the entire flight, including taxiing at airports with surface movement radar. Mode C should be ON unless ATC instructs otherwise.
-
-**Ident:** ATC may ask you to "squawk ident." Pressing the IDENT button on your transponder causes your radar return to temporarily blossom on the ATC display — useful when ATC is trying to confirm your identity. Only ident when ATC specifically requests it — pressing ident randomly disrupts the radar picture for controllers.
-
-**Standby:** The transponder has a STANDBY mode where it is powered but not responding to interrogations. Use standby on the ground at busy airports when ATC instructs, or when asked to by ground control to prevent interference with surface radar. Never leave it in standby for a flight.
+Source: TC AIM COM 8.1, 8.6, 8.7, 8.8.
 
 ---
 
-### Mode C Altitude Encoding
+### Using the Transponder on the Ground and in the Air
 
-Mode C transmits pressure altitude — altitude at the standard setting of 29.92 in Hg (1013.25 hPa), also called the standard datum plane. Your altimeter may be set to a local QNH of 30.12 in Hg, but the Mode C encoder reads from a separate encoding altimeter or from a dedicated altitude encoder that always references standard pressure.
+**On the ground.** The TC AIM says transponders should be turned on when entering the active runway for departure, and turned off as soon as you exit the runway after landing. At some airports with surface surveillance using multilateration (MLAT), noted in the Canada Air Pilot or the PRO section of the Canada Flight Supplement, you should leave the transponder transmitting at all times on the manoeuvring area. If you haven't been given a code, select 1000 there.
 
-ATC's radar computer receives the pressure altitude and automatically adds the current altimeter setting correction to display your corrected altitude. This means Mode C data may differ from your indicated altitude by the altimeter setting correction — this is expected and normal.
+**Ident.** "SQUAWK IDENT" means press the IDENT button. Use IDENT only when an ATS unit asks for it.
+
+**Phraseology to know:**
+- **SQUAWK (code)** — set the code in Mode A
+- **SQUAWK MODE CHARLIE** — turn on altitude reporting
+- **STOP SQUAWK MODE CHARLIE** — turn off altitude reporting
+- **SQUAWK STANDBY** — set the transponder to standby
+- **RESET TRANSPONDER** — reset and transmit the assigned code
+
+Source: TC AIM COM 7.4, 8.5.
 
 ---
 
 ## Key Points
 
-- **Mode A:** Transponder code (squawk) only; no altitude
-- **Mode C:** Squawk code plus pressure altitude encoding — required for Class B and Class C airspace
-- **Canadian VFR squawk code when no code assigned: 1200** (North American standard; 2000 is the ICAO/European standard, not used in Canada)
-- **7700** = general emergency; **7600** = radio failure; **7500** = unlawful interference
-- Set 7500 only for hijacking — it triggers an immediate silent security alert
-- Squawk IDENT only when instructed by ATC
-- Mode C transmits pressure altitude (29.92 in Hg reference); ATC applies local QNH correction
+- **Mode A** = identity code; **Mode C** = automatic pressure-altitude reporting
+- **Transponder airspace (CAR 601.03):** all Class A, B and C, plus Class D or E named in the Designated Airspace Handbook — including Class E from 10,000 to 12,500 ft ASL within radar coverage
+- **CAR 605.35:** transponder and Mode C required in transponder airspace (not balloons or gliders)
+- **VFR codes:** 1200 at or below 12,500 ft ASL; 1400 above 12,500 ft ASL; gliders 1202
+- **IFR codes with no assignment:** 1000 low-level; 2000 high-level
+- **7700** = emergency; **7600** = communication failure; **7500** = unlawful interference
+- IDENT only when ATS asks
+- Transponder on when entering the departure runway; off after exiting the runway — unless the airport's MLAT procedures say otherwise
 
 ---
 

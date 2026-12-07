@@ -34,7 +34,7 @@
   <style>.container{padding-top:56px!important;}@media(max-width:480px){.container{padding-top:60px!important;}}</style>
 
 <h1>AL-017 — Low-Level Flight Rules: 500 ft Rule, Congested Areas, Noise Abatement</h1>
-<p class="subtitle">Transport Canada · CARs 602.13–602.15 · AIM AIR 1.0 · TP 12880E Ch.10 · PPL Written Exam</p>
+<p class="subtitle">Transport Canada · CAR 602.12, 602.14, 602.15, 602.27, 602.105 · TC AIM RAC 4.1.2 · TP 12880E · PPL Written Exam</p>
 
 <!-- Altitude diagram -->
 <div class="diagram-box">
@@ -47,7 +47,7 @@
     <text x="10" y="228" fill="#7a9ab5" font-size="10" font-family="sans-serif">Ground level</text>
 
     <!-- === OPEN TERRAIN (left side) === -->
-    <text x="30" y="20" fill="#7a9ab5" font-size="11" font-family="sans-serif" font-weight="600" text-decoration="underline">Open Terrain (CAR 602.15)</text>
+    <text x="30" y="20" fill="#7a9ab5" font-size="11" font-family="sans-serif" font-weight="600" text-decoration="underline">Elsewhere (CAR 602.14(2)(b))</text>
 
     <!-- Person/structure on ground -->
     <!-- Stick figure -->
@@ -69,7 +69,7 @@
     </g>
 
     <!-- === CONGESTED AREA (right side) === -->
-    <text x="380" y="20" fill="#7a9ab5" font-size="11" font-family="sans-serif" font-weight="600" text-decoration="underline">Congested Area (CAR 602.14)</text>
+    <text x="380" y="20" fill="#7a9ab5" font-size="11" font-family="sans-serif" font-weight="600" text-decoration="underline">Built-up Area (CAR 602.14(2)(a))</text>
 
     <!-- Buildings -->
     <rect x="430" y="165" width="25" height="45" fill="#1a2d3d" stroke="#2a3d50" stroke-width="1"/>
@@ -114,42 +114,42 @@
 <table>
   <thead>
     <tr>
-      <th>Area Type</th>
-      <th>Minimum Altitude</th>
+      <th>Situation</th>
+      <th>Minimum</th>
       <th>Measured From</th>
       <th>Rule</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>Open terrain (no people/structures)</td>
-      <td class="alt-value">500 ft AGL</td>
-      <td>Minimum clearance from any person, vessel, vehicle, or structure within <span class="dist-value">500 ft</span> horizontally</td>
-      <td class="rule-ref">CARs 602.15</td>
+      <td>Over a built-up area or open-air assembly of persons (aeroplane)</td>
+      <td class="alt-value">1,000 ft</td>
+      <td>Above the highest obstacle within <span class="dist-value">2,000 ft</span> horizontally — and high enough to land without hazard if the engine fails</td>
+      <td class="rule-ref">CAR 602.14(2)(a)(i)</td>
     </tr>
     <tr>
-      <td>Built-up area (city, town, settlement) or open-air assembly</td>
-      <td class="alt-value">1,000 ft AGL</td>
-      <td>Above highest obstacle within <span class="dist-value">2,000 ft</span> horizontally of the aircraft</td>
-      <td class="rule-ref">CARs 602.14</td>
+      <td>Everywhere else</td>
+      <td class="alt-value">500 ft</td>
+      <td>Distance, in any direction, from any person, vessel, vehicle or structure</td>
+      <td class="rule-ref">CAR 602.14(2)(b)</td>
     </tr>
     <tr>
-      <td>Over-water (within gliding range of shore)</td>
-      <td class="alt-value">500 ft AGL</td>
-      <td>Same as open terrain rule (persons/vessels/structures)</td>
-      <td class="rule-ref">CARs 602.15</td>
+      <td>When are you "over" a built-up area?</td>
+      <td class="alt-value">2,000 ft</td>
+      <td>Horizontal distance for aeroplanes (500 ft for helicopters and balloons)</td>
+      <td class="rule-ref">CAR 602.12(1)</td>
     </tr>
     <tr>
-      <td>Emergency forced landing</td>
-      <td>N/A</td>
-      <td>Emergency allows deviation — document in journey log</td>
-      <td class="rule-ref">General safety</td>
+      <td>Take-off, approach and landing</td>
+      <td>—</td>
+      <td>602.14(2) doesn't apply while taking off, approaching or landing</td>
+      <td class="rule-ref">CAR 602.14(2)</td>
     </tr>
   </tbody>
 </table>
 
 <!-- Exceptions section -->
-<div class="section-label">Exceptions to Minimum Altitude Rules — CARs 602.16</div>
+<div class="section-label">Exceptions — CAR 602.15</div>
 <table>
   <thead>
     <tr>
@@ -160,49 +160,49 @@
   </thead>
   <tbody>
     <tr>
-      <td>Takeoff or landing at an aerodrome</td>
-      <td>During approach, landing, or departure from an aerodrome — deviation from 602.14/602.15 minimums is permitted as necessary</td>
-      <td class="rule-ref">CARs 602.16(a)</td>
+      <td>Police, saving life, fire-fighting, air ambulance, fisheries, parks, flight inspection</td>
+      <td>Both 602.14(2) minimums — only as low as needed, without creating a hazard</td>
+      <td class="rule-ref">CAR 602.15(1)</td>
     </tr>
     <tr>
-      <td>Agricultural operations (crop dusting)</td>
-      <td>Aerial application of fertilisers, pesticides, or seeding — low-altitude passes are permitted when operationally necessary</td>
-      <td class="rule-ref">CARs 602.16(b)</td>
+      <td>Special flight operations certificate</td>
+      <td>Built-up area minimum (602.14(2)(a)) — e.g. an air show authorized under Subpart 603</td>
+      <td class="rule-ref">CAR 602.15(2)(a)</td>
     </tr>
     <tr>
-      <td>Search and rescue (SAR) operations</td>
-      <td>SAR missions conducted by or in cooperation with the Canadian Armed Forces or other authorised agencies</td>
-      <td class="rule-ref">CARs 602.16(c)</td>
+      <td>Aerial application or inspection, AOC aerial photography, helicopter external loads, flight training under a qualified instructor</td>
+      <td>The 500 ft rule (602.14(2)(b)) — to the extent necessary, without creating a hazard</td>
+      <td class="rule-ref">CAR 602.15(2)(b)</td>
     </tr>
   </tbody>
 </table>
 
 <!-- Special rules cards -->
-<div class="section-label">Special Low-Level Rules</div>
+<div class="section-label">Related Rules</div>
 <div class="cards">
   <div class="card">
-    <div class="card-title">Open-Air Assembly — CARs 602.14</div>
-    <div class="card-rule">CARs 602.14</div>
-    <div class="card-body">An open-air assembly of persons (outdoor concert, fair, sports event) is treated the same as a congested area: <strong>1,000 ft above highest obstacle within 2,000 ft</strong>. No fly-overs at low altitude for "fun" or photography.</div>
+    <div class="card-title">Open-Air Assembly of Persons</div>
+    <div class="card-rule">CAR 602.14(2)(a)</div>
+    <div class="card-body">An outdoor concert, fair or sports event is treated the same as a built-up area: <strong>1,000 ft above the highest obstacle within 2,000 ft</strong>. Reckless or negligent flying is never allowed (CAR 602.01.1).</div>
   </div>
   <div class="card">
     <div class="card-title">Noise Abatement Procedures</div>
-    <div class="card-rule">AIM AIR 1.2</div>
-    <div class="card-body">NOTAM or published procedures at specific aerodromes may require noise abatement routing — higher minimum altitudes, turn restrictions, or preferred runways. Compliance is mandatory where published. Does not replace CARs minimums.</div>
+    <div class="card-rule">CAR 602.105</div>
+    <div class="card-body">Procedures published in the Canada Flight Supplement or Canada Air Pilot — preferential runways, noise routes, restricted hours, training limits, minimum altitudes — are <strong>mandatory</strong>. They don't replace the CAR 602.14 minimums.</div>
   </div>
   <div class="card">
-    <div class="card-title">Aerobatics Altitude Limit</div>
-    <div class="card-rule">CARs 602.27</div>
-    <div class="card-body">Aerobatic manoeuvres require minimum <strong>2,000 ft AGL</strong> over a built-up area, and minimum <strong>1,500 ft AGL</strong> elsewhere, unless an air show waiver is in effect.</div>
+    <div class="card-title">Aerobatics</div>
+    <div class="card-rule">CAR 602.27</div>
+    <div class="card-body">Not over a built-up area or open-air assembly; not when flight visibility is less than <strong>3 miles</strong>; not below <strong>2,000 ft AGL</strong> unless under a special flight operations certificate; ATS advised or ATC coordination required in some airspace.</div>
   </div>
 </div>
 
 <!-- Hook -->
 <div class="hook-box">
   <h2>Memory Hook</h2>
-  <div class="hook-row"><span class="hook-badge">500 / 500</span><span class="hook-text">Open terrain: <strong>500 ft clearance, 500 ft radius</strong> from any person, vehicle, or structure.</span></div>
-  <div class="hook-row"><span class="hook-badge">1000 / 2000</span><span class="hook-text">Congested area: <strong>1,000 ft above highest obstacle within 2,000 ft</strong>. Double both numbers vs open terrain.</span></div>
-  <div class="hook-row"><span class="hook-badge">CITY</span><span class="hook-text">"City = 1k/2k" — the higher population density, the higher your minimum altitude and wider your protected radius.</span></div>
+  <div class="hook-row"><span class="hook-badge">1000 / 2000</span><span class="hook-text">Built-up area or crowd: <strong>1,000 ft above, 2,000 ft around</strong>.</span></div>
+  <div class="hook-row"><span class="hook-badge">500</span><span class="hook-text">Everywhere else: <strong>500 ft away</strong> from any person, vessel, vehicle or structure — a distance, not a height.</span></div>
+  <div class="hook-row"><span class="hook-badge">2000 AGL</span><span class="hook-text">Aerobatics: never below <strong>2,000 ft AGL</strong>, never over a town.</span></div>
 </div>
 
 </body>

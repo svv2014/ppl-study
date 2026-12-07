@@ -66,34 +66,34 @@
   <style>.container{padding-top:56px!important;}@media(max-width:480px){.container{padding-top:60px!important;}}</style>
 
 <h1>AL-014 — Emergency Procedures: Distress and Urgency</h1>
-<p class="subtitle">Transport Canada · CARs 602.135 · AIM COM 5.16 · TP 12880E Ch.11 · PPL Written Exam</p>
+<p class="subtitle">Transport Canada · CAR 602.01.3, 605.38–605.40 · TC AIM SAR 4.1–4.2, COM 1.4.2, COM 8.6–8.8, GEN 3.0 · PPL Written Exam</p>
 
 <!-- Emergency signals -->
-<div class="section-label">Emergency Signal Types</div>
+<div class="section-label">Emergency Signal Types (TC AIM SAR 4.1)</div>
 <div class="cards">
   <div class="card">
     <div class="card-header">
       <span class="signal-badge mayday-badge">MAYDAY</span>
       <div>
         <div class="card-title">Distress</div>
-        <div class="card-sub">Life-threatening emergency</div>
+        <div class="card-sub">Immediate assistance required</div>
       </div>
     </div>
-    <p>Declare when the aircraft or persons on board are in <span class="highlight">grave and imminent danger</span> requiring immediate assistance.</p>
-    <p>Spoken <span class="highlight">three times</span>: <em>MAYDAY MAYDAY MAYDAY</em></p>
-    <p>Examples: engine failure over water, fire on board, pilot incapacitation, structural failure.</p>
+    <p>A condition of being threatened by <span class="highlight">serious and/or imminent danger</span> and requiring immediate assistance.</p>
+    <p>Preferably spoken <span class="highlight">three times</span>: <em>MAYDAY MAYDAY MAYDAY</em></p>
+    <p>Examples: engine failure with nowhere to land, fire on board, fuel exhaustion over unsuitable terrain.</p>
   </div>
   <div class="card">
     <div class="card-header">
-      <span class="signal-badge panpan-badge">PAN-PAN</span>
+      <span class="signal-badge panpan-badge">PAN PAN</span>
       <div>
         <div class="card-title">Urgency</div>
-        <div class="card-sub">Serious but not immediately life-threatening</div>
+        <div class="card-sub">Immediate assistance not required</div>
       </div>
     </div>
-    <p>Declare when there is a <span class="highlight">serious but not yet life-threatening</span> situation — the safety of the aircraft or persons is at risk but immediate assistance is not required at this instant.</p>
-    <p>Spoken <span class="highlight">three times</span>: <em>PAN-PAN PAN-PAN PAN-PAN</em></p>
-    <p>Examples: lost communications, medical issue on board (non-critical), fuel concern with airport in range.</p>
+    <p>A condition concerning the <span class="highlight">safety of an aircraft or other vehicle, or of a person on board or within sight</span>, which does not require immediate assistance.</p>
+    <p>Preferably spoken <span class="highlight">three times</span>: <em>PAN PAN, PAN PAN, PAN PAN</em></p>
+    <p>Examples: an ill passenger with the aircraft under control, a system problem that may get worse.</p>
   </div>
 </div>
 
@@ -104,105 +104,118 @@
     <tr>
       <th>Factor</th>
       <th>Distress (MAYDAY)</th>
-      <th>Urgency (PAN-PAN)</th>
+      <th>Urgency (PAN PAN)</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>Severity</td>
-      <td class="col-distress">Grave and imminent danger</td>
-      <td class="col-urgency">Serious but not immediate threat</td>
+      <td>Definition</td>
+      <td class="col-distress">Serious and/or imminent danger; immediate assistance needed</td>
+      <td class="col-urgency">Safety concern; immediate assistance not needed</td>
     </tr>
     <tr>
-      <td>ATC Priority</td>
-      <td class="col-distress">Highest — all other traffic holds</td>
-      <td class="col-urgency">High — expedited handling</td>
-    </tr>
-    <tr>
-      <td>Squawk code</td>
-      <td class="col-distress">7700</td>
-      <td class="col-urgency">7700 (if declared emergency) or assigned</td>
+      <td>Signal</td>
+      <td colspan="2">Used at the beginning of the first distress or urgency communication (SAR 4.1)</td>
     </tr>
     <tr>
       <td>Frequency</td>
-      <td colspan="2">121.5 MHz (emergency / ELT homing) or any assigned frequency</td>
+      <td colspan="2">The air-ground frequency in use at the time (SAR 4.2). 121.5 MHz is available at towers and FSSs during their hours (COM 1.4.2).</td>
     </tr>
     <tr>
-      <td>Legal source</td>
-      <td colspan="2">CARs 602.135 — pilot's responsibility to declare</td>
+      <td>Legal authority</td>
+      <td colspan="2">CAR 602.01.3(2) — in an emergency, the PIC may deviate from Part VI Subparts 1 to 3 to the extent necessary</td>
     </tr>
   </tbody>
 </table>
 
 <!-- Emergency squawk codes -->
-<div class="section-label">Emergency Transponder Codes</div>
+<div class="section-label">Emergency Transponder Codes (TC AIM COM 8.6–8.8)</div>
 <div class="squawk-row">
   <div class="squawk-box">
     <div class="squawk-code squawk-7700">7700</div>
-    <div class="squawk-label">General Emergency</div>
-    <div class="squawk-desc">Any emergency situation — distress or urgency. Set when declaring MAYDAY or PAN-PAN.</div>
+    <div class="squawk-label">Emergency</div>
+    <div class="squawk-desc">Set to alert ATC if you can't establish communication immediately; then establish communication and operate the transponder as ATC directs.</div>
   </div>
   <div class="squawk-box">
     <div class="squawk-code squawk-7600">7600</div>
-    <div class="squawk-label">Radio Failure (NORDO)</div>
-    <div class="squawk-desc">Lost communications with ATC. Proceed to destination per regulations; ATC will look for light signals.</div>
+    <div class="squawk-label">Communication Failure</div>
+    <div class="squawk-desc">Alerts ATC to a communication failure. You still follow the communication failure procedures.</div>
   </div>
   <div class="squawk-box">
     <div class="squawk-code squawk-7500">7500</div>
-    <div class="squawk-label">Hijacking / Unlawful Interference</div>
-    <div class="squawk-desc">Set only if subject to unlawful seizure. ATC will alert authorities immediately.</div>
+    <div class="squawk-label">Unlawful Interference</div>
+    <div class="squawk-desc">Only for an aircraft subjected to an act of unlawful interference. ATC doesn't assign it.</div>
   </div>
 </div>
 
 <!-- MAYDAY call procedure -->
 <div class="procedure-box">
-  <h2>Standard MAYDAY Call — What to Say</h2>
-  <div class="proc-item"><span class="proc-num">1</span><span class="proc-text"><strong>MAYDAY MAYDAY MAYDAY</strong> — spoken three times to identify as distress</span></div>
-  <div class="proc-item"><span class="proc-num">2</span><span class="proc-text"><strong>Callsign</strong> — the aircraft's radio callsign (e.g. "Golf-Foxtrot Alpha Bravo Charlie")</span></div>
-  <div class="proc-item"><span class="proc-num">3</span><span class="proc-text"><strong>Nature of emergency</strong> — e.g. "engine failure", "fire on board", "pilot incapacitated"</span></div>
-  <div class="proc-item"><span class="proc-num">4</span><span class="proc-text"><strong>Position</strong> — bearing and distance from a known fix, or latitude/longitude if known</span></div>
-  <div class="proc-item"><span class="proc-num">5</span><span class="proc-text"><strong>Altitude</strong> — current altitude</span></div>
-  <div class="proc-item"><span class="proc-num">6</span><span class="proc-text"><strong>Heading</strong> — current magnetic heading</span></div>
-  <div class="proc-item"><span class="proc-num">7</span><span class="proc-text"><strong>Pilot's intentions</strong> — e.g. "proceeding to CYWG", "forced landing on highway 1"</span></div>
-  <div class="proc-item"><span class="proc-num">8</span><span class="proc-text"><strong>Squawk 7700</strong> — set transponder emergency code and ident if able</span></div>
+  <h2>Distress or Urgency Message — What to Say (TC AIM SAR 4.2)</h2>
+  <div class="proc-item"><span class="proc-num">1</span><span class="proc-text"><strong>MAYDAY</strong> or <strong>PAN PAN</strong> — preferably spoken three times</span></div>
+  <div class="proc-item"><span class="proc-num">2</span><span class="proc-text"><strong>Station addressed</strong> — time and circumstances permitting</span></div>
+  <div class="proc-item"><span class="proc-num">3</span><span class="proc-text"><strong>Aircraft identification</strong> — e.g. "Golf Alpha Bravo Charlie"</span></div>
+  <div class="proc-item"><span class="proc-num">4</span><span class="proc-text"><strong>Nature of the condition</strong> — e.g. "engine failure", "fire on board"</span></div>
+  <div class="proc-item"><span class="proc-num">5</span><span class="proc-text"><strong>Intentions</strong> of the person in command — e.g. "forced landing in a field"</span></div>
+  <div class="proc-item"><span class="proc-num">6</span><span class="proc-text"><strong>Present position, altitude or flight level, and heading</strong></span></div>
 </div>
 
-<!-- ELT procedures — AIM COM 5.16 -->
-<div class="section-label">Emergency Locator Transmitter (ELT) — AIM COM 5.16</div>
+<!-- TSB -->
+<div class="section-label">Reporting to the TSB (TC AIM GEN 3.3)</div>
+<table>
+  <thead>
+    <tr><th>Occurrence</th><th>What it means</th><th>Report?</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Accident</td>
+      <td>Person killed or seriously injured; structural damage needing major repair (not engine-only, propeller, wing tip, tire, small dents); or aircraft missing or inaccessible</td>
+      <td>Always</td>
+    </tr>
+    <tr>
+      <td>Mandatory incident</td>
+      <td>E.g. engine failure, fire, risk of collision, declared emergency needing priority handling</td>
+      <td>Aircraft over 2,250 kg MCTOW, or operated under an air operator certificate</td>
+    </tr>
+    <tr>
+      <td>Timing</td>
+      <td colspan="2">As soon as possible by the quickest means; the rest of the information within 30 days</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- ELT -->
+<div class="section-label">Emergency Locator Transmitter (ELT) — CAR 605.38–605.40, TC AIM SAR 3.0</div>
 <div class="elt-box">
-  <h2>ELT Activation and Frequencies</h2>
+  <h2>ELT Rules</h2>
   <div class="elt-row">
     <div class="elt-card">
       <div class="elt-card-title">Frequencies</div>
       <div class="elt-card-body">
-        <strong>121.5 MHz</strong> — homing / guard frequency (legacy analog signal)<br>
-        <strong>406 MHz</strong> — digital SARSAT satellite detection; provides GPS position fix
+        Must transmit simultaneously on <strong>406 MHz</strong> (detected by Cospas-Sarsat satellites) and <strong>121.5 MHz</strong> (homing) — CAR 605.38(1). Register 406 MHz ELTs with the Canadian Beacon Registry (605.38(4)).
       </div>
     </div>
     <div class="elt-card">
-      <div class="elt-card-title">Automatic Activation</div>
+      <div class="elt-card-title">Exemptions</div>
       <div class="elt-card-body">
-        Triggered by G-force (impact). Activates without pilot action on hard impact or crash.
+        Includes gliders, balloons, ultra-lights, gyroplanes, and flight-training-unit aircraft on training flights within 25 NM of the departure aerodrome (605.38(3)).
       </div>
     </div>
     <div class="elt-card">
-      <div class="elt-card-title">Manual Activation</div>
+      <div class="elt-card-title">Unserviceable ELT</div>
       <div class="elt-card-body">
-        Use the ELT unit switch (ARM → ON) or cockpit panel switch. Activate when no radio contact is possible or ditching is imminent.
+        Remove or repair at the first aerodrome able to, send it for maintenance, and placard the cockpit with the removal date. Private aircraft: re-equip within <strong>30 days</strong> (605.39).
       </div>
     </div>
     <div class="elt-card">
       <div class="elt-card-title">Inadvertent Activation</div>
       <div class="elt-card-body">
-        Turn off within 5 minutes. Notify ATC or NavCanada to confirm false alarm. Failure to notify may trigger a SAR response.
+        Inform the nearest ATS unit or community aerodrome radio station as soon as feasible, and deactivate the ELT (605.40(3)).
       </div>
     </div>
   </div>
   <div class="elt-note">
-    Testing: permitted only in the first 5 minutes of each UTC hour — maximum 3 audio sweeps. Required by CARs; confirm ELT is OFF after test.
-    SARSAT satellites detect 406 MHz signals globally within ~90 min. 121.5 MHz is used by SAR aircraft for close-range homing once on-scene.
+    Testing (CAR 605.40(2)): activate only in an emergency, except a test of <strong>no more than 5 seconds</strong> during the <strong>first 5 minutes of any UTC hour</strong>, following the manufacturer's instructions.
   </div>
 </div>
-
 </body>
 </html>

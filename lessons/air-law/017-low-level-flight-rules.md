@@ -9,57 +9,62 @@ status: complete
 audio: https://media.suprun.workers.dev/ppl/lessons/air-law/017-low-level-flight-rules.m4a
 visual: /visuals/al017-low-level-flight-rules.html
 sources:
-  - CARs 602.13
-  - CARs 602.14
-  - CARs 602.15
-  - AIM AIR 1.0
-  - TP 12880E Chapter 10
+  - CAR 602.01.1
+  - CAR 602.12
+  - CAR 602.13
+  - CAR 602.14
+  - CAR 602.15
+  - CAR 602.24
+  - CAR 602.27
+  - CAR 602.105
+  - TC AIM RAC 4.1.2
+  - TP 12880E
 questions:
   - id: q1
-    prompt: "Under CARs 602.14, the minimum altitude for flight over a built-up area of a city or town is:"
+    prompt: "Under CAR 602.14(2)(a), the minimum altitude for an aeroplane over a built-up area is:"
     choices:
-      A: "500 feet AGL above the highest obstacle within 500 feet"
+      A: "500 feet above the highest obstacle within 500 feet horizontally"
       B: "500 feet above the highest obstacle within 2,000 feet horizontally"
       C: "1,000 feet above the highest obstacle within 2,000 feet horizontally"
-      D: "1,000 feet above the highest obstacle within 500 feet"
+      D: "1,000 feet above the highest obstacle within 500 feet horizontally"
     answer: C
-    explanation: "CARs 602.14 requires that over a built-up area of a city, town, or settlement, or over an open-air assembly of persons, a pilot must maintain at least 1,000 feet above the highest obstacle within 2,000 feet horizontally of the aircraft. Source: CARs 602.14."
+    explanation: "CAR 602.14(2)(a)(i): over a built-up area or an open-air assembly of persons, an aeroplane must be at an altitude from which an emergency landing could be made without creating a hazard to persons or property on the surface, and in any case not lower than 1,000 feet above the highest obstacle located within a horizontal distance of 2,000 feet from the aeroplane. Source: CAR 602.14(2)(a)(i)."
   - id: q2
-    prompt: "You are flying over open farmland (not a built-up area) with no people, vehicles, or structures below. The minimum altitude rule under CARs 602.13 requires you to remain at least:"
+    prompt: "You are flying an aeroplane over open farmland, away from any built-up area. Under CAR 602.14(2)(b), what minimum applies?"
     choices:
-      A: "500 feet AGL at all times over open terrain"
-      B: "Clear of obstructions, and at an altitude high enough to land clear in an engine failure"
-      C: "300 feet AGL"
-      D: "1,000 feet AGL"
+      A: "500 feet AGL at all times, even where nothing is on the ground"
+      B: "No closer than 500 feet to any person, vessel, vehicle or structure"
+      C: "1,000 feet above the highest obstacle within 2,000 feet"
+      D: "There is no minimum distance as long as the pilot can glide clear"
     answer: B
-    explanation: "CARs 602.13 states that no person shall operate an aircraft at an altitude that would prevent a safe emergency landing in case of engine failure. Over open terrain without a built-up area, there is no fixed numerical minimum — but you must be able to make a safe emergency landing. In practice, this means 500 feet AGL is the conventional minimum over open areas. Source: CARs 602.13."
+    explanation: "CAR 602.14(2)(b): except during take-off, approach or landing, or where 602.15 permits, no person shall operate an aircraft, in circumstances other than over a built-up area or open-air assembly, at a distance less than 500 feet from any person, vessel, vehicle or structure. It is a distance in any direction, not a height above ground. Source: CAR 602.14(2)(b)."
   - id: q3
-    prompt: "Under CARs 602.14, flights over an open-air assembly of persons must maintain a minimum altitude of:"
+    prompt: "Under CAR 602.12(1), when is an aeroplane deemed to be operated 'over' a built-up area or an open-air assembly of persons?"
     choices:
-      A: "500 feet AGL"
-      B: "500 feet above the highest obstacle within 500 feet of the assembly"
-      C: "1,000 feet above the highest obstacle within 2,000 feet horizontally"
-      D: "300 feet above the crowd and clear of obstacles"
+      A: "Only when it is directly overhead"
+      B: "When the built-up area or assembly is within a horizontal distance of 500 feet"
+      C: "When the built-up area or assembly is within a horizontal distance of 2,000 feet"
+      D: "When the built-up area or assembly is within 5 NM"
     answer: C
-    explanation: "CARs 602.14 applies the 1,000 feet above the highest obstacle within 2,000 feet horizontal distance rule to flights over built-up areas AND over open-air assemblies of persons. An outdoor concert, airshow crowd, or sporting event triggers the same rule as a city. Source: CARs 602.14."
+    explanation: "CAR 602.12(1): for the purposes of 602.12, 602.14 and 602.15, an aircraft is deemed to be operated over a built-up area or an open-air assembly of persons if it is within a horizontal distance of 500 feet for a helicopter or balloon, or 2,000 feet for any other aircraft. Source: CAR 602.12(1)."
   - id: q4
-    prompt: "An aircraft is required to maintain minimum altitudes over congested areas primarily to:"
+    prompt: "Under CAR 602.27, which of the following is a condition on conducting aerobatic manoeuvres?"
     choices:
-      A: "Prevent interference with instrument approach procedures"
-      B: "Ensure the pilot can glide clear of the built-up area in the event of engine failure"
-      C: "Remain above the transition altitude"
-      D: "Comply with noise abatement procedures"
+      A: "Not below 1,000 feet AGL"
+      B: "Not below 2,000 feet AGL, except under a special flight operations certificate"
+      C: "Permitted over a built-up area if above 3,000 feet AGL"
+      D: "Permitted whenever flight visibility is at least 1 mile"
     answer: B
-    explanation: "The underlying safety principle of low-level flight rules — both the 1,000 feet over built-up areas rule and the general emergency-landing rule — is to ensure that in the event of engine failure, the pilot has sufficient altitude to glide clear of people, vehicles, and structures. Noise abatement is a separate, secondary consideration. Source: CARs 602.13–602.15, TP 12880E Chapter 10."
+    explanation: "CAR 602.27 prohibits aerobatic manoeuvres over a built-up area or an open-air assembly of persons, when flight visibility is less than three miles, below 2,000 feet AGL except under a special flight operations certificate issued under 603.02 or 603.67, in airspace that requires radio contact with ATS unless the ATS unit is advised, and in Class A, B or C airspace or Class D control zones without prior coordination with the ATC unit. Source: CAR 602.27."
   - id: q5
-    prompt: "Which statement about noise abatement procedures published in the Canada Flight Supplement (CFS) is correct?"
+    prompt: "Noise abatement procedures for an aerodrome are published in the Canada Flight Supplement. Under the CARs, they are:"
     choices:
-      A: "Noise abatement procedures are mandatory under CARs Part VI"
-      B: "Noise abatement procedures are voluntary and advisory; they are not regulatory requirements"
-      C: "Noise abatement procedures are mandatory only for commercial operators"
-      D: "Noise abatement procedures only apply to turbine-powered aircraft"
-    answer: B
-    explanation: "Noise abatement procedures published in the CFS are voluntary recommendations. They are not regulations — compliance is advisory. However, CARs 602.14 minimum altitude requirements are regulatory and must be followed. Source: AIM AIR 1.9, CFS procedures."
+      A: "Mandatory — CAR 602.105 requires aircraft to be operated in accordance with them"
+      B: "Voluntary recommendations from the airport operator"
+      C: "Mandatory only for commercial operators"
+      D: "Mandatory only for turbine-powered aircraft"
+    answer: A
+    explanation: "CAR 602.105: no person shall operate an aircraft at or in the vicinity of an aerodrome except in accordance with the applicable noise abatement procedures and noise control requirements specified by the Minister in the Canada Air Pilot or Canada Flight Supplement — including preferential runways, minimum noise routes, restricted hours, arrival and departure procedures, training flight restrictions and minimum altitudes. Source: CAR 602.105; TC AIM RAC 4.1.2."
 ---
 
 # Lesson AL-017: Low-Level Flight Rules — 500 ft Rule, Congested Areas, Noise Abatement
@@ -67,118 +72,139 @@ questions:
 **Section:** Air Law  
 **Lesson number:** 017  
 **Estimated time:** 20 minutes  
-**Source:** CARs 602.13, CARs 602.14, CARs 602.15, AIM AIR 1.0, TP 12880E Chapter 10
+**Source:** CAR 602.01.1, 602.12, 602.13, 602.14, 602.15, 602.24, 602.27, 602.105; TC AIM RAC 4.1.2; TP 12880E
 
 ---
 
 ## Narration Script
 
-Welcome to Lesson AL-017. This lesson covers the rules that govern how low you can fly — and why. Low-level flight rules are one of the most commonly tested Air Law topics, because the altitude minimums depend on what is below you, not just a universal number.
+Welcome to Lesson AL-017. This lesson covers the rules that govern how low you can fly — and why. Low-level flight rules are one of the most commonly tested Air Law topics, because the minimum depends on what's below you and around you.
 
 ---
 
-### The General Rule — CARs 602.13
+### The Main Rule — CAR 602.14(2)
 
-CARs 602.13 establishes the overarching principle: **no pilot shall operate an aircraft at an altitude that would prevent a safe emergency landing in the event of engine failure.**
+CAR 602.14(2) has two parts. Neither applies while you're taking off, approaching or landing, or where CAR 602.15 allows lower flight.
 
-This is not a number — it is a principle. It means you must always maintain enough altitude to glide clear of hazards below you if the engine quits. Over open, flat terrain with no obstacles and no people, this might theoretically allow very low flight. In practice, 500 feet AGL is treated as the conventional general-purpose minimum over open terrain because it provides a reasonable glide margin.
+**Part (a): over a built-up area or an open-air assembly of persons.** You must fly at an altitude from which, if an emergency forced an immediate landing, you could land without creating a hazard to persons or property on the surface — and in any case, for an aeroplane, **not lower than 1,000 feet above the highest obstacle within a horizontal distance of 2,000 feet** of the aeroplane.
 
-The key takeaway: 602.13 is the backstop rule that applies everywhere. The specific rules in 602.14 layer additional minimums on top of it for specific scenarios.
+**Part (b): everywhere else.** You must not fly **closer than 500 feet to any person, vessel, vehicle or structure.**
 
----
+Notice the difference. Part (a) is a height above obstacles. Part (b) is a distance — in any direction — from people and things. Over open farmland with nobody around, there's no fixed height in feet, but the moment there's a person, a boat, a car or a barn, you must stay at least 500 feet away from it.
 
-### Flight Over Congested Areas — CARs 602.14
+For helicopters and other aircraft, the numbers in part (a) are different: 1,000 feet above the highest obstacle within 500 feet. For balloons, it's 500 feet above the highest obstacle within 500 feet.
 
-CARs 602.14 establishes a hard numerical minimum for flight over **built-up areas** and **open-air assemblies of persons:**
+**Memory hook:** Over a built-up area, 1,000 above and 2,000 around. Everywhere else, 500 feet away from anyone or anything.
 
-**Minimum altitude: 1,000 feet above the highest obstacle within 2,000 feet horizontally of the aircraft.**
-
-Let's break that down:
-
-- You draw a circle of 2,000 feet radius around your aircraft's ground track.
-- You find the highest obstacle within that circle — a building, tower, antenna, or tree.
-- You must be at least 1,000 feet **above** that obstacle.
-
-This rule applies to:
-- Any **city, town, or settled area** (built-up area)
-- Any **open-air assembly of persons** — a crowd, outdoor concert, sports event, fair
-
-**Why 2,000 feet and 1,000 feet?** The geometry gives you a glide gradient that would let you clear the congested area in most engine failure scenarios. It is not a guarantee — it is a regulatory minimum.
-
-**Memory hook:** 1,000 feet above, 2,000 feet around. Over cities and crowds.
+Source: CAR 602.14(2).
 
 ---
 
-### Flight Over Open Terrain — Practical Minimums
+### What Counts as "Over" a Built-up Area — CAR 602.12(1)
 
-Over terrain that is not a built-up area and has no assembly of persons, the rule reverts to CARs 602.13 — the emergency-landing principle. Transport Canada and aviation training sources commonly state the practical minimum as **500 feet AGL** over open terrain to provide a reasonable emergency-landing capability.
+You don't have to be directly overhead to be "over" a town. CAR 602.12(1) says an aircraft is deemed to be operated over a built-up area or an open-air assembly of persons if it's within a horizontal distance of **2,000 feet** — or 500 feet for a helicopter or balloon.
 
-On the exam, if you see a question about the minimum altitude over open farmland or rural terrain, the answer is typically **500 feet AGL** as the conventional minimum, or a reference to the emergency-landing principle of CARs 602.13.
+An open-air assembly of persons means a crowd outdoors — a concert, a fair, a sports event. It's treated the same as a town.
 
----
-
-### Aircraft at the Surface — Restrictions
-
-There is an additional restriction under CARs 602.14 for operations at very low altitude: no aircraft may create a hazard to persons or property on the surface. Even in open terrain, buzzing a farmhouse at 100 feet is not legal if it endangers the occupants.
-
-Special exemptions exist for:
-- Agricultural operations (crop dusting) — separate authorization required
-- Survey flights
-- Search and rescue operations
-- Flights authorized by a Special Flight Operations Certificate (SFOC)
+Source: CAR 602.12(1).
 
 ---
 
-### Formation Flying and Low-Level Operations
+### Take-offs and Landings in Built-up Areas — CAR 602.12 and 602.13
 
-Low-level formation flying requires specific authorization. Aerobatic displays at low altitude near built-up areas are prohibited without an aerobatic zone designation or air show authorization. These are handled by Special Flight Operations Certificates issued under CARs Part IX.
+**CAR 602.13** says you may not take off, approach or land within a built-up area of a city or town except at an airport, heliport or military aerodrome — with narrow exceptions such as police operations and saving human life.
 
----
+**CAR 602.12** adds that, except at an airport, heliport or military aerodrome, any take-off, approach or landing over a built-up area or an open-air assembly of persons must be done from an altitude that would let you land without creating a hazard if the engine failed.
 
-### Noise Abatement Procedures
-
-**What they are:** Many airports publish voluntary noise abatement procedures in the Canada Flight Supplement (CFS). These procedures specify preferred runways, departure headings, reduced-power segments, and circuit altitude adjustments designed to direct aircraft away from noise-sensitive residential areas.
-
-**Are they mandatory?** No. Noise abatement procedures published in the CFS are advisory — voluntary recommendations from the airport operator. They are not regulations. You will see the phrase "noise abatement procedures recommended" or similar language.
-
-**However:** The regulatory altitude minimums under CARs 602.13 and 602.14 still apply regardless. You cannot descend below the regulatory minimums in order to follow a voluntary noise abatement procedure. The regulations take precedence.
-
-**Exam trap:** Noise abatement procedures = advisory/voluntary. CARs minimums = mandatory. Don't confuse them.
+Source: CAR 602.12, 602.13.
 
 ---
 
-### Restricted Altitude Areas — Aerobatics
+### The Exceptions — CAR 602.15
 
-CARs 602.27 prohibits aerobatics:
-- Over built-up areas
-- Over an open-air assembly of persons
-- In controlled airspace (without authorization)
-- Below 1,000 feet AGL (generally)
-- When the in-flight visibility is less than 3 miles
+CAR 602.15 allows flight below the 602.14 minimums, but only as low as needed for the job and without creating a hazard to persons or property on the surface. The operations listed are:
 
-These restrictions overlap with the low-level flight rules because aerobatic manoeuvres at low altitude over populated areas combine two categories of risk.
+- Police operations
+- Saving human life
+- Fire-fighting or air ambulance operations
+- Administration of the Fisheries Act or the Coastal Fisheries Protection Act
+- Administration of national or provincial parks
+- Flight inspection
+
+The 500-foot rule in 602.14(2)(b) can also be reduced, to the extent necessary and without creating a hazard, for aerial application or inspection, aerial photography by an air operator, helicopter external loads, and **flight training conducted by or under the supervision of a qualified flight instructor**. That last one is why your instructor can teach forced approaches to a field.
+
+Source: CAR 602.15.
+
+---
+
+### Reckless Flying — CAR 602.01.1
+
+Even where no specific minimum applies, CAR 602.01.1 says no person shall operate an aircraft in such a reckless or negligent manner as to endanger, or be likely to endanger, the life or property of any person. Buzzing a farmhouse is never legal.
+
+Source: CAR 602.01.1.
+
+---
+
+### Formation Flight — CAR 602.24
+
+Formation flight doesn't need a special permit. CAR 602.24 says no person shall fly in formation with other aircraft except by pre-arrangement between the pilots-in-command — and, inside a control zone, with the air traffic control unit as well.
+
+Air shows and other low-level displays are special flight operations under Subpart 603, and need a special flight operations certificate.
+
+Source: CAR 602.24; CARs Part VI, Subpart 603.
+
+---
+
+### Aerobatics — CAR 602.27
+
+CAR 602.27 says no person shall conduct aerobatic manoeuvres:
+
+- Over a built-up area or an open-air assembly of persons
+- When flight visibility is less than **three miles**
+- Below **2,000 feet AGL**, unless under a special flight operations certificate
+- In any class of airspace that requires radio contact with air traffic services, unless the ATS unit is advised that aerobatics will be conducted
+- In Class A, B or C airspace, or a Class D control zone, without prior coordination with the ATC unit
+
+Source: CAR 602.27.
+
+---
+
+### Noise Abatement — CAR 602.105
+
+Many aerodromes publish noise abatement procedures in the Canada Flight Supplement or the Canada Air Pilot: preferred runways, minimum noise routes, hours when operations are restricted, arrival and departure procedures, limits on training flights, and minimum altitudes near the aerodrome.
+
+**Are they mandatory? Yes.** CAR 602.105 says no person shall operate an aircraft at or in the vicinity of an aerodrome except in accordance with the applicable noise abatement procedures and noise control requirements specified by the Minister in the Canada Air Pilot or the Canada Flight Supplement.
+
+So before you fly to a new aerodrome, read its CFS entry for noise procedures, and follow them. They don't replace the minimum altitude rules — you follow both.
+
+**Exam trap:** Noise abatement procedures published in the CFS or CAP are regulatory under CAR 602.105. Don't treat them as optional.
+
+Source: CAR 602.105; TC AIM RAC 4.1.2.
 
 ---
 
 ### Summary Table
 
-| Area | Minimum Altitude |
-|------|-----------------|
-| Built-up area (city/town) | 1,000 ft above highest obstacle within 2,000 ft |
-| Open-air assembly of persons | 1,000 ft above highest obstacle within 2,000 ft |
-| Open terrain (rural) | 602.13 principle; 500 ft AGL conventional minimum |
-| Noise abatement procedures | Advisory only; CARs minimums still apply |
+| Situation | Rule | Source |
+|-----------|------|--------|
+| Over a built-up area or open-air assembly (aeroplane) | 1,000 ft above the highest obstacle within 2,000 ft horizontally, and able to land without hazard | CAR 602.14(2)(a) |
+| Everywhere else | No closer than 500 ft to any person, vessel, vehicle or structure | CAR 602.14(2)(b) |
+| "Over" a built-up area | Within 2,000 ft horizontally (aeroplane) | CAR 602.12(1) |
+| Exceptions | Police, saving life, fire-fighting, air ambulance, flight training under an instructor (500 ft rule), etc. | CAR 602.15 |
+| Aerobatics | Not over built-up areas; not below 2,000 ft AGL; visibility at least 3 miles | CAR 602.27 |
+| Formation | By pre-arrangement between PICs (and ATC in a control zone) | CAR 602.24 |
+| Noise abatement | Mandatory where published in the CFS or CAP | CAR 602.105 |
 
 ---
 
 ## Key Points
 
-- **CARs 602.13:** No flight at altitude that prevents safe emergency landing — the underlying principle
-- **CARs 602.14:** Over built-up areas and open-air assemblies — 1,000 feet above highest obstacle within 2,000 feet horizontally
-- Over open/rural terrain: 500 feet AGL is the conventional minimum under the 602.13 principle
-- Noise abatement procedures in the CFS are **voluntary** and advisory — not regulatory
-- CARs minimums always apply; noise abatement procedures cannot override them
-- Aerobatics prohibited over built-up areas and below 1,000 feet AGL under CARs 602.27
+- **CAR 602.14(2)(a):** over a built-up area or open-air assembly — 1,000 ft above the highest obstacle within 2,000 ft, and able to land without hazard
+- **CAR 602.14(2)(b):** elsewhere — no closer than 500 ft to any person, vessel, vehicle or structure
+- **CAR 602.12(1):** within 2,000 ft horizontally counts as "over"
+- **CAR 602.15:** limited exceptions, including flight training under an instructor for the 500 ft rule
+- **CAR 602.27:** no aerobatics below 2,000 ft AGL or over built-up areas
+- **CAR 602.105:** published noise abatement procedures are mandatory
 
 ---
 

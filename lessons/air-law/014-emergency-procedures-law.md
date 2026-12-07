@@ -9,56 +9,60 @@ status: complete
 audio: https://media.suprun.workers.dev/ppl/lessons/air-law/014-emergency-procedures-law.m4a
 visual: /visuals/al014-emergency-procedures-law.html
 sources:
-  - CARs Part VI (601, 602)
-  - CARs 602.135 (Distress)
-  - AIM COM 5.0
-  - TP 12880E Chapter 11
+  - CAR 602.01.3
+  - CAR 605.38
+  - CAR 605.39
+  - CAR 605.40
+  - TC AIM SAR 3.0, 4.1, 4.2
+  - TC AIM COM 1.4.2, 8.6–8.8
+  - TC AIM GEN 3.0
+  - TP 12880E
 questions:
   - id: q1
-    prompt: "The correct radio call to declare a life-threatening emergency is:"
+    prompt: "The radiotelephone signal used at the beginning of the first communication to declare distress is:"
     choices:
-      A: "PAN-PAN PAN-PAN PAN-PAN"
-      B: "MAYDAY MAYDAY MAYDAY"
-      C: "EMERGENCY EMERGENCY EMERGENCY"
-      D: "DISTRESS DISTRESS DISTRESS"
+      A: "PAN PAN"
+      B: "MAYDAY"
+      C: "SECURITY"
+      D: "EMERGENCY"
     answer: B
-    explanation: "MAYDAY is the internationally recognized distress call indicating a life-threatening emergency requiring immediate assistance. It is spoken three times. PAN-PAN (also spoken three times) is used for urgency — a serious situation that does not yet threaten life. Source: CARs 602.135, AIM COM 5.1."
+    explanation: "TC AIM SAR 4.1: the radiotelephone distress signal, MAYDAY, and the radiotelephone urgency signal, PAN PAN, must be used at the beginning of the first distress or urgency communication. SAR 4.2 says the signal should preferably be spoken three times. Distress is a condition of being threatened by serious and/or imminent danger and requiring immediate assistance. Source: TC AIM SAR 4.1, 4.2."
   - id: q2
-    prompt: "Which of the following situations would be most appropriately declared as PAN-PAN rather than MAYDAY?"
+    prompt: "Which of the following situations best fits the TC AIM definition of urgency (PAN PAN) rather than distress (MAYDAY)?"
     choices:
       A: "Engine failure with no suitable landing area in range"
-      B: "Pilot incapacitation rendering the aircraft uncontrollable"
-      C: "A passenger who may be having a cardiac event, still airborne with a suitable airport nearby"
-      D: "Rapidly deteriorating weather with fuel exhaustion imminent"
+      B: "A fire in the cabin that cannot be put out"
+      C: "A passenger who has become ill, with the pilot in full control and a suitable airport nearby"
+      D: "Fuel exhaustion imminent over unsuitable terrain"
     answer: C
-    explanation: "PAN-PAN (urgency) is appropriate when the situation is serious but does not immediately threaten life or the aircraft — such as a medical event where the pilot remains in control and options exist. MAYDAY is reserved for immediate, life-threatening emergencies. Source: AIM COM 5.1, CARs 602.135."
+    explanation: "TC AIM SAR 4.1 defines urgency as a condition concerning the safety of an aircraft or other vehicle, or of some person on board or within sight, which does not require immediate assistance. Distress is a condition of being threatened by serious and/or imminent danger and requiring immediate assistance. An ill passenger with the aircraft under control and an airport nearby is urgency; the other three are distress. Source: TC AIM SAR 4.1."
   - id: q3
-    prompt: "After declaring a MAYDAY, a pilot may deviate from the CARs as necessary. After the emergency, the pilot must:"
+    prompt: "Under CAR 602.01.3(2), what may a pilot-in-command do in an emergency that threatens the safety of the aircraft, persons or property?"
     choices:
-      A: "File an incident report within 30 days"
-      B: "Submit a written report to the Minister if requested"
-      C: "Contact Transport Canada within 72 hours"
-      D: "No reporting is required unless damage or injury occurred"
-    answer: B
-    explanation: "CARs 602.135 allows deviation from regulations during a distress situation. If the Minister requests a written explanation of the deviation, the pilot must provide one. There is no automatic reporting requirement solely for the declaration, but a deviation report can be required. Source: CARs 602.135(3)."
+      A: "Nothing different — the CARs must be followed in all circumstances"
+      D: "Deviate from the requirements of Subparts 1 to 3 of Part VI to the extent necessary to respond to the emergency"
+      C: "Deviate from any regulation, as long as a written report is sent to Transport Canada within 72 hours"
+      B: "Deviate only after receiving approval from ATC"
+    answer: D
+    explanation: "CAR 602.01.3(2): in the event of an emergency that threatens the safety of the aircraft, persons or property, the pilot-in-command may deviate from the requirements of Subparts 1 to 3 of Part VI to the extent necessary to respond to the emergency. The TC AIM asks pilots to advise ATC of any deviation from an IFR altitude or route as soon as practicable. Source: CAR 602.01.3(2); TC AIM RAC 6.3.1."
   - id: q4
-    prompt: "The emergency transponder code for radio failure (communications failure) is squawk:"
+    prompt: "Which transponder code alerts ATC to a communication failure?"
     choices:
       A: "7700"
       B: "7600"
       C: "7500"
-      D: "2000"
+      D: "1200"
     answer: B
-    explanation: "Squawk 7600 indicates radio failure (loss of communications). Squawk 7700 is the general emergency code. Squawk 7500 indicates unlawful interference (hijacking). These codes are standardized in Canada under CARs and the AIM. Source: AIM RAC 1.9, CARs Part VI."
+    explanation: "TC AIM COM 8.7: in the event of a communication failure, the pilot should adjust the transponder to Code 7600 to alert ATC. Code 7700 indicates an emergency (COM 8.6) and Code 7500 an act of unlawful interference (COM 8.8). 1200 is the VFR code at or below 12,500 ft ASL. Source: TC AIM COM 8.6–8.8."
   - id: q5
-    prompt: "A pilot experiencing an emergency in controlled airspace should initially transmit on:"
+    prompt: "You are in contact with a control tower when an emergency develops. According to the TC AIM, which frequency should you normally use for your distress call?"
     choices:
-      A: "121.5 MHz, the international distress frequency"
-      B: "The frequency currently in use with ATC"
-      C: "126.7 MHz, the mandatory frequency"
-      D: "122.8 MHz, the UNICOM frequency"
-    answer: B
-    explanation: "During an emergency, the pilot should first transmit on the frequency already in use with ATC — they already know your position and situation. If contact cannot be made, 121.5 MHz (the international distress/emergency frequency) is the backup. Source: AIM COM 5.2, TP 12880E Chapter 11."
+      A: "Switch immediately to 121.5 MHz"
+      C: "The air-ground frequency in use at the time"
+      B: "126.7 MHz"
+      D: "The ATIS frequency"
+    answer: C
+    explanation: "TC AIM SAR 4.2 says pilots should transmit on the air-ground frequency in use at the time. COM 1.4.2 adds that within reception of a control tower or FSS you may call on the tower or FSS frequency or 121.5 MHz, but it is recommended that pilots use the normal frequency or the frequency in use at the time. 121.5 MHz remains available if you can't make contact on the normal frequency. Source: TC AIM SAR 4.2; COM 1.4.2."
 ---
 
 # Lesson AL-014: Emergency Procedures (Legal) — Distress and Urgency
@@ -66,107 +70,140 @@ questions:
 **Section:** Air Law  
 **Lesson number:** 014  
 **Estimated time:** 20 minutes  
-**Source:** CARs 602.135, AIM COM 5.0, TP 12880E Chapter 11
+**Source:** CAR 602.01.3, 605.38–605.40; TC AIM SAR 3.0 and 4.0, COM 1.4.2 and 8.6–8.8, GEN 3.0; TP 12880E
 
 ---
 
 ## Narration Script
 
-Welcome to Lesson AL-014. In this lesson we cover the legal and procedural side of in-flight emergencies — specifically the two levels of emergency declaration recognized in Canada, the radio calls you must know, the transponder codes, and what your obligations are under the CARs after an emergency.
+Welcome to Lesson AL-014. In this lesson we cover the legal and procedural side of in-flight emergencies: the two levels of emergency, the radio calls, the transponder codes, your authority to deviate from the rules, ELTs, and what you have to report to the Transportation Safety Board afterward.
 
 ---
 
 ### Two Levels of Emergency
 
-Canadian regulations and ICAO standards recognize two distinct levels of emergency, each with its own radio call and response expectation.
+The TC AIM classifies an emergency by the degree of danger.
 
 **Distress — MAYDAY**
 
-A distress situation is one where an aircraft or person is threatened by a grave or imminent danger and requires immediate assistance. The word used is **MAYDAY**, spoken three times: *MAYDAY MAYDAY MAYDAY*. This is the highest level emergency. Think: the threat is immediate and life is at stake right now. Examples include engine failure over unsuitable terrain, fire aboard the aircraft, pilot incapacitation, or fuel exhaustion with no runway in range.
+Distress is a condition of being threatened by serious and/or imminent danger and requiring immediate assistance. The radiotelephone distress signal is **MAYDAY**, preferably spoken three times: *MAYDAY MAYDAY MAYDAY*. Think: the threat is immediate. Examples include an engine failure with nowhere good to land, a fire on board, or fuel exhaustion over unsuitable terrain.
 
-The MAYDAY call format is:
-1. MAYDAY MAYDAY MAYDAY
-2. Station being called (ATC facility or "ALL STATIONS")
-3. Aircraft callsign
-4. Nature of the emergency
-5. Pilot intentions
-6. Current position and altitude
-7. Souls on board and fuel remaining
+**Urgency — PAN PAN**
 
-You don't need to recite every element if time doesn't permit — the critical thing is to get the MAYDAY out and state the nature of the problem.
+Urgency is a condition concerning the safety of an aircraft or other vehicle, or of some person on board or within sight, which does not require immediate assistance. The urgency signal is **PAN PAN**, preferably spoken three times. Examples: a passenger who has become ill while the aircraft is under control, or a system problem that may get worse. You're asking for priority and alerting ATC, but you don't need immediate help.
 
-**Urgency — PAN-PAN**
+The distress or urgency signal must be used at the beginning of the first distress or urgency communication.
 
-A PAN-PAN situation is one that concerns the safety of an aircraft or person but does not require immediate assistance. The word used is **PAN-PAN**, spoken three times: *PAN-PAN PAN-PAN PAN-PAN*. This is a serious situation — a medical event where the pilot is still in control, a fuel state that is deteriorating but not yet critical, an aircraft system problem that may worsen. You're asking for priority handling and alerting ATC, but you're not declaring imminent disaster.
+Source: TC AIM SAR 4.1.
+
+---
+
+### What to Say
+
+TC AIM SAR 4.2 says pilots should:
+
+1. Start the message with the distress or urgency signal, preferably spoken three times.
+2. Transmit on the air-ground frequency in use at the time.
+3. Include as many as possible of these elements:
+   - The name of the station addressed, time and circumstances permitting
+   - The identification of the aircraft
+   - The nature of the distress or urgency condition
+   - The intention of the person in command
+   - The present position, altitude or flight level, and heading
+
+Don't let the list slow you down. If time is short, get the MAYDAY out and say what the problem is. And the AIM is clear that you may use any available frequency, or any other means, to attract attention and make your situation known.
 
 ---
 
 ### Transponder Codes in Emergencies
 
-You need to know three emergency transponder codes cold:
+Three codes to know cold:
 
 | Code | Meaning |
 |------|---------|
-| **7700** | General emergency (distress) |
-| **7600** | Radio/communications failure |
-| **7500** | Unlawful interference (hijacking) |
+| **7700** | Emergency |
+| **7600** | Communication failure |
+| **7500** | Unlawful interference |
 
-If you declare a MAYDAY, squawk 7700. If you lose your radio and cannot communicate, squawk 7600. These codes activate alerts at ATC radar displays and give controllers immediate awareness even without radio contact.
+The TC AIM says that if you're in an emergency and can't establish communication right away with an ATC unit, you should set **7700** to alert ATC. After that, establish communication as soon as possible and operate the transponder as ATC directs. If you've lost your radio, set **7600** — and you still need to follow the communication failure procedures. Code **7500** is for an act of unlawful interference.
 
-**Important:** If you are already squawking an assigned code when an emergency occurs, continue on that code — ATC is already tracking you. Switch to 7700 only if it will improve the situation (e.g., you lose radar contact or are changing frequencies).
+When you change codes, avoid passing through 7500, 7600 or 7700 by accident. Don't select standby while changing codes either — the target drops off the ATC display.
 
----
-
-### The Distress Frequency — 121.5 MHz
-
-121.5 MHz is the international emergency frequency, monitored by:
-- All ATC facilities
-- Many commercial and military aircraft
-- Emergency position-indicating radio beacons (ELTs)
-
-If you lose contact with ATC and need to declare an emergency, 121.5 MHz is the backup channel. However, if you are already talking to ATC, transmit on the frequency currently in use — do not switch away to 121.5 first. ATC already knows your position. Switching to 121.5 costs time.
+Source: TC AIM COM 8.1, 8.6, 8.7, 8.8.
 
 ---
 
-### Emergency Authority to Deviate
+### The Emergency Frequency — 121.5 MHz
 
-CARs 602.135 gives a pilot-in-command the authority to deviate from any CARs regulation to the extent necessary to meet an emergency that requires immediate action. This means: if following a regulation would make the situation worse, you may break that rule to save the aircraft and lives aboard.
+121.5 MHz is the international emergency frequency. In Canada, only control towers and flight service stations have 121.5 MHz capability, and only during their hours of operation. Remote communication outlets don't have it.
 
-After the emergency, if the Minister requires a written explanation of any deviation, you must provide it. This is a conditional requirement — it is triggered if the Minister asks, not automatically.
+If you're within reach of a tower or FSS that's open, you can call on their normal frequency or on 121.5 MHz — but the AIM recommends the normal frequency or the frequency you're already using. ATC already knows who and where you are. If you're within reach of a remote communications facility, call ATS on its published frequency.
 
-This is not a blank cheque for recklessness. The deviation must be necessary to address the emergency, and you remain the PIC responsible for the decisions made.
+The AIM also says that pilots should monitor 121.5 MHz continuously in sparsely settled areas, unless cockpit duties or equipment limits make that impossible.
+
+Source: TC AIM COM 1.4.2; SAR 4.2.
 
 ---
 
-### After Landing — Reporting Obligations
+### Authority to Deviate — CAR 602.01.3
 
-Following an emergency, your reporting obligations under the CARs depend on what happened:
+CAR 602.01.3 says the pilot-in-command must operate the aircraft in accordance with Subparts 1 to 3 of Part VI — that's the airspace, operating and flight rules, and special flight operations. Then subsection (2) adds:
 
-- **Accident:** Any occurrence where persons are injured or the aircraft sustains damage must be reported to the Transportation Safety Board (TSB) immediately.
-- **Serious Incident:** Reportable to TSB.
-- **Deviation from CARs:** If the Minister requests a written report, you must submit one.
+> *In the event of an emergency that threatens the safety of the aircraft, persons or property, the pilot-in-command may deviate from the requirements of Subparts 1 to 3 of this Part to the extent necessary to respond to the emergency.*
 
-The key distinction for the exam: simply declaring MAYDAY and landing safely does not by itself trigger a mandatory written report — but if the Minister requests one, you must comply. Accidents (injury or damage) are separately reportable to the TSB regardless.
+So if following a rule would make the emergency worse, you may break that rule — but only as far as you need to. And you're still the pilot-in-command, responsible for the decisions you make.
+
+The TC AIM asks pilots to tell ATC about any deviation from an IFR altitude or route made because of an emergency, as soon as practicable, so that ATC can keep other traffic clear.
+
+Source: CAR 602.01.3; TC AIM RAC 6.3.1.
+
+---
+
+### After the Emergency — Reporting to the TSB
+
+The Transportation Safety Board of Canada, the TSB, investigates aviation occurrences. The owner, operator, pilot-in-command, any crew member and anyone providing air traffic services who has direct knowledge of a reportable occurrence must report it to the TSB.
+
+**Accidents.** An accident is reportable when, as a result of the operation of the aircraft:
+- A person is killed or sustains a serious injury;
+- The aircraft sustains structural failure or damage that adversely affects its structural strength, performance or flight characteristics and would normally require major repair or replacement of the affected component — but not damage limited to the engine, its cowlings or accessories, or to propellers, wing tips, antennae, tires, brakes, fairings, or small dents or puncture holes in the skin; or
+- The aircraft is missing or inaccessible.
+
+**Mandatory incidents.** A list of incidents — such as an engine failure, smoke or fire on board, a collision or risk of collision, or a crew member declaring an emergency that needs priority handling — must be reported, but only for aircraft with a maximum certificated take-off weight over 2,250 kg, or aircraft operated under an air operator certificate. For a typical light training aircraft, a declared emergency that ends safely without an accident isn't a mandatory TSB report.
+
+**How fast.** The person reporting must send the TSB all the required information available at the time as soon as possible and by the quickest means available, and the rest as soon as it becomes available, within 30 days after the occurrence.
+
+Anything else that points to a safety deficiency may be reported to the TSB in writing, and the confidential SECURITAS program is there for unsafe acts or conditions that wouldn't otherwise be reported.
+
+Source: TC AIM GEN 3.2, 3.3, 3.5.
 
 ---
 
 ### ELTs — Emergency Locator Transmitters
 
-Most Canadian-registered aircraft are required to carry an ELT (Emergency Locator Transmitter) under CARs 605.38. The ELT broadcasts on 406 MHz (digital, detected by satellite) and on 121.5 MHz (for direction-finding). When the ELT activates, it transmits the aircraft's registration data to the Cospas-Sarsat satellite system, allowing Search and Rescue to locate the aircraft.
+**The requirement.** CAR 605.38 says no person shall operate an aircraft unless it's equipped with one or more ELTs that transmit simultaneously on **406 MHz and 121.5 MHz**. The 406 MHz signal is picked up by the Cospas-Sarsat satellite system; 121.5 MHz is used for homing.
 
-**Exam note:** ELTs transmit on **406 MHz** for satellite detection and **121.5 MHz** as the homing signal. The satellite system is Cospas-Sarsat. Source: CARs 605.38, AIM SAR.
+**Exemptions.** Some aircraft may fly without an ELT, including gliders, balloons, airships, ultra-light aeroplanes and gyroplanes; aircraft of a flight training unit, engaged in flight training within 25 NM of the departure aerodrome; and aircraft on a flight test (605.38(3)).
+
+**Registration.** A 406 MHz ELT must be registered with the Canadian Beacon Registry, or the appropriate authority of the country coded in the beacon (605.38(4)).
+
+**Unserviceable ELT.** Under CAR 605.39, if no minimum equipment list applies, you may fly without a serviceable ELT if you repair or remove it at the first aerodrome where that can be done, send it for maintenance, and put a placard in the cockpit saying the ELT has been removed and on what date. For a private aircraft, a serviceable ELT must be back in within 30 days.
+
+**Testing and false alarms.** CAR 605.40 says an ELT may only be activated in an emergency, except for a test. For a 121.5 MHz ELT, or one that transmits on both 406 and 121.5, the test lasts no more than five seconds, during the first five minutes of any hour UTC, following the manufacturer's instructions. If your ELT goes off by accident in flight, inform the nearest air traffic services unit or community aerodrome radio station as soon as feasible, and turn the ELT off.
+
+Source: CAR 605.38, 605.39, 605.40; TC AIM SAR 3.0.
 
 ---
 
 ## Key Points
 
-- **MAYDAY** = distress; immediate, life-threatening danger; spoken three times
-- **PAN-PAN** = urgency; serious but not immediately life-threatening; spoken three times
-- Emergency transponder codes: 7700 (emergency), 7600 (radio failure), 7500 (hijacking)
-- Transmit emergency call on current ATC frequency first; switch to 121.5 MHz if unable to reach ATC
-- CARs 602.135 authorizes deviation from regulations in a genuine emergency
-- Post-emergency written report to the Minister is conditional on request, not automatic
-- ELTs transmit on 406 MHz (satellite) and 121.5 MHz (homing); required under CARs 605.38
+- **MAYDAY** = distress: serious and/or imminent danger, immediate assistance needed
+- **PAN PAN** = urgency: safety concern, immediate assistance not needed
+- Say the signal, preferably three times, on the frequency in use
+- Message: station, aircraft ID, nature of the problem, intentions, position/altitude/heading
+- Codes: **7700** emergency, **7600** communication failure, **7500** unlawful interference
+- **CAR 602.01.3(2):** in an emergency, the PIC may deviate from Part VI Subparts 1 to 3 to the extent necessary
+- **TSB:** accidents always; mandatory incidents for aircraft over 2,250 kg or under an AOC; report as soon as possible, complete within 30 days
+- **ELT:** 406 + 121.5 MHz (CAR 605.38); 30 days to replace (605.39); test 5 seconds max, first 5 minutes of the UTC hour (605.40)
 
 ---
 

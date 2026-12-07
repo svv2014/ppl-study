@@ -42,7 +42,7 @@
   <style>.container{padding-top:56px!important;}@media(max-width:480px){.container{padding-top:60px!important;}}</style>
 
 <h1>AL-016 — Wake Turbulence: Categories, Avoidance, Timing</h1>
-<p class="subtitle">Transport Canada · CARs 602.19 · AIM AIR 2.0 · TP 12880E Ch.12 · PPL Written Exam</p>
+<p class="subtitle">Transport Canada · TC AIM AIR 2.9 · TC AIM RAC 4.1.1, 3.15.3.3 · TP 12880E · PPL Written Exam</p>
 
 <!-- Vortex behaviour diagram -->
 <div class="vortex-diagram">
@@ -83,7 +83,7 @@
     <ellipse cx="590" cy="115" rx="22" ry="22" fill="none" stroke="#f0c040" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.7"/>
     <text x="563" y="150" fill="#f0c040" font-size="10" font-family="sans-serif">Drifted downwind</text>
     <!-- Labels: sink rate -->
-    <text x="230" y="135" fill="#7a9ab5" font-size="10" font-family="sans-serif">~300–500 ft/min sink</text>
+    <text x="230" y="135" fill="#7a9ab5" font-size="10" font-family="sans-serif">~400–500 ft/min sink (large heavy aircraft)</text>
     <!-- Arrow defs -->
     <defs>
       <marker id="arrowRed" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
@@ -97,30 +97,35 @@
 </div>
 
 <!-- Weight categories -->
-<div class="section-label">Aircraft Weight Categories — ICAO / Transport Canada</div>
+<div class="section-label">Wake Turbulence Categories (TC AIM RAC 3.15.3.3, RAC 4.1.1)</div>
 <table>
   <thead>
     <tr>
       <th>Category</th>
-      <th>Maximum Certificated Take-off Weight</th>
+      <th>Maximum Certificated Take-off Mass</th>
       <th>Vortex Strength</th>
     </tr>
   </thead>
   <tbody>
     <tr>
+      <td class="cat-heavy">Super Heavy</td>
+      <td>Currently only the Airbus A380</td>
+      <td class="cat-heavy">Light aircraft behind it: 8 NM radar separation</td>
+    </tr>
+    <tr>
       <td class="cat-heavy">Heavy</td>
-      <td>Greater than 136,000 kg (300,000 lb)</td>
-      <td class="cat-heavy">Strongest — can roll a light aircraft</td>
+      <td>136,000 kg (300,000 lb) or more</td>
+      <td class="cat-heavy">Light aircraft behind it: 6 NM radar separation</td>
     </tr>
     <tr>
       <td class="cat-medium">Medium</td>
-      <td>7,000 kg – 136,000 kg</td>
-      <td class="cat-medium">Moderate — dangerous to light aircraft</td>
+      <td>More than 7,000 kg, less than 136,000 kg</td>
+      <td class="cat-medium">Light aircraft behind it: 4 NM radar separation</td>
     </tr>
     <tr>
       <td class="cat-light">Light</td>
-      <td>Less than 7,000 kg</td>
-      <td class="cat-light">Weakest</td>
+      <td>7,000 kg (15,500 lb) or less — e.g. C150, C172, C182</td>
+      <td class="cat-light">—</td>
     </tr>
   </tbody>
 </table>
@@ -130,28 +135,28 @@
 <div class="facts-grid">
   <div class="fact-card">
     <div class="fact-title">Vortex Sink Rate</div>
-    <div class="fact-value">300–500</div>
-    <div class="fact-unit">feet per minute — sink below flight path</div>
+    <div class="fact-value">400–500</div>
+    <div class="fact-unit">ft/min behind a large heavy aircraft — but less than 1,000 ft in total in 2 min (AIR 2.9.1)</div>
   </div>
   <div class="fact-card">
-    <div class="fact-title">Time Sep. — Approach / Depart</div>
+    <div class="fact-title">ATC Departure Interval (no radar)</div>
     <div class="fact-value">2 min</div>
-    <div class="fact-unit">light aircraft behind heavy, same runway (AIM AIR 2.0)</div>
+    <div class="fact-unit">taking off behind a known heavy from the same runway threshold, or a parallel runway &lt; 2,500 ft away (RAC 4.1.1)</div>
   </div>
   <div class="fact-card">
-    <div class="fact-title">Time Sep. — Same-Spot Landing</div>
+    <div class="fact-title">ATC Intersection Departure</div>
     <div class="fact-value">3 min</div>
-    <div class="fact-unit">touch-and-go / stop-and-go behind heavy at same touchdown point</div>
+    <div class="fact-unit">behind a heavy, or light behind a medium, starting from an intersection or further down the runway (RAC 4.1.1)</div>
   </div>
   <div class="fact-card">
     <div class="fact-title">Crosswind Hazard</div>
-    <div class="fact-value">Upwind</div>
-    <div class="fact-unit">vortex held near centreline; downwind one drifts away</div>
+    <div class="fact-value">3–7 kt</div>
+    <div class="fact-unit">light crosswind can hold the upwind vortex in the touchdown zone (AIR 2.9.1)</div>
   </div>
   <div class="fact-card">
     <div class="fact-title">Strongest Vortices</div>
-    <div class="fact-value">Slow, Heavy</div>
-    <div class="fact-unit">heavy aircraft at low speed (clean config, high angle of attack)</div>
+    <div class="fact-value">Heavy, Clean, Slow</div>
+    <div class="fact-unit">heavy weight, clean configuration, slow speed (AIR 2.9)</div>
   </div>
 </div>
 
@@ -160,29 +165,29 @@
 <div class="avoid-list">
   <div class="avoid-item">
     <span class="avoid-icon" aria-hidden="true">▶</span>
-    <span class="avoid-text"><strong>Landing behind heavy:</strong> Stay above the heavy's glide path and land beyond its touchdown point. Wait at least 2 minutes if same runway. For touch-and-go or stop-and-go at the same touchdown point, wait at least <strong>3 minutes</strong>.</span>
+    <span class="avoid-text"><strong>Landing behind a large aircraft:</strong> Stay at or above its final approach path, note its touchdown point, and land beyond it if safe (AIR 2.9.2).</span>
   </div>
   <div class="avoid-item">
     <span class="avoid-icon" aria-hidden="true">▶</span>
-    <span class="avoid-text"><strong>Departing behind heavy:</strong> Rotate before the heavy's rotation point and turn to avoid its flight path. Vortices begin at rotation.</span>
+    <span class="avoid-text"><strong>Taking off behind a departing large aircraft:</strong> Become airborne before its rotation point and stay above its departure path, or request a turn to avoid it. After a large aircraft has landed: become airborne after its touchdown point (AIR 2.9.2).</span>
   </div>
   <div class="avoid-item">
     <span class="avoid-icon" aria-hidden="true">▶</span>
-    <span class="avoid-text"><strong>Crossing traffic:</strong> Fly above the flight path of the preceding aircraft, not below it, as vortices sink.</span>
+    <span class="avoid-text"><strong>En route:</strong> Avoid flight below and behind a large aircraft; take care whenever behind and less than 1,000 ft below one. Adjust laterally, preferably upwind (AIR 2.9.2, RAC 4.1.1).</span>
   </div>
   <div class="avoid-item">
     <span class="avoid-icon" aria-hidden="true">▶</span>
-    <span class="avoid-text"><strong>Crosswind caution:</strong> A light crosswind can hold the upwind vortex near the centreline. Allow extra separation in calm or light wind conditions.</span>
+    <span class="avoid-text"><strong>Calm or light wind:</strong> Vortices can stay in the touchdown area, drift from a nearby runway, or sink into the circuit. Be most alert then (AIR 2.9.1).</span>
   </div>
 </div>
 
 <!-- Hook -->
 <div class="hook-box">
   <h2>Memory Hook</h2>
-  <div class="hook-row"><span class="hook-badge">SINK</span><span class="hook-text">Vortices always <strong>sink and drift downwind</strong> — fly above and upwind of a preceding heavy aircraft.</span></div>
-  <div class="hook-row"><span class="hook-badge">2 MIN</span><span class="hook-text">Light behind heavy, same runway = <strong>2 minutes</strong> minimum wait after the heavy departs or lands.</span></div>
-  <div class="hook-row"><span class="hook-badge">3 MIN</span><span class="hook-text">Same-spot landing (touch-and-go / stop-and-go) behind heavy = <strong>3 minutes</strong> minimum.</span></div>
-  <div class="hook-row"><span class="hook-badge">ROTATION</span><span class="hook-text">Vortices start at <strong>rotation</strong> on departure, at <strong>touchdown</strong> on landing. The zone in between is clear.</span></div>
+  <div class="hook-row"><span class="hook-badge">SINK</span><span class="hook-text">Vortices <strong>sink and drift with the wind</strong> — fly at or above a heavy aircraft's path, never below it.</span></div>
+  <div class="hook-row"><span class="hook-badge">2 MIN</span><span class="hook-text">ATC, no radar: <strong>2 minutes</strong> taking off behind a heavy from the same threshold.</span></div>
+  <div class="hook-row"><span class="hook-badge">3 MIN</span><span class="hook-text">ATC, no radar: <strong>3 minutes</strong> from an intersection or further down the runway.</span></div>
+  <div class="hook-row"><span class="hook-badge">ROTATION</span><span class="hook-text">Vortices start at <strong>rotation</strong> and end at <strong>touchdown</strong>. Get airborne before their rotation point; land beyond their touchdown point.</span></div>
 </div>
 
 </body>

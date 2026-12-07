@@ -10,54 +10,55 @@ audio: https://media.suprun.workers.dev/ppl/lessons/air-law/010-notams.m4a
 visual: null
 sources:
   - TP 12880E
-  - CAR 602.72
-  - AIM RAC 2.0
+  - CAR 602.71
+  - TC AIM MAP 3.0
+  - TC AIM RAC 1.1
 questions:
   - id: q1
-    prompt: "What is the difference between a Class I and a Class II NOTAM in Canada?"
+    prompt: "In what format are Canadian NOTAMs (other than runway surface condition reports) published?"
     choices:
-      A: "Class I NOTAMs cover aerodromes; Class II NOTAMs cover airways and en-route airspace"
-      B: "Class I NOTAMs are of immediate operational significance and distributed directly to pilots in real time; Class II NOTAMs are non-immediate and published in the Canada Flight Supplement"
-      C: "Class I NOTAMs are issued by Transport Canada; Class II NOTAMs are issued by NAV CANADA"
-      D: "Class I NOTAMs are valid for up to 24 hours; Class II NOTAMs are valid for up to 7 days"
+      A: "A Canadian-only plain-language format with no coded line"
+      B: "The internationally recognized ICAO format, with numbered items such as Q), A), B), C) and E)"
+      C: "Two classes: Class I for urgent items and Class II for items published in the CFS"
+      D: "The US domestic format, divided into (D), (L) and FDC NOTAMs"
     answer: B
-    explanation: "Canada divides NOTAMs into two classes based on urgency. Class I NOTAMs have immediate operational significance — they involve conditions that affect flight safety right now — and are distributed directly to affected pilots and ATS units in real time through telecommunications. Class II NOTAMs are non-immediate in nature and are published in the Canada Flight Supplement (CFS) and the Notice to Airmen (NOF) publication. Both classes must be checked during preflight. Source: AIM RAC 2.0, TP 12880E."
+    explanation: "TC AIM MAP 3.2 states that all Canadian NOTAMs, with the exception of the runway surface condition NOTAM, are presented in the internationally recognized ICAO format prescribed by ICAO Annex 15. That format is built from items: Q) coded line, A) location, B) start, C) end, D) schedule, E) text. (D), (L) and FDC NOTAMs are US FAA terms. Source: TC AIM MAP 3.2."
   - id: q2
-    prompt: "A NOTAM indicates a VOR is unserviceable. Which Q-code subject area does this fall under?"
+    prompt: "A NOTAM header reads: F0344/26 NOTAMR F0213/26. What does this tell you?"
     choices:
-      A: "OB — Obstacle"
-      B: "AF — Aerodrome lighting"
-      C: "NV — Navaid unserviceable"
-      D: "AG — Aerodrome ground movement"
+      A: "NOTAM F0344/26 is a new NOTAM; F0213/26 is its expiry date"
+      B: "NOTAM F0344/26 cancels F0213/26 and replaces nothing"
+      C: "NOTAM F0344/26 replaces the earlier NOTAM F0213/26"
+      D: "NOTAM F0213/26 replaces the newer NOTAM F0344/26"
     answer: C
-    explanation: "NOTAM Q-codes use a two-letter subject identifier to categorize the affected facility or service. The prefix 'N' represents navigation-related subjects, and 'NV' specifically denotes a navaid (VOR, NDB, DME, etc.) that is unserviceable or degraded. 'OB' is used for obstacle-related NOTAMs, 'AF' covers aerodrome lighting, and 'AG' covers aerodrome ground movement areas. Understanding Q-code subjects helps pilots quickly filter NOTAMs for items relevant to their flight. Source: AIM RAC 2.0."
+    explanation: "The NOTAM number is the series letter, four digits, a stroke and the year — F0344/26 is the 344th NOTAM in series F in 2026. The type follows: NOTAMN is new, NOTAMR is a replacing NOTAM, NOTAMC is a cancelling NOTAM. A NOTAMR names the NOTAM it replaces, so F0344/26 replaces F0213/26. Source: TC AIM MAP 3.2.3.1, MAP 3.3."
   - id: q3
-    prompt: "Where can a pilot access current NOTAMs during preflight planning (list two methods)?"
+    prompt: "How can a pilot reach a NAV CANADA flight information centre (FIC) by phone for a pre-flight briefing, including NOTAMs, from anywhere in Canada?"
     choices:
-      A: "Only through a licensed dispatcher and the tower frequency"
-      B: "NAV CANADA NOTAMplus (notamplus.navcanada.ca) and 1-800-WX-BRIEF (NAV CANADA flight information service)"
-      C: "Transport Canada website and the airport manager's office"
-      D: "Environment Canada weather briefing and the en-route control centre"
+      A: "Call 1-800-WX-BRIEF"
+      B: "Call 1-866-WXBRIEF (1-866-992-7433)"
+      C: "Call the nearest control tower on 121.5 MHz"
+      D: "Call Transport Canada's regional office"
     answer: B
-    explanation: "NAV CANADA provides two primary access methods for NOTAMs during preflight: (1) NOTAMplus at notamplus.navcanada.ca — the online self-briefing portal where pilots can query NOTAMs by aerodrome, FIR, and time period; and (2) 1-800-WX-BRIEF — the NAV CANADA toll-free telephone flight information service staffed by Flight Service Specialists who provide NOTAMs as part of a standard weather briefing. The Canada Flight Supplement (CFS) contains Class II NOTAMs in published form. Source: AIM RAC 2.0, TP 12880E."
+    explanation: "TC AIM RAC 1.1 gives the toll-free number 1-866-WXBRIEF (1-866-992-7433). The call is routed to the FIC serving the area the call comes from. 1-800-WX-BRIEF is the US number, and 121.5 MHz is an emergency frequency, not a briefing line. Source: TC AIM RAC 1.1."
   - id: q4
-    prompt: "Decode this abbreviated NOTAM: !YYZ A0093/26 NOTAMN — YYZ RWY 05/23 CLSD 0604210600 TIL 0604211400 — what does it say?"
+    prompt: "Decode this NOTAM: A0093/26 NOTAMN ... A) CYYZ B) 2604210600 C) 2604211400 E) RWY 05/23 CLSD. What does it say?"
     choices:
-      A: "Toronto Pearson (YYZ) runway 05/23 is closed from 06 April 2026 at 0600 UTC until 06 April 2026 at 1400 UTC"
-      B: "Toronto Pearson (YYZ) runway 05/23 is closed from April 21 at 0600 local until April 21 at 1400 local"
-      C: "Toronto Pearson (YYZ) taxiway 05/23 is closed from 06 April 2026 at 0600 UTC until 06 April 2026 at 1400 UTC"
-      D: "Toronto Pearson (YYZ) runway 05/23 is closed for 93 minutes starting 26 April 2026"
+      A: "Toronto Pearson runway 05/23 is closed on 21 April 2026 from 0600 UTC until 1400 UTC"
+      B: "Toronto Pearson runway 05/23 is closed on 21 April 2026 from 0600 until 1400 local time"
+      C: "Toronto Pearson runway 05/23 is closed from 26 April 2026 at 0421 UTC for 93 minutes"
+      D: "Toronto Pearson taxiway 05/23 is closed on 26 April 2026 from 0600 UTC until 1400 UTC"
     answer: A
-    explanation: "Breaking down the NOTAM: '!YYZ' is the issuing office (Toronto area FIR); 'A0093/26' is the NOTAM number (sequential number 93, year 2026); 'NOTAMN' means this is a new NOTAM (not a replacement or cancellation); 'YYZ' is the affected aerodrome (Toronto Pearson); 'RWY 05/23 CLSD' means runway 05/23 is closed; '0604210600' is the effective time in format YYMMDDHHMM — year 26, month 04, day 21, time 0600 UTC; 'TIL 0604211400' means until the same date at 1400 UTC. The runway is closed for 8 hours on 21 April 2026. All NOTAM times are UTC. Source: AIM RAC 2.0."
+    explanation: "Items B) and C) are always a 10-digit group in the format YYMMDDHHMM, and all NOTAM dates and times are UTC. 2604210600 is year 26, month 04, day 21, 0600 UTC; 2604211400 is the same day at 1400 UTC. A) CYYZ is the aerodrome and E) RWY 05/23 CLSD is the plain-language text: runway 05/23 closed. A0093/26 is just the NOTAM number. Source: TC AIM MAP 3.2.3.4."
   - id: q5
-    prompt: "Under which CAR section is a pilot required to obtain and use current aeronautical information before flight?"
+    prompt: "Which CAR requires the pilot-in-command, before commencing a flight, to be familiar with the available information that is appropriate to the intended flight (which includes NOTAMs)?"
     choices:
-      A: "CAR 602.68 — Fuel requirements"
-      B: "CAR 602.72 — Preflight information"
-      C: "CAR 602.73 — VFR flight plan requirements"
-      D: "CAR 801.03 — Aviation document booklet"
-    answer: B
-    explanation: "CAR 602.72 is the preflight information regulation. It requires the pilot-in-command to obtain and use all available aeronautical information pertinent to the intended flight before departure. This includes NOTAMs, weather reports and forecasts, fuel requirements, and any other information necessary for the safe conduct of the flight. Failure to check NOTAMs before departure — and then encountering a closed runway, unserviceable navaid, or restricted airspace that was NOTAMed — is a regulatory violation under this section. Source: CAR 602.72."
+      A: "CAR 602.71"
+      B: "CAR 602.73"
+      C: "CAR 602.88"
+      D: "CAR 605.95"
+    answer: A
+    explanation: "CAR 602.71: 'The pilot-in-command of an aircraft shall, before commencing a flight, be familiar with the available information that is appropriate to the intended flight.' CAR 602.72 adds the same duty for weather information. 602.73 covers filing a flight plan or flight itinerary, 602.88 covers fuel, and 605.95 requires the journey log to be on board. Source: CAR 602.71, CAR 602.72."
 ---
 
 # Lesson AL-010: NOTAMs
@@ -65,255 +66,154 @@ questions:
 **Section:** Air Law  
 **Lesson number:** 010  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E, CAR 602.72, AIM RAC 2.0
+**Source:** TP 12880E, CAR 602.71, CAR 602.72, TC AIM MAP 3.0, TC AIM RAC 1.1
 
 ---
 
 ## Narration Script
 
-Welcome to Lesson AL-010. This lesson covers NOTAMs — Notices to Airmen — what they are, how Canada's system is organized, how to read them, where to find them before flight, and what the regulations require you to do with them. NOTAMs appear on every Transport Canada written exam and are a daily part of real-world flight planning.
+Welcome to Lesson AL-010. This lesson covers NOTAMs — what they are, how Canadian NOTAMs are laid out, how to read one, where to get them before flight, and what the regulations require you to do with them. NOTAMs show up on the written exam and in every real flight you'll plan.
 
 ---
 
 **What Is a NOTAM?**
 
-A NOTAM — Notice to Airmen — is a notice distributed by telecommunication that contains information essential to flight safety concerning the establishment, condition, or change in any aeronautical facility, service, procedure, or hazard.
+The TC AIM defines a NOTAM as a notice that contains information concerning the establishment or condition of, or any changes in, any aeronautical facility, service, procedure or hazard, the timely knowledge of which is essential to people involved in flight operations.
 
-In plain language: a NOTAM tells you about something in the aviation system that has changed or is temporarily different from what appears on charts or in standard publications. Examples include:
+A NOTAM is issued when the information is temporary and of short duration, or when an operationally significant permanent change, or a long temporary change, is made at short notice.
 
-- A runway is closed for maintenance
-- A VOR is unserviceable
-- A parachute drop zone is active
-- New construction cranes create an obstacle near an aerodrome
-- A navigational aid is operating with reduced power
-- Airspace is temporarily restricted for a special event
+In plain language: a NOTAM tells you that something in the aviation system is different from what the charts and the Canada Flight Supplement say. Examples include:
 
-NOTAMs fill the gap between permanent publications (charts, AIP, CFS) and real-time conditions. They are time-sensitive: most NOTAMs have a defined effective period (start and end time, both in UTC).
+- A runway or taxiway is closed
+- A VOR or other navaid is out of service
+- A new crane or tower is near an aerodrome
+- An area of airspace has been restricted for a period of time
+- A parachute or other activity is taking place
 
-Source: AIM RAC 2.0.
-
----
-
-**Canada's Two NOTAM Classes**
-
-Canada classifies NOTAMs into two categories based on urgency and distribution method:
-
-**Class I NOTAM**
-
-- Contains information of **immediate operational significance**
-- Distributed **directly to affected pilots and ATS units** via telecommunications in real time
-- Issued by the appropriate ATS authority (NAV CANADA) and transmitted immediately
-- Examples: runway unexpectedly closed due to an accident, ILS suddenly unserviceable, unexpected airspace restriction effective immediately
-- You receive Class I NOTAMs through a flight service specialist briefing, the NOTAMplus system, or a radio broadcast from an FSS
-
-**Class II NOTAM**
-
-- Contains information that is **not of immediate operational significance** but still important for flight planning
-- Published in the **Canada Flight Supplement (CFS)** and the **Notice to Airmen (NOF)** publication
-- Issued on a scheduled publication cycle
-- Examples: planned construction activity starting in three weeks, a published instrument approach procedure being amended, a frequency change at a remote aerodrome
-- You review Class II NOTAMs when checking the current CFS edition or NOF publication
-
-Both classes are mandatory to review before flight under CAR 602.72. Class I NOTAMs are more urgent; Class II NOTAMs are planned in advance.
-
-Source: AIM RAC 2.0, TP 12880E.
+Source: TC AIM MAP 3.1.
 
 ---
 
-**NOTAM Format — Field by Field**
+**The Canadian NOTAM Format**
 
-A standard NOTAM follows a structured format. Here is the anatomy of a typical Class I NOTAM:
+All Canadian NOTAMs, except the runway surface condition NOTAM, use the international ICAO format. The format is made up of numbered "items", and each item has a job.
+
+Here is a sample:
 
 ```
-!YYZ A0093/26 NOTAMN
-Q) CZYZ/QMRLC/IV/NBO/A/000/999/4338N07936W005
+A0093/26 NOTAMN
+Q) CZYZ/QMRLC/IV/NBO/A/000/999/4341N07938W005
 A) CYYZ
 B) 2604210600
 C) 2604211400
 E) RWY 05/23 CLSD
 ```
 
-Breaking down each line:
+**NOTAM number and type: `A0093/26 NOTAMN`**
 
-**Header line: `!YYZ A0093/26 NOTAMN`**
+- The number starts with the series letter, then four digits, a stroke, and the year. A0093/26 is NOTAM number 93 in series A, issued in 2026.
+- Canada uses 18 series letters, assigned by NOTAM region, dissemination category and subject.
+- The type is one of three:
+  - **NOTAMN** — a new NOTAM
+  - **NOTAMR** — a replacing NOTAM, which names the NOTAM it replaces
+  - **NOTAMC** — a cancelling NOTAM, which names the NOTAM it cancels
 
-- `!YYZ` — issuing office (Toronto FIR / NOTAM Office)
-- `A0093/26` — NOTAM number: sequential number 0093 in year 2026
-- `NOTAMN` — NOTAM type: **N** = New, **R** = Replacement (supersedes a previous NOTAM), **C** = Cancellation
+Replacements and cancellations always stay in the same series.
 
-**Q) line — The Q-Code line**
+**Item Q) — the coded line**
 
-The Q-line is the machine-readable summary. It contains five slash-delimited fields:
+Item Q) is mandatory, but it is meant mainly for computer filtering and tailored briefings. It contains, in order: the flight information region, the NOTAM code (which always starts with Q), the type of traffic affected (I for IFR, V for VFR, IV for both), the briefing purpose, the scope (aerodrome, en route, or navigation warning), the lower and upper limits as flight levels, and the position and radius of the area of influence in nautical miles.
 
-`Q) FIR/QCODE/TRAFFIC/PURPOSE/SCOPE/LOWER/UPPER/CENTRE-RADIUS`
+You do not need to decode every Q-code subject for the exam. The plain-language text in item E) tells you what you need to know.
 
-- **FIR**: Flight Information Region affected (e.g., CZYZ = Toronto FIR)
-- **Q-code**: Two-letter subject identifier (see below)
-- **Traffic**: I = IFR, V = VFR, IV = both
-- **Purpose**: N = immediate safety, B = pre-flight briefing, O = ops, M = miscellaneous
-- **Scope**: A = aerodrome, E = en-route, W = warning, K = checklist
-- **Lower/Upper**: Flight levels affected (000/999 = all altitudes)
-- **Centre-Radius**: Latitude/longitude of the NOTAM centre and radius in NM
+**Item A)** — the location: a four-letter aerodrome indicator, or one or more FIRs.
 
-**A) line** — Location (ICAO identifier of the affected aerodrome or navaid)
+**Item B)** — the start date and time, always ten digits in the form YYMMDDHHMM.
 
-**B) line** — Effective FROM date-time in `YYMMDDHHMM` format (UTC)
+**Item C)** — the end date and time. It can be:
 
-**C) line** — Effective TO (PERM = permanent; ESTM = estimated)
+- a fixed date and time, after which the NOTAM simply expires;
+- a date and time followed by EST — meaning estimated. The NOTAM stays in force until someone replaces or cancels it;
+- PERM — a permanent change.
 
-**D) line** — Schedule (optional — used when the NOTAM is not continuous within the B–C window; e.g., active only during daytime hours)
+**Item D)** — an optional schedule, used when the NOTAM is active during more than one period inside the B) to C) window. For example, "DAILY 1700-2230".
 
-**E) line** — Plain language text describing the NOTAM content
+**Item E)** — the NOTAM text, in plain language and standard abbreviations. This is what you read.
 
-The E) line is what pilots read for operational meaning. The Q-line allows automated filtering.
+**Items F) and G)** — lower and upper limits, required when the NOTAM is a navigation warning, such as airspace activity.
 
-Source: AIM RAC 2.0.
+One rule to remember above all: **all NOTAM dates and times are in UTC.**
 
----
-
-**Q-Code Subject Fields — Common Examples**
-
-The Q-code second character pair identifies the subject. Key ones to know for the exam:
-
-| Q-Code | Meaning |
-|--------|---------|
-| NV | Navaid — unserviceable (VOR, NDB, DME, ILS) |
-| OB | Obstacle — new or elevated obstruction |
-| AF | Aerodrome — lighting (approach lights, PAPI, VASIS) |
-| AG | Aerodrome — ground movement (taxiways, aprons, runways) |
-| MR | Runway — closed or restricted |
-| LT | Air traffic services — tower closed/hours changed |
-| XX | Plain language / catch-all (no specific code applies) |
-
-Knowing NV, OB, AF, and AG is particularly useful. An NV NOTAM before a flight tells you a navaid you were counting on may not be available. An OB NOTAM alerts you to new obstacles near the aerodrome that may not appear on your chart.
-
-Source: AIM RAC 2.0.
+Source: TC AIM MAP 3.2 and MAP 3.3.
 
 ---
 
-**How to Access NOTAMs Before Flight**
+**Runway Surface Condition NOTAMs**
 
-There are three primary methods for accessing current NOTAMs in Canada:
+In winter you'll see a special kind of NOTAM: the runway surface condition NOTAM, or RSC NOTAM. It reports what's on the runway — for example, a percentage of dry snow or compacted snow and its depth — for the full runway length or by thirds. It can also include the Canadian Runway Friction Index, CRFI.
 
-**1. NAV CANADA NOTAMplus (notamplus.navcanada.ca)**
+Canada does not use the SNOWTAM. Runway surface conditions are reported in the RSC NOTAM instead.
 
-The online self-briefing portal. Pilots can:
-- Query NOTAMs by aerodrome ICAO code, FIR, or geographic area
-- Filter by time period and NOTAM type
-- Create a route briefing showing all NOTAMs along a planned route
-
-NOTAMplus is the most complete and current source. It is updated continuously as new NOTAMs are issued.
-
-**2. 1-800-WX-BRIEF — NAV CANADA Flight Information Service**
-
-The toll-free telephone service staffed by Flight Service Specialists (FSS). A standard weather briefing from an FSS includes a NOTAM briefing for your route and destination. You can request:
-- All NOTAMs for specific aerodromes
-- Route NOTAMs along your planned track
-- FIR-wide active NOTAMs
-
-The FSS specialist integrates NOTAMs with weather, pilot reports, and other flight information. This is useful when you want a single integrated briefing from a knowledgeable specialist.
-
-**3. Canada Flight Supplement (CFS) / CFPS**
-
-The CFS contains Class II NOTAMs and permanent notices. It is published on a regular cycle (every 56 days). Class II NOTAMs with planned effective dates appear here. The CFS is not real-time — always supplement CFS review with NOTAMplus or an FSS briefing to catch Class I NOTAMs.
-
-Source: AIM RAC 2.0, TP 12880E.
+Source: TC AIM MAP 3.8.
 
 ---
 
-**CAR 602.72 — The Preflight Obligation**
+**Worked Decode**
 
-**CAR 602.72** is the regulatory foundation for NOTAM checking. It states:
+Let's decode the sample NOTAM above.
 
-> *No pilot-in-command shall commence a flight unless the pilot-in-command has obtained and has available all available aeronautical information that is pertinent to the intended flight.*
+| Item | Value | Meaning |
+|------|-------|---------|
+| Number | A0093/26 | NOTAM 93 in series A, 2026 |
+| Type | NOTAMN | New NOTAM |
+| A) | CYYZ | Toronto Pearson International Airport |
+| B) | 2604210600 | 21 April 2026, 0600 UTC |
+| C) | 2604211400 | 21 April 2026, 1400 UTC |
+| E) | RWY 05/23 CLSD | Runway 05/23 is closed |
 
-This means before every flight you must:
-
-1. Check and understand NOTAMs relevant to your departure aerodrome, route, destination, and any alternates
-2. Obtain weather reports and forecasts
-3. Verify fuel requirements
-4. Review any other information affecting the safety of the flight
-
-Failing to check NOTAMs before departure is a violation of CAR 602.72. If you operate in a closed runway or deactivated restricted area that was NOTAMed and you didn't check, you have broken this regulation regardless of whether an incident occurs.
-
-The obligation applies to every flight, not just IFR or cross-country flights. A local training flight is subject to CAR 602.72 just as much as a long cross-country.
-
-Source: CAR 602.72.
+**Operational meaning:** Runway 05/23 at Toronto Pearson is closed from 0600 to 1400 UTC on 21 April 2026. That's an eight-hour window. If you're planning to use CYYZ during that time, plan for a different runway. And remember — those times are UTC, not local.
 
 ---
 
-**Special NOTAM Series: SNOWTAM and ASHTAM**
+**Where to Get NOTAMs**
 
-Beyond standard NOTAMs, Canada uses two specialized series for specific hazard categories:
+You get NOTAMs as part of your pre-flight briefing from NAV CANADA.
 
-**SNOWTAM**
+**NAV CANADA's online flight planning service** lets you pull NOTAMs for your departure, route, destination and alternates along with the weather.
 
-A SNOWTAM is a special series NOTAM reporting the current condition of movement areas (runways, taxiways, aprons) affected by snow, ice, slush, or standing water. SNOWTAMs are issued by aerodrome operators and distributed via the NOTAM system.
+**A flight information centre (FIC) by phone.** From anywhere in Canada you can call toll-free at 1-866-WXBRIEF (1-866-992-7433). The call is routed to the FIC serving your area, and a flight service specialist will brief you on weather and NOTAMs together. For bilingual service in Quebec, the number is 1-866-GOMÉTÉO.
 
-Key information in a SNOWTAM includes:
-- Which runway(s) are affected
-- Type of contamination (snow, ice, compacted snow, slush, water)
-- Depth of contamination
-- Braking action (good / medium / poor / nil)
-- Runway condition code (RCC) — a standardized numeric code (0–6)
+The Canada Flight Supplement is not a NOTAM source. It holds the permanent aerodrome and facility information that NOTAMs then amend. Always check NOTAMs on top of the CFS.
 
-SNOWTAMs are critical for winter operations. Braking action affects accelerate-stop distance, crosswind limits, and landing roll. Always review the current SNOWTAM when operating at Canadian aerodromes in winter conditions.
-
-**ASHTAM**
-
-An ASHTAM is a special series NOTAM reporting volcanic ash cloud activity. It advises pilots of:
-- The location and extent of the volcanic ash cloud
-- Affected flight levels
-- Recommended avoidance routes
-
-ASHTAMs are particularly relevant for Pacific routes (Alaska, Kamchatka, Aleutian Islands) where volcanic activity can affect Canadian airspace. For most PPL-level VFR flying, ASHTAMs are rarely encountered, but you should know they exist and what they report.
-
-Source: AIM RAC 2.0.
+Source: TC AIM RAC 1.1, MAP 2.5.
 
 ---
 
-**Worked Sample NOTAM Decode**
+**The Regulation: CAR 602.71**
 
-Let us decode the following NOTAM field by field:
+**CAR 602.71** says:
 
-```
-!YYZ A0093/26 NOTAMN
-Q) CZYZ/QMRLC/IV/NBO/A/000/999/4338N07936W005
-A) CYYZ
-B) 2604210600
-C) 2604211400
-E) RWY 05/23 CLSD
-```
+> *The pilot-in-command of an aircraft shall, before commencing a flight, be familiar with the available information that is appropriate to the intended flight.*
 
-| Field | Value | Meaning |
-|-------|-------|---------|
-| `!YYZ` | Issuing office | Toronto NOTAM office |
-| `A0093/26` | NOTAM number | Number 93 of year 2026 |
-| `NOTAMN` | Type | New NOTAM (not a replacement or cancellation) |
-| `CZYZ` | FIR | Toronto FIR |
-| `QMRLC` | Q-code | MR = runway, LC = closed |
-| `IV` | Traffic | Affects both IFR and VFR traffic |
-| `NBO` | Purpose | Immediate safety, briefing, ops |
-| `A` | Scope | Aerodrome |
-| `000/999` | Altitude | All altitudes (ground to FL999) |
-| `CYYZ` | Location | Toronto Pearson International Airport |
-| `2604210600` | Effective from | 21 April 2026 at 0600 UTC |
-| `2604211400` | Effective to | 21 April 2026 at 1400 UTC |
-| `RWY 05/23 CLSD` | Plain text | Runway 05/23 is closed |
+**CAR 602.72** adds the same duty for weather: the pilot-in-command shall, before commencing a flight, be familiar with the available weather information that is appropriate to the intended flight.
 
-**Operational meaning:** Toronto Pearson runway 05/23 will be closed from 0600 to 1400 UTC on 21 April 2026 (an 8-hour window). Pilots planning to depart, arrive, or practise circuits at CYYZ during this period must plan to use an alternative runway configuration. Note that all NOTAM times are UTC — not local.
+NOTAMs are part of the "available information". So before every flight you need to know what's NOTAMed at your departure aerodrome, along your route, at your destination, and at any alternate.
+
+This applies to every flight — a short local flight just as much as a long cross-country. If you fly into a closed runway or active restricted airspace that was NOTAMed, and you didn't check, you haven't met CAR 602.71.
+
+Source: CAR 602.71, CAR 602.72.
 
 ---
 
 **Common Exam Points**
 
-- CAR 602.72 requires preflight NOTAM check for **every** flight
-- Class I = immediate, distributed in real time; Class II = non-immediate, published in CFS
-- NOTAM times are always **UTC**
-- `NOTAMN` = New, `NOTAMR` = Replacement, `NOTAMC` = Cancellation
-- Q-code NV = navaid unserviceable; OB = obstacle; AF = aerodrome lighting; AG = ground movement
-- SNOWTAM = runway surface conditions (winter); ASHTAM = volcanic ash warning
-- NOTAMplus and 1-800-WX-BRIEF are the two primary real-time access methods
+- CAR 602.71: be familiar with all available information appropriate to the flight — including NOTAMs — before every flight
+- Canadian NOTAMs use the ICAO format, made of items Q), A), B), C), D), E), F), G)
+- NOTAMN = new, NOTAMR = replacing, NOTAMC = cancelling
+- All NOTAM times are **UTC**, in the format YYMMDDHHMM
+- C) can be a fixed time, an estimated time (EST), or PERM
+- Runway conditions come in the RSC NOTAM — Canada doesn't use SNOWTAM
+- Phone briefing: 1-866-WXBRIEF
 
 ---
 
@@ -321,31 +221,18 @@ E) RWY 05/23 CLSD
 
 | Item | Detail |
 |------|--------|
-| Regulatory requirement | CAR 602.72 — obtain all available aeronautical information before flight |
-| Class I NOTAM | Immediate operational significance, distributed in real time via telecom |
-| Class II NOTAM | Non-immediate, published in CFS/NOF |
-| NOTAM time standard | Always UTC (never local time) |
+| Regulatory requirement | CAR 602.71 — be familiar with available information before flight; CAR 602.72 — weather |
+| Format | ICAO format (TC AIM MAP 3.2) |
+| NOTAM number | Series letter + 4 digits + / + year, e.g. A0093/26 |
 | New / Replace / Cancel | NOTAMN / NOTAMR / NOTAMC |
-| Q-code NV | Navaid unserviceable |
-| Q-code OB | Obstacle |
-| Q-code AF | Aerodrome lighting |
-| Q-code AG | Aerodrome ground movement |
-| SNOWTAM | Runway surface condition report |
-| ASHTAM | Volcanic ash advisory |
-| Online access | NAV CANADA NOTAMplus (notamplus.navcanada.ca) |
-| Phone access | 1-800-WX-BRIEF |
-| Published source | Canada Flight Supplement (Class II) |
-
-**NOTAM format fields:**
-- `!ICAO` — issuing office
-- `XXXXXXXX/YY` — NOTAM number / year
-- `NOTAMN/R/C` — type
-- `Q)` — Q-code line (FIR, subject code, traffic, purpose, scope, altitudes, location)
-- `A)` — affected location (ICAO)
-- `B)` — effective from (UTC, format YYMMDDHHMM)
-- `C)` — effective to (UTC, PERM, or ESTM)
-- `D)` — schedule (optional)
-- `E)` — plain language text
+| Time standard | Always UTC |
+| Item A) | Location (aerodrome or FIR) |
+| Item B) | Start, YYMMDDHHMM |
+| Item C) | End: fixed time, EST (estimated), or PERM |
+| Item D) | Schedule (optional) |
+| Item E) | Plain-language text |
+| Winter runway reports | RSC NOTAM with CRFI (not SNOWTAM) |
+| Phone briefing | 1-866-WXBRIEF (1-866-992-7433) |
 
 ---
 

@@ -39,6 +39,7 @@ const RERECORD_NOTE =
 const AUDIO_OUTDATED: string[] = [
   // Air Law: FAA rules and wrong CAR figures corrected 2026-12-06.
   'AL-001', 'AL-002', 'AL-003', 'AL-004', 'AL-005', 'AL-006', 'AL-007', 'AL-008', 'AL-009',
+  'AL-010', 'AL-011', 'AL-012', 'AL-014', 'AL-015', 'AL-016', 'AL-017', 'AL-018',
 ];
 
 export function audioWithheldNote(id: string): string | undefined {
