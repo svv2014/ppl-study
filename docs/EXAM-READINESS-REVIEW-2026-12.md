@@ -163,7 +163,7 @@ Effort: S < 1 h, M 1–3 h, L > 3 h. "Now" = done in this round.
 - All 69 PPL-A and radio lessons were corrected question by question, with their visuals
   (schema check 102/102; iPhone importer finds no content errors, its bundled JSON just needs
   a re-import).
-- **Narration withheld for 66 lessons** whose recording now contradicts the corrected text
+- **Narration withheld for 60 lessons** whose recording now contradicts the corrected text
   (AL-001…018, 10 NAV, 13 MET, 10 GK, ROC-001…009; list in `web-app/src/lib/lesson-loader.ts`).
   The lesson page says the narration is being re-recorded; playlists skip them. Still playing:
   NAV-002/004/006/009, MET-013, GK-001/005/009/013, plus the other tracks. Re-recording them
