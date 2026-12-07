@@ -10,55 +10,55 @@ audio: https://media.suprun.workers.dev/ppl/lessons/radio/003-frequencies-refere
 visual: '/visuals/roc003-frequencies-reference.html'
 sources:
   - ISED RIC-21
-  - AIM COM 4.0
-  - AIM RAC 4.5
+  - TC AIM COM 1.1–1.4.2
+  - TC AIM RAC 4.5.4–4.5.6, 5.1
   - Canada Flight Supplement (CFS)
 questions:
   - id: q1
-    prompt: "The international distress frequency for VHF aviation is:"
+    prompt: "The international aeronautical emergency frequency is:"
     choices:
       A: "126.7 MHz"
       B: "121.5 MHz"
       C: "122.8 MHz"
+      D: "123.2 MHz"
+    answer: B
+    explanation: "121.5 MHz is the aeronautical emergency frequency. If you can't establish contact on the frequency in use, repeat a distress or urgency call on 121.5 MHz. In Canada, only control towers and FSSs have 121.5 MHz, and only during their hours of operation; remote outlets (RCOs) do not. Source: ISED RIC-21 §6.3, TC AIM COM 1.4.2."
+  - id: q2
+    prompt: "Where do you find the mandatory frequency (MF) for a specific uncontrolled aerodrome?"
+    choices:
+      A: "It is always 121.5 MHz"
+      B: "It is always 126.7 MHz"
+      C: "In the Canada Flight Supplement (CFS) entry for that aerodrome"
+      D: "It is always 122.8 MHz"
+    answer: C
+    explanation: "The specific MF, and the distance and altitude within which MF procedures apply, are published in the CFS. The MF is normally the frequency of the ground station providing advisory service, so it differs from place to place. Source: TC AIM RAC 4.5.4."
+  - id: q3
+    prompt: "A VFR pilot en route in uncontrolled airspace, not using an MF or ATF, should monitor and make broadcasts on:"
+    choices:
+      A: "121.5 MHz"
+      B: "123.2 MHz"
+      C: "126.7 MHz"
+      D: "The nearest tower frequency"
+    answer: C
+    explanation: "Pilots operating VFR en route in uncontrolled airspace, or VFR on an airway, should continuously monitor 126.7 MHz and, when practicable, broadcast their identification, position, altitude and intentions on it. It is not mandatory, but pilots are encouraged to do so. Source: TC AIM RAC 5.1."
+  - id: q4
+    prompt: "At an uncontrolled aerodrome with an ATF but no UNICOM, the ATF will normally be:"
+    choices:
+      A: "121.5 MHz"
+      B: "123.2 MHz"
+      C: "126.7 MHz"
       D: "243.0 MHz"
     answer: B
-    explanation: "121.5 MHz is the international VHF distress (guard) frequency. All ATC facilities and most IFR aircraft continuously monitor it. 243.0 MHz is the UHF military guard frequency. Source: AIM COM 4.5, ISED RIC-21."
-  - id: q2
-    prompt: "At an uncontrolled aerodrome with a Mandatory Frequency (MF) area, pilots should broadcast traffic information on:"
-    choices:
-      A: "121.5 MHz"
-      B: "126.7 MHz"
-      C: "The MF frequency published in the Canada Flight Supplement"
-      D: "122.8 MHz in all cases"
-    answer: C
-    explanation: "The MF frequency for a specific aerodrome is published in the Canada Flight Supplement (CFS). It is often 122.8 MHz but may be a different assigned frequency. Pilots must use the published MF for that aerodrome, not a generic frequency. Source: AIM RAC 4.5, CFS."
-  - id: q3
-    prompt: "The en route advisory frequency used for VFR aircraft to obtain flight information in Canada is:"
-    choices:
-      A: "121.5 MHz"
-      B: "122.8 MHz"
-      C: "126.7 MHz"
-      D: "123.45 MHz"
-    answer: C
-    explanation: "126.7 MHz is the en route advisory (UNICOM / Flight Information Service) frequency used for VFR advisory services in Canada away from controlled aerodromes. Source: AIM COM 4.0, CFS."
-  - id: q4
-    prompt: "ATIS broadcasts are typically found on:"
-    choices:
-      A: "121.5 MHz"
-      B: "122.8 MHz"
-      C: "A discrete VHF frequency or a co-located VOR frequency published in the CFS"
-      D: "126.7 MHz"
-    answer: C
-    explanation: "ATIS (Automatic Terminal Information Service) is broadcast on a dedicated frequency assigned to each airport, which may be a standalone VHF frequency or co-located on a VOR frequency. The specific frequency is published in the Canada Flight Supplement for that airport. Source: AIM MET 3.0, CFS."
+    explanation: "The ATF is normally the UNICOM frequency where a UNICOM exists, or 123.2 MHz where it does not. The frequency, distance and altitude for the ATF are published in the CFS. Source: TC AIM RAC 4.5.5."
   - id: q5
-    prompt: "243.0 MHz is significant in Canadian aviation because it is:"
+    prompt: "Flight Information Centre RCOs used for flight information service en route (FISE) operate on which frequencies?"
     choices:
-      A: "The VHF frequency used by all ground stations"
-      B: "The UHF military guard/distress frequency monitored by military and SAR assets"
-      C: "The CTAF frequency for airports above 3,000 feet elevation"
-      D: "The standard UNICOM frequency for southern Ontario"
+      A: "121.5 MHz only"
+      B: "123.275, 123.375, 123.475 or 123.55 MHz"
+      C: "122.8 MHz only"
+      D: "Any frequency in the 108–118 MHz band"
     answer: B
-    explanation: "243.0 MHz is the UHF military emergency and guard frequency. It is monitored by Canadian Armed Forces aircraft and SAR assets. Most civilian light aircraft do not have UHF radios, but it is important to know as a secondary distress frequency. Source: AIM COM 4.5, ISED RIC-21."
+    explanation: "FISE RCOs use one of four frequencies: 123.275, 123.375, 123.475 or 123.55 MHz. At most of these outlets 126.7 MHz is not monitored by the FIC, which uses it only to broadcast SIGMETs and urgent PIREPs and to search for overdue aircraft. Source: TC AIM COM 1.4.1."
 ---
 
 # Lesson ROC-003: Aviation Frequency Reference
@@ -66,78 +66,67 @@ questions:
 **Section:** Radio (ROC-A)  
 **Lesson number:** 003  
 **Estimated time:** 20 minutes  
-**Source:** ISED RIC-21, AIM COM 4.0, AIM RAC 4.5, Canada Flight Supplement (CFS)
+**Source:** ISED RIC-21, TC AIM COM 1.1–1.4.2, TC AIM RAC 4.5.4–4.5.6, 5.1, Canada Flight Supplement (CFS)
 
 ---
 
 ## Narration Script
 
-Every radio frequency in aviation has a specific purpose. Dialing the wrong frequency means you either can't be heard or you're interrupting a channel you shouldn't be on. In this lesson you'll learn the key frequencies every Canadian VFR pilot must know, where to find frequencies for specific aerodromes, and how the frequency structure is organized.
+Every radio frequency in aviation has a purpose. Dialing the wrong one means you either can't be heard, or you're interrupting someone who needs the channel. In this lesson you'll learn the frequencies every Canadian VFR pilot must know, and where to find the ones that change from place to place.
+
+Aeronautical voice communication in Canada is VHF in the 118 to 137 MHz band, on 25 kHz channel spacing (TC AIM COM 1.1, 1.4).
 
 ---
 
-**Distress Frequencies**
+**121.5 MHz — The Emergency Frequency**
 
-Two frequencies are reserved for emergencies and are monitored continuously by ATC facilities and search-and-rescue assets across Canada.
+121.5 MHz is the aeronautical emergency frequency. RIC-21 says a distress or urgency call should first be made on the frequency you're already using; if you can't establish contact there, repeat it on 121.5 MHz, or on any other frequency available (RIC-21 §6.3, §7.3).
 
-**121.5 MHz — International Aeronautical Emergency Frequency (VHF Guard)**  
-This is the most important frequency in this lesson. 121.5 MHz is monitored 24 hours a day by:
-- All ATC units in Canada
-- Most commercial aircraft
-- Canadian Forces Rescue Coordination Centres
-- Emergency Locator Transmitters (ELTs) broadcast on this frequency upon activation
+Know who is actually listening. In Canada, **only control towers and flight service stations have 121.5 MHz**, and they monitor it only during their hours of operation. Remote outlets — FISE RCOs, RAAS RCOs and PALs — don't have it (TC AIM COM 1.4.2). Other pilots may be listening, and the TC AIM asks pilots to monitor 121.5 MHz when flying over sparsely settled areas, or over water more than 50 NM from shore, unless cockpit duties or equipment make that impractical.
 
-If you have an emergency and are not in contact with ATC, transmit your MAYDAY call on 121.5 MHz. You do not need to switch away from your current frequency first — you can choose whichever gives you better chance of being heard.
-
-**243.0 MHz — Military UHF Guard Frequency**  
-The UHF equivalent of 121.5 MHz. Monitored by military aircraft and SAR resources. Most light civilian aircraft do not have UHF capability, but Search and Rescue satellites and beacons that detect ELT signals also monitor this band. Know this frequency for the exam.
+ELTs also transmit on 121.5 MHz, alongside 406 MHz (CAR 605.38).
 
 ---
 
-**Advisory and UNICOM Frequencies**
+**126.7 MHz — The En Route Frequency**
 
-**122.8 MHz — Common Frequency / UNICOM**  
-At many uncontrolled aerodromes in Canada, 122.8 MHz serves as the traffic advisory frequency. Pilots make position calls to announce their intentions so other traffic can build a picture of what's happening around the aerodrome. 122.8 is widely used but is NOT the universal MF frequency — always confirm in the CFS.
+When you are VFR en route in uncontrolled airspace and not on an MF or ATF — or VFR on an airway — continuously monitor **126.7 MHz**. When practicable, broadcast your identification, position, altitude and intentions on it, so that other VFR and IFR aircraft nearby know where you are. It isn't mandatory, but it is strongly encouraged (TC AIM RAC 5.1).
 
-**126.7 MHz — En Route Advisory Frequency**  
-Away from controlled aerodromes and their assigned frequencies, pilots can call 126.7 MHz to reach a Flight Service Station (FSS) or Radio (ATC outlet) for flight information, weather updates, and position reports on long cross-country flights. Think of it as the "highway" frequency for VFR en route use.
+126.7 MHz is not a UNICOM. It's a pilot-to-pilot broadcast frequency, and flight service uses it to broadcast SIGMETs and urgent PIREPs and to call overdue aircraft (TC AIM COM 1.4.1).
 
 ---
 
-**Mandatory Frequency (MF) Areas**
+**Talking to a Flight Information Centre En Route**
 
-Some uncontrolled aerodromes in Canada are designated as Mandatory Frequency (MF) aerodromes. These have specific requirements for radio use (covered in ROC-004), but the key point here is that each MF aerodrome has an assigned frequency that is **published in the Canada Flight Supplement (CFS)**. This is usually 122.8 MHz, but not always. Never assume — look it up.
+To reach a FIC in flight for weather, PIREPs, position reports or flight plan changes, use a FISE remote communications outlet (RCO). FISE RCOs use one of four frequencies: **123.275, 123.375, 123.475 or 123.55 MHz**. At most of these outlets the FIC does not monitor 126.7 MHz (TC AIM COM 1.4.1). The RCO frequencies are in the CFS and on your charts.
+
+---
+
+**Uncontrolled Aerodromes: MF and ATF**
+
+**Mandatory Frequency (MF)** — Designated at selected uncontrolled aerodromes. Inside the MF area, aircraft must have a working two-way radio and follow the MF reporting procedures in CARs 602.97 to 602.103. The MF is normally the frequency of the ground station — an FSS, an RCO with remote advisory service, a community aerodrome radio station, or an approach UNICOM — so it varies from aerodrome to aerodrome. The frequency, distance and altitude are in the CFS (TC AIM RAC 4.5.4).
+
+**Aerodrome Traffic Frequency (ATF)** — Designated at active uncontrolled aerodromes that don't meet the MF criteria. The ATF is normally the **UNICOM frequency where one exists, or 123.2 MHz** where there is no UNICOM. Again, the details are in the CFS (TC AIM RAC 4.5.5).
 
 ---
 
 **Controlled Aerodrome Frequencies**
 
-At aerodromes with control towers, you'll encounter several distinct frequencies:
+At aerodromes with a control tower you'll meet several frequencies, all published in the CFS:
 
-**ATIS (Automatic Terminal Information Service)**  
-A continuous recorded broadcast of the current weather, active runways, NOTAMs, and other aerodrome information. Updated whenever conditions change and given a letter identification (Alpha, Bravo, Charlie, etc.). Pilots are expected to obtain the current ATIS before calling ATC. Tell the controller which information letter you have: "information Kilo."
-
-The ATIS frequency is published in the CFS for each airport. It is often co-located on a VOR frequency, meaning the identifier will appear alongside the VOR entry.
-
-**Clearance Delivery**  
-At larger airports, IFR crews call clearance delivery for their route clearance before taxiing. Separate frequency published in the CFS. VFR flights do not normally use this unless operating IFR.
-
-**Ground Control**  
-Used for taxi instructions on the ground. Common allocations are 121.7 MHz and 121.9 MHz at major airports, but the specific frequency is published in the CFS. Do not transmit on ground control when airborne.
-
-**Tower (Local Control)**  
-The tower frequency is used for takeoff clearances, landing clearances, and traffic while on the runway or in the circuit. Published in the CFS. At most Canadian towered airports, the tower frequency is in the 118–136 MHz VHF aviation band.
-
-**Approach and Departure Control**  
-Larger airports have radar approach/departure frequencies for IFR and VFR aircraft in the terminal area. Published in the CFS.
+- **ATIS** — a continuous recorded broadcast of weather, runway in use, altimeter setting and other information, with a letter identifier. Listen to it before your first call and tell the unit "with information Kilo".
+- **Clearance Delivery** — at larger airports.
+- **Ground** — taxi instructions on the manoeuvring area. Don't use it once airborne.
+- **Tower** — takeoff and landing clearances and traffic in the control zone.
+- **Terminal / Departure / Arrival** — radar control in the terminal area.
 
 ---
 
 **The Canada Flight Supplement (CFS)**
 
-The CFS is the definitive source for aerodrome-specific frequencies. Published every 56 days by NAV CANADA, it lists every certified aerodrome in Canada with its frequencies, operating hours, elevation, runway details, and radio requirements. Every VFR pilot planning a cross-country flight should consult the CFS for each aerodrome of intended or potential use.
+The CFS is where you find aerodrome frequencies — tower, ground, ATIS, MF, ATF, UNICOM, and FIC numbers — together with runway data and operating hours. Check it for every aerodrome you plan to use, or might divert to.
 
-For an exam question asking "where do you find the MF frequency for aerodrome X?" — the answer is always the CFS.
+For an exam question asking "where do you find the MF or ATF for aerodrome X?", the answer is the CFS.
 
 ---
 
@@ -145,22 +134,22 @@ For an exam question asking "where do you find the MF frequency for aerodrome X?
 
 | Frequency | Purpose |
 |-----------|---------|
-| 121.5 MHz | VHF international distress/guard (always monitored) |
-| 243.0 MHz | UHF military distress/guard |
-| 122.8 MHz | Common advisory / UNICOM (many uncontrolled aerodromes) |
-| 126.7 MHz | En route advisory / FIS |
-| Various | Tower, ground, ATIS, approach — see CFS |
+| 121.5 MHz | Aeronautical emergency frequency (towers and FSSs during their hours) |
+| 126.7 MHz | VFR en route monitoring and broadcasts in uncontrolled airspace |
+| 123.2 MHz | ATF where there is no UNICOM |
+| 123.275 / 123.375 / 123.475 / 123.55 MHz | FISE RCOs — talking to a FIC en route |
+| MF, ATF, tower, ground, ATIS | Aerodrome-specific — see the CFS |
 
 ---
 
 ## Key Points
 
-- 121.5 MHz is the primary emergency frequency — monitored 24/7 by all ATC facilities and SAR
-- 243.0 MHz is the UHF military guard frequency
-- 126.7 MHz is the en route advisory frequency for VFR cross-country flights
-- 122.8 MHz is common for uncontrolled aerodrome advisory but always verify in the CFS
-- ATIS, tower, ground, and approach frequencies are aerodrome-specific — use the CFS
-- The CFS is updated every 56 days and is the authoritative source for all aerodrome frequencies
+- 121.5 MHz is the emergency frequency; in Canada only towers and FSSs have it, during their hours of operation
+- Make a distress or urgency call on the frequency in use first; then 121.5 MHz
+- 126.7 MHz: monitor and broadcast when VFR en route in uncontrolled airspace — it is not a UNICOM
+- FIC en route: FISE RCO frequencies 123.275, 123.375, 123.475, 123.55 MHz
+- ATF = UNICOM frequency, or 123.2 MHz where there is no UNICOM
+- MF and all aerodrome frequencies vary — look them up in the CFS
 
 ---
 

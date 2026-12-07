@@ -9,56 +9,56 @@ status: complete
 audio: https://media.suprun.workers.dev/ppl/lessons/radio/004-position-reporting.m4a
 visual: '/visuals/roc004-position-reporting.html'
 sources:
-  - AIM RAC 4.5
-  - AIM RAC 4.4
-  - CARs 602.97
+  - CARs 602.96–602.103
+  - TC AIM RAC 4.5.4–4.5.7, 5.1
+  - NAV CANADA VFR Phraseology Guide
   - Canada Flight Supplement (CFS)
 questions:
   - id: q1
-    prompt: "At an aerodrome with a Mandatory Frequency (MF) area, a VFR pilot inbound for landing must:"
+    prompt: "A VFR pilot is operating within an MF area. CAR 602.97 requires the pilot to:"
     choices:
       A: "Obtain an ATC clearance before entering the MF area"
-      B: "Broadcast position and intentions on the published MF and monitor it continuously"
-      C: "Contact the nearest FSS on 126.7 MHz"
-      D: "Fly directly to the aerodrome without radio — no requirement exists at uncontrolled airports"
+      B: "Maintain a listening watch on the mandatory frequency"
+      C: "Contact the nearest FIC on 126.7 MHz"
+      D: "Squawk 7600 while in the MF area"
     answer: B
-    explanation: "At MF aerodromes, pilots must broadcast their position and intentions on the published MF frequency and maintain a continuous listening watch on that frequency. No clearance is required as these are uncontrolled aerodromes, but radio use is mandatory. Source: CARs 602.97, AIM RAC 4.5."
+    explanation: "CAR 602.97 requires a radio-equipped aircraft in the MF area and a continuous listening watch on the MF. No clearance is involved — the aerodrome is uncontrolled. Reports are made to the ground station if one is operating, or broadcast if not (CAR 602.98). Source: CARs 602.97, 602.98."
   - id: q2
-    prompt: "Which of the following is NOT a required element of a standard VFR position report in an MF area?"
+    prompt: "Under CAR 602.101, the report a VFR pilot makes before entering an MF area to land should include:"
     choices:
-      A: "Aircraft identification"
-      B: "Position"
-      C: "Pilot's licence number"
-      D: "Altitude"
-    answer: C
-    explanation: "A standard position report includes aircraft identification, position, altitude, and intentions. Pilot licence number is not a required element. Source: AIM RAC 4.5."
+      A: "Position, altitude, estimated time of landing and arrival intentions"
+      B: "Pilot licence number and medical expiry"
+      C: "Fuel on board and aircraft weight"
+      D: "Only the aircraft registration"
+    answer: A
+    explanation: "Before entering the MF area — where circumstances permit, at least five minutes before — the pilot reports the aircraft's position, altitude, estimated time of landing and arrival procedure intentions. Source: CARs 602.101(a)."
   - id: q3
-    prompt: "An Aerodrome Traffic Frequency (ATF) area differs from an MF area in that:"
+    prompt: "Which statement about an Aerodrome Traffic Frequency (ATF) is correct?"
     choices:
       A: "ATF areas have a control tower"
-      B: "Radio use in ATF areas is recommended but not mandatory"
-      C: "ATF areas require an ATC clearance for entry"
-      D: "ATF applies only to IFR traffic"
+      B: "An aircraft without a radio may operate there, but radio-equipped aircraft are expected to monitor the ATF and make the standard reports"
+      C: "An ATC clearance is required to enter an ATF area"
+      D: "The ATF applies only to IFR traffic"
     answer: B
-    explanation: "ATF (Aerodrome Traffic Frequency) areas designate a recommended advisory frequency, but radio use is not legally mandatory. MF areas require mandatory radio broadcasts. Pilots without radios may still operate at ATF aerodromes. Source: AIM RAC 4.4."
+    explanation: "The ATF is set up so that all radio-equipped aircraft on the ground or in the area listen on a common frequency and follow common reporting procedures. The MF radio-carriage rule of CAR 602.97 does not apply, so NORDO aircraft may use an ATF aerodrome. Source: TC AIM RAC 4.5.5, 4.5.6; NAV CANADA VFR Phraseology Guide."
   - id: q4
-    prompt: "A pilot in the circuit at an MF aerodrome should broadcast their position:"
+    prompt: "A VFR aircraft arriving at an uncontrolled aerodrome in an MF area must report, under CAR 602.101:"
     choices:
-      A: "Only on initial call-up inbound"
-      B: "At the downwind, base, and final legs at minimum, plus on the ground before taxiing"
-      C: "Every 2 minutes regardless of position"
+      A: "Only before entering the MF area"
+      B: "Before entering the MF area, when joining the circuit, on downwind (if applicable), on final, and when clear of the landing surface"
+      C: "Every two minutes while in the MF area"
       D: "Only when another aircraft is known to be in the circuit"
     answer: B
-    explanation: "At MF aerodromes, broadcasts are required at key circuit positions: departing, crosswind, downwind, base, final, and clear of the runway. This keeps other traffic informed of your position throughout the pattern. Source: AIM RAC 4.5."
+    explanation: "CAR 602.101 lists the arrival reports: (a) before entering the MF area, at least five minutes before where circumstances permit; (b) when joining the circuit; (c) on downwind, if applicable; (d) on final approach; (e) when clear of the surface on which the aircraft landed. Source: CARs 602.101."
   - id: q5
-    prompt: "Where can a pilot find the MF frequency for a specific aerodrome?"
+    prompt: "Where can a pilot find the MF for a specific aerodrome, and the distance and altitude within which it applies?"
     choices:
-      A: "It is always 122.8 MHz for all MF aerodromes"
-      B: "The Canada Flight Supplement (CFS) for that aerodrome"
-      C: "Section 601 of the CARs"
-      D: "The AIP Canada (AIP CAR)"
+      A: "It is always 122.8 MHz within 5 NM"
+      B: "In the Canada Flight Supplement (CFS) entry for that aerodrome"
+      C: "In CARs Part VI"
+      D: "On the VFR navigation chart legend only"
     answer: B
-    explanation: "MF frequencies are published in the Canada Flight Supplement (CFS) for each specific aerodrome. While many use 122.8 MHz, others have assigned a different frequency. Always consult the CFS before flight. Source: AIM RAC 4.5, CFS."
+    explanation: "For aerodromes with an MF, the specific frequency, distance and altitude within which MF procedures apply are published in the CFS — for example 'MF — rdo 122.2 5 NM 3100 ASL'. Source: TC AIM RAC 4.5.4."
 ---
 
 # Lesson ROC-004: Position Reporting — MF and ATF Procedures
@@ -66,87 +66,90 @@ questions:
 **Section:** Radio (ROC-A)  
 **Lesson number:** 004  
 **Estimated time:** 20 minutes  
-**Source:** AIM RAC 4.5, AIM RAC 4.4, CARs 602.97, Canada Flight Supplement (CFS)
+**Source:** CARs 602.96–602.103, TC AIM RAC 4.5.4–4.5.7, 5.1, NAV CANADA VFR Phraseology Guide, Canada Flight Supplement (CFS)
 
 ---
 
 ## Narration Script
 
-Most Canadian aerodromes do not have control towers. At these uncontrolled aerodromes, pilots are responsible for separating themselves from other traffic — and radio communication is the primary tool for doing this. Canada's framework for radio at uncontrolled aerodromes involves two designations: Mandatory Frequency (MF) areas and Aerodrome Traffic Frequency (ATF) areas. This lesson explains what each requires and how to use them.
+Most Canadian aerodromes don't have a control tower. At these uncontrolled aerodromes, pilots keep themselves apart — and the radio is the main tool for doing it. Canada uses two designations: Mandatory Frequency (MF) areas and Aerodrome Traffic Frequency (ATF) areas. This lesson explains what each one asks of you.
 
 ---
 
 **Why Position Reporting Matters**
 
-At a controlled aerodrome, a controller watches your aircraft on radar and provides separation. At an uncontrolled aerodrome, there is no radar, no controller, and no guarantee another pilot is even on the radio. Your position broadcasts are the mechanism by which you make yourself known. A well-executed set of position calls lets every other aircraft in the area build an accurate traffic picture without anyone directing them.
+At an uncontrolled aerodrome there is no controller and no guarantee another pilot is on the radio. Your reports are how you make yourself known. A good set of position calls lets everyone build an accurate picture of the traffic without anyone directing them. And at any aerodrome, CAR 602.96 still requires you to watch for other traffic and fit in with — or avoid — the circuit pattern they are flying.
 
 ---
 
 **Mandatory Frequency (MF) Areas**
 
-An MF aerodrome has a designated area — typically a circle of 5 NM radius centred on the aerodrome — where radio use is legally required under CARs 602.97. Within this area, a pilot must:
+An MF is designated at selected uncontrolled aerodromes, or at aerodromes that are uncontrolled at certain hours, when the traffic is busy enough to make MF procedures worthwhile. The frequency, distance and altitude of the MF area are published in the CFS — for example "MF — rdo 122.2 5 NM 3100 ASL" (TC AIM RAC 4.5.4).
 
-1. Broadcast position and intentions on the published MF
-2. Maintain a continuous listening watch on the MF
+Inside an MF area (CAR 602.97):
+1. The aircraft must have a working radio able to maintain two-way communication.
+2. You must maintain a listening watch on the MF.
 
-The MF frequency is assigned to the aerodrome and published in the Canada Flight Supplement (CFS). It is often 122.8 MHz but may differ. A ground-based radio station (Flight Service Station or Remote Communication Outlet) may operate on the MF, or it may simply be a pilot-controlled frequency with no ground station.
+(A VFR aircraft without a radio may still use the aerodrome if a ground station is operating there and has been told in advance, and the pilot follows the special arrival and departure rules in CAR 602.97(3).)
 
-**When to broadcast in an MF area:**
+**Who you talk to (CAR 602.98):** if a ground station is operating — an FSS, an RCO with remote advisory service, a community aerodrome radio station, or an approach UNICOM — your reports are **directed to that station** ("Fredericton Radio..."). If no ground station is operating, you **broadcast** them ("...Traffic").
 
-Departing:
-- Before taxiing (state intentions and request traffic information)
-- Before taking the active runway
-- After takeoff (departing the circuit)
+**Required reports:**
 
-Arriving:
-- When first entering the MF area (typically 5 NM out)
-- On downwind leg
-- On base leg
-- On final
-- When clear of the active runway
+Arriving (CAR 602.101):
+- **Before entering the MF area** — at least five minutes before, where circumstances permit — with your position, altitude, estimated time of landing and arrival intentions
+- **When joining the circuit**, giving your position in it
+- **On downwind**, if applicable
+- **On final approach**
+- **When clear of the landing surface**
 
-In the circuit, broadcasts at downwind, base, and final are the minimum standard. Include your aircraft type and registration, position, altitude, and intentions on each call.
+Departing (CARs 602.99, 602.100):
+- **Before entering the manoeuvring area** — your intentions
+- **Before moving onto the take-off surface** — your departure intentions; and before take-off, make sure by radio and by looking that there is no risk of collision
+- **After take-off, when departing the circuit**
 
-**Standard MF Call Format:**
+Flying through (CAR 602.103):
+- **Before entering the MF area** — at least five minutes before, where possible — with position, altitude and intentions
+- **When clear of the MF area**
 
-> "[Aerodrome name] Traffic, [aircraft type] [registration], [position], [altitude], [intentions], [aerodrome name]."
+**Example broadcast** (no ground station operating):
 
-Example: "Springbank Traffic, Cessna one seven two Charlie Golf Alfa Bravo Charlie, downwind runway two five, one thousand five hundred, touch-and-go, Springbank."
+> "Cartwright Traffic, Piper Golf Charlie Alfa Golf, fifteen miles south of Cartwright, five thousand five hundred feet, inbound for landing."
 
-Note: the aerodrome name is stated at both the beginning and end of each call. This helps other traffic identify the call as being for their aerodrome and not a nearby one, since multiple aerodromes may share the same frequency.
+Then later: "Cartwright Traffic, Charlie Alfa Golf, final runway two-six, full stop landing." (NAV CANADA VFR Phraseology Guide)
+
+If the MF has an FSS, call it first and let the specialist answer before giving your details. If you've heard the ATIS, say so — "with information Kilo" — or use "HAVE NUMBERS" for the runway, wind and altimeter (TC AIM RAC 4.5.6).
 
 ---
 
 **Aerodrome Traffic Frequency (ATF) Areas**
 
-An ATF area is similar in concept but carries no legal radio requirement. It identifies a recommended common frequency for voluntary advisory broadcasts. Pilots with radios are encouraged to broadcast, but an aircraft without a radio can legally operate at an ATF aerodrome.
+An ATF is designated at active uncontrolled aerodromes that don't meet the MF criteria. Its purpose is that **all radio-equipped aircraft** on the ground or in the area listen on one common frequency and follow common reporting procedures (TC AIM RAC 4.5.5). The ATF is normally the UNICOM frequency, or 123.2 MHz where there is no UNICOM, and its details are in the CFS.
 
-ATF areas exist to improve situational awareness at aerodromes that don't meet the criteria for MF designation but still benefit from a common advisory frequency. The ATF frequency is also published in the CFS.
-
-In practice, the call format at an ATF aerodrome is identical to an MF aerodrome. Best practice: treat it as if it were mandatory.
+The difference from an MF: the radio-carriage rule of CAR 602.97 doesn't apply, so aircraft without radios can use an ATF aerodrome. NAV CANADA's guide notes that no CAR prescribes the ATF reports themselves, but in the interest of safety all radio-capable aircraft should treat the area as an MF, and radio-equipped aircraft must keep a listening watch (CAR 602.96). So: make the same calls as at an MF aerodrome — and keep your eyes open for NORDO traffic.
 
 ---
 
-**Traffic Reports from Other Pilots**
+**Talking to Each Other**
 
-If you're operating at an uncontrolled aerodrome and you hear another aircraft's position call, update your traffic picture. If you see a conflict or are uncertain about another aircraft's position, ask. There's no controller to resolve it for you. A simple "Cessna downwind, confirm your position?" is better than a silent assumption.
+If you hear a position report, update your picture of the traffic. If you're unsure where someone is, ask. There's no controller to sort it out for you.
 
 ---
 
-**Position Reports on En Route Legs**
+**En Route**
 
-Away from aerodrome areas, VFR pilots on long cross-country flights may be requested to file position reports with Flight Service. On 126.7 MHz (the en route advisory frequency), you can provide periodic position updates. Format is similar: identification, position, altitude, and destination. This is not legally mandatory for VFR flight but supports the search-and-rescue system and provides pilots with access to updated weather.
+Away from MF and ATF areas, VFR pilots in uncontrolled airspace should monitor 126.7 MHz and, when practicable, broadcast their identification, position, altitude and intentions. Position reports to a Flight Information Centre are made on the FISE frequency, where they are recorded and available if search and rescue is needed. Neither is mandatory for VFR flight, but both are encouraged (TC AIM RAC 5.1).
 
 ---
 
 ## Key Points
 
-- MF areas require legally mandatory radio broadcasts and a listening watch (CARs 602.97)
-- ATF areas designate a recommended advisory frequency — radio use is voluntary
-- MF and ATF frequencies are published in the CFS; never assume they are 122.8 MHz
-- Broadcast at entry, downwind, base, final, and clear of runway at MF aerodromes
-- Standard format: aerodrome name + aircraft ID + position + altitude + intentions + aerodrome name (repeated)
-- No clearance is required at uncontrolled aerodromes — you are responsible for self-separation
+- MF areas: working two-way radio and a listening watch on the MF are required (CAR 602.97)
+- Reports go to the ground station if one is operating; otherwise they are broadcast (CAR 602.98)
+- Arrival reports (CAR 602.101): before entering (≥ 5 min), joining the circuit, downwind if applicable, final, clear of the runway
+- Departure (CARs 602.99–602.100): before the manoeuvring area, before the take-off surface, departing the circuit
+- ATF: UNICOM frequency or 123.2 MHz; NORDO aircraft allowed; radio-equipped aircraft should make the same reports
+- MF and ATF frequencies, distances and altitudes are in the CFS
 
 ---
 

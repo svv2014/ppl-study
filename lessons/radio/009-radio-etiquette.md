@@ -10,8 +10,7 @@ audio: https://media.suprun.workers.dev/ppl/lessons/radio/009-radio-etiquette.m4
 visual: '/visuals/roc009-radio-etiquette.html'
 sources:
   - ISED RIC-21
-  - AIM COM 4.0
-  - AIM RAC 4.3
+  - NAV CANADA VFR Phraseology Guide
 questions:
   - id: q1
     prompt: "Before transmitting on a frequency, a pilot should always:"
@@ -21,16 +20,16 @@ questions:
       C: "Switch to 121.5 MHz and check for emergencies"
       D: "Transmit a test call to verify the radio is working"
     answer: B
-    explanation: "Before every transmission, listen for ongoing communications. Transmitting over another transmission blocks both messages — neither is received intelligibly. This is the first rule of radio etiquette. Source: ISED RIC-21, AIM COM 4.0."
+    explanation: "Before every transmission, listen for ongoing communications. Transmitting over another transmission blocks both messages — neither is received intelligibly. RIC-21 requires operators to listen long enough to be sure their transmission won't interfere with communications already in progress. Source: ISED RIC-21 §5.7.1."
   - id: q2
-    prompt: "When can a pilot abbreviate their aircraft registration from 'Charlie Golf Alfa Bravo Charlie' to 'Alfa Bravo Charlie'?"
+    prompt: "When may the pilot of Cessna Golf Alfa Bravo Charlie start using the abbreviated call sign 'Alfa Bravo Charlie'?"
     choices:
       A: "After the first transmission on any frequency"
       B: "Only on uncontrolled aerodrome frequencies"
       C: "Only after a controller has used the abbreviated call sign first"
       D: "Never — full registration is required at all times"
     answer: C
-    explanation: "A pilot may use an abbreviated call sign only after an ATC controller has abbreviated it first. This establishes the shortened form as an unambiguous identifier for that communication session. Source: ISED RIC-21, AIM RAC 4.3."
+    explanation: "On initial contact with any ATS unit you must use your full call sign. If ATS refers to your aircraft by the abbreviated call sign — the last three characters of the registration — you may then begin using it. Source: NAV CANADA VFR Phraseology Guide."
   - id: q3
     prompt: "Which practice is considered correct radio etiquette?"
     choices:
@@ -57,7 +56,7 @@ questions:
       C: "Declare a communications emergency"
       D: "Land and assume ATC is offline"
     answer: B
-    explanation: "No reply could indicate a busy frequency, a simultaneous transmission blocking yours, or the station being momentarily occupied. Wait a few seconds and call again. Repeat up to three attempts before trying an alternative frequency. Source: ISED RIC-21, AIM COM 4.0."
+    explanation: "No reply could indicate a busy frequency, a simultaneous transmission blocking yours, or the station being momentarily occupied. Wait a few seconds and call again. If repeated calls get no answer, try another suitable frequency. Source: ISED RIC-21 §5.7."
 ---
 
 # Lesson ROC-009: Radio Etiquette and Professional Practice
@@ -65,7 +64,7 @@ questions:
 **Section:** Radio (ROC-A)  
 **Lesson number:** 009  
 **Estimated time:** 20 minutes  
-**Source:** ISED RIC-21, AIM COM 4.0, AIM RAC 4.3
+**Source:** ISED RIC-21 §4–5, NAV CANADA VFR Phraseology Guide
 
 ---
 
@@ -91,11 +90,10 @@ Every rule of radio etiquette flows from three principles:
 
 Your call sign is your identity on the radio. Use it correctly and consistently.
 
-- On first contact with any station: use the **full** registration (C-GABC → "Charlie Golf Alfa Bravo Charlie")
-- After an ATC controller abbreviates your call sign ("Alfa Bravo Charlie"): you may use the shortened form
-- On uncontrolled aerodrome frequencies: many pilots drop to a shorter form quickly, but the standard is to use the full form on first call
-- Never use a call sign other than your own — this is a violation of the Radiocommunication Act
-- Do not omit your call sign from a transmission: ATC needs to know who is talking
+- On first contact with any ATS unit: use the **full** call sign — type plus the last four letters (C-GABC, a Cessna → "Cessna Golf Alfa Bravo Charlie") (RIC-21 §5.6.2)
+- After ATS abbreviates your call sign ("Alfa Bravo Charlie"): you may use the shortened form (NAV CANADA VFR Phraseology Guide)
+- Use your call sign at least when you first make contact and again when the communication ends (RIC-21 §5.6)
+- Do not leave your call sign out of a transmission: the station needs to know who is talking
 
 ---
 
@@ -115,7 +113,27 @@ When two stations transmit simultaneously, neither is received. The tell-tale si
 
 1. Wait a few seconds for the frequency to clear
 2. Re-transmit your message
-3. If still no response after two or three attempts, try the previous frequency or an alternate (126.7 MHz en route, 121.5 MHz emergency)
+3. If you still get no response, try the previous frequency or another suitable one (126.7 MHz en route; 121.5 MHz if it's an emergency)
+
+---
+
+**Radio Checks**
+
+If you need to check your radio, RIC-21 (§5.7.5) sets out the procedure:
+- Call another aircraft or ground station on a frequency where you won't interfere with normal traffic, and request a signal (radio) check
+- Identify your station with your call sign during the test
+- Keep the test to **no more than 10 seconds**
+- Readability is given on a five-point scale: 1 bad (unreadable), 2 poor (readable now and then), 3 fair (readable with difficulty), 4 good (readable), 5 excellent (perfectly readable)
+
+Example: "Watson Lake Radio, this is Cessna Foxtrot Alfa Bravo Charlie, request signal check on five six eight zero." — "Cessna Foxtrot Alfa Bravo Charlie, this is Watson Lake Radio, reading you strength five, over."
+
+RIC-21 calls a test in the air a signal check, one before departure a pre-flight check, and one made by ground maintenance a maintenance check.
+
+---
+
+**Keep It Clean and Necessary**
+
+The Radiocommunication Regulations (subsection 32(1)) prohibit superfluous communications and profane or obscene language. Keep the radio for what relates to safety and the regularity of flight, and avoid slang such as "OK", "ten-four", "over and out" or "come in please" (RIC-21 §4.4, §5.5).
 
 ---
 
@@ -148,12 +166,7 @@ A position report is only useful if it is accurate. "Somewhere inbound" is not u
 
 **Radio Silence During Emergencies**
 
-If you are monitoring a frequency and an emergency is in progress, do not transmit unless:
-- You are the station being called
-- You have safety-critical information to add
-- You have been asked to relay
-
-An emergency transmission on a busy frequency takes absolute priority. All other traffic should clear the frequency until the emergency is resolved.
+Distress has absolute priority. When you hear a distress call, stop any transmission that could interfere and keep listening (RIC-21 §6.5). Don't transmit on the distress frequency unless you are involved — you are being called, you can help, or a distress message has gone unanswered and needs relaying (RIC-21 §6.11–6.13). If the station in control imposes silence with "SEELONCE MAYDAY", stay off the frequency until you hear "SEELONCE FEENEE" (RIC-21 §6.17–6.18).
 
 ---
 
@@ -161,7 +174,8 @@ An emergency transmission on a busy frequency takes absolute priority. All other
 
 - Listen before transmitting — never key the mic on an active frequency
 - Compose your message before pressing PTT — have it ready
-- Full call sign on first contact; abbreviated only after ATC shortens it first
+- Full call sign on first contact; abbreviated only after ATS shortens it first
+- Radio checks: no more than 10 seconds, with your call sign; readability 1 to 5
 - Be brief and specific — clarity over completeness
 - Blocked transmissions produce no intelligible message — wait, then re-transmit
 - Use frequencies for their stated purpose — 121.5 MHz is for emergencies only

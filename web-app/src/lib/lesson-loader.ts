@@ -45,6 +45,11 @@ const AUDIO_OUTDATED: string[] = [
   'NAV-013', 'NAV-014',
   'GK-002', 'GK-003', 'GK-004', 'GK-006', 'GK-007', 'GK-008', 'GK-010', 'GK-011', 'GK-012',
   'GK-014',
+  // Meteorology and radio (ROC-A), corrected 2026-12-06.
+  'MET-001', 'MET-002', 'MET-003', 'MET-004', 'MET-005', 'MET-006', 'MET-007', 'MET-008',
+  'MET-009', 'MET-010', 'MET-011', 'MET-012', 'MET-014',
+  'ROC-001', 'ROC-002', 'ROC-003', 'ROC-004', 'ROC-005', 'ROC-006', 'ROC-007', 'ROC-008',
+  'ROC-009',
 ];
 
 export function audioWithheldNote(id: string): string | undefined {

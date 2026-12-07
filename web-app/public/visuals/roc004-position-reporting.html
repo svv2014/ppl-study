@@ -63,7 +63,7 @@
   <style>.container{padding-top:56px!important;}@media(max-width:480px){.container{padding-top:60px!important;}}</style>
 
 <h1>ROC-004 — Position Reporting</h1>
-<p class="subtitle">AIM COM 4.0 · AIM RAC 3.7 · ICAO Annex 10 · ROC-A Written Exam</p>
+<p class="subtitle">CARs 602.97–602.103 · TC AIM RAC 4.5, 5.1 · NAV CANADA VFR Phraseology Guide · ROC-A</p>
 
 <div class="section-label">Standard Position Report — 7 Elements</div>
 <div class="report-flow">
@@ -144,17 +144,17 @@
     <tr>
       <td>VFR with flight plan — points noted in plan</td>
       <td><span class="tag-mand">Mandatory</span></td>
-      <td>FSS (126.7 or local)</td>
+      <td>FIC on the FISE RCO frequency (see CFS)</td>
     </tr>
     <tr>
       <td>Arriving/departing MF aerodrome</td>
       <td><span class="tag-mf">MF Required</span> — announce intentions</td>
-      <td>122.8 MHz</td>
+      <td>The MF published in the CFS</td>
     </tr>
     <tr>
       <td>Within ATZ at MF aerodrome</td>
-      <td><span class="tag-mf">MF Required</span> — circuit positions</td>
-      <td>122.8 MHz</td>
+      <td><span class="tag-mf">MF Required</span> — joining circuit, downwind, final, clear</td>
+      <td>The MF published in the CFS</td>
     </tr>
     <tr>
       <td>VFR in controlled airspace</td>
@@ -165,14 +165,14 @@
 </table>
 
 <div class="note-box">
-  <strong>MF vs UNICOM:</strong> At a Mandatory Frequency (MF) aerodrome, pilots broadcast position and intentions on 122.8 MHz — not to receive a clearance, but to share traffic information. No ATC clearance exists at an MF field. Monitor the MF within the MF area and broadcast 5 minutes before entering.
+  <strong>MF vs UNICOM:</strong> At a Mandatory Frequency (MF) aerodrome, reports go on the MF published in the CFS — directed to the ground station (FSS, RCO, CARS or approach UNICOM) if one is operating, otherwise broadcast (CAR 602.98). There is no clearance. Monitor the MF within the area and report at least 5 minutes before entering (CAR 602.101).
 </div>
 
 <div class="hook-box">
   <h2>Memory Hook</h2>
   <div class="hook-row"><span class="hook-badge">7</span><span class="hook-text">ID → Position → Time → Altitude → Flight type → Next fix + ETA → Remarks</span></div>
-  <div class="hook-row"><span class="hook-badge">MF</span><span class="hook-text">122.8 MHz — self-announce at MF aerodromes. <strong>No clearance.</strong> Just traffic information.</span></div>
-  <div class="hook-row"><span class="hook-badge">FSS</span><span class="hook-text">VFR flight plan → report to FSS at each plan fix. Call 126.7 or local FSS frequency.</span></div>
+  <div class="hook-row"><span class="hook-badge">MF</span><span class="hook-text">MF frequency from the CFS — report before entering, joining the circuit, downwind, final, clear. <strong>No clearance.</strong></span></div>
+  <div class="hook-row"><span class="hook-badge">FSS</span><span class="hook-text">En route: monitor and broadcast on 126.7; position reports to a FIC go on the FISE frequency (TC AIM RAC 5.1).</span></div>
 </div>
 
 </body>

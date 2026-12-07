@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script src="/visuals/_theme-init.js"></script>
 <link rel="stylesheet" href="/visuals/_common.css">
-<title>ROC-A Reference — Standard Radio Phraseology (Canadian AIM RAC)</title>
+<title>ROC-A Reference — Standard Radio Phraseology (Canada)</title>
 <style>
   .call-block {
     background: var(--surface);
@@ -103,7 +103,7 @@
 <style>.container{padding-top:56px!important;}@media(max-width:480px){.container{padding-top:60px!important;}}</style>
 
 <h1>ROC-A — Standard Radio Phraseology</h1>
-<p class="subtitle">Canadian AIM RAC · Transport Canada · ROC-A Quick Reference — NOT FAA phraseology</p>
+<p class="subtitle">NAV CANADA VFR Phraseology Guide · TC AIM RAC 4.5 · CARs 602.97–602.103 · ROC-A Quick Reference — NOT FAA phraseology</p>
 
 <!-- ── CONTROLLED AIRPORT ─────────────────────────────────────────────── -->
 <div class="section-label">Controlled Airport (Tower / Ground)</div>
@@ -117,7 +117,7 @@
     runway <span class="var">[##]</span>, with <span class="var">[ATIS info letter / weather]</span>.
   </div>
   <div class="call-example">
-    <strong>Example:</strong> "Buttonville Ground, Cessna Golf-Charlie-Foxtrot-Bravo, at the main apron, request taxi, runway 15, with information Alpha."
+    <strong>Example:</strong> "Oshawa Ground, Cessna Golf-Charlie-Foxtrot-Bravo, at the main apron, request taxi, runway 15, with information Alpha."
   </div>
 </div>
 
@@ -130,7 +130,7 @@
     <span class="var">[VFR / IFR]</span>.
   </div>
   <div class="call-example">
-    <strong>Example:</strong> "Buttonville Tower, Cessna Golf-Charlie-Foxtrot-Bravo, holding short runway 15, ready for departure, VFR."
+    <strong>Example:</strong> "Oshawa Tower, Cessna Golf-Charlie-Foxtrot-Bravo, holding short runway 15, ready for departure, VFR."
     <br><br>
     <strong>Note:</strong> ATC issues takeoff clearance; you do NOT depart until you hear "Cleared for takeoff runway ##."
   </div>
@@ -141,10 +141,11 @@
 
 <div class="note-box" style="margin-bottom:16px;">
   At an uncontrolled aerodrome with a <strong>Mandatory Frequency (MF)</strong> or
-  <strong>Aerodrome Traffic Frequency (ATF)</strong>, all pilots broadcast their
-  intentions and position. There is no ATC — these are <em>self-announce</em> calls.
-  Format: <strong>[Airport] traffic, [call sign], [position/intention], runway [##], [airport] traffic.</strong>
-  (AIM RAC 4.5.2, TP 14371)
+  <strong>Aerodrome Traffic Frequency (ATF)</strong>, radio-equipped pilots report their
+  intentions and position. There is no ATC. If a ground station (FSS, RCO, CARS, approach UNICOM)
+  is operating, reports are <em>directed to it</em>; otherwise they are broadcast (CAR 602.98).
+  Broadcast format: <strong>[Airport] traffic, [call sign], [position], [intentions].</strong>
+  (TC AIM RAC 4.5.4–4.5.6; NAV CANADA VFR Phraseology Guide)
 </div>
 
 <div class="circuit-flow" aria-label="Circuit sequence">
@@ -245,12 +246,10 @@
 </div>
 
 <div class="note-box">
-  <strong>Arriving aircraft (first call entering the MF/ATF zone):</strong><br>
-  "[Airport] traffic, [call sign], [aircraft type], [position relative to airport, altitude],
-  inbound for landing, runway [##], [airport] traffic."<br><br>
-  Always end self-announce calls by repeating the airport name — this helps
-  pilots on other frequencies recognise which airport the call belongs to.
-  (Source: AIM RAC 4.5.2)
+  <strong>Arriving aircraft (report at least 5 minutes before entering the MF area):</strong><br>
+  "[Airport] traffic, [aircraft type] [call sign], [position], [altitude], [estimated time / intentions]."<br><br>
+  Required MF arrival reports: before entering the MF area, joining the circuit, downwind (if applicable),
+  final, and clear of the landing surface. (CAR 602.101)
 </div>
 
 </body>

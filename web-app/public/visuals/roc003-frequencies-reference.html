@@ -39,7 +39,7 @@
   <style>.container{padding-top:56px!important;}@media(max-width:480px){.container{padding-top:60px!important;}}</style>
 
 <h1>ROC-003 — Aviation Frequency Reference</h1>
-<p class="subtitle">AIM COM 4.0 · Canada Flight Supplement · ISED RIC-21 · ROC-A Written Exam</p>
+<p class="subtitle">TC AIM COM 1.4, RAC 4.5, 5.1 · Canada Flight Supplement · ISED RIC-21 · ROC-A</p>
 
 <div class="section-label">Critical Fixed Frequencies</div>
 <div class="wide-table">
@@ -51,32 +51,32 @@
       <tr>
         <td><span class="freq-mhz">121.5 MHz</span></td>
         <td><span class="freq-tag band-emergency">DISTRESS / GUARD</span></td>
-        <td>International aeronautical distress; ELT</td>
-        <td>All aircraft should monitor when a second radio is available. ELTs transmit here on impact. (AIM COM 4.3.1)</td>
+        <td>Aeronautical emergency frequency; ELT (with 406 MHz)</td>
+        <td>Try the frequency in use first, then 121.5. In Canada only towers and FSSs have it, during their hours. Monitor it over sparsely settled areas. (TC AIM COM 1.4.2; RIC-21 §6.3)</td>
       </tr>
       <tr>
         <td><span class="freq-mhz">243.0 MHz</span></td>
         <td><span class="freq-tag band-military">MILITARY GUARD</span></td>
         <td>Military UHF equivalent of 121.5 MHz</td>
-        <td>Not on civil VHF radios; military aircraft monitor. Noted in AIM.</td>
+        <td>Not on civil VHF radios.</td>
       </tr>
       <tr>
-        <td><span class="freq-mhz">122.8 MHz</span></td>
-        <td><span class="freq-tag band-mf">UNICOM / MF</span></td>
-        <td>Non-towered aerodrome traffic advisories; Mandatory Frequency (MF)</td>
-        <td>Self-announce position and intentions at MF aerodromes. (AIM RAC 4.5)</td>
+        <td><span class="freq-mhz">123.2 MHz</span></td>
+        <td><span class="freq-tag band-mf">ATF (no UNICOM)</span></td>
+        <td>Aerodrome traffic frequency where no UNICOM exists</td>
+        <td>Otherwise the ATF is the UNICOM frequency. MF frequencies vary by aerodrome — always check the CFS. (TC AIM RAC 4.5.4–4.5.5)</td>
       </tr>
       <tr>
         <td><span class="freq-mhz">126.7 MHz</span></td>
-        <td><span class="freq-tag band-enroute">EN ROUTE / FSS</span></td>
-        <td>Enroute advisory; FSS relay; air-to-ground</td>
-        <td>Common enroute frequency away from controlled aerodromes. (AIM COM 4.1.4)</td>
+        <td><span class="freq-tag band-enroute">EN ROUTE</span></td>
+        <td>VFR en route monitoring and position broadcasts in uncontrolled airspace</td>
+        <td>Not a UNICOM. FIC uses it to broadcast SIGMETs and urgent PIREPs; talk to a FIC on FISE RCOs (123.275 / 123.375 / 123.475 / 123.55). (TC AIM RAC 5.1, COM 1.4.1)</td>
       </tr>
       <tr>
         <td><span class="freq-mhz">123.45 MHz</span></td>
         <td><span class="freq-tag band-enroute">AIR-TO-AIR</span></td>
         <td>GA air-to-air coordination</td>
-        <td>Informal; not for ATC contact. Widely used when aircraft are in proximity.</td>
+        <td>Inter-pilot air-to-air frequency; not for ATC contact.</td>
       </tr>
     </tbody>
   </table>
@@ -119,9 +119,9 @@
 
 <div class="hook-box">
   <h2>Memory Hook — Numbers to Memorise</h2>
-  <div class="hook-row"><span class="hook-badge">121.5</span><span class="hook-text"><strong>International distress / ELT guard</strong> — monitor whenever possible</span></div>
-  <div class="hook-row"><span class="hook-badge">122.8</span><span class="hook-text"><strong>Non-towered / MF aerodrome</strong> — self-announce on this frequency</span></div>
-  <div class="hook-row"><span class="hook-badge">126.7</span><span class="hook-text"><strong>Enroute / FSS</strong> — VFR flight plan reports, enroute advisories</span></div>
+  <div class="hook-row"><span class="hook-badge">121.5</span><span class="hook-text"><strong>Emergency frequency</strong> — after the frequency in use; towers and FSSs only, during their hours</span></div>
+  <div class="hook-row"><span class="hook-badge">123.2</span><span class="hook-text"><strong>ATF where there is no UNICOM</strong> — MF and other ATFs vary: check the CFS</span></div>
+  <div class="hook-row"><span class="hook-badge">126.7</span><span class="hook-text"><strong>En route</strong> — monitor and broadcast when VFR in uncontrolled airspace</span></div>
   <div class="hook-row"><span class="hook-badge">VHF</span><span class="hook-text">COM: 118–137 MHz &nbsp;|&nbsp; NAV: 108–118 MHz &nbsp;|&nbsp; ATIS first, then tower</span></div>
 </div>
 

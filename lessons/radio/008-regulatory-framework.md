@@ -10,55 +10,55 @@ audio: https://media.suprun.workers.dev/ppl/lessons/radio/008-regulatory-framewo
 visual: '/visuals/roc008-regulatory-framework.html'
 sources:
   - Radiocommunication Act R.S.C. 1985 c. R-2
-  - ISED RIC-21
-  - CARs 605.38
-  - CARs 602.137
+  - ISED RIC-21 §1–4, Appendix D
+  - ISED — Licensing exemptions (aircraft radio stations)
+  - TC AIM COM 1.2
 questions:
   - id: q1
-    prompt: "Which federal legislation governs the licensing of aircraft radio transmitters and operator certificates in Canada?"
+    prompt: "Which federal legislation governs radio stations and radio operators in Canada, including those in aircraft?"
     choices:
       A: "Canadian Aviation Regulations (CARs)"
       B: "Aeronautics Act R.S.C. 1985 c. A-2"
       C: "Radiocommunication Act R.S.C. 1985 c. R-2"
       D: "Telecommunications Act S.C. 1993 c. 38"
     answer: C
-    explanation: "The Radiocommunication Act (R.S.C. 1985, c. R-2) is the primary federal legislation governing all radio transmitters and operators in Canada, including aviation. It grants ISED (Innovation, Science and Economic Development Canada) the authority to license stations and certify operators. The CARs govern flight operations, not radio licensing. Source: Radiocommunication Act."
+    explanation: "Radio licensing and operator certification come under the Radiocommunication Act and the Radiocommunication Regulations made under it, administered by ISED. The CARs govern flight operations, not radio licensing. Source: ISED RIC-21 §3.1, §4; TC AIM COM 1.2."
   - id: q2
-    prompt: "Which government department administers the ROC-A examination in Canada?"
+    prompt: "Who conducts the ROC-A examination?"
     choices:
-      A: "Transport Canada"
-      B: "NAV CANADA"
-      C: "ISED (Innovation, Science and Economic Development Canada)"
-      D: "Department of National Defence"
+      A: "Transport Canada inspectors"
+      B: "NAV CANADA flight service specialists"
+      C: "Examiners accredited by ISED"
+      D: "The Department of National Defence"
     answer: C
-    explanation: "The ROC-A (Restricted Operator Certificate — Aeronautical) is administered by ISED, not Transport Canada. Transport Canada administers the PPL written exam. The distinction matters: you can have a valid PPL but still be in violation if you operate an aircraft radio without a valid ROC-A. Source: ISED RIC-21, Radiocommunication Act."
+    explanation: "To obtain a ROC-A you pass an exam given by an examiner accredited by ISED (Innovation, Science and Economic Development Canada). The exam may include written, practical and oral exercises. Transport Canada handles pilot licences, not radio operator certificates. Source: ISED RIC-21 §3.1."
   - id: q3
-    prompt: "An aircraft operating in Canadian airspace requires which of the following to legally transmit on aviation radio frequencies?"
+    prompt: "A privately owned Canadian aircraft flies only in Canadian airspace and uses radios that operate only on aeronautical frequencies. What radio authorization does the pilot need?"
     choices:
-      A: "A valid aircraft radio licence (station licence) only"
-      B: "A valid ROC-A operator certificate only"
-      C: "Both a valid aircraft station licence AND a valid ROC-A operator certificate"
-      D: "No licence — aviation frequencies are open for any use under the Radiocommunication Act"
-    answer: C
-    explanation: "Two documents are required: (1) a station licence issued to the aircraft (tied to the aircraft registration), and (2) an ROC-A certificate held by the individual operating the radio. The station licence covers the equipment; the ROC-A covers the person. Source: Radiocommunication Act, ISED RIC-21."
+      A: "An aircraft radio station licence only"
+      B: "A ROC-A; the aircraft radio station is exempt from licensing"
+      C: "Both a station licence and a ROC-A"
+      D: "Nothing — aviation frequencies are open to anyone"
+    answer: B
+    explanation: "ISED exempts aeronautical radio equipment on board an aircraft from station licensing if the aircraft is not operated in another country's airspace and the equipment only operates on aeronautical frequencies. The radio operator certificate is still required for anyone operating the radio. Source: ISED licensing exemptions; TC AIM COM 1.2."
   - id: q4
-    prompt: "The ROC-A examination tests a candidate's knowledge of:"
+    prompt: "In the aeronautical service, which messages have the highest priority after distress communications?"
     choices:
-      A: "Aircraft systems, navigation, and meteorology"
-      B: "The Radiocommunication Act, radio operating procedures, phonetic alphabet, and emergency comms"
-      C: "The CARs, ATC clearance procedures, and instrument approaches"
-      D: "Transport Canada licensing requirements for commercial operators"
-    answer: B
-    explanation: "The ROC-A examination — administered by ISED, not Transport Canada — covers the Radiocommunication Act and regulations, radio operating procedures, phonetic alphabet, distress and urgency procedures, and aeronautical radio equipment operation. It does not cover aviation topics such as weather or navigation. Source: ISED RIC-21."
+      A: "Meteorological messages"
+      B: "Flight regularity messages"
+      C: "Urgency communications"
+      D: "Flight safety messages"
+    answer: C
+    explanation: "The order of priority is: distress; urgency; radio direction-finding; flight safety; meteorological; flight regularity; United Nations Charter messages; government messages with priority requested; service communications; all other aeronautical communications. Source: ISED RIC-21 §4.1."
   - id: q5
-    prompt: "An aircraft station licence in Canada is issued to:"
+    prompt: "A pilot overhears a radio message addressed to another aircraft about a private business matter. Under subsection 9(2) of the Radiocommunication Act, the pilot:"
     choices:
-      A: "The pilot-in-command for each flight"
-      B: "The aircraft — it is tied to the aircraft registration, not the pilot"
-      C: "The ROC-A holder at the time of purchase"
-      D: "The aerodrome at which the aircraft is based"
+      A: "May repeat it to anyone, since it was broadcast on the air"
+      B: "Must not divulge its contents or even its existence, except as the Act permits"
+      C: "Must report it to Transport Canada"
+      D: "May share it only with other pilots"
     answer: B
-    explanation: "The station licence is issued to the aircraft (or the aircraft owner/operator), not to the individual pilot. It is associated with the aircraft registration mark (e.g., C-GABC) and must be carried on board. The ROC-A is the personal certificate held by the individual operating the radio. Source: Radiocommunication Act, ISED RIC-21."
+    explanation: "Radio operators and anyone who becomes acquainted with radiocommunications must preserve their privacy: no person may divulge the contents or existence of a communication, except with the addressee's permission or to authorized officials. Distress, urgency and safety messages and messages to ALL STATIONS are not restricted. Source: ISED RIC-21 §4.2."
 ---
 
 # Lesson ROC-008: Radio Regulatory Framework — Radiocommunication Act and ROC-A
@@ -66,103 +66,93 @@ questions:
 **Section:** Radio (ROC-A)  
 **Lesson number:** 008  
 **Estimated time:** 20 minutes  
-**Source:** Radiocommunication Act R.S.C. 1985 c. R-2, ISED RIC-21, CARs 605.38, CARs 602.137
+**Source:** Radiocommunication Act R.S.C. 1985 c. R-2, ISED RIC-21 §1–4 and Appendix D, ISED licensing exemptions, TC AIM COM 1.2
 
 ---
 
 ## Narration Script
 
-Most pilots know that Transport Canada administers the PPL. Fewer know that the authority to operate an aviation radio comes from an entirely different government department under a different piece of legislation. This lesson covers the legal framework that underlies everything you do on the radio in Canadian airspace.
+Most pilots know that Transport Canada issues pilot licences. Fewer know that the right to talk on an aircraft radio comes from a different department under a different law. This lesson covers the legal framework behind everything you say on the radio in Canada.
 
 ---
 
 **The Radiocommunication Act**
 
-The **Radiocommunication Act** (R.S.C. 1985, c. R-2) is the federal statute that governs all radio transmitters in Canada — commercial, amateur, marine, aeronautical, and everything else. It establishes that the radio spectrum is a public resource, and that the federal government controls its use through licensing.
-
-Under the Act, no one may operate a radio transmitting apparatus without either a licence or an exemption. Aviation falls squarely under this Act.
+The **Radiocommunication Act** (R.S.C. 1985, c. R-2) and the **Radiocommunication Regulations** made under it govern radio stations and radio operators in Canada — marine, aeronautical, land and everything else. The department that administers them is **ISED — Innovation, Science and Economic Development Canada**.
 
 ---
 
-**ISED — The Administering Authority**
+**The Operator Certificate — ROC-A**
 
-**ISED (Innovation, Science and Economic Development Canada)** is the federal department that administers the Radiocommunication Act. For aviation, ISED:
-- Issues aircraft station licences (tied to the aircraft)
-- Certifies radio operators through the ROC-A examination
-- Sets the technical standards for aviation radio equipment
-- Investigates radio interference and regulatory violations
+Section 33 of the Radiocommunication Regulations says a person may operate radio apparatus in the aeronautical service only if they hold a **Restricted Operator Certificate with Aeronautical Qualification (ROC-A)** (TC AIM COM 1.2). It's needed by anyone operating radiotelephone equipment on board an aircraft, or at an aeronautical land station using aeronautical mobile frequencies (RIC-21 §2).
 
-This is a critical distinction for the exam: **ISED, not Transport Canada, administers the ROC-A.** Transport Canada administers pilot licences and medical certificates. ISED administers the radio operator certificate. Both documents are required to fly with a radio in Canada.
+What RIC-21 says about the certificate and the exam:
+- The exam is conducted by **examiners accredited by ISED**, typically people working in the aviation industry. ISED's website has an examiner search.
+- The exam **may consist of written, practical and oral exercises**. You must satisfy the examiner that you can operate the equipment, that you know the operating procedures and the international regulations relating to the safety of life, and that you have a general knowledge of the Radiocommunication Act and its regulations.
+- There are **no age or nationality restrictions**. Candidates attest they have no disability that would impair safe radio operation, and must show identification at the exam.
+- The certificate is **issued for life** — no revalidation is needed.
 
----
-
-**Two Documents Required**
-
-To legally operate an aviation radio in Canada, two separate documents must exist:
-
-**1. Aircraft Station Licence**  
-This licence is issued to the aircraft (linked to the aircraft registration mark, e.g., C-GABC). It authorizes the specific radio equipment installed in that aircraft to transmit on designated aviation frequencies. The station licence must be carried on board the aircraft.
-
-**2. Restricted Operator Certificate — Aeronautical (ROC-A)**  
-This personal certificate is held by the individual operating the radio. It certifies that the person has demonstrated knowledge of radio operating procedures and the Radiocommunication Act. The ROC-A must be carried by the pilot during operations.
-
-Neither document alone is sufficient. The station licence without an ROC-A means the pilot is unlicensed to operate it. The ROC-A without a station licence means the aircraft's radio equipment is unlicenced.
+The official study guide is **RIC-21**.
 
 ---
 
-**The ROC-A Examination**
+**Aircraft Radio Station Licences**
 
-The ROC-A exam is administered by ISED (not Transport Canada). It covers:
-- The Radiocommunication Act and associated regulations
-- Radio operating procedures and standard phraseology
-- Phonetic alphabet and number pronunciation
-- Distress and urgency procedures (MAYDAY, PAN-PAN)
-- Emergency frequencies (121.5 MHz, 243.0 MHz)
-- Aeronautical radio equipment and limitations
+All radio stations in Canada must be licensed unless they are exempted (RIC-21 Appendix D). Aircraft radios usually are exempt. ISED exempts aeronautical radio equipment on board an aircraft from licensing when **both** of these are true:
+1. The aircraft is not operated in the airspace of another country, and
+2. The equipment can only operate on frequencies allocated to the aeronautical mobile or aeronautical radionavigation services.
 
-The exam is multiple-choice and is taken at an ISED-approved examiner. The primary study guide is **RIC-21** — the official ISED study material for the ROC-A. Passing score and format are specified in RIC-21.
+If either condition isn't met — for example, you fly into the United States — a radio station licence is required. Licensing doesn't change the operator rule: **the ROC-A is required either way** (ISED licensing exemptions). Where a licence is issued, it must be made available to an ISED inspector on request (RIC-21 Appendix D).
 
 ---
 
-**Communication Log Requirements**
+**Priority of Communications**
 
-A common exam question: is a communication log required?
-
-For private VFR operations in Canada, **no log is required**. This contrasts with marine radio operations, where a communication log is often mandatory. There is no general regulatory requirement in the Radiocommunication Act or CARs for a VFR private pilot to maintain a log of radio transmissions.
-
-Note: certain commercial operations and air carrier certificates may have internal logging requirements, but these are not the ROC-A scope.
-
----
-
-**International Operations**
-
-When a Canadian-registered aircraft operates in the United States, the Canadian aircraft station licence and the pilot's ROC-A are generally recognized under bilateral arrangements between Canada (ISED) and the US (FCC). The Canadian ROC-A serves as the equivalent of an FCC Restricted Radiotelephone Operator Permit for aeronautical use.
-
-Always verify the specific entry requirements if operating internationally.
+RIC-21 §4.1 sets the order of priority in the aeronautical service:
+1. Distress
+2. Urgency
+3. Radio direction-finding
+4. Flight safety messages
+5. Meteorological messages
+6. Flight regularity messages
+7. Messages relating to the United Nations Charter
+8. Government messages for which priority has been requested
+9. Service communications
+10. All other aeronautical communications
 
 ---
 
-**Offences and Penalties**
+**Privacy of Communications**
 
-The Radiocommunication Act establishes offences for:
-- Operating without a licence (station or operator)
-- Unauthorized use of a frequency or excessive bandwidth
-- Interference with another station
-- Broadcasting false or misleading signals (including false MAYDAY)
+Under subsection 9(2) of the Radiocommunication Act, **no person may divulge the contents, or even the existence, of a radiocommunication** they transmit, receive or overhear — except with the permission of the addressee, or to authorized government officials, officers of the court, or a telecommunications operator who needs it to deliver the message. Distress, urgency and safety messages, and messages to "ALL STATIONS" such as weather reports, are not restricted. Breaking this rule can bring a fine of up to $25,000 or a year in prison for an individual (RIC-21 §4.2).
 
-Penalties include fines and in serious cases, imprisonment. Deliberately transmitting a false distress signal is a criminal-level offence.
+---
+
+**Control of Communications**
+
+Between a ground station and an aircraft, the **ground station** controls the communication — the order and timing of transmissions, the frequency, and when communication is suspended. Between two aircraft, the **aircraft being called** is in control. In distress or urgency, control lies with the station that made the priority call (RIC-21 §4.3).
+
+---
+
+**Superfluous Communications, Interference and False Distress**
+
+- Superfluous communication, and profane or obscene language, is prohibited (Radiocommunication Regulations, subsection 32(1)). Keep aeronautical radio to safety and the regularity of flight.
+- Radio stations must be operated so as not to interfere with other stations. You may interrupt only to send a higher-priority message, such as distress or urgency.
+- Paragraph 9(1)(a) of the Act forbids knowingly sending a **false or fraudulent distress signal**.
+
+For an individual, each of these can bring, on summary conviction, a fine of up to $5,000 or up to a year in prison, or both (RIC-21 §4.4–4.5).
 
 ---
 
 ## Key Points
 
-- The **Radiocommunication Act** (R.S.C. 1985, c. R-2) governs all aviation radio licensing in Canada
-- **ISED** (not Transport Canada) administers the ROC-A and issues station licences
-- Two documents required: aircraft **station licence** (tied to the aircraft) + personal **ROC-A** (tied to the pilot)
-- The ROC-A exam is based on ISED's **RIC-21** study guide
-- **No communication log** is required for private VFR operations in Canada
-- False distress signals are a criminal-level offence under the Radiocommunication Act
-- Canadian ROC-A is recognized in the US under bilateral ISED/FCC arrangements
+- The **Radiocommunication Act** and **Regulations**, administered by **ISED**, govern aircraft radio
+- **ROC-A** is required to operate an aircraft radio (Radiocommunication Regulations s. 33); valid for life
+- The ROC-A exam is given by **ISED-accredited examiners** and may be written, practical and oral
+- Aircraft radio stations are **exempt from licensing** when flying only in Canadian airspace on aeronautical frequencies; a licence is needed to fly in foreign airspace
+- Priority: distress, urgency, direction-finding, flight safety, meteorological, flight regularity…
+- Privacy (Act s. 9(2)): never divulge the contents or existence of a communication
+- False distress signals, interference, superfluous or profane traffic are offences
 
 ---
 

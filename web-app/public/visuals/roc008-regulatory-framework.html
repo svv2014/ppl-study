@@ -39,7 +39,7 @@
   <style>.container{padding-top:56px!important;}@media(max-width:480px){.container{padding-top:60px!important;}}</style>
 
 <h1>ROC-008 — Radio Regulatory Framework</h1>
-<p class="subtitle">Radiocommunication Act · ISED RIC-21 · ICAO Annex 10 · ROC-A Written Exam</p>
+<p class="subtitle">Radiocommunication Act · ISED RIC-21 · ISED licensing exemptions · TC AIM COM 1.2 · ROC-A</p>
 
 <div class="section-label">Regulatory Pillars</div>
 
@@ -48,8 +48,8 @@
   <p>Federal statute administered by Innovation, Science and Economic Development Canada (ISED). Governs all radio transmitters in Canada, including aircraft.</p>
   <ul>
     <li>Prohibits operating a radio transmitter without a valid licence or authorization</li>
-    <li>Aeronautical radio operators must hold a <strong>Restricted Operator Certificate — Aeronautical</strong> (ROC-A)</li>
-    <li>Aircraft must carry an <strong>Aeronautical Station Licence</strong> (issued by ISED)</li>
+    <li>Aeronautical radio operators must hold a <strong>Restricted Operator Certificate with Aeronautical Qualification</strong> (ROC-A) — Radiocommunication Regulations s. 33</li>
+    <li>Aircraft radio stations are <strong>exempt from licensing</strong> when flown only in Canadian airspace on aeronautical frequencies</li>
     <li>The ROC-A is an ISED certificate — separate from Transport Canada pilot licensing</li>
   </ul>
 </div>
@@ -59,19 +59,19 @@
   <p>The individual certificate required by any person who operates an aeronautical mobile radio station (the aircraft radio).</p>
   <ul>
     <li>Examined and issued by ISED-accredited examiners</li>
-    <li>Tests: radio operation, phonetic alphabet, distress procedures, frequencies, regulations</li>
+    <li>Exam may be written, practical and oral; no age or nationality restriction (RIC-21 §3)</li>
     <li>Valid for life once issued — no renewal required</li>
     <li>Not the same as a pilot licence — a non-pilot ground operator also needs one</li>
-    <li>A student pilot must operate under supervision of a ROC-A holder until they obtain one</li>
-  </ul>
+      </ul>
 </div>
 
 <div class="reg-card">
-  <h3>Aeronautical Station Licence <span class="org-tag org-ised">ISED</span></h3>
-  <p>The station (aircraft) licence for radio equipment installed in the aircraft.</p>
+  <h3>Aircraft Radio Station Licence <span class="org-tag org-ised">ISED</span></h3>
+  <p>Licence for the radio equipment in the aircraft — usually not needed in Canada.</p>
   <ul>
-    <li>Required for Canadian-registered aircraft; must be carried on board</li>
-    <li>The pilot certificate + station licence satisfy ROC-A operational requirements</li>
+    <li>Exempt if the aircraft stays out of foreign airspace and the equipment only uses aeronautical frequencies</li>
+    <li>Fly into another country's airspace (e.g. the US) and a station licence is required</li>
+    <li>The ROC-A is required either way</li>
   </ul>
 </div>
 
@@ -80,54 +80,47 @@
   <p>Transport Canada regulations governing aviation operations, including when radio use is required per airspace class.</p>
   <ul>
     <li>CARs Part VI sets radio requirements per airspace class (see ROC-005)</li>
-    <li>Phraseology standards in AIM supplement the CARs</li>
+    <li>NAV CANADA phraseology guides and the TC AIM support standard phraseology</li>
     <li>TC enforces CARs; ISED enforces Radiocommunication Act — they are separate agencies</li>
   </ul>
 </div>
 
 <div class="reg-card">
-  <h3>ICAO Annex 10 — Aeronautical Telecommunications <span class="org-tag org-icao">ICAO</span></h3>
-  <p>International standards adopted by Canada. Sets phonetic alphabet, distress phraseology, and frequency allocations globally.</p>
+  <h3>Privacy of Communications <span class="org-tag org-ised">ISED</span></h3>
+  <p>Radiocommunication Act s. 9(2): no person may divulge the contents, or even the existence, of a radiocommunication, except as the Act permits.</p>
   <ul>
-    <li>Annex 10 Vol. II covers communication procedures</li>
-    <li>Canada's domestic rules must meet or exceed ICAO standards</li>
+    <li>Does not apply to distress, urgency or safety messages, or messages to ALL STATIONS (RIC-21 §4.2)</li>
+    <li>Superfluous communications and profane or obscene language are prohibited (Radiocommunication Regulations s. 32(1))</li>
+    <li>Knowingly sending a false distress signal is an offence (Act s. 9(1)(a))</li>
   </ul>
 </div>
 
-<div class="section-label">Station Log Requirements</div>
+<div class="section-label">Priority of Communications (RIC-21 §4.1)</div>
 <table>
   <thead>
-    <tr><th>Operation</th><th>Log required?</th><th>Notes</th></tr>
+    <tr><th>Order</th><th>Message type</th><th>Notes</th></tr>
   </thead>
   <tbody>
-    <tr>
-      <td>Commercial air operations (CAR 702/703/704/705)</td>
-      <td class="yes">Required</td>
-      <td>Distress and urgency comms must be logged; operational comms per ops spec</td>
-    </tr>
-    <tr>
-      <td>Private pilot VFR (CAR 401)</td>
-      <td class="no">Not required</td>
-      <td>No station log required for private non-commercial operations</td>
-    </tr>
-    <tr>
-      <td>Any distress / MAYDAY communications</td>
-      <td class="yes">Required</td>
-      <td>Record in any available log; preserve for investigation</td>
-    </tr>
+    <tr><td>1</td><td class="yes">Distress</td><td>MAYDAY — absolute priority</td></tr>
+    <tr><td>2</td><td class="yes">Urgency</td><td>PAN PAN</td></tr>
+    <tr><td>3</td><td>Radio direction-finding</td><td></td></tr>
+    <tr><td>4</td><td>Flight safety messages</td><td></td></tr>
+    <tr><td>5</td><td>Meteorological messages</td><td></td></tr>
+    <tr><td>6</td><td>Flight regularity messages</td><td></td></tr>
+    <tr><td>7–10</td><td>UN Charter, government priority, service, all other</td><td></td></tr>
   </tbody>
 </table>
 
 <div class="note-box">
-  <strong>ROC-A vs Pilot Licence — two separate credentials:</strong> ISED issues the ROC-A (operator cert) and the Aeronautical Station Licence (aircraft licence). Transport Canada issues the pilot licence. You need both to legally operate an aircraft radio in Canada. (Radiocommunication Act s. 13)
+  <strong>ROC-A vs Pilot Licence — two separate credentials:</strong> ISED issues the ROC-A; Transport Canada issues the pilot licence. To operate an aircraft radio you need the ROC-A. The aircraft's radio station is exempt from licensing while it stays in Canadian airspace on aeronautical frequencies. (ISED licensing exemptions; TC AIM COM 1.2)
 </div>
 
 <div class="hook-box">
   <h2>Memory Hook</h2>
-  <div class="hook-row"><span class="hook-badge org-ised">ISED</span><span class="hook-text">Issues ROC-A (operator certificate) and Aeronautical Station Licence (aircraft licence)</span></div>
+  <div class="hook-row"><span class="hook-badge org-ised">ISED</span><span class="hook-text">Issues the ROC-A; aircraft station licence only needed outside Canadian airspace</span></div>
   <div class="hook-row"><span class="hook-badge org-tc">TC</span><span class="hook-text">Issues pilot licence — separate department, separate rules</span></div>
-  <div class="hook-row"><span class="hook-badge">LOG</span><span class="hook-text">Log required for commercial ops and <strong>all</strong> distress communications</span></div>
-  <div class="hook-row"><span class="hook-badge">ROC-A</span><span class="hook-text">ISED exam — not TC. Tests radio, not flying. Valid for life. Needed before flying solo.</span></div>
+  <div class="hook-row"><span class="hook-badge">9(2)</span><span class="hook-text">Privacy: never divulge the contents or existence of a communication</span></div>
+  <div class="hook-row"><span class="hook-badge">ROC-A</span><span class="hook-text">ISED-accredited examiner — not TC. Tests radio, not flying. Valid for life.</span></div>
 </div>
 
 </body>
