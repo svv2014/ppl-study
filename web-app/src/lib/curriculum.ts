@@ -63,7 +63,7 @@ export const CURRICULUM: CurriculumSlot[] = [
   { id: 'MET-013', slug: 'fronts', title: 'Fronts', topic: 'meteorology', order: 13 },
   { id: 'MET-014', slug: 'wx-decision-making', title: 'Weather Decision-Making', topic: 'meteorology', order: 14 },
 
-  // General Knowledge (14)
+  // General Knowledge (15)
   { id: 'GK-001', slug: 'aircraft-parts-controls', title: 'Aircraft Parts and Controls', topic: 'general-knowledge', order: 1 },
   { id: 'GK-002', slug: 'four-forces', title: 'Four Forces of Flight', topic: 'general-knowledge', order: 2 },
   { id: 'GK-003', slug: 'piston-engines', title: 'Piston Engines', topic: 'general-knowledge', order: 3 },
@@ -78,6 +78,7 @@ export const CURRICULUM: CurriculumSlot[] = [
   { id: 'GK-012', slug: 'stalls-spins', title: 'Stalls and Spins', topic: 'general-knowledge', order: 12 },
   { id: 'GK-013', slug: 'load-factor', title: 'Load Factor and Maneuvering Speed', topic: 'general-knowledge', order: 13 },
   { id: 'GK-014', slug: 'preflight-inspection', title: 'Pre-Flight Inspection and Maintenance', topic: 'general-knowledge', order: 14 },
+  { id: 'GK-015', slug: 'human-factors-pilot-fitness', title: 'Human Factors — Pilot Fitness, Hypoxia and Disorientation', topic: 'general-knowledge', order: 15 },
 
   // Night Rating (6) — pedagogical order: regulations & recency → physiology / vision → aircraft lighting → aerodrome lighting → night navigation → night emergencies
   // Intentional: NIGHT-006 is order:1 because it was authored last but taught first. IDs reflect authoring sequence; order reflects pedagogy — see #483.
