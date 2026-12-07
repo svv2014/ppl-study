@@ -79,9 +79,13 @@ export default function Home() {
     for (const l of allLessons) map[l.slug] = l.questions.length;
     return map;
   }, [allLessons]);
+  const srsStartedSlugs = useMemo(
+    () => new Set(allLessons.filter((l) => trackProgress.completed.includes(l.id)).map((l) => l.slug)),
+    [allLessons, trackProgress.completed],
+  );
   const srsDueCount = useMemo(
-    () => getDueCount(srsLessonSlugs, srsQuestionsPerLesson),
-    [getDueCount, srsLessonSlugs, srsQuestionsPerLesson],
+    () => getDueCount(srsLessonSlugs, srsQuestionsPerLesson, srsStartedSlugs),
+    [getDueCount, srsLessonSlugs, srsQuestionsPerLesson, srsStartedSlugs],
   );
 
   // Filter topic config to the active track's topics (e.g. PSTAR = air-law only)
@@ -120,7 +124,7 @@ export default function Home() {
       title: lesson.title,
       topic: lesson.topic,
       slug: lesson.slug,
-      durationMin: lesson.duration_min,
+      durationMin: lesson.audioMinutes ?? lesson.duration_min,
       hasAudio: !!lesson.audio,
       questionCount: lesson.questions.length,
     };
@@ -208,7 +212,7 @@ export default function Home() {
         <CheckinHeatmap />
 
         {/* Topic Coverage */}
-        <SectionHead title="Topic Coverage · TC Exam Weight" meta="4 Domains" />
+        <SectionHead title="Topic Coverage · Study Weight" meta="60% needed in each" />
         <TopicCoverageGrid stats={topicStats} />
 
         {/* SRS Review Queue */}
@@ -268,8 +272,8 @@ export default function Home() {
         <SectionHead title="Practice &amp; Exam" meta="2 Tracks" />
         <Box sx={{ display: 'grid', gridTemplateColumns: { xs: '1fr', sm: '1fr 1fr' }, gap: '14px' }}>
           {[
-            { to: '/pstar-exam', kind: '★ PSTAR · Pre-Solo', title: 'PSTAR Practice Exam', desc: '50 Qs · 40 min · 90% pass mark · Core Air Law coverage' },
-            { to: '/final-exam', kind: '★ PPL · Written', title: 'Final Mock Exam', desc: '100 Qs · 3.5 hr · 60% pass (target 80%) · TC-weighted pool' },
+            { to: '/pstar-exam', kind: '★ PSTAR · Pre-Solo', title: 'PSTAR Practice Exam', desc: '50 official TP 11919 questions · 90% pass mark' },
+            { to: '/final-exam', kind: '★ PPL · Written', title: 'Final Mock Exam', desc: '100 Qs · 3 hr · 60% overall and per subject (target 80%)' },
           ].map((card) => (
             <Box
               key={card.to}

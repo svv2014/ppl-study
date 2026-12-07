@@ -36,12 +36,24 @@ export interface ExamResult {
   correct: number;
   total: number;
   percent: number;
+  /** 60% overall AND 60% in every subject — a full pass on the real PPAER. */
   passed: boolean;
+  /** 60% overall but one or more subjects under 60%: TC grants a partial pass and the
+   * candidate rewrites only those subjects as supplementary exams. */
+  partialPass: boolean;
+  /** Subjects under 60% (labels). */
+  failedSubjects: string[];
   hitTarget: boolean;
   perQuestion: ExamPerQuestion[];
   perTopic: TopicBreakdown[];
 }
 
+/**
+ * Share of the mock exam drawn from each subject. Transport Canada does not publish how the
+ * 100 PPAER questions split across subjects (TP 12880, 6th ed., May 2025), so this is a study
+ * split, not an official one. What TC does publish is the pass rule: 60% overall AND 60% in each
+ * of the four subjects (see SUBJECT_PASS_PERCENT).
+ */
 export const TOPIC_WEIGHTS: Record<string, number> = {
   'air-law': 30,
   'navigation': 25,
@@ -49,8 +61,12 @@ export const TOPIC_WEIGHTS: Record<string, number> = {
   'general-knowledge': 20,
 };
 
+export const PASS_PERCENT = 60;
+export const SUBJECT_PASS_PERCENT = 60;
+
 export const POOL_CONFIGS = {
-  full: { count: 100, minutes: 210 },
+  // PPAER: 100 questions, 3 hours, 60% (TP 12880, 6th ed., May 2025)
+  full: { count: 100, minutes: 180 },
   quick: { count: 50, minutes: 90 },
 } as const;
 
@@ -88,6 +104,8 @@ export function buildPracticeOralPool(trackId: string, count: number, seed?: num
     for (const q of lesson.questions) {
       pool.push({
         ...q,
+        // Lesson question ids repeat (q1..q5 in every lesson); answers are keyed by id.
+        id: `${lesson.id}-${q.id}`,
         lessonId: lesson.id,
         lessonSlug: lesson.slug,
         lessonTopic: lesson.topic,
@@ -109,6 +127,8 @@ export function buildExamPool(totalCount: number, seed?: number): ExamQuestion[]
     for (const q of lesson.questions) {
       byTopic[lesson.topic].push({
         ...q,
+        // Lesson question ids repeat (q1..q5 in every lesson); answers are keyed by id.
+        id: `${lesson.id}-${q.id}`,
         lessonId: lesson.id,
         lessonSlug: lesson.slug,
         lessonTopic: lesson.topic,
@@ -160,6 +180,12 @@ export function scoreExam(answers: Record<string, string>, questions: ExamQuesti
     percent: total > 0 ? Math.round((correct / total) * 100) : 0,
   }));
 
+  // Compare raw counts so 59.5% never rounds up into a pass.
+  const overallPass = base.correct * 100 >= PASS_PERCENT * base.total;
+  const failedSubjects = perTopic
+    .filter((t) => t.total > 0 && t.correct * 100 < SUBJECT_PASS_PERCENT * t.total)
+    .map((t) => t.label);
+
   const perQuestion: ExamPerQuestion[] = base.perQuestion.map((pq, i) => ({
     ...pq,
     lessonId: questions[i]?.lessonId ?? '',
@@ -171,7 +197,9 @@ export function scoreExam(answers: Record<string, string>, questions: ExamQuesti
     correct: base.correct,
     total: base.total,
     percent: base.percent,
-    passed: base.percent >= 60,
+    passed: overallPass && failedSubjects.length === 0,
+    partialPass: overallPass && failedSubjects.length > 0,
+    failedSubjects,
     hitTarget: base.percent >= 80,
     perQuestion,
     perTopic,

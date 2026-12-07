@@ -200,7 +200,7 @@ function FinalExamContent({ seedValue }: { seedValue?: number }) {
     const mins =
       type === 'full' ? POOL_CONFIGS.full.minutes :
       type === 'quick' ? POOL_CONFIGS.quick.minutes :
-      Math.round(count * 2.1);
+      Math.round(count * 1.8); // 3 h per 100 questions, like the real exam
 
     const qs = buildExamPool(total, seedValue);
     const now = Date.now();
@@ -284,8 +284,8 @@ function FinalExamContent({ seedValue }: { seedValue?: number }) {
           Final Exam
         </Typography>
         <Typography variant="body1" color="text.secondary" sx={{ mb: 4 }}>
-          Simulates the Transport Canada PPL written exam. Topic-weighted questions — no per-question
-          feedback. Results shown at the end.
+          Practice for the Transport Canada PPL written exam (PPAER): 100 questions in 3 hours. To
+          pass you need 60% overall and 60% in each of the four subjects. No feedback until the end.
         </Typography>
 
         {savedState && (
@@ -327,7 +327,7 @@ function FinalExamContent({ seedValue }: { seedValue?: number }) {
 
         <Box sx={{ display: 'flex', flexDirection: 'column', gap: 1.5, mb: 3 }}>
           {([
-            { type: 'full' as PoolType, label: 'Full Exam', detail: '100 questions · 3 h 30 min' },
+            { type: 'full' as PoolType, label: 'Full Exam', detail: '100 questions · 3 h, like the real PPAER' },
             { type: 'quick' as PoolType, label: 'Quick Exam', detail: '50 questions · 1 h 30 min' },
             { type: 'custom' as PoolType, label: 'Custom', detail: 'Choose question count' },
           ]).map(({ type, label, detail }) => (
@@ -642,8 +642,12 @@ function FinalExamContent({ seedValue }: { seedValue?: number }) {
             {examResult.correct} / {examResult.total} correct
           </Typography>
           <Box sx={{ display: 'flex', gap: 2, flexWrap: 'wrap' }}>
-            <Alert severity={examResult.passed ? 'success' : 'error'} sx={{ flex: 1 }}>
-              {examResult.passed ? 'Pass — ≥60%' : 'Fail — below 60%'}
+            <Alert severity={examResult.passed ? 'success' : examResult.partialPass ? 'warning' : 'error'} sx={{ flex: 1 }}>
+              {examResult.passed
+                ? 'Pass: 60% or more overall and in every subject'
+                : examResult.partialPass
+                  ? `Partial pass: under 60% in ${examResult.failedSubjects.join(', ')}. On the real exam you would rewrite ${examResult.failedSubjects.length === 1 ? 'that subject' : 'those subjects'} as a supplementary exam.`
+                  : 'Not yet: below 60% overall'}
             </Alert>
             <Alert severity={examResult.hitTarget ? 'success' : 'warning'} sx={{ flex: 1 }}>
               {examResult.hitTarget ? 'Target reached — ≥80%' : 'Below target (80%)'}
