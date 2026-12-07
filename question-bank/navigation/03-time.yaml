@@ -138,10 +138,10 @@ questions:
     choices:
       A: "The time between sunset and sunrise"
       B: "One hour after sunset to one hour before sunrise"
-      C: "From the end of evening civil twilight until morning civil twilight begins"
+      C: "The time between the end of evening civil twilight and the beginning of morning civil twilight"
       D: "The time when the sun is more than 18° below the horizon"
     answer: C
-    explanation: "Under CAR 101.01, night lasts from the end of evening civil twilight until morning civil twilight begins, so night starts about 25 minutes after sunset, not at sunset."
+    explanation: "CAR 101.01(1) defines night as \"the time between the end of evening civil twilight and the beginning of morning civil twilight\", so night starts about 25 minutes after sunset, not at sunset."
     source: "CAR 101.01"
   - id: NVQ-0064
     area: "Time: UTC, time zones, sunrise and sunset"
