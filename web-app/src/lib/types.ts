@@ -16,8 +16,12 @@ export interface Lesson {
   slug: string;
   title: string;
   duration_min: number;
+  /** Measured narration length in whole minutes (null when there is no audio). */
+  audioMinutes: number | null;
   status: LessonStatus;
   audio: string | null;
+  /** Why a lesson's narration is not offered (set when the audio is withheld). */
+  audioNote?: string;
   visual: string;
   sources: string[];
   questions: Question[];

@@ -2,6 +2,8 @@
 import jsYaml from 'js-yaml';
 import type { Lesson, Question, Topic } from './types';
 import { getTrack } from './exam-tracks';
+// Measured once from the published files with ffprobe (seconds per lesson id).
+import narrationSeconds from '../data/narration-seconds.json';
 
 // Relative to this file (web-app/src/lib/), lessons/ is three levels up at ppl-study/lessons/
 const modules = import.meta.glob('../../../lessons/**/*.md', {
@@ -16,6 +18,38 @@ const TOPIC_ORDER: Record<string, number> = {
   meteorology: 2,
   'general-knowledge': 3,
 };
+
+/**
+ * Narrations that must not play, with the reason shown to the learner. The lesson file keeps its
+ * audio URL (the iPhone app imports the same files); the web app just treats these as having no
+ * audio, so players and playlists skip them. Remove an id once its narration is re-recorded.
+ */
+const AUDIO_WITHHELD: Record<string, string> = {
+  // 17-second file for a full lesson: the narration was cut off when it was made.
+  'AL-013': 'The narration for this lesson is being re-recorded. Read the lesson below.',
+};
+
+const RERECORD_NOTE =
+  'The narration for this lesson is being re-recorded after a correction. The text below is up to date.';
+
+/**
+ * Lessons whose text was corrected after their narration was recorded: the old audio states a
+ * rule that is wrong, so it is withheld until re-recorded (docs/EXAM-READINESS-REVIEW-2026-12.md).
+ */
+const AUDIO_OUTDATED: string[] = [];
+
+export function audioWithheldNote(id: string): string | undefined {
+  if (AUDIO_WITHHELD[id]) return AUDIO_WITHHELD[id];
+  if (AUDIO_OUTDATED.includes(id)) return RERECORD_NOTE;
+  return undefined;
+}
+
+function audioMinutesFor(fm: Record<string, unknown>): number | null {
+  const id = fm.id as string;
+  if (!fm.audio || audioWithheldNote(id)) return null;
+  const secs = (narrationSeconds as Record<string, number>)[id];
+  return secs ? Math.max(1, Math.round(secs / 60)) : null;
+}
 
 function parseFrontmatter(raw: string): { fm: Record<string, unknown>; body: string } {
   if (!raw.startsWith('---')) {
@@ -39,8 +73,10 @@ function toLesson(fm: Record<string, unknown>, body: string): Lesson {
     slug: fm.slug as string,
     title: fm.title as string,
     duration_min: fm.duration_min as number,
+    audioMinutes: audioMinutesFor(fm),
     status: fm.status as Lesson['status'],
-    audio: (fm.audio ?? null) as string | null,
+    audio: audioWithheldNote(fm.id as string) ? null : ((fm.audio ?? null) as string | null),
+    audioNote: audioWithheldNote(fm.id as string),
     visual: fm.visual as string,
     sources: (fm.sources ?? []) as string[],
     questions: (fm.questions ?? []) as Question[],

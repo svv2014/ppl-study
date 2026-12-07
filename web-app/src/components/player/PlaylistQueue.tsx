@@ -146,7 +146,7 @@ export default function PlaylistQueue({
                 letterSpacing: '0.08em',
               }}
             >
-              {lesson.duration_min}&nbsp;MIN
+              {lesson.audioMinutes ?? lesson.duration_min}&nbsp;MIN
             </Typography>
           </Box>
         );

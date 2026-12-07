@@ -193,7 +193,9 @@ export default function LessonDetail() {
           size="small"
           sx={{ textTransform: 'capitalize', bgcolor: 'primary.main', color: 'text.onAccent' }}
         />
-        <Chip label={`${lesson.duration_min} min`} size="small" variant="outlined" color="info" />
+        {lesson.audioMinutes !== null && (
+          <Chip label={`${lesson.audioMinutes} min audio`} size="small" variant="outlined" color="info" />
+        )}
         {completed && (
           <Chip label="Completed" size="small" color="success" variant="outlined" />
         )}
@@ -211,6 +213,7 @@ export default function LessonDetail() {
         title={lesson.title}
         topic={TOPIC_LABELS[lesson.topic] ?? lesson.topic}
         lessonId={lesson.id}
+        note={lesson.audioNote}
       />
 
       <Box sx={{ mt: 2, mb: 3, display: 'flex', gap: 2, flexDirection: { xs: 'column', sm: 'row' }, flexWrap: 'wrap' }}>

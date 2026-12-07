@@ -22,9 +22,11 @@ interface AudioPlayerProps {
   title?: string;
   topic?: string;
   lessonId?: string;
+  /** Shown instead of the player when there is no audio, e.g. why it was taken down. */
+  note?: string;
 }
 
-export default function AudioPlayer({ src, title, topic, lessonId }: AudioPlayerProps) {
+export default function AudioPlayer({ src, title, topic, lessonId, note }: AudioPlayerProps) {
   const [speed, setSpeed] = useState<Speed>(() => {
     const saved = readSpeed();
     return (SPEEDS as readonly number[]).includes(saved) ? (saved as Speed) : 1;
@@ -138,6 +140,14 @@ export default function AudioPlayer({ src, title, topic, lessonId }: AudioPlayer
     const val = Number(e.target.value) as Speed;
     setSpeed(val);
     writeSpeed(val);
+  }
+
+  if (!src && note) {
+    return (
+      <Typography variant="body2" color="text.secondary" role="note" sx={{ my: 2 }}>
+        {note}
+      </Typography>
+    );
   }
 
   if (!src) {
