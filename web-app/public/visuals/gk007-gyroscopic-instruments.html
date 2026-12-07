@@ -89,7 +89,7 @@
         <circle cx="70" cy="70" r="5" fill="#f0c040"/>
         <text x="70" y="135" text-anchor="middle" fill="#7a9ab5" font-size="8">Vacuum powered</text>
       </svg>
-      <div class="inst-desc">Shows magnetic heading via gyro stability. Does NOT sense magnetic north directly — must be set to match magnetic compass. Precesses ~3°/hr — must reset every 15 minutes. Free of compass turning/acceleration errors.</div>
+      <div class="inst-desc">Shows magnetic heading via gyro stability. Does NOT sense magnetic north directly — must be set to match magnetic compass. Drifts — must reset every 15 minutes. Free of compass turning/acceleration errors.</div>
     </div>
 
     <!-- Turn Coordinator -->
@@ -131,13 +131,13 @@
         <td><strong>Attitude Indicator (AI)</strong></td>
         <td>Vacuum system (engine-driven pump) or electric</td>
         <td>Rigidity in space — gyro maintains fixed orientation</td>
-        <td>Topples if bank exceeds ~60–70°; unreliable during prolonged unusual attitudes</td>
+        <td>Older instruments can topple beyond their pitch/bank limits; unreliable during prolonged unusual attitudes</td>
       </tr>
       <tr>
         <td><strong>Heading Indicator (HI/DI)</strong></td>
         <td>Vacuum system (engine-driven pump)</td>
         <td>Rigidity in space — resists precession short-term</td>
-        <td>Precesses ~3°/hour; <span class="warn">must reset from magnetic compass every 15 minutes</span></td>
+        <td>Drifts over time; <span class="warn">must reset from magnetic compass every 15 minutes</span></td>
       </tr>
       <tr>
         <td><strong>Turn Coordinator (TC)</strong></td>
@@ -155,7 +155,7 @@
     </thead>
     <tbody>
       <tr><td>Engine-driven vacuum pump</td><td>Creates suction to spin gyros in AI and HI via filtered air flow</td></tr>
-      <tr><td>Suction gauge (in-hg)</td><td>Indicates vacuum system serviceability; typical range 4.5–5.5 in Hg</td></tr>
+      <tr><td>Suction gauge (in-hg)</td><td>Indicates vacuum system serviceability; keep within the POH range</td></tr>
       <tr><td>Filter</td><td>Removes contaminants from air before entering gyro instruments</td></tr>
     </tbody>
   </table>

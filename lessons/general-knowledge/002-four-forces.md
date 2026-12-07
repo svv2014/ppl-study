@@ -9,8 +9,7 @@ status: complete
 audio: https://media.suprun.workers.dev/ppl/lessons/general-knowledge/002-four-forces.m4a
 visual: /visuals/gk002-four-forces.html
 sources:
-  - TP 12880E Chapter 3
-  - TP 12880E Chapter 4
+  - TP 1102 (Flight Training Manual)
 questions:
   - id: q1
     prompt: "As angle of attack increases beyond the critical angle, the wing will:"
@@ -20,7 +19,7 @@ questions:
       C: "Generate more drag but maintain the same lift"
       D: "Enter a spiral dive due to increased induced drag"
     answer: B
-    explanation: "Beyond the critical angle of attack (typically around 15–18°), airflow separates from the upper wing surface. Lift drops sharply and drag increases dramatically — this is a stall. The stall is an aerodynamic event defined by angle of attack, not airspeed. Source: TP 12880E Chapter 3."
+    explanation: "Beyond the critical angle of attack (typically around 15–18°), airflow separates from the upper wing surface. Lift drops sharply and drag increases dramatically — this is a stall. The stall is an aerodynamic event defined by angle of attack, not airspeed. Source: TP 1102 (Flight Training Manual)."
   - id: q2
     prompt: "Induced drag is caused by:"
     choices:
@@ -29,7 +28,7 @@ questions:
       C: "The frontal area of the aircraft pushing through the air"
       D: "Interference between the wing and fuselage airflows"
     answer: B
-    explanation: "Induced drag is a byproduct of lift. High-pressure air under the wing spills around the wingtip to the low-pressure area on top, creating vortices. These vortices cause a downwash that tilts the lift vector rearward, producing induced drag. Induced drag increases as lift (and angle of attack) increases. Source: TP 12880E Chapter 3."
+    explanation: "Induced drag is a byproduct of lift. High-pressure air under the wing spills around the wingtip to the low-pressure area on top, creating vortices. These vortices cause a downwash that tilts the lift vector rearward, producing induced drag. Induced drag increases as lift (and angle of attack) increases. Source: TP 1102 (Flight Training Manual)."
   - id: q3
     prompt: "In straight and level flight at constant airspeed, which statement about the four forces is correct?"
     choices:
@@ -38,7 +37,7 @@ questions:
       C: "Lift equals weight; thrust is greater than drag"
       D: "All four forces are zero"
     answer: A
-    explanation: "In unaccelerated straight and level flight, the four forces are in equilibrium: lift equals weight (no vertical acceleration) and thrust equals drag (no horizontal acceleration). Source: TP 12880E Chapter 3."
+    explanation: "In unaccelerated straight and level flight, the four forces are in equilibrium: lift equals weight (no vertical acceleration) and thrust equals drag (no horizontal acceleration). Source: TP 1102 (Flight Training Manual)."
   - id: q4
     prompt: "The lift equation shows that if airspeed is halved, lift will:"
     choices:
@@ -47,7 +46,7 @@ questions:
       C: "Double"
       D: "Remain the same if angle of attack is increased"
     answer: B
-    explanation: "Lift is proportional to the square of airspeed (L = ½ρV²CL·S). If V is halved, V² is one quarter — so lift drops to one quarter of its original value, all else equal. To maintain the same lift at half the speed, you would need to increase CL (angle of attack) by a factor of four. Source: TP 12880E Chapter 3."
+    explanation: "Lift is proportional to the square of airspeed (L = ½ρV²CL·S). If V is halved, V² is one quarter — so lift drops to one quarter of its original value, all else equal. To maintain the same lift at half the speed, you would need to increase CL (angle of attack) by a factor of four. Source: TP 1102 (Flight Training Manual)."
   - id: q5
     prompt: "Profile drag (parasite drag) varies with airspeed in which way?"
     choices:
@@ -56,7 +55,7 @@ questions:
       C: "Increases as airspeed increases"
       D: "Is highest at low airspeed and decreases at cruise speed"
     answer: C
-    explanation: "Parasite (profile) drag includes form drag, skin friction drag, and interference drag. It increases with airspeed — specifically, it increases with the square of velocity. As speed doubles, parasite drag quadruples. This is opposite to induced drag, which decreases as speed increases. Source: TP 12880E Chapter 3."
+    explanation: "Parasite (profile) drag includes form drag, skin friction drag, and interference drag. It increases with airspeed — specifically, it increases with the square of velocity. As speed doubles, parasite drag quadruples. This is opposite to induced drag, which decreases as speed increases. Source: TP 1102 (Flight Training Manual)."
 ---
 
 # Lesson GK-002: Four Forces of Flight
@@ -64,7 +63,7 @@ questions:
 **Section:** General Knowledge  
 **Lesson number:** 002  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapters 3–4
+**Source:** TP 1102 (Flight Training Manual)
 
 ---
 
@@ -91,7 +90,7 @@ In straight and level, unaccelerated flight, these forces are in equilibrium: li
 
 A wing's cross-sectional shape is an aerofoil. The upper surface is more curved (cambered) than the lower surface. When the wing moves through air:
 
-- Air must travel a greater distance over the curved upper surface, so it accelerates.
+- Air flowing over the curved upper surface speeds up.
 - By Bernoulli's principle, faster-moving air has lower pressure.
 - The pressure difference — low pressure above, higher pressure below — creates a net upward force: **lift**.
 
@@ -130,7 +129,7 @@ Drag divides into two main categories:
 
 Parasite drag **increases with the square of airspeed**. At cruise speeds, parasite drag dominates.
 
-**Total drag** is the sum of induced and parasite drag. It has a U-shaped curve: high at low speed (induced dominates), decreasing to a minimum at a specific speed, then increasing at high speed (parasite dominates). The speed of minimum total drag is the most efficient speed — this is important for endurance and glide range calculations.
+**Total drag** is the sum of induced and parasite drag. It has a U-shaped curve: high at low speed (induced dominates), decreasing to a minimum at a specific speed, then increasing at high speed (parasite dominates). The speed of minimum total drag is the speed of the best lift-to-drag ratio — which is why it gives the best glide range. (Best endurance in a propeller aircraft comes at a slightly lower speed, where the power required is lowest.)
 
 ---
 
@@ -153,7 +152,7 @@ Higher weight requires more lift, which means higher AOA at any given speed — 
 - **Lift ∝ V²**: halve airspeed → lift drops to one quarter
 - **Induced drag**: byproduct of lift; highest at low speed, decreases with speed
 - **Parasite drag**: form + friction + interference; increases with speed (∝ V²)
-- **Total drag minimum** = most efficient airspeed (best glide, best endurance)
+- **Total drag minimum** = best lift-to-drag ratio = best glide speed
 - Higher weight raises stall speed and increases induced drag
 
 ---

@@ -9,8 +9,7 @@ status: complete
 audio: https://media.suprun.workers.dev/ppl/lessons/general-knowledge/012-stalls-spins.m4a
 visual: /visuals/gk012-stalls-spins.html
 sources:
-  - TP 12880E Chapter 3
-  - TP 12880E Chapter 12
+  - TP 1102 (Flight Training Manual)
 questions:
   - id: q1
     prompt: "A stall is caused by:"
@@ -20,7 +19,7 @@ questions:
       C: "Reducing engine power below the minimum required for flight"
       D: "Allowing the aircraft's speed to fall below Vy"
     answer: B
-    explanation: "A stall occurs when the wing exceeds its critical angle of attack. The airflow separates from the upper wing surface and lift collapses. This can happen at any airspeed — even at very high speeds in an accelerated stall during a tight turn. Source: TP 12880E Chapter 3."
+    explanation: "A stall occurs when the wing exceeds its critical angle of attack. The airflow separates from the upper wing surface and lift collapses. This can happen at any airspeed — even at very high speeds in an accelerated stall during a tight turn. Source: TP 1102 (Flight Training Manual)."
   - id: q2
     prompt: "The stall speed of an aircraft in a 60-degree banked level turn, compared to wings-level stall speed, is approximately:"
     choices:
@@ -29,7 +28,7 @@ questions:
       C: "1.41 times higher (approximately 41% higher)"
       D: "2 times higher (100% higher)"
     answer: C
-    explanation: "In a 60-degree banked level turn, the load factor is 2.0 G. Stall speed increases with the square root of the load factor: √2 ≈ 1.41. So stall speed is approximately 41% higher than wings-level stall speed. A 45-degree bank gives a 1.41 G load factor (√1.41 ≈ 1.19). Source: TP 12880E Chapter 3."
+    explanation: "In a 60-degree banked level turn, the load factor is 2.0 G. Stall speed increases with the square root of the load factor: √2 ≈ 1.41. So stall speed is approximately 41% higher than wings-level stall speed. A 45-degree bank gives a 1.41 G load factor (√1.41 ≈ 1.19). Source: TP 1102 (Flight Training Manual)."
   - id: q3
     prompt: "The correct recovery from an imminent stall (before full stall develops) is:"
     choices:
@@ -38,7 +37,7 @@ questions:
       C: "Apply opposite rudder to stop any yaw and hold pitch attitude constant"
       D: "Reduce power to idle and lower the nose sharply to build airspeed"
     answer: B
-    explanation: "Stall recovery requires reducing the angle of attack — forward pressure on the controls — as the primary action. This unstalls the wing. Power is then added to minimize altitude loss, and wings are levelled. The key is that 'pull back' makes a stall worse; you must push forward to reduce AOA. Source: TP 12880E Chapter 12."
+    explanation: "Stall recovery requires reducing the angle of attack — forward pressure on the controls — as the primary action. This unstalls the wing. Power is then added to minimize altitude loss, and wings are levelled. The key is that 'pull back' makes a stall worse; you must push forward to reduce AOA. Source: TP 1102 (Flight Training Manual)."
   - id: q4
     prompt: "A spin is characterized by:"
     choices:
@@ -47,7 +46,7 @@ questions:
       C: "An uncoordinated steep turn that exceeds Vno"
       D: "A stall that occurs only with flaps fully extended"
     answer: B
-    explanation: "A spin requires a stall combined with yaw. One wing drops and stalls more deeply than the other wing. The differential lift and drag cause autorotation — the aircraft continues rotating around the vertical axis while descending steeply. Spins differ from spiral dives, which involve high airspeed and are not a stall condition. Source: TP 12880E Chapter 12."
+    explanation: "A spin requires a stall combined with yaw. One wing drops and stalls more deeply than the other wing. The differential lift and drag cause autorotation — the aircraft continues rotating around the vertical axis while descending steeply. Spins differ from spiral dives, which involve high airspeed and are not a stall condition. Source: TP 1102 (Flight Training Manual)."
   - id: q5
     prompt: "The recommended spin recovery procedure (PARE) begins with:"
     choices:
@@ -56,7 +55,7 @@ questions:
       C: "Applying rudder opposite to the direction of rotation to stop the yaw"
       D: "Reducing the bank angle with aileron before rudder application"
     answer: C
-    explanation: "The PARE spin recovery sequence is: Power to idle, Ailerons neutral, Rudder full opposite to spin rotation (to stop autorotation), Elevator forward (to reduce AOA and unstall the wings). Applying aileron into the spin can worsen it; opposite aileron can also delay recovery. Rudder opposite the rotation is the critical first active control step. Source: TP 12880E Chapter 12."
+    explanation: "The PARE spin recovery sequence is: Power to idle, Ailerons neutral, Rudder full opposite to spin rotation (to stop autorotation), Elevator forward (to reduce AOA and unstall the wings). Applying aileron into the spin can worsen it; opposite aileron can also delay recovery. Rudder opposite the rotation is the critical first active control step. Source: TP 1102 (Flight Training Manual)."
 ---
 
 # Lesson GK-012: Stalls and Spins
@@ -64,7 +63,7 @@ questions:
 **Section:** General Knowledge  
 **Lesson number:** 012  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapters 3, 12
+**Source:** TP 1102 (Flight Training Manual)
 
 ---
 
@@ -144,7 +143,9 @@ The most common accident scenario: overshooting the base-to-final turn, the pilo
 
 1. **Incipient spin**: entry into autorotation; first 1–2 turns; recoverable quickly
 2. **Developed spin**: steady autorotation; constant descent rate; recovery possible with correct technique
-3. **Flat spin**: rotational speed high, pitch attitude nearly level; very difficult to recover; often unrecoverable in most light aircraft
+3. **Recovery**: from the moment recovery controls are applied until the rotation stops and the aircraft is back in controlled flight
+
+A **flat spin** is not a normal phase but a dangerous type of spin: high rotation rate with the nose nearly level. It can be very difficult or impossible to recover from — another reason to recover at the incipient stage.
 
 ---
 

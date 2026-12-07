@@ -23,7 +23,7 @@
 </style>
 <div class="container">
   <h1>NAV-011 — GPS Basics</h1>
-  <div class="subtitle">Transport Canada · TP 12880E Ch.9 · AIM RAC 1.7 · PPL Written Exam</div>
+  <div class="subtitle">Transport Canada · TC AIM COM 5.11 · PPL Written Exam</div>
 
   <div class="section-label">GPS Satellite Geometry and Fix</div>
   <div class="card" style="padding: 12px 16px;">
@@ -142,7 +142,7 @@
         <li>Receiver measures time delay = distance (ranging)</li>
         <li><strong style="color:var(--accent)">Minimum 3 satellites</strong> for 2D fix (lat/lon only)</li>
         <li><strong style="color:var(--accent)">4+ satellites</strong> required for 3D fix (lat/lon + altitude)</li>
-        <li>Accuracy: civilian GPS ~15 m horizontal (WAAS can improve to ~3 m)</li>
+        <li>Accuracy: typically within a few metres; WAAS improves accuracy and integrity</li>
         <li>HDOP (Horizontal Dilution of Precision) indicates geometric accuracy — lower is better</li>
       </ul>
     </div>
@@ -173,7 +173,7 @@
         <tr><td><strong>XTK</strong></td><td>Cross-Track Error</td><td>Distance left/right of desired track in NM</td></tr>
         <tr><td><strong>ETE</strong></td><td>Estimated Time En Route</td><td>Time remaining to waypoint at current groundspeed</td></tr>
         <tr><td><strong>ETA</strong></td><td>Estimated Time of Arrival</td><td>Absolute clock time at waypoint</td></tr>
-        <tr><td><strong>CDI (GPS mode)</strong></td><td>Course Deviation Indicator</td><td>Each dot = 0.3 NM in terminal mode; 5 NM en route</td></tr>
+        <tr><td><strong>CDI (GPS mode)</strong></td><td>Course Deviation Indicator</td><td>Sensitivity changes between en route, terminal and approach modes — see your unit's manual</td></tr>
       </tbody>
     </table>
   </div>
@@ -187,7 +187,7 @@
   <div class="memory-hook">
     <div class="badge">Memory Hook</div>
     <ul>
-      <li><strong style="color:var(--success)">GPS = True north by default.</strong> When ATC gives you a heading, it is magnetic. GPS track is true. Know the difference — add or subtract variation (~15°W in southern Canada).</li>
+      <li><strong style="color:var(--success)">GPS = True north by default.</strong> When ATC gives you a heading, it is magnetic. GPS track is true. Know the difference — apply the variation from your VNC.</li>
       <li><strong style="color:var(--success)">4 satellites = 3D fix:</strong> Need 3 for position, 4th for altitude. If only 3 in view, altitude is unreliable.</li>
       <li><strong style="color:var(--success)">Never sole-means for VFR:</strong> GPS can fail, jam, or go out of date. Charts and pilotage are your backup.</li>
       <li><strong style="color:var(--success)">XTK vs DTK:</strong> DTK is where you should go; XTK is how far off you are. Use XTK like a CDI needle.</li>

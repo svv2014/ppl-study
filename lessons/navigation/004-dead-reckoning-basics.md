@@ -19,7 +19,7 @@ questions:
       C: "GPS satellite signals for continuous position updates"
       D: "Visual identification of landmarks below the aircraft"
     answer: B
-    explanation: "Dead reckoning (DR) is the process of estimating current position based on a known starting point, plus calculated heading, speed, and elapsed time. No radio aids or GPS are required, making it fundamental to VFR navigation. Source: TP 12880E Chapter 9."
+    explanation: "Dead reckoning (DR) is the process of estimating current position based on a known starting point, plus calculated heading, speed, and elapsed time. No radio aids or GPS are required, making it fundamental to VFR navigation. Source: TP 1102 (Flight Training Manual)."
   - id: q2
     prompt: "A pilot measures a true track of 045° on a VNC. Magnetic variation is 15°W and the E6B gives a Wind Correction Angle of 8° left (crabbing into wind from the left). What is the magnetic heading to fly?"
     choices:
@@ -28,7 +28,7 @@ questions:
       C: "060°"
       D: "030°"
     answer: B
-    explanation: "True Track (045°) minus WCA of 8° left (crabbing into wind from left) = True Heading 037°. Apply 15°W variation (add): 037° + 15° = 052° Magnetic. Always apply WCA first (True Track → True Heading), then variation (True Heading → Magnetic Heading). Source: TP 12880E Chapter 9."
+    explanation: "True Track (045°) minus WCA of 8° left (crabbing into wind from left) = True Heading 037°. Apply 15°W variation (add): 037° + 15° = 052° Magnetic. Always apply WCA first (True Track → True Heading), then variation (True Heading → Magnetic Heading). Source: TP 1102 (Flight Training Manual)."
   - id: q3
     prompt: "During a cross-country flight using dead reckoning, a pilot passes a checkpoint 4 minutes later than planned. What is the most appropriate first action?"
     choices:
@@ -37,7 +37,7 @@ questions:
       C: "Revise the estimated time of arrival (ETA) for subsequent checkpoints"
       D: "Climb to a higher altitude to improve visibility"
     answer: C
-    explanation: "A 4-minute delay at a checkpoint indicates a lower ground speed than planned (possibly a stronger headwind). The pilot should revise subsequent ETAs using the new observed ground speed, and update the flight log. This is normal dead reckoning practice. Source: TP 12880E Chapter 9."
+    explanation: "A 4-minute delay at a checkpoint indicates a lower ground speed than planned (possibly a stronger headwind). The pilot should revise subsequent ETAs using the new observed ground speed, and update the flight log. This is normal dead reckoning practice. Source: TP 1102 (Flight Training Manual)."
   - id: q4
     prompt: "Why do dead reckoning errors tend to accumulate over time?"
     choices:
@@ -46,7 +46,7 @@ questions:
       C: "The magnetic variation changes along the route"
       D: "Dead reckoning does not use magnetic headings"
     answer: B
-    explanation: "In dead reckoning, position is estimated by projecting from the last known point. Any small error in heading or ground speed estimate multiplies with time: a 2° heading error becomes a 3.5 NM track error after 100 NM. Regular checkpoint verification is essential to correct accumulated errors. Source: TP 12880E Chapter 9."
+    explanation: "In dead reckoning, position is estimated by projecting from the last known point. Any small error in heading or ground speed estimate multiplies with time: a 2° heading error becomes a 3.5 NM track error after 100 NM. Regular checkpoint verification is essential to correct accumulated errors. Source: TP 1102 (Flight Training Manual)."
   - id: q5
     prompt: "A pilot plans a cross-country leg of 75 NM with a calculated ground speed of 90 knots. What is the estimated time en route for this leg?"
     choices:
@@ -55,7 +55,7 @@ questions:
       C: "50 minutes"
       D: "55 minutes"
     answer: C
-    explanation: "Time (min) = (Distance ÷ Ground Speed) × 60 = (75 ÷ 90) × 60 = 0.833 × 60 = 50 minutes. Ground speed — not TAS — is used for time calculations because it accounts for the wind effect on actual progress over the ground. Source: TP 12880E Chapter 9."
+    explanation: "Time (min) = (Distance ÷ Ground Speed) × 60 = (75 ÷ 90) × 60 = 0.833 × 60 = 50 minutes. Ground speed — not TAS — is used for time calculations because it accounts for the wind effect on actual progress over the ground. Source: TP 1102 (Flight Training Manual)."
 ---
 
 # Lesson NAV-004: Dead Reckoning
@@ -63,7 +63,7 @@ questions:
 **Section:** Navigation  
 **Lesson number:** 004  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 9
+**Source:** TP 1102 (Flight Training Manual)
 
 ---
 

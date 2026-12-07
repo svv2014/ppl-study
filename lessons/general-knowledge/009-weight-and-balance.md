@@ -9,7 +9,7 @@ status: complete
 audio: https://media.suprun.workers.dev/ppl/lessons/general-knowledge/009-weight-and-balance.m4a
 visual: /visuals/gk009-weight-and-balance.html
 sources:
-  - TP 12880E Chapter 10
+  - TP 1102 (Flight Training Manual)
   - POH (aircraft-specific)
 questions:
   - id: q1
@@ -20,7 +20,7 @@ questions:
       C: "The CG envelope defines limits within which the aircraft is stable and controllable; operation outside these limits may make the aircraft uncontrollable"
       D: "Maximum gross weight determines the CG limits"
     answer: C
-    explanation: "The CG envelope specifies the forward and aft limits within which the aircraft can be safely controlled. Exceeding the forward limit makes the aircraft nose-heavy — more difficult or impossible to rotate for takeoff and to flare for landing. Exceeding the aft limit reduces pitch stability and can make recovery from unusual attitudes impossible. Source: TP 12880E Chapter 10."
+    explanation: "The CG envelope specifies the forward and aft limits within which the aircraft can be safely controlled. Exceeding the forward limit makes the aircraft nose-heavy — more difficult or impossible to rotate for takeoff and to flare for landing. Exceeding the aft limit reduces pitch stability and can make recovery from unusual attitudes impossible. Source: TP 1102 (Flight Training Manual)."
   - id: q2
     prompt: "The moment of a weight is calculated as:"
     choices:
@@ -29,7 +29,7 @@ questions:
       C: "Arm ÷ Weight"
       D: "Weight + Arm"
     answer: B
-    explanation: "Moment = Weight × Arm. The arm is the distance from the datum reference plane to the point where the weight acts. The CG is located by dividing total moment by total weight. Source: TP 12880E Chapter 10."
+    explanation: "Moment = Weight × Arm. The arm is the distance from the datum reference plane to the point where the weight acts. The CG is located by dividing total moment by total weight. Source: TP 1102 (Flight Training Manual)."
   - id: q3
     prompt: "An aircraft is loaded with a total weight of 2,400 lb and a CG at 43.2 inches aft of the datum. The forward CG limit is 41.0 inches and the aft limit is 47.5 inches. This loading is:"
     choices:
@@ -38,7 +38,7 @@ questions:
       C: "Outside the aft CG limit — not airworthy"
       D: "Within limits only if the weight is under the maximum gross weight"
     answer: B
-    explanation: "CG at 43.2 in is between the forward limit of 41.0 in and the aft limit of 47.5 in, so the CG is within the approved envelope. Weight must also be checked against MGTOW, but the question only asks about CG location. Source: TP 12880E Chapter 10."
+    explanation: "CG at 43.2 in is between the forward limit of 41.0 in and the aft limit of 47.5 in, so the CG is within the approved envelope. Weight must also be checked against MGTOW, but the question only asks about CG location. Source: TP 1102 (Flight Training Manual)."
   - id: q4
     prompt: "Fuel burn during a flight will cause the CG to shift. This shift:"
     choices:
@@ -47,16 +47,16 @@ questions:
       C: "Always moves the CG forward"
       D: "Has no effect on CG position since fuel weight is not counted in loaded weight"
     answer: B
-    explanation: "Fuel is a significant weight, and as it burns off, the CG moves depending on the tank location. If the fuel tanks are aft of the CG, burning fuel moves the CG forward. If tanks are forward of the CG, burning fuel moves it aft. Pilots must check that the CG remains within limits throughout the flight, not just at takeoff. Source: TP 12880E Chapter 10."
+    explanation: "Fuel is a significant weight, and as it burns off, the CG moves depending on the tank location. If the fuel tanks are aft of the CG, burning fuel moves the CG forward. If tanks are forward of the CG, burning fuel moves it aft. Pilots must check that the CG remains within limits throughout the flight, not just at takeoff. Source: TP 1102 (Flight Training Manual)."
   - id: q5
     prompt: "An aircraft operating at a forward CG will:"
     choices:
-      A: "Require less back pressure and be more stable, but may lack sufficient pitch-up authority"
+      A: "Be more stable and need more back pressure, and may lack enough elevator authority to raise the nose"
       B: "Be unstable and require continuous forward pressure"
       C: "Stall at a lower airspeed than at a mid CG position"
       D: "Require full right rudder to maintain coordinated flight"
     answer: A
-    explanation: "A forward CG increases longitudinal stability — the aircraft is more resistant to pitch changes. However, it requires more back pressure to rotate and flare, and at the extreme forward limit, the elevator may not have enough authority to raise the nose for takeoff or landing. Stall speed also increases with forward CG. Source: TP 12880E Chapter 10."
+    explanation: "A forward CG increases longitudinal stability — the aircraft is more resistant to pitch changes. However, it requires more back pressure to rotate and flare, and at the extreme forward limit, the elevator may not have enough authority to raise the nose for takeoff or landing. Stall speed also increases with forward CG. Source: TP 1102 (Flight Training Manual)."
 ---
 
 # Lesson GK-009: Weight and Balance
@@ -64,7 +64,7 @@ questions:
 **Section:** General Knowledge  
 **Lesson number:** 009  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 10, POH (aircraft-specific)
+**Source:** TP 1102 (Flight Training Manual), POH (aircraft-specific)
 
 ---
 

@@ -9,8 +9,7 @@ status: complete
 audio: https://media.suprun.workers.dev/ppl/lessons/general-knowledge/013-load-factor.m4a
 visual: /visuals/gk013-load-factor.html
 sources:
-  - TP 12880E Chapter 3
-  - TP 12880E Chapter 4
+  - TP 1102 (Flight Training Manual)
   - POH (aircraft-specific)
 questions:
   - id: q1
@@ -21,7 +20,7 @@ questions:
       C: "The weight of passengers and cargo divided by empty aircraft weight"
       D: "The ratio of thrust to drag in level flight"
     answer: B
-    explanation: "Load factor (expressed in 'G') is the ratio of the total aerodynamic lift force acting on the aircraft to its weight. In straight and level unaccelerated flight, lift equals weight and load factor is 1 G. In turns, pullouts, or turbulence, load factor increases. Source: TP 12880E Chapter 3."
+    explanation: "Load factor (expressed in 'G') is the ratio of the total aerodynamic lift force acting on the aircraft to its weight. In straight and level unaccelerated flight, lift equals weight and load factor is 1 G. In turns, pullouts, or turbulence, load factor increases. Source: TP 1102 (Flight Training Manual)."
   - id: q2
     prompt: "In a level 60-degree banked turn, the load factor acting on the aircraft is:"
     choices:
@@ -30,7 +29,7 @@ questions:
       C: "2.0 G"
       D: "3.0 G"
     answer: C
-    explanation: "In a level banked turn, load factor = 1/cos(bank angle). At 60°: load factor = 1/cos(60°) = 1/0.5 = 2.0 G. The wings must generate twice the aircraft's weight in lift — half to support the aircraft against gravity and half to provide the centripetal force for the turn. Source: TP 12880E Chapter 3."
+    explanation: "In a level banked turn, load factor = 1/cos(bank angle). At 60°: load factor = 1/cos(60°) = 1/0.5 = 2.0 G. The wings must generate twice the aircraft's weight in lift — half to support the aircraft against gravity and half to provide the centripetal force for the turn. Source: TP 1102 (Flight Training Manual)."
   - id: q3
     prompt: "Va (manoeuvring speed) is important because:"
     choices:
@@ -39,7 +38,7 @@ questions:
       C: "It is the maximum speed for extending flaps"
       D: "It defines the top of the green arc on the airspeed indicator"
     answer: A
-    explanation: "Va is the design manoeuvring speed — at or below Va, the aircraft will stall before structural loads exceed the certified limit. Above Va, full or abrupt control inputs can produce loads that exceed the airframe's structural limit load factor. In turbulence, maintain airspeed at or below Va. Va decreases as aircraft weight decreases. Source: TP 12880E Chapter 4."
+    explanation: "Va is the design manoeuvring speed — at or below Va, the aircraft will stall before structural loads exceed the certified limit. Above Va, full or abrupt control inputs can produce loads that exceed the airframe's structural limit load factor. In turbulence, maintain airspeed at or below Va. Va decreases as aircraft weight decreases. Source: TP 1102 (Flight Training Manual)."
   - id: q4
     prompt: "A normal-category light aircraft is certified to a positive limit load factor of:"
     choices:
@@ -48,7 +47,7 @@ questions:
       C: "+6.0 G"
       D: "+9.0 G"
     answer: B
-    explanation: "Normal category aircraft are certified to a positive limit load factor of +3.8 G (and typically a negative limit of −1.52 G). Utility category aircraft are certified to +4.4 G. Aerobatic category aircraft are certified to +6.0 G and −3.0 G. Exceeding the limit load factor risks permanent structural deformation; exceeding the ultimate load factor risks structural failure. Source: TP 12880E Chapter 4."
+    explanation: "Normal category aircraft are certified to a positive limit load factor of +3.8 G (and typically a negative limit of −1.52 G). Utility category aircraft are certified to +4.4 G. Aerobatic category aircraft are certified to +6.0 G and −3.0 G. Exceeding the limit load factor risks permanent structural deformation; exceeding the ultimate load factor risks structural failure. Source: TP 1102 (Flight Training Manual)."
   - id: q5
     prompt: "As bank angle increases in a level coordinated turn, stall speed:"
     choices:
@@ -57,7 +56,7 @@ questions:
       C: "Increases because the load factor increases and more lift is required"
       D: "Increases only beyond 45° of bank"
     answer: C
-    explanation: "Stall speed increases with the square root of the load factor: Vs(banked) = Vs(level) × √(load factor). At 60° bank, load factor is 2.0 G, so stall speed = Vs × √2 ≈ 1.41 × Vs. The aircraft must fly at a higher airspeed in a steep turn to avoid stalling — this is a critical safety consideration near the ground. Source: TP 12880E Chapter 3."
+    explanation: "Stall speed increases with the square root of the load factor: Vs(banked) = Vs(level) × √(load factor). At 60° bank, load factor is 2.0 G, so stall speed = Vs × √2 ≈ 1.41 × Vs. The aircraft must fly at a higher airspeed in a steep turn to avoid stalling — this is a critical safety consideration near the ground. Source: TP 1102 (Flight Training Manual)."
 ---
 
 # Lesson GK-013: Load Factor and Maneuvering Speed
@@ -65,7 +64,7 @@ questions:
 **Section:** General Knowledge  
 **Lesson number:** 013  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapters 3–4, POH (aircraft-specific)
+**Source:** TP 1102 (Flight Training Manual), POH (aircraft-specific)
 
 ---
 

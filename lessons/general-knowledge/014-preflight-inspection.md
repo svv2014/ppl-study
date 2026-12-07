@@ -12,7 +12,10 @@ sources:
   - CARs Part V (Airworthiness)
   - CARs 605.03
   - CARs 605.04
-  - TP 12880E Chapter 14
+  - CARs 202.26
+  - CARs 605.95
+  - CARs 606.02
+  - TP 1102 (Flight Training Manual)
 questions:
   - id: q1
     prompt: "The Certificate of Airworthiness (C of A) for a Canadian-registered aircraft is valid:"
@@ -22,7 +25,7 @@ questions:
       C: "As long as the aircraft is maintained in accordance with Canadian airworthiness requirements"
       D: "Until the aircraft reaches 100 flight hours after issue"
     answer: C
-    explanation: "A Canadian Certificate of Airworthiness does not expire on a fixed date. It remains valid as long as the aircraft is maintained in accordance with CARs airworthiness standards (including required inspections) and has not been damaged or modified in a way that invalidates it. The pilot must ensure required maintenance has been performed before flight. Source: CARs 507.02, TP 12880E Chapter 14."
+    explanation: "A Canadian Certificate of Airworthiness does not expire on a fixed date. It remains in effect as long as the aircraft continues to conform to its type design, is maintained in accordance with the CARs, and has not been damaged or modified in a way that invalidates it. The pilot must ensure required maintenance has been performed before flight. Source: CARs 507.02, CARs 605.03, CARs 605.86."
   - id: q2
     prompt: "Before flight, a pilot-in-command is required to verify that the aircraft is airworthy. This is best accomplished by:"
     choices:
@@ -31,16 +34,16 @@ questions:
       C: "Contacting the aircraft maintenance engineer who performed the last inspection"
       D: "Reviewing the aircraft's maintenance logbook and confirming a maintenance release is signed"
     answer: B
-    explanation: "Under CARs 602.02, the PIC is responsible for ensuring the aircraft is airworthy before each flight. This includes completing a pre-flight inspection per the POH, confirming required documents are on board, and ensuring no outstanding airworthiness directives (ADs) or time-limited items have expired. Source: CARs 602.02, 605.03."
+    explanation: "Before each flight the PIC confirms the aircraft is fit to fly: a pre-flight inspection per the POH, the flight authority in effect and on board (CARs 605.03), maintenance released after any work (CARs 605.85), no outstanding airworthiness directives (CARs 605.84), and no unserviceable equipment that affects safety (CARs 605.08). Checking the journey log is part of this. Source: CARs 605.03, 605.08, 605.84, 605.85."
   - id: q3
-    prompt: "Which of the following documents must be carried on board a Canadian-registered aircraft during flight?"
+    prompt: "A private pilot is flying a Canadian-registered aeroplane on a cross-country flight that will land at another aerodrome. Which set of aircraft documents must be on board?"
     choices:
-      A: "Pilot's medical certificate, aircraft logbook, insurance certificate"
-      B: "Certificate of Airworthiness, Certificate of Registration, Radio Station Licence, journey logbook (or equivalent)"
-      C: "POH, Certificate of Airworthiness, maintenance release, Navigation Database subscription"
-      D: "Certificate of Registration, latest maintenance log entry, pilot's licence"
-    answer: B
-    explanation: "CARs 605.03 requires on board: Certificate of Airworthiness (or special flight permit), Certificate of Registration, Radio Station Licence (if radio installed), and journey log or aircraft journey log. The POH/AFM must also be available. The pilot's licence and medical are carried by the pilot personally, not as an aircraft document. Source: CARs 605.03."
+      A: "Certificate of Airworthiness, Certificate of Registration, journey log, and proof of liability insurance"
+      B: "Certificate of Registration and journey log only"
+      C: "Certificate of Airworthiness, the last maintenance invoice, and a navigation database subscription"
+      D: "Proof of liability insurance and the engine logbook only"
+    answer: A
+    explanation: "The flight authority (normally the Certificate of Airworthiness) must be on board (CARs 605.03), as must the Certificate of Registration (CARs 202.26) and proof of liability insurance (CARs 606.02(9)). The journey log must be on board too (CARs 605.95), unless the aircraft will not land and shut down anywhere other than its point of departure. The aircraft flight manual (POH/AFM) must also be available to the crew (CARs 605.04). Your licence and medical certificate are carried as personal documents. Source: CARs 605.03, 202.26, 605.95, 606.02."
   - id: q4
     prompt: "An Airworthiness Directive (AD) issued by Transport Canada:"
     choices:
@@ -49,7 +52,7 @@ questions:
       C: "Applies only to commercial operators, not private pilots"
       D: "Is only applicable to aircraft over 5,700 kg maximum takeoff weight"
     answer: B
-    explanation: "Airworthiness Directives (ADs) are legally mandatory. They address unsafe conditions identified in aircraft type designs, engines, propellers, or appliances. The AD specifies what action must be taken (inspection, repair, replacement) and by when (flight hours, calendar time, or before next flight). Flying an aircraft with an outstanding AD is illegal. Source: CARs Part V, TP 12880E Chapter 14."
+    explanation: "Airworthiness Directives (ADs) are legally mandatory. They address unsafe conditions identified in aircraft type designs, engines, propellers, or appliances. The AD specifies what action must be taken (inspection, repair, replacement) and by when (flight hours, calendar time, or before next flight). CARs 605.84 prohibits a take-off in an aircraft that does not meet the requirements of any applicable AD. Source: CARs 605.84."
   - id: q5
     prompt: "A 100-hour inspection on a Canadian-registered aircraft used for hire is required:"
     choices:
@@ -58,7 +61,7 @@ questions:
       C: "Every 100 flight hours for all Canadian-registered aircraft regardless of use"
       D: "Only for aircraft with reciprocating engines — turbines have different intervals"
     answer: B
-    explanation: "Under CARs 625 Appendix B, aircraft used for hire or reward (including flight training operations) require an inspection every 100 flight hours in addition to the annual inspection. Private aircraft (not for hire) are generally required to comply with the annual (or equivalent) inspection schedule only. Source: CARs 625, TP 12880E Chapter 14."
+    explanation: "CARs 605.86 requires every aircraft to be maintained to a maintenance schedule that conforms to the Aircraft Equipment and Maintenance Standards (Standard 625). Under the schedule in Standard 625 Appendix B, aircraft used for hire or reward (including flight training) are inspected every 100 flight hours as well as annually; private aircraft are generally inspected annually. Source: CARs 605.86, Standard 625 Appendix B."
 ---
 
 # Lesson GK-014: Pre-Flight Inspection and Maintenance
@@ -66,7 +69,7 @@ questions:
 **Section:** General Knowledge  
 **Lesson number:** 014  
 **Estimated time:** 20 minutes  
-**Source:** CARs Part V, CARs 605.03, TP 12880E Chapter 14
+**Source:** CARs Part V, CARs 605.03, 605.84–605.86, 605.95, 202.26, 606.02
 
 ---
 
@@ -90,27 +93,29 @@ The **Certificate of Airworthiness (C of A)** confirms that the aircraft was in 
 
 **PIC Airworthiness Responsibility**
 
-**CARs 602.02** places responsibility for airworthiness on the Pilot-in-Command. Before every flight, the PIC must:
+The CARs prohibit a take-off unless the flight authority is in effect (605.03), required maintenance has been released (605.85), ADs have been complied with (605.84), and no unserviceable equipment affects safety (605.08). In practice, before every flight the PIC should:
 
 1. Complete a pre-flight inspection in accordance with the POH/AFM
 2. Ensure all required maintenance has been performed (no outstanding ADs or time-expired items)
 3. Confirm all required documents are on board
-4. Assess any known defects — use the MEL (Minimum Equipment List) if one is approved, or confirm the defect does not affect airworthiness
+4. Assess any known defects recorded in the journey log — check that the item isn't required equipment (CARs 605.14 and others), and don't take off if, in your opinion, safety is affected (CARs 605.08)
 
 ---
 
-**Required On-Board Documents (CARs 605.03)**
+**Required On-Board Documents**
 
 The following must be carried on board:
 
-1. **Certificate of Airworthiness** (or Special Flight Permit)
-2. **Certificate of Registration** — proof the aircraft is registered in Canada with Transport Canada
-3. **Radio Station Licence** — required if the aircraft is equipped with a radio (issued by Innovation, Science and Economic Development Canada, formerly Industry Canada)
-4. **Journey Log (or aircraft journey log)** — a flight-by-flight record of aircraft use; records total flight time, defects, fuel and oil quantities
+1. **Flight authority — normally the Certificate of Airworthiness** (or a special flight permit) — CARs 605.03
+2. **Certificate of Registration** — CARs 202.26
+3. **Proof of liability insurance** — CARs 606.02(9)
+4. **Journey log** — CARs 605.95; a flight-by-flight record of aircraft use, flight time and defects. It may stay on the ground only if the aircraft will not land and shut down anywhere other than its point of departure.
 
-Additionally, the **Pilot Operating Handbook (POH) or AFM** (Approved Flight Manual) must be accessible to the crew during flight.
+Additionally, the **aircraft flight manual (POH/AFM)** must be available to the crew at their duty stations (CARs 605.04).
 
-**The pilot's own documents** (licence, medical certificate, ratings) are personal items carried by the pilot — they are not "aircraft documents" under CARs 605.03, but they must also be present.
+**Radio station licence**: aircraft radio licensing is handled by Innovation, Science and Economic Development Canada (ISED). ISED issues licences for radio equipment on aircraft engaged in international navigation (TC AIM COM 1.2) — check current ISED policy before flying outside Canada.
+
+**The pilot's own documents** (licence, medical certificate) are personal documents — not aircraft documents — but they must also be with you.
 
 ---
 
@@ -122,9 +127,9 @@ Canadian aircraft maintenance is overseen by **Transport Canada** under CARs Par
 
 - **Annual inspection** (or equivalent approved inspection): required at intervals not to exceed 12 months for most aircraft not used for hire. The AME inspects the entire aircraft and signs a **Maintenance Release** in the journey log, certifying the aircraft is airworthy.
 
-- **100-hour inspection**: required every 100 flight hours for aircraft used for hire or reward (air taxi, flight training). This is in addition to the annual requirement. The 100-hour interval may be exceeded by up to 10 hours to ferry the aircraft to a maintenance facility, but this time must be made up in the next 100-hour interval.
+- **100-hour inspection**: required every 100 flight hours for aircraft used for hire or reward (air taxi, flight training), in addition to the annual requirement.
 
-- **Progressive inspection program**: an alternative to the 100-hour/annual system, dividing inspections into smaller phases performed more frequently. Used by larger operations.
+All of this comes from CARs 605.86, which requires the aircraft to be maintained to a schedule conforming to the Aircraft Equipment and Maintenance Standards (Standard 625).
 
 ---
 
@@ -139,7 +144,7 @@ ADs specify:
 - **What must be done**: inspection, repair, replacement, modification
 - **When it must be done**: before next flight, within X hours, within X calendar days, or at each inspection interval
 
-**Non-compliance is illegal**. Flying an aircraft with an outstanding AD is a violation of CARs and renders the aircraft unairworthy. The AME tracks ADs as part of the maintenance release process; the PIC is also responsible for being aware of AD status.
+**Non-compliance is illegal**. CARs 605.84 prohibits a take-off in an aircraft that does not meet the requirements of any applicable AD. The AME tracks ADs as part of the maintenance release process; the PIC is also responsible for being aware of AD status.
 
 ---
 
@@ -147,13 +152,11 @@ ADs specify:
 
 If a pilot discovers a defect before or during flight:
 
-1. **Before flight**: if the defect affects airworthiness or a required instrument/equipment item, the pilot must not fly unless the defect is rectified or addressed under an approved MEL.
+1. **Before flight**: if the defect affects airworthiness or a required instrument/equipment item, the pilot must not fly until the defect is rectified (or properly deferred under CARs 605.09/605.10 where that applies). Under CARs 605.08, no one may take off with unserviceable equipment if, in the pilot-in-command's opinion, safety is affected.
 
 2. **In flight**: if a defect develops, the PIC must decide whether to continue flight or divert, using the aircraft's POH emergency/abnormal procedures.
 
-3. **Recording**: defects must be recorded in the aircraft journey log. The AME will sign off the defect as either rectified or deferred (if MEL allows).
-
-**INOP placard**: if a non-required instrument is found inoperative and deferred under MEL, it must be placarded "INOPERATIVE."
+3. **Recording**: defects must be recorded in the aircraft journey log. Maintenance on the aircraft must then be certified with a maintenance release before the next take-off (CARs 605.85).
 
 ---
 
@@ -165,19 +168,21 @@ A Special Flight Permit (SFP — also called a ferry permit) allows an aircraft 
 
 **Summary of Key CARs**
 
-- **CARs 602.02**: PIC responsible for airworthiness
-- **CARs 605.03**: required documents on board
-- **CARs 625 Appendix B**: inspection schedules (annual, 100-hour)
+- **CARs 605.03**: flight authority in effect and on board
+- **CARs 202.26**: certificate of registration on board
+- **CARs 606.02(9)**: proof of liability insurance on board
+- **CARs 605.95**: journey log on board
+- **CARs 605.84 / 605.85 / 605.86**: ADs, maintenance release, maintenance schedule (Standard 625)
+- **CARs 605.08**: unserviceable equipment
 - **CARs Part V**: overarching airworthiness framework
-- **CARs 571**: maintenance, repair, and modification
 
 ---
 
 ## Key Points
 
 - **C of A** does not expire by date; valid while aircraft is properly maintained
-- **PIC responsibility** (CARs 602.02): ensure airworthy before every flight
-- **Required documents on board**: C of A, Registration, Radio Station Licence, Journey Log
+- **PIC responsibility**: confirm flight authority, maintenance release, ADs and equipment before every flight (CARs 605.03, 605.84, 605.85, 605.08)
+- **Required documents on board**: C of A, Certificate of Registration, proof of liability insurance, journey log
 - **Annual inspection**: required every 12 months (non-hire aircraft)
 - **100-hour inspection**: required every 100 flight hours when used for hire/training
 - **ADs are mandatory**: must be complied with in the specified timeframe; non-compliance is illegal

@@ -40,6 +40,11 @@ const AUDIO_OUTDATED: string[] = [
   // Air Law: FAA rules and wrong CAR figures corrected 2026-12-06.
   'AL-001', 'AL-002', 'AL-003', 'AL-004', 'AL-005', 'AL-006', 'AL-007', 'AL-008', 'AL-009',
   'AL-010', 'AL-011', 'AL-012', 'AL-014', 'AL-015', 'AL-016', 'AL-017', 'AL-018',
+  // Navigation and General Knowledge, corrected 2026-12-06.
+  'NAV-001', 'NAV-003', 'NAV-005', 'NAV-007', 'NAV-008', 'NAV-010', 'NAV-011', 'NAV-012',
+  'NAV-013', 'NAV-014',
+  'GK-002', 'GK-003', 'GK-004', 'GK-006', 'GK-007', 'GK-008', 'GK-010', 'GK-011', 'GK-012',
+  'GK-014',
 ];
 
 export function audioWithheldNote(id: string): string | undefined {

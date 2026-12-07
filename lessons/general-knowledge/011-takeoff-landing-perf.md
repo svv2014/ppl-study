@@ -9,7 +9,7 @@ status: complete
 audio: https://media.suprun.workers.dev/ppl/lessons/general-knowledge/011-takeoff-landing-perf.m4a
 visual: /visuals/gk011-takeoff-landing-perf.html
 sources:
-  - TP 12880E Chapter 11
+  - TP 1102 (Flight Training Manual)
   - CARs Part VI (Flight Operations)
   - POH (aircraft-specific)
 questions:
@@ -21,7 +21,7 @@ questions:
       C: "Vx is manoeuvring speed; Vy is never-exceed speed"
       D: "Vx is the speed for maximum range; Vy is the speed for maximum endurance"
     answer: B
-    explanation: "Vx provides the steepest climb angle — maximum altitude gain per unit of horizontal distance. It is used to clear obstacles after takeoff. Vy provides the highest rate of climb — maximum altitude gain per unit of time. It is used for normal climb after obstacle clearance. Vx is always lower than Vy. Source: TP 12880E Chapter 11."
+    explanation: "Vx provides the steepest climb angle — maximum altitude gain per unit of horizontal distance. It is used to clear obstacles after takeoff. Vy provides the highest rate of climb — maximum altitude gain per unit of time. It is used for normal climb after obstacle clearance. Vx is always lower than Vy. Source: TP 1102 (Flight Training Manual)."
   - id: q2
     prompt: "The TODA (Take-Off Distance Available) is equal to:"
     choices:
@@ -30,7 +30,7 @@ questions:
       C: "TORA plus any declared clearway"
       D: "The runway length minus any displaced threshold"
     answer: C
-    explanation: "TODA = TORA (Take-Off Run Available, the declared runway length for ground roll) plus any clearway (the area beyond the runway over which an aircraft may make the initial climb to the required obstacle clearance height). TORA + stopway = ASDA (Accelerate-Stop Distance Available). Source: TP 12880E Chapter 11."
+    explanation: "TODA = TORA (Take-Off Run Available, the declared runway length for ground roll) plus any clearway (the area beyond the runway over which an aircraft may make the initial climb to the required obstacle clearance height). TORA + stopway = ASDA (Accelerate-Stop Distance Available). Source: TP 1102 (Flight Training Manual)."
   - id: q3
     prompt: "Which factor has the greatest single effect on increasing takeoff ground roll?"
     choices:
@@ -39,7 +39,7 @@ questions:
       C: "A 5 kt tailwind"
       D: "A 5°C increase in outside air temperature"
     answer: C
-    explanation: "A tailwind of 10% of liftoff speed can approximately double the takeoff ground roll. Even a small tailwind dramatically increases the ground distance required to accelerate to flying speed because the aircraft must reach a higher ground speed. A headwind has the opposite (very beneficial) effect. Source: TP 12880E Chapter 11."
+    explanation: "Ground roll grows roughly with the square of the groundspeed needed at liftoff. With a liftoff speed around 55 knots, a 5-knot tailwind is about 9% of it, adding roughly 19% (1.09² ≈ 1.19) to the ground roll. A 5°C temperature rise adds much less, a headwind shortens the roll, and lower weight shortens it too. Source: TP 1102 (Flight Training Manual)."
   - id: q4
     prompt: "During an approach to landing, a pilot who is too high and too fast should primarily:"
     choices:
@@ -48,7 +48,7 @@ questions:
       C: "Slip the aircraft to increase drag and descend more steeply"
       D: "Reduce power to idle and lower the nose aggressively to lose altitude"
     answer: B
-    explanation: "An unstabilized approach — one where the aircraft is not at the correct speed, height, and configuration for the approach — is a leading cause of runway excursions. The safe action is to go around and fly a proper circuit. Attempting to salvage a poor approach by pulling, pushing, and adding/removing flaps introduces risk. Source: TP 12880E Chapter 11."
+    explanation: "An unstabilized approach — one where the aircraft is not at the correct speed, height, and configuration for the approach — is a leading cause of runway excursions. The safe action is to go around and fly a proper circuit. Attempting to salvage a poor approach by pulling, pushing, and adding/removing flaps introduces risk. Source: TP 1102 (Flight Training Manual)."
   - id: q5
     prompt: "An aircraft lands and the pilot applies maximum braking. The runway surface is wet. Compared to a dry runway chart value, the actual stopping distance will be:"
     choices:
@@ -57,7 +57,7 @@ questions:
       C: "Significantly longer — wet runways dramatically increase stopping distance; dry-condition charts do not apply"
       D: "Longer by exactly 50% — this is the regulatory wet-runway correction factor in Canada"
     answer: C
-    explanation: "POH landing distance charts are generally based on a dry, hard-surfaced runway. Wet or contaminated runways significantly reduce braking effectiveness. A wet runway can double or triple stopping distances over the charted dry values, and an icy runway is worse still. Pilots must apply judgment and add substantial margins. Source: TP 12880E Chapter 11."
+    explanation: "POH landing distance charts are generally based on a dry, hard-surfaced runway. Wet or contaminated runways significantly reduce braking effectiveness, so stopping distances can be much longer than the charted dry values, and ice is worse still. In winter, the Canadian Runway Friction Index (CRFI) helps estimate the effect. Pilots must apply judgment and add substantial margins. Source: TC AIM AIR 1.6, TP 1102 (Flight Training Manual)."
 ---
 
 # Lesson GK-011: Takeoff and Landing Performance
@@ -65,7 +65,7 @@ questions:
 **Section:** General Knowledge  
 **Lesson number:** 011  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 11, POH (aircraft-specific)
+**Source:** TP 1102 (Flight Training Manual), POH (aircraft-specific)
 
 ---
 
@@ -95,9 +95,9 @@ Vy gives the greatest altitude gain per unit of time. It is used for **normal cl
 
 **Runway Declared Distances**
 
-Canadian airports may publish declared distances under CARs. These describe the available ground and airspace for different phases of the takeoff and landing:
+Some aerodromes publish declared distances (check the Canada Flight Supplement). These describe the available ground and airspace for different phases of the takeoff and landing:
 
-**TORA** — Take-Off Run Available: the declared runway length available for the takeoff ground roll. This is the physical pavement.
+**TORA** — Take-Off Run Available: the declared runway length available for the takeoff ground roll. It may be shorter than the paved length.
 
 **TODA** — Take-Off Distance Available: TORA plus any **clearway** (the clear area beyond the runway end, over which the aircraft may make the initial climb). The clearway must be free of obstacles to a specified height. TODA is used when the obstacle clearance portion of the takeoff can be made over the clearway.
 
@@ -113,7 +113,7 @@ Canadian airports may publish declared distances under CARs. These describe the 
 
 High density altitude (high elevation, hot temperature, high humidity) reduces engine power, propeller thrust, and wing lift at a given indicated airspeed. The aircraft must accelerate to a higher true airspeed before generating sufficient lift. Takeoff roll increases substantially.
 
-Rule of thumb: for every 1,000 ft of density altitude above sea level, takeoff distance increases approximately 10–15% (varies by aircraft — always use the POH charts).
+How much longer depends on the aircraft — always use the POH charts.
 
 **2. Aircraft Weight**
 
@@ -122,9 +122,9 @@ Heavier aircraft require a higher takeoff speed (stall speed scales with the squ
 **3. Wind**
 
 - **Headwind**: reduces the ground speed required at liftoff. A 10-knot headwind when liftoff speed is 55 knots means you only need 45 knots of ground speed → significantly shorter roll.
-- **Tailwind**: the aircraft must reach a higher ground speed before reaching flying speed → dramatically longer roll. Even a 5-knot tailwind can add 20–30% to ground roll.
+- **Tailwind**: the aircraft must reach a higher ground speed before reaching flying speed → much longer roll.
 
-Rule of thumb: a tailwind equal to 10% of liftoff speed approximately doubles the takeoff ground roll.
+Rule of thumb: ground roll grows roughly with the square of the liftoff groundspeed. A tailwind equal to 10% of liftoff speed adds about 20% to the ground roll (1.1² ≈ 1.21); with a 55-knot liftoff speed, a 5-knot tailwind adds roughly 19%.
 
 **4. Runway Slope**
 
@@ -154,8 +154,8 @@ Higher density altitude means a higher true airspeed at the same indicated appro
 **4. Runway Surface**
 
 - **Dry paved**: best braking — baseline for POH charts
-- **Wet paved**: braking effectiveness reduced significantly; expect doubled ground roll or more
-- **Contaminated (ice, slush, snow)**: braking nearly absent in severe cases; add very large margins
+- **Wet paved**: braking effectiveness reduced significantly; expect a much longer ground roll
+- **Contaminated (ice, slush, snow)**: braking nearly absent in severe cases; add very large margins. Canadian aerodromes report runway surface condition and the **Canadian Runway Friction Index (CRFI)**, which the TC AIM explains how to use (AIR 1.6)
 
 **5. Slope**
 
@@ -165,9 +165,9 @@ Downhill landing increases stopping distance. Uphill landing decreases it (but c
 
 **Stabilized Approach**
 
-The stabilized approach concept is fundamental to safe landings. A stabilized approach requires that by a defined point (typically 500 ft AGL in VMC for light aircraft):
+The stabilized approach concept is fundamental to safe landings. A stabilized approach requires that by a defined point on final (your school or operator sets the gate):
 
-- The aircraft is at the correct airspeed (±5 knots)
+- The aircraft is at the correct airspeed
 - The aircraft is on the correct glidepath
 - The aircraft is in the correct configuration (flaps, gear)
 - Power is set and stable
@@ -195,8 +195,8 @@ If any of these criteria are not met, **go around**. Most runway excursions resu
 - **Tailwind** dramatically increases takeoff and landing distances — avoid when marginal
 - High density altitude, high weight, tailwind, upslope → longest takeoff distances
 - **Landing distance**: scales with speed² — maintain the correct approach speed
-- Wet/icy runways greatly exceed POH (dry) chart distances
-- **Stabilized approach**: go around if not stable by 500 ft AGL in VMC
+- Wet/icy runways greatly exceed POH (dry) chart distances; use CRFI in winter (TC AIM AIR 1.6)
+- **Stabilized approach**: go around if not stable by your stabilization gate
 
 ---
 

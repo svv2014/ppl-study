@@ -9,8 +9,7 @@ status: complete
 audio: https://media.suprun.workers.dev/ppl/lessons/general-knowledge/001-aircraft-parts-controls.m4a
 visual: /visuals/gk001-aircraft-parts-controls.html
 sources:
-  - TP 12880E Chapter 1
-  - TP 12880E Chapter 2
+  - TP 1102 (Flight Training Manual)
 questions:
   - id: q1
     prompt: "The primary function of the horizontal stabilizer is to:"
@@ -20,7 +19,7 @@ questions:
       C: "Provide yaw control during crosswind landings"
       D: "Reduce drag by smoothing airflow over the tail"
     answer: B
-    explanation: "The horizontal stabilizer provides longitudinal (pitch) stability. The elevator is attached to its trailing edge and provides pitch control. The vertical stabilizer and rudder provide yaw control. Source: TP 12880E Chapter 2."
+    explanation: "The horizontal stabilizer provides longitudinal (pitch) stability. The elevator is attached to its trailing edge and provides pitch control. The vertical stabilizer and rudder provide yaw control. Source: TP 1102 (Flight Training Manual)."
   - id: q2
     prompt: "Which control surface is primarily responsible for roll control?"
     choices:
@@ -29,7 +28,7 @@ questions:
       C: "Ailerons"
       D: "Flaps"
     answer: C
-    explanation: "Ailerons are hinged surfaces on the outboard trailing edge of each wing. When one aileron moves up, the other moves down, creating differential lift and rolling the aircraft around the longitudinal axis. Source: TP 12880E Chapter 2."
+    explanation: "Ailerons are hinged surfaces on the outboard trailing edge of each wing. When one aileron moves up, the other moves down, creating differential lift and rolling the aircraft around the longitudinal axis. Source: TP 1102 (Flight Training Manual)."
   - id: q3
     prompt: "Adverse yaw occurs because:"
     choices:
@@ -38,7 +37,7 @@ questions:
       C: "The rudder deflects in the opposite direction to the ailerons"
       D: "Differential aileron travel reduces roll effectiveness at slow speeds"
     answer: B
-    explanation: "The down-going aileron increases the angle of attack on that wing, increasing both lift and induced drag. The extra drag yaws the nose opposite to the intended turn. Rudder is used to counteract adverse yaw. Source: TP 12880E Chapter 2."
+    explanation: "The down-going aileron increases the angle of attack on that wing, increasing both lift and induced drag. The extra drag yaws the nose opposite to the intended turn. Rudder is used to counteract adverse yaw. Source: TP 1102 (Flight Training Manual)."
   - id: q4
     prompt: "A conventional undercarriage (tailwheel) differs from a tricycle undercarriage in that:"
     choices:
@@ -47,7 +46,7 @@ questions:
       C: "It uses hydraulic brakes on the nosewheel"
       D: "It improves directional control during the takeoff roll"
     answer: B
-    explanation: "A conventional (tailwheel) undercarriage has the main gear ahead of the CG and a tailwheel at the rear. This makes ground handling more challenging because the CG sits behind the main gear, creating a tendency to ground loop. Tricycle gear has the nosewheel forward of the main gear. Source: TP 12880E Chapter 1."
+    explanation: "A conventional (tailwheel) undercarriage has the main gear ahead of the CG and a tailwheel at the rear. This makes ground handling more challenging because the CG sits behind the main gear, creating a tendency to ground loop. Tricycle gear has the nosewheel forward of the main gear. Source: TP 1102 (Flight Training Manual)."
   - id: q5
     prompt: "Flaps primarily affect an aircraft's performance by:"
     choices:
@@ -56,7 +55,7 @@ questions:
       C: "Increasing cruise speed by reducing induced drag"
       D: "Providing roll control at low airspeeds"
     answer: B
-    explanation: "Flaps increase wing camber and area, which lowers stall speed and increases lift at a given airspeed. They also significantly increase drag, which is useful for steepening the approach angle without increasing speed. Source: TP 12880E Chapter 2."
+    explanation: "Flaps increase wing camber (and, on some flap types, wing area), which lowers stall speed and increases lift at a given airspeed. They also significantly increase drag, which is useful for steepening the approach angle without increasing speed. Source: TP 1102 (Flight Training Manual)."
 ---
 
 # Lesson GK-001: Aircraft Parts and Controls
@@ -64,7 +63,7 @@ questions:
 **Section:** General Knowledge  
 **Lesson number:** 001  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapters 1–2
+**Source:** TP 1102 (Flight Training Manual)
 
 ---
 

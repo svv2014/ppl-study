@@ -10,8 +10,7 @@ audio: https://media.suprun.workers.dev/ppl/lessons/navigation/011-gps-basics.m4
 visual: /visuals/nav011-gps-basics.html
 sources:
   - TP 12880E
-  - AIM RAC 1.0
-  - CARs 605.38
+  - TC AIM COM 5.11
 questions:
   - id: q1
     prompt: "For VFR navigation, GPS is classified by Transport Canada as:"
@@ -21,7 +20,7 @@ questions:
       C: "A supplemental aid — the pilot must maintain chart navigation skills independently"
       D: "An approved substitute for an operable magnetic compass"
     answer: C
-    explanation: "Transport Canada classifies GPS as a supplemental navigation aid for VFR flight. Pilots must maintain the ability to navigate using charts, compass, and dead reckoning. GPS does not replace these skills and is not approved as the sole means of navigation for VFR cross-country flights. Source: TP 12880E Chapter 9, AIM RAC 1.0."
+    explanation: "The TC AIM says to use VFR GNSS receivers only to supplement map reading in visual conditions, not as a replacement for current charts. Pilots must keep the ability to navigate using charts, compass, and dead reckoning. Source: TC AIM COM 5.11."
   - id: q2
     prompt: "What does RAIM stand for and why is it important for IFR GPS approaches?"
     choices:
@@ -30,7 +29,7 @@ questions:
       C: "Route Automated Instrument Management — programs approach procedures automatically"
       D: "Regional Airspace Information Module — provides airspace boundaries"
     answer: B
-    explanation: "RAIM (Receiver Autonomous Integrity Monitoring) is a GPS function that cross-checks satellite signals to detect errors. It alerts the pilot if position accuracy falls below the required level for the operation being conducted. RAIM prediction is required before IFR GPS approaches; loss of RAIM requires an alternate means of navigation. Source: AIM RAC 1.0."
+    explanation: "RAIM (Receiver Autonomous Integrity Monitoring) is a GPS function that cross-checks satellite signals to detect errors. It alerts the pilot if position accuracy falls below the required level for the operation being conducted. Handheld and panel-mount VFR units do not provide the integrity needed for IFR operations, which is why IFR flight requires IFR-certified avionics. Source: TC AIM COM 5.11."
   - id: q3
     prompt: "A VFR pilot using GPS notices the moving map shows the aircraft is 5 NM off the planned track. The GPS is functioning normally. What should the pilot do first?"
     choices:
@@ -39,7 +38,7 @@ questions:
       C: "Immediately request radar vectors from ATC"
       D: "Land as soon as possible to recalibrate the GPS"
     answer: B
-    explanation: "When a GPS shows an unexpected position, the pilot should cross-check using visual pilotage — identifying chart features on the ground. GPS errors, database errors, or simple data entry mistakes can cause incorrect displayed positions. Cross-checking with independent visual reference confirms which is correct. Source: TP 12880E Chapter 9."
+    explanation: "When a GPS shows an unexpected position, the pilot should cross-check using visual pilotage — identifying chart features on the ground. GPS errors, database errors, or simple data entry mistakes can cause incorrect displayed positions. Cross-checking with independent visual reference confirms which is correct. Source: TP 1102 (Flight Training Manual)."
   - id: q4
     prompt: "Which of the following GPS terms describes the direction the aircraft is actually moving over the ground?"
     choices:
@@ -48,7 +47,7 @@ questions:
       C: "Track made good (TMG)"
       D: "Cross-track error (XTE)"
     answer: C
-    explanation: "Track Made Good (TMG) is the actual direction of movement over the ground, as measured by the GPS from successive position fixes. Desired Track (DTK) is the planned track. Cross-Track Error (XTE) is the perpendicular distance off the desired track. Bearing to waypoint is the direction from present position to the next waypoint. Source: TP 12880E Chapter 9."
+    explanation: "Track Made Good (TMG) is the actual direction of movement over the ground, as measured by the GPS from successive position fixes. Desired Track (DTK) is the planned track. Cross-Track Error (XTE) is the perpendicular distance off the desired track. Bearing to waypoint is the direction from present position to the next waypoint. Source: TP 1102 (Flight Training Manual)."
   - id: q5
     prompt: "A GPS database must be current (not expired) for which type of operation?"
     choices:
@@ -57,7 +56,7 @@ questions:
       C: "IFR flight using GPS for instrument approaches"
       D: "Any flight within controlled airspace"
     answer: C
-    explanation: "For IFR operations using GPS for approaches, the database must be current (within the 28-day AIRAC cycle). For VFR supplemental use, an expired database does not make the GPS unusable — but the pilot must verify any waypoints against current charts. Source: CARs 605.38, AIM RAC 1.0."
+    explanation: "For IFR flight, the TC AIM requires a valid database for approaches — a new one every 28 or 56 days. For VFR use, the GNSS only supplements current charts, so verify any waypoints against those charts. Source: TC AIM COM 5.11."
 ---
 
 # Lesson NAV-011: GPS Basics
@@ -65,7 +64,7 @@ questions:
 **Section:** Navigation  
 **Lesson number:** 011  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 9, AIM RAC 1.0, CARs 605.38
+**Source:** TC AIM COM 5 (GNSS), TC AIM COM 5.11, TP 1102 (Flight Training Manual)
 
 ---
 
@@ -77,7 +76,7 @@ Welcome to Lesson NAV-011. GPS has transformed aviation navigation. A device tha
 
 **How GPS Works**
 
-The Global Positioning System (GPS) is a constellation of satellites operated by the United States government. At any point on Earth, a minimum of four satellites are typically visible above the horizon. Your GPS receiver:
+The Global Positioning System (GPS) is a constellation of satellites operated by the United States government; it is one of several global navigation satellite systems (GNSS). Your GPS receiver needs signals from at least four satellites for a three-dimensional fix. It:
 
 1. Receives timing signals from multiple satellites simultaneously
 2. Calculates the distance to each satellite from the time delay of the signal
@@ -89,20 +88,20 @@ This process is called trilateration. The accuracy of the result depends on the 
 
 **GPS Accuracy for VFR Use**
 
-Modern GPS receivers (even those built into smartphones) typically achieve accuracy of 3–5 metres horizontally under good conditions. However, several factors can degrade accuracy:
+Modern GPS receivers (even those built into smartphones) are typically accurate to within a few metres under good conditions. However, several factors can degrade accuracy:
 
 - **Satellite geometry** — if satellites are clustered on one side of the sky, position error increases
 - **Signal blockage** — buildings, terrain, or aircraft structure can block satellite signals
 - **Ionospheric errors** — the ionosphere delays GPS signals unpredictably
 - **Multipath errors** — signals can reflect off terrain or structures before reaching the receiver
 
-For VFR navigation, these errors are generally insignificant. For IFR precision approaches, they must be tightly monitored by RAIM.
+For VFR navigation, these errors are generally insignificant. For IFR use, the receiver must monitor the integrity of the signals — with RAIM (below), or with the Wide Area Augmentation System (WAAS), a satellite-based augmentation that improves accuracy and integrity and allows RNAV approaches with vertical guidance (TC AIM COM 5).
 
 ---
 
 **GPS as a Supplemental Aid**
 
-Transport Canada classifies GPS as a **supplemental navigation aid** for VFR flight. This means:
+The TC AIM (COM 5.11) says to use VFR GNSS receivers **only to supplement map reading** in visual conditions, not as a replacement for current charts. This means:
 
 - GPS may be used to assist in navigation
 - GPS **does not replace** the requirement to navigate using charts, compass, and dead reckoning skills
@@ -141,7 +140,7 @@ A GPS navigates to **waypoints** — named points defined by latitude and longit
 - **Intersections** (named nav aid crossings used in IFR)
 - **User waypoints** (custom points you create)
 
-The GPS database contains all the official waypoints, airspace boundaries, and instrument approach procedures. This database is updated every 28 days (the AIRAC cycle). For VFR supplemental use, an expired database is acceptable if you verify waypoints against current charts. For IFR approaches, the database must be current.
+The GPS database contains the official waypoints, airspace boundaries, and instrument approach procedures. For IFR flight, the TC AIM requires a valid database for approaches — a new one every 28 or 56 days (COM 5.11). For VFR use, always verify waypoints against current charts. The AIM also warns that VFR units' airspace depictions follow no standard, so the current VNC stays your primary reference for avoiding airspace.
 
 ---
 
@@ -152,7 +151,7 @@ RAIM is a GPS function that monitors the consistency of all received satellite s
 - **RAIM available:** GPS position meets the accuracy requirement for the current operation
 - **RAIM alert / loss of RAIM:** Accuracy cannot be guaranteed; pilot must use alternate navigation
 
-For IFR operations, RAIM prediction (checking expected satellite geometry before departure) is required. For VFR use, RAIM loss is an indication to cross-check position by other means.
+Handheld and panel-mount VFR units do not provide the integrity needed for IFR flight — only IFR-certified avionics may be used for IFR (TC AIM COM 5.11). For VFR use, a loss-of-integrity alert is a cue to cross-check your position by other means.
 
 ---
 
@@ -168,6 +167,9 @@ Common GPS failures that trip students:
 - **Wrong waypoint selected** — the GPS is accurately navigating to a waypoint you didn't intend
 - **Expired or corrupt database** — waypoints may have been renamed, relocated, or decommissioned
 - **Magnetic vs. True reference** — some units display bearing in True, others in Magnetic; confirm the setting matches your charts
+- **Interference** — GNSS signals are weak and can be jammed; if you suspect interference, advise ATS and revert to traditional navigation (TC AIM COM 5)
+
+The AIM adds a warning worth remembering: GNSS makes it hard to get lost, but it does nothing to keep you out of cloud. Resist the urge to press on into marginal weather — the risk of controlled flight into terrain goes up in low visibility (COM 5.11).
 
 ---
 
@@ -199,9 +201,9 @@ Exam questions on GPS typically focus on:
 
 | Concept | Key Point |
 |---------|-----------|
-| GPS classification | Supplemental aid for VFR; does not replace chart nav skills |
+| GPS for VFR | Supplements map reading only; not a replacement for current charts (TC AIM COM 5.11) |
 | RAIM | Monitors satellite consistency; alerts if accuracy is insufficient |
-| Database currency | Must be current for IFR approaches; VFR can use with verification |
+| Database currency | Valid database required for IFR approaches (28- or 56-day cycle); VFR: verify against charts |
 | XTE | Perpendicular distance off the desired track |
 | TMG | Actual direction of movement over ground |
 | Cross-check rule | Always verify GPS position against visual ground features |

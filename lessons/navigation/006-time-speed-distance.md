@@ -19,7 +19,7 @@ questions:
       C: "75 minutes"
       D: "90 minutes"
     answer: C
-    explanation: "Time = (Distance ÷ Speed) × 60 = (150 ÷ 120) × 60 = 1.25 × 60 = 75 minutes. Alternatively: 120 knots = 2 NM per minute, so 150 NM ÷ 2 NM/min = 75 minutes. Source: TP 12880E Chapter 9."
+    explanation: "Time = (Distance ÷ Speed) × 60 = (150 ÷ 120) × 60 = 1.25 × 60 = 75 minutes. Alternatively: 120 knots = 2 NM per minute, so 150 NM ÷ 2 NM/min = 75 minutes. Source: TP 1102 (Flight Training Manual)."
   - id: q2
     prompt: "A pilot departs at 13:30 local time for a 180 NM flight at a ground speed of 90 knots. What is the estimated time of arrival (ETA)?"
     choices:
@@ -28,16 +28,16 @@ questions:
       C: "16:00"
       D: "16:30"
     answer: B
-    explanation: "Time = (180 ÷ 90) × 60 = 2.0 × 60 = 120 minutes = 2 hours. ETA = 13:30 + 2:00 = 15:30. At 90 knots ground speed, the aircraft covers 1.5 NM per minute, so 180 NM takes 120 minutes exactly. Source: TP 12880E Chapter 9."
+    explanation: "Time = (180 ÷ 90) × 60 = 2.0 × 60 = 120 minutes = 2 hours. ETA = 13:30 + 2:00 = 15:30. At 90 knots ground speed, the aircraft covers 1.5 NM per minute, so 180 NM takes 120 minutes exactly. Source: TP 1102 (Flight Training Manual)."
   - id: q3
-    prompt: "Using the 60:1 rule, an aircraft at 90 knots ground speed will cover approximately how many nautical miles in 40 minutes?"
+    prompt: "Using the NM-per-minute method, an aircraft at 90 knots ground speed will cover approximately how many nautical miles in 40 minutes?"
     choices:
       A: "36 NM"
       B: "48 NM"
       C: "54 NM"
       D: "60 NM"
     answer: D
-    explanation: "At 90 knots, the aircraft covers 1.5 NM per minute (90 ÷ 60 = 1.5). In 40 minutes: 1.5 × 40 = 60 NM. Alternatively, using the 60:1 mental shortcut: 90 knots ÷ 60 = 1.5 NM/min × 40 min = 60 NM. Source: TP 12880E Chapter 9."
+    explanation: "At 90 knots, the aircraft covers 1.5 NM per minute (90 ÷ 60 = 1.5). In 40 minutes: 1.5 × 40 = 60 NM. Check with the formula: 90 × (40 ÷ 60) = 90 × 0.667 = 60 NM. Source: TP 1102 (Flight Training Manual)."
   - id: q4
     prompt: "An aircraft burns fuel at 8 USG per hour. The planned flight is 2 hours 15 minutes. How much fuel is burned (excluding reserve)?"
     choices:
@@ -46,7 +46,7 @@ questions:
       C: "18 USG"
       D: "20 USG"
     answer: C
-    explanation: "2 hours 15 minutes = 2.25 hours. Fuel = burn rate × time = 8 × 2.25 = 18 USG. Convert minutes to decimal hours: 15 min ÷ 60 = 0.25 hours. Source: TP 12880E Chapter 9."
+    explanation: "2 hours 15 minutes = 2.25 hours. Fuel = burn rate × time = 8 × 2.25 = 18 USG. Convert minutes to decimal hours: 15 min ÷ 60 = 0.25 hours. Source: TP 1102 (Flight Training Manual)."
   - id: q5
     prompt: "An aircraft travels at 105 knots ground speed for 48 minutes. What distance was covered?"
     choices:
@@ -55,7 +55,7 @@ questions:
       C: "84 NM"
       D: "90 NM"
     answer: C
-    explanation: "Distance = Speed × Time = 105 × (48 ÷ 60) = 105 × 0.8 = 84 NM. Or: 105 knots ÷ 60 = 1.75 NM/min × 48 min = 84 NM. Source: TP 12880E Chapter 9."
+    explanation: "Distance = Speed × Time = 105 × (48 ÷ 60) = 105 × 0.8 = 84 NM. Or: 105 knots ÷ 60 = 1.75 NM/min × 48 min = 84 NM. Source: TP 1102 (Flight Training Manual)."
 ---
 
 # Lesson NAV-006: Time-Speed-Distance Calculations
@@ -63,7 +63,7 @@ questions:
 **Section:** Navigation  
 **Lesson number:** 006  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 9
+**Source:** TP 1102 (Flight Training Manual)
 
 ---
 
@@ -108,7 +108,9 @@ On the exam, you'll often be given a time in mixed hours-and-minutes form. Alway
 
 ---
 
-**The 60:1 Shortcut — NM per Minute**
+**The NM-per-Minute Shortcut**
+
+(Don't confuse this with the 1-in-60 rule for track error, covered in the pilotage lesson.)
 
 For quick mental math, it's often easier to think in **NM per minute** rather than knots (which are NM per hour):
 
@@ -186,7 +188,7 @@ Canadian fuel burn is typically expressed in US gallons (USG) because most light
 
 When calculating total fuel required, you must include the CARs fuel reserve. For day VFR (Visual Flight Rules, daytime):
 
-- **CARs 602.88** requires fuel to reach the destination, plus enough to fly for an additional **30 minutes** at normal cruise
+- **CARs 602.88(3)** requires an aeroplane to carry fuel to reach the destination aerodrome, plus enough to fly for an additional **30 minutes** at normal cruising speed (45 minutes at night)
 
 Total fuel = enroute fuel + 30-minute reserve
 
@@ -256,8 +258,8 @@ Step 4: Total = 24.8 + 4 = **28.8 USG**
 | NM/min = Knots ÷ 60 | Mental math shortcut |
 | Fuel = Burn rate × Time (hours) | Fuel planning |
 
-**Day VFR reserve (CARs 602.88):** 30 minutes at cruise  
-**Night VFR reserve:** 45 minutes at cruise
+**Day VFR reserve (CARs 602.88(3), aeroplanes):** 30 minutes at normal cruising speed  
+**Night VFR reserve (CARs 602.88(3), aeroplanes):** 45 minutes at normal cruising speed
 
 ---
 

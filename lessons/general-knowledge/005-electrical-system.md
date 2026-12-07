@@ -9,8 +9,7 @@ status: complete
 audio: https://media.suprun.workers.dev/ppl/lessons/general-knowledge/005-electrical-system.m4a
 visual: /visuals/gk005-electrical-system.html
 sources:
-  - TP 12880E Chapter 5
-  - TP 12880E Chapter 8
+  - TP 1102 (Flight Training Manual)
 questions:
   - id: q1
     prompt: "The alternator in a light aircraft electrical system:"
@@ -20,7 +19,7 @@ questions:
       C: "Provides power only to the avionics bus"
       D: "Acts as a backup generator that only operates in case of battery failure"
     answer: B
-    explanation: "The alternator (or generator in older aircraft) converts engine mechanical power to electrical power. It charges the battery and powers electrical systems during flight. The battery provides power for starting and for short periods if the alternator fails. Source: TP 12880E Chapter 5."
+    explanation: "The alternator (or generator in older aircraft) converts engine mechanical power to electrical power. It charges the battery and powers electrical systems during flight. The battery provides power for starting and for short periods if the alternator fails. Source: TP 1102 (Flight Training Manual)."
   - id: q2
     prompt: "An ammeter in a light aircraft typically indicates:"
     choices:
@@ -29,7 +28,7 @@ questions:
       C: "Battery voltage in the electrical system"
       D: "Alternator field current"
     answer: B
-    explanation: "A centre-zero ammeter shows charging (positive deflection, alternator is working) or discharging (negative deflection, battery supplying power). A left-of-zero reading in cruise means the alternator may have failed. Some aircraft use a loadmeter instead, which shows total electrical load in amps. Source: TP 12880E Chapter 5."
+    explanation: "A centre-zero ammeter shows charging (positive deflection, alternator is working) or discharging (negative deflection, battery supplying power). A left-of-zero reading in cruise means the alternator may have failed. Some aircraft use a loadmeter instead, which shows total electrical load in amps. Source: TP 1102 (Flight Training Manual)."
   - id: q3
     prompt: "If an alternator fails in flight, the pilot should:"
     choices:
@@ -38,7 +37,7 @@ questions:
       C: "Shut off all radios to prevent battery damage"
       D: "Switch to the backup alternator automatically — it requires no pilot action"
     answer: B
-    explanation: "When the alternator fails, the battery becomes the only power source. Battery capacity is limited (typically 30–60 minutes of flight), so the pilot must shed non-essential electrical loads immediately to extend battery life, and land at the nearest suitable airport. Most training aircraft do not have a backup alternator. Source: TP 12880E Chapter 5."
+    explanation: "When the alternator fails, the battery becomes the only power source. Battery capacity is limited (typically 30–60 minutes of flight), so the pilot must shed non-essential electrical loads immediately to extend battery life, and land at the nearest suitable airport. Most training aircraft do not have a backup alternator. Source: TP 1102 (Flight Training Manual)."
   - id: q4
     prompt: "The master switch in most light aircraft controls:"
     choices:
@@ -47,7 +46,7 @@ questions:
       C: "Only the avionics power bus"
       D: "All electrical systems simultaneously in a single on/off switch"
     answer: B
-    explanation: "The master switch typically consists of two sections: the battery master (connects the battery to the main bus) and the alternator field switch (activates the alternator). In most aircraft these are combined in a single split-rocker switch. Source: TP 12880E Chapter 5."
+    explanation: "The master switch typically consists of two sections: the battery master (connects the battery to the main bus) and the alternator field switch (activates the alternator). In most aircraft these are combined in a single split-rocker switch. Source: TP 1102 (Flight Training Manual)."
   - id: q5
     prompt: "Electrical circuit breakers in a light aircraft are designed to:"
     choices:
@@ -56,7 +55,7 @@ questions:
       C: "Convert alternating current (AC) to direct current (DC)"
       D: "Regulate voltage to a constant 28 V regardless of alternator output"
     answer: B
-    explanation: "Circuit breakers protect wiring from overheating and fire. If current exceeds the breaker's rating (due to a short circuit or overloaded component), the breaker trips, opening the circuit. A tripped breaker should be reset only once — if it trips again, leave it open. Source: TP 12880E Chapter 5."
+    explanation: "Circuit breakers protect wiring from overheating and fire. If current exceeds the breaker's rating (due to a short circuit or overloaded component), the breaker trips, opening the circuit. A tripped breaker should be reset only once — if it trips again, leave it open. Source: TP 1102 (Flight Training Manual)."
 ---
 
 # Lesson GK-005: Electrical System
@@ -64,7 +63,7 @@ questions:
 **Section:** General Knowledge  
 **Lesson number:** 005  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapters 5, 8
+**Source:** TP 1102 (Flight Training Manual)
 
 ---
 
@@ -88,7 +87,7 @@ Most light training aircraft use a **12-volt or 28-volt direct current (DC)** el
 
 5. **Circuit breakers (CBs)**: protect individual circuits from overloading. Most modern aircraft use push-to-reset circuit breakers rather than glass fuses.
 
-6. **Master switch**: connects the battery and alternator field to the electrical system. Usually a split-rocker switch — the left (battery) half connects the battery; the right (alternator) half activates the alternator field circuit.
+6. **Master switch**: connects the battery and alternator field to the electrical system. Usually a split-rocker switch — one half (BAT) connects the battery; the other half (ALT) activates the alternator field circuit. Which side is which depends on the aircraft.
 
 ---
 
@@ -149,12 +148,12 @@ Fuses serve the same function in older aircraft but must be replaced, not reset.
 
 **Electrical Fire**
 
-If you smell burning or see smoke in the cockpit:
+If you smell burning or see smoke in the cockpit, follow the POH emergency checklist. A typical sequence is:
 1. Master switch OFF (removes power from bus)
 2. Avionics master OFF
 3. All individual switches OFF
-4. Master switch ON — turn each switch back on one at a time to identify the faulty circuit
-5. If smoke or burning returns when a specific switch is turned on: leave that switch off and leave the circuit breaker for that system pulled
+4. Ventilate the cabin once the fire is out, and land as soon as possible
+5. Only if electrical power is truly needed: master ON, then essential items back on one at a time — if smoke or burning returns, switch that item off again and leave it off
 
 ---
 

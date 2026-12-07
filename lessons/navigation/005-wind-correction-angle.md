@@ -20,7 +20,7 @@ questions:
       C: "90 knots"
       D: "100 knots"
     answer: C
-    explanation: "With a direct headwind, ground speed = TAS − headwind component: 110 − 20 = 90 knots. A headwind slows progress over the ground. A tailwind would add: GS = TAS + tailwind. Source: TP 12880E Chapter 9."
+    explanation: "With a direct headwind, ground speed = TAS − headwind component: 110 − 20 = 90 knots. A headwind slows progress over the ground. A tailwind would add: GS = TAS + tailwind. Source: TP 1102 (Flight Training Manual)."
   - id: q2
     prompt: "What is the primary purpose of the Wind Correction Angle (WCA) in flight planning?"
     choices:
@@ -29,7 +29,7 @@ questions:
       C: "To calculate fuel burn at altitude"
       D: "To determine the airspeed setting for cruise flight"
     answer: B
-    explanation: "The Wind Correction Angle is the angle between the desired track and the heading the aircraft must fly to compensate for wind drift. Without a WCA, crosswind will push the aircraft off the intended track. Source: TP 12880E Chapter 9."
+    explanation: "The Wind Correction Angle is the angle between the desired track and the heading the aircraft must fly to compensate for wind drift. Without a WCA, crosswind will push the aircraft off the intended track. Source: TP 1102 (Flight Training Manual)."
   - id: q3
     prompt: "An aircraft has a TAS of 100 knots. The wind is directly from the left at 90° to the track at 20 knots. Using the approximate formula (WCA ≈ Wind Speed / TAS × 60), what is the approximate Wind Correction Angle?"
     choices:
@@ -38,7 +38,7 @@ questions:
       C: "12°"
       D: "20°"
     answer: C
-    explanation: "WCA ≈ (20 / 100) × 60 = 0.2 × 60 = 12°. This approximation works well when the wind is near 90° to track and when the wind speed is less than about 1/3 of TAS. The aircraft would turn 12° into the wind. Source: TP 12880E Chapter 9."
+    explanation: "WCA ≈ (20 / 100) × 60 = 0.2 × 60 = 12°. This approximation works well when the wind is near 90° to track and when the wind speed is less than about 1/3 of TAS. The aircraft would turn 12° into the wind. Source: TP 1102 (Flight Training Manual)."
   - id: q4
     prompt: "An aircraft is flying a cross-country leg with a True Track of 090°. The wind is from 360° (directly from the north) at 15 knots. The TAS is 120 knots. In which direction should the pilot turn to correct for wind drift?"
     choices:
@@ -47,7 +47,7 @@ questions:
       C: "No correction needed — the wind is a crosswind"
       D: "Turn left because wind from the north creates a southerly drift"
     answer: A
-    explanation: "Wind from 360° (north) pushes the aircraft south (to the right of a 090° track). To correct, the pilot must point the nose into the wind — to the left (north), turning to a heading less than 090°. Source: TP 12880E Chapter 9."
+    explanation: "Wind from 360° (north) pushes the aircraft south (to the right of a 090° track). To correct, the pilot must point the nose into the wind — to the left (north), turning to a heading less than 090°. Source: TP 1102 (Flight Training Manual)."
   - id: q5
     prompt: "An aircraft is flying a track of 180° (due south) at a TAS of 115 knots. The winds aloft forecast reports winds from 180° at 30 knots. What is the expected ground speed?"
     choices:
@@ -56,7 +56,7 @@ questions:
       C: "115 knots — the wind is a crosswind with no GS effect"
       D: "100 knots — the wind reduces GS by half the wind speed"
     answer: B
-    explanation: "Wind direction is always stated as the direction FROM which it blows. A wind 'from 180°' blows from the south toward the north. An aircraft flying a 180° track (southbound) is flying directly into this wind — a direct headwind. Ground speed = TAS − headwind component = 115 − 30 = 85 knots. Source: TP 12880E Chapter 9."
+    explanation: "Wind direction is always stated as the direction FROM which it blows. A wind 'from 180°' blows from the south toward the north. An aircraft flying a 180° track (southbound) is flying directly into this wind — a direct headwind. Ground speed = TAS − headwind component = 115 − 30 = 85 knots. Source: TP 1102 (Flight Training Manual)."
 ---
 
 # Lesson NAV-005: Wind Correction Angle and Ground Speed
@@ -64,7 +64,7 @@ questions:
 **Section:** Navigation  
 **Lesson number:** 005  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 9, AIM
+**Source:** TP 1102 (Flight Training Manual), AIM
 
 ---
 
@@ -90,7 +90,7 @@ These three vectors form a triangle. The nose points one direction (heading), th
 
 These two speeds are often confused, so let's be precise:
 
-**True Airspeed (TAS)** is how fast the aircraft is moving through the air. It is what the aircraft's airspeed indicator shows (after corrections for altitude and temperature). TAS doesn't care about wind — it's the speed of the aircraft relative to the air mass around it.
+**True Airspeed (TAS)** is how fast the aircraft is moving through the air. The airspeed indicator shows indicated airspeed (IAS); TAS is IAS corrected for altitude and temperature. TAS doesn't care about wind — it's the speed of the aircraft relative to the air mass around it.
 
 **Ground Speed (GS)** is how fast the aircraft is moving over the ground. It depends on both TAS and the wind:
 
@@ -168,7 +168,7 @@ For a quick approximation: with a pure crosswind, GS ≈ TAS (the effect is smal
 
 **Worked Example — Canadian Cross-Country Scenario**
 
-Route: Ottawa (CYOW) to Kingston (CYGK), Ontario  
+Route: a sample leg in eastern Canada  
 True Track: 250° (measured from VNC)  
 TAS: 110 knots  
 Wind: 310° at 25 knots (from ATC or METAR)  
@@ -176,31 +176,31 @@ Variation: 12°W
 
 **Step 1: Determine the crosswind and headwind components**
 
-Wind angle relative to track: 310° − 250° = 60° from the left  
+Wind angle relative to track: 310° − 250° = 60° to the right of the track — the wind is from the right  
 
 Headwind component = 25 × cos(60°) = 25 × 0.5 = 12.5 knots headwind  
-Crosswind component = 25 × sin(60°) = 25 × 0.866 ≈ 22 knots from the left
+Crosswind component = 25 × sin(60°) = 25 × 0.866 ≈ 22 knots from the right
 
 **Step 2: Calculate WCA (approximate)**
 
-WCA ≈ (22 ÷ 110) × 60 ≈ 12° — turn LEFT (into the wind from the left)
+WCA ≈ (22 ÷ 110) × 60 ≈ 12° — turn RIGHT (into the wind from the right)
 
 **Step 3: Calculate True Heading**
 
 True Heading = True Track + WCA correction  
-= 250° − 12° (crabbing left into the wind) = 238° True
+= 250° + 12° (crabbing right into the wind) = 262° True
 
 **Step 4: Apply variation**
 
-238° + 12° (west variation) = **250° Magnetic**
+262° + 12° (west variation) = **274° Magnetic**
 
-(In this example the variation nearly cancels the WCA — a coincidence of the numbers chosen.)
+(Here both corrections happen to be added. Always work out the direction of each one separately.)
 
 **Step 5: Calculate Ground Speed**
 
-GS ≈ TAS − headwind = 110 − 12.5 ≈ **97.5 knots** (approximately 98 knots)
+GS ≈ TAS − headwind = 110 − 12.5 ≈ **97.5 knots**
 
-In practice, you'd use the E6B for precise values, but this approximation gets you close enough for planning.
+The E6B, which also allows for the crab angle, gives about 95 knots. In practice you'd use the E6B for precise values; the mental estimate gets you close enough to check it.
 
 ---
 

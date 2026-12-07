@@ -10,7 +10,8 @@ audio: https://media.suprun.workers.dev/ppl/lessons/navigation/003-true-magnetic
 visual: /visuals/nav003-true-magnetic-compass.html
 sources:
   - TP 12880E
-  - AIM GEN 1.1
+  - CARs 602.34
+  - TC AIM RAC 2.2.1
   - VNC Chart Legend
 questions:
   - id: q1
@@ -21,7 +22,7 @@ questions:
       C: "280°"
       D: "290°"
     answer: C
-    explanation: "With westerly variation, you ADD the variation to true to get magnetic: 270° + 10° = 280°. The TVMDC mnemonic: True Variation Magnetic Deviation Compass. Westerly variation is added when converting True to Magnetic. Source: TP 12880E Chapter 9, AIM GEN 1.1."
+    explanation: "With westerly variation, you ADD the variation to true to get magnetic: 270° + 10° = 280°. The TVMDC mnemonic: True Variation Magnetic Deviation Compass. Westerly variation is added when converting True to Magnetic. Source: TP 1102 (Flight Training Manual)."
   - id: q2
     prompt: "On a VNC, dashed magenta/purple lines running roughly north-south across the chart are called:"
     choices:
@@ -30,34 +31,34 @@ questions:
       C: "Isobaric lines"
       D: "Agonic lines"
     answer: B
-    explanation: "Isogonic lines connect points of equal magnetic variation on a chart. The agonic line is the specific isogonic line where variation is 0°. Isohypse lines show equal altitude (contours), and isobaric lines show equal pressure on weather charts. Source: VNC Chart Legend, TP 12880E Chapter 9."
+    explanation: "Isogonic lines connect points of equal magnetic variation on a chart. The agonic line is the specific isogonic line where variation is 0°. Isohypse lines show equal altitude (contours), and isobaric lines show equal pressure on weather charts. Source: VNC Chart Legend, TP 1102 (Flight Training Manual)."
   - id: q3
-    prompt: "A compass deviation card in an aircraft shows +3° on a heading of 360°. The aircraft's magnetic heading is 360°. What is the compass heading the pilot should fly?"
+    prompt: "The aircraft's deviation for a magnetic heading of 360° is 3°E. To fly a magnetic heading of 360°, what compass heading should the pilot steer?"
     choices:
       A: "357°"
       B: "360°"
       C: "363°"
-      D: "356°"
-    answer: C
-    explanation: "Deviation is applied last: Compass = Magnetic + Deviation. With +3° (easterly) deviation, the compass reads 3° high, so the pilot must steer 363° on the compass to actually fly a magnetic heading of 360°. Using TVMDC: add easterly deviation to get compass heading. Source: TP 12880E Chapter 9."
-  - id: q4
-    prompt: "In northwestern Canada (e.g., Yukon), magnetic variation is approximately 25°E. A true track of 090° gives a magnetic heading of:"
-    choices:
-      A: "065°"
-      B: "090°"
-      C: "115°"
-      D: "075°"
+      D: "354°"
     answer: A
-    explanation: "With easterly variation, you SUBTRACT the variation from true to get magnetic: 090° − 25° = 065°. Easterly variation means magnetic north is east of true north, so compass headings are numerically less than true headings. Source: TP 12880E Chapter 9, AIM GEN 1.1."
+    explanation: "Deviation is applied last, with the same rule as variation: East is least, West is best. Easterly deviation is subtracted from the magnetic heading: 360° − 3° = 357° compass. Source: TP 1102 (Flight Training Manual)."
+  - id: q4
+    prompt: "In western Canada, the isogonic line nearest your route reads 20°E. Ignoring wind, a true track of 090° gives a magnetic track of:"
+    choices:
+      A: "070°"
+      B: "090°"
+      C: "110°"
+      D: "080°"
+    answer: A
+    explanation: "With easterly variation, you SUBTRACT the variation from true to get magnetic: 090° − 20° = 070°. Easterly variation means magnetic north is east of true north, so magnetic directions are numerically less than true ones. Source: TP 1102 (Flight Training Manual), VNC Chart Legend."
   - id: q5
-    prompt: "A pilot is flying a magnetic heading of 090°. The aircraft's deviation card shows −2° (westerly deviation) for this heading. What compass heading should the pilot steer?"
+    prompt: "A pilot wants to fly a magnetic heading of 090°. The aircraft's deviation for this heading is 2°W. What compass heading should the pilot steer?"
     choices:
       A: "086°"
       B: "088°"
       C: "090°"
       D: "092°"
-    answer: B
-    explanation: "With westerly (−2°) deviation, subtract from the magnetic heading: Compass = Magnetic − deviation = 090° − 2° = 088°. Westerly deviation means the compass needle is pulled 2° toward the west, reading lower than the true magnetic heading; the pilot must fly a lower compass heading to achieve the intended magnetic heading. The full TVMDC rule: East deviation is added; West is subtracted. Source: TP 12880E Chapter 9."
+    answer: D
+    explanation: "Westerly deviation is added, just like westerly variation: Compass = 090° + 2° = 092°. The rule for both corrections is the same — West is best (add), East is least (subtract). Source: TP 1102 (Flight Training Manual)."
 ---
 
 # Lesson NAV-003: True vs Magnetic vs Compass Heading
@@ -65,7 +66,7 @@ questions:
 **Section:** Navigation  
 **Lesson number:** 003  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 9, AIM GEN 1.1, VNC Chart Legend
+**Source:** TP 1102 (Flight Training Manual), CARs 602.34, TC AIM RAC 2.2.1, VNC Chart Legend
 
 ---
 
@@ -79,7 +80,7 @@ Welcome to Lesson NAV-003. This lesson answers a question every student pilot ev
 
 When you draw a line on a VFR Navigation Chart and measure its direction with a plotter, you get a **True heading** — an angle measured from **True North**, the geographic North Pole. The lines of longitude on a chart converge at True North. It is a fixed point on the Earth's axis of rotation.
 
-Your compass, however, does not point at True North. It points toward the **Magnetic North Pole**, which is a moving point in the Canadian Arctic caused by the Earth's molten iron core. As of recent years, the magnetic north pole has been drifting northwestward over the Arctic Ocean.
+Your compass, however, does not point at True North. It lines up with the Earth's magnetic field, which points toward the **Magnetic North Pole**. That pole is not fixed — it moves every year — which is why the variation printed on charts changes slowly over time.
 
 The angular difference between True North and Magnetic North at any given location is called **magnetic variation** — sometimes also called magnetic declination. This difference is expressed in degrees East or West.
 
@@ -103,15 +104,9 @@ The conversion chain is: **True → (variation) → Magnetic → (deviation) →
 
 If Magnetic North lies to the **west** of True North (as seen from your position), the variation is **westerly**. If Magnetic North lies to the **east** of True North, the variation is **easterly**.
 
-In Canada, the variation varies greatly across the country:
+In Canada, the variation changes a lot across the country. In eastern Canada it is westerly; in western Canada it is easterly. Somewhere in between, it passes through zero — the line of zero variation is called the **agonic line**. East of the agonic line, variation is westerly. West of it, variation is easterly.
 
-- **Atlantic provinces:** approximately 15°W to 20°W
-- **Ontario and Quebec:** approximately 10°W to 15°W
-- **Prairie provinces:** approximately 5°E to 10°E
-- **British Columbia (interior):** approximately 15°E to 20°E
-- **Yukon and northwest:** can exceed 25°E
-
-The agonic line — the line of zero variation — runs roughly through central Manitoba and the Great Lakes region. East of the agonic line, variation is westerly. West of it, variation is easterly.
+Never use a remembered value: always read the variation for your route from the isogonic lines on a current chart.
 
 ---
 
@@ -140,7 +135,7 @@ A memory trick: **"West is Best"** — add westerly variation. **"East is Least"
 
 ---
 
-**Worked Example 1 — Ontario, 15°W Variation**
+**Worked Example 1 — Eastern Canada, 15°W Variation**
 
 You measure a true track of 090° on the VNC. The isogonic line shows 15°W variation.
 
@@ -152,7 +147,7 @@ So even though your chart course is due east (090°), your compass must be point
 
 ---
 
-**Worked Example 2 — British Columbia, 20°E Variation**
+**Worked Example 2 — Western Canada, 20°E Variation**
 
 You measure a true track of 180° (due south). Variation is 20°E.
 
@@ -176,16 +171,18 @@ Deviation is recorded on a **deviation card** — a small laminated card usually
 
 **Applying Deviation**
 
-The same directional rule applies:
+Exactly the same directional rule applies as for variation:
 
-- **Easterly deviation: ADD** to Magnetic → get Compass
-- **Westerly deviation: SUBTRACT** from Magnetic → get Compass
+- **Westerly deviation: ADD** to Magnetic → get Compass
+- **Easterly deviation: SUBTRACT** from Magnetic → get Compass
 
 So the full TVMDC chain is:
 
 1. Start with **True** heading (from chart)
 2. Apply **Variation** (+ for West, − for East) → **Magnetic** heading
-3. Apply **Deviation** (+ for East, − for West) → **Compass** heading
+3. Apply **Deviation** (+ for West, − for East) → **Compass** heading
+
+One rule covers both steps: West is best, East is least.
 
 That final Compass heading is what you steer on the cockpit compass.
 
@@ -195,11 +192,17 @@ That final Compass heading is what you steer on the cockpit compass.
 
 True track from VNC: 045°  
 Variation: 15°W  
-Deviation for this heading: +2°E (from deviation card)
+Deviation for this heading: 2°E (from deviation card)
 
 - True: 045°
 - + 15° (West variation): Magnetic = 060°
-- + 2° (East deviation): Compass = **062°**
+- − 2° (East deviation): Compass = **058°**
+
+---
+
+**Northern Domestic Airspace — True Tracks**
+
+Close to the magnetic pole the compass becomes unreliable, because the horizontal part of the Earth's magnetic field gets weak. For that reason, in Canada's Northern Domestic Airspace, tracks and cruising altitudes are based on **true** track instead of magnetic track (CARs 602.34(1)(b), TC AIM RAC 2.2.1). In the Southern Domestic Airspace, where most training happens, magnetic track is used.
 
 ---
 
@@ -217,19 +220,18 @@ For the Transport Canada PPL written exam, you will likely be asked to apply var
 |---------|-----------|----------------|
 | Magnetic Variation | Angle between True North and Magnetic North | West: add (+); East: subtract (−) when converting T→M |
 | Isogonic line | Line of equal variation on a chart | Labelled in degrees E or W on VNC |
-| Agonic line | Line of zero variation | Runs roughly through central Manitoba |
-| Compass Deviation | Error from aircraft's own magnetic field | East: add (+); West: subtract (−) when converting M→C |
+| Agonic line | Line of zero variation | West variation east of it; East variation west of it |
+| Compass Deviation | Error from aircraft's own magnetic field | West: add (+); East: subtract (−) when converting M→C |
 | Deviation card | Mounted in cockpit; lists corrections by heading | Specific to each aircraft |
 
-**Variation in Canada (approximate):**
+**Variation in Canada:**
 
 | Region | Variation |
 |--------|-----------|
-| Atlantic Canada | 15°W – 20°W |
-| Ontario / Quebec | 10°W – 15°W |
-| Prairies | 5°E – 10°E |
-| BC Interior | 15°E – 20°E |
-| Yukon / NWT | 20°E – 25°E+ |
+| Eastern Canada | Westerly — add to true |
+| Western Canada | Easterly — subtract from true |
+| Northern Domestic Airspace | True tracks are used (CARs 602.34) |
+| Any route | Read the value from the isogonic lines on a current chart |
 
 ---
 

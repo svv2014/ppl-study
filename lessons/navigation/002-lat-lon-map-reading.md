@@ -10,7 +10,7 @@ audio: https://media.suprun.workers.dev/ppl/lessons/navigation/002-lat-lon-map-r
 visual: /visuals/nav002-lat-lon-map-reading.html
 sources:
   - TP 12880E
-  - TP 9994
+  - VNC Chart Legend
 questions:
   - id: q1
     prompt: "One degree of latitude equals approximately how many nautical miles?"
@@ -20,7 +20,7 @@ questions:
       C: "111 nautical miles"
       D: "69 nautical miles"
     answer: A
-    explanation: "One degree of latitude equals approximately 60 nautical miles everywhere on Earth. This is because the Earth is divided into 360 degrees of latitude (180° north to 180° south counted as 90° in each direction from the equator), and the circumference of the Earth through the poles is approximately 21,600 NM — 21,600 ÷ 360 = 60 NM per degree. Note: 1° = 111 km ≈ 60 NM. The other options (90 NM, 111 NM) are plausible distractors — the exam expects the 60 NM figure. Source: TP 12880E Chapter 9."
+    explanation: "One degree of latitude equals approximately 60 nautical miles everywhere on Earth. Latitude runs 90° north and 90° south of the equator; a full circle around the Earth through the poles is 360° and roughly 21,600 NM — 21,600 ÷ 360 = 60 NM per degree. Note: 1° = 111 km ≈ 60 NM. The other options (90 NM, 111 NM) are plausible distractors — the exam expects the 60 NM figure. Source: TP 1102 (Flight Training Manual)."
   - id: q2
     prompt: "On a VFR Navigation Chart (VNC), the latitude/longitude grid lines are printed every 30 minutes of arc. If you are at the 45°N parallel and you count two grid lines northward, what latitude are you at?"
     choices:
@@ -29,7 +29,7 @@ questions:
       C: "47°00′N"
       D: "45°02′N"
     answer: B
-    explanation: "The VNC grid is printed every 30 minutes (30′) of arc. Counting two grid lines northward from 45°00′N: first line = 45°30′N, second line = 46°00′N. Each grid step is 30 minutes, so two steps = 60 minutes = 1 full degree. The grid spacing of 30′ is a key exam fact. Source: TP 9994, TP 12880E Chapter 9."
+    explanation: "The VNC grid is printed every 30 minutes (30′) of arc. Counting two grid lines northward from 45°00′N: first line = 45°30′N, second line = 46°00′N. Each grid step is 30 minutes, so two steps = 60 minutes = 1 full degree. The grid spacing of 30′ is a key exam fact. Source: VNC Chart Legend, TP 1102 (Flight Training Manual)."
   - id: q3
     prompt: "A pilot reports their position as 'N 44°30′, W 076°15′'. Which of the following best describes this location?"
     choices:
@@ -38,7 +38,7 @@ questions:
       C: "Half a degree north of 44°N, and a quarter degree west of 076°W"
       D: "A location in the southern hemisphere, east of Greenwich"
     answer: C
-    explanation: "The coordinates N 44°30′, W 076°15′ mean 44 degrees and 30 minutes North latitude, 76 degrees and 15 minutes West longitude. 30 minutes = 0.5° and 15 minutes = 0.25°, so the position is half a degree north of 44°N and a quarter degree west of 076°W. Option A is wrong because 30′ of latitude is 30 NM — but this is only true for latitude, not exactly for longitude (which varies with cosine of latitude). Option B reverses the direction. Option D is wrong — N and W indicate northern hemisphere, west of Greenwich. Source: TP 12880E Chapter 9."
+    explanation: "The coordinates N 44°30′, W 076°15′ mean 44 degrees and 30 minutes North latitude, 76 degrees and 15 minutes West longitude. 30 minutes = 0.5° and 15 minutes = 0.25°, so the position is half a degree north of 44°N and a quarter degree west of 076°W. Option A is wrong because 30′ of latitude is 30 NM — but this is only true for latitude, not exactly for longitude (which varies with cosine of latitude). Option B reverses the direction. Option D is wrong — N and W indicate northern hemisphere, west of Greenwich. Source: TP 1102 (Flight Training Manual)."
   - id: q4
     prompt: "On a VNC, the distance between adjacent longitude lines (30′ apart) is noticeably shorter than the distance between adjacent latitude lines (also 30′ apart) at 50°N. Why?"
     choices:
@@ -47,16 +47,16 @@ questions:
       C: "The length of a degree of longitude decreases as latitude increases, because meridians converge toward the poles"
       D: "Latitude lines are exaggerated on VNCs to make terrain easier to read"
     answer: C
-    explanation: "Meridians (longitude lines) converge toward the poles, so the actual ground distance between two meridians shrinks as you move away from the equator. At the equator, 1° of longitude ≈ 60 NM (same as latitude). At 50°N, 1° of longitude ≈ 60 × cos(50°) ≈ 60 × 0.643 ≈ 38.6 NM. At 60°N, it drops to ≈ 30 NM. On the chart, both grid spacings look similar on paper, but the actual ground distance they represent differs. This is a direct consequence of the spherical shape of the Earth. Source: TP 12880E Chapter 9."
+    explanation: "Meridians (longitude lines) converge toward the poles, so the actual ground distance between two meridians shrinks as you move away from the equator. At the equator, 1° of longitude ≈ 60 NM (same as latitude). At 50°N, 1° of longitude ≈ 60 × cos(50°) ≈ 60 × 0.643 ≈ 38.6 NM. At 60°N, it drops to ≈ 30 NM. On the chart, both grid spacings look similar on paper, but the actual ground distance they represent differs. This is a direct consequence of the spherical shape of the Earth. Source: TP 1102 (Flight Training Manual)."
   - id: q5
     prompt: "You are planning a route from a departure point at N 49°00′, W 081°00′ to a destination at N 51°00′, W 081°00′. Both points are on the same meridian. The VNC you are using shows a Maximum Elevation Figure (MEF) of 42 in one of the 30′ grid squares along your route. What does the MEF of 42 indicate, and approximately how far apart (in nautical miles) are your two waypoints?"
     choices:
-      A: "MEF means the highest terrain is 42 feet MSL; the waypoints are 60 NM apart"
-      B: "MEF means the highest terrain or obstacle plus buffer is 4,200 feet MSL; the waypoints are 120 NM apart"
+      A: "MEF means the highest terrain is 42 feet ASL; the waypoints are 60 NM apart"
+      B: "MEF means the highest known terrain or obstacle elevation is 4,200 feet ASL; the waypoints are 120 NM apart"
       C: "MEF means the average terrain elevation is 4,200 feet AGL; the waypoints are 120 NM apart"
-      D: "MEF means the highest terrain or obstacle plus buffer is 420 feet MSL; the waypoints are 60 NM apart"
+      D: "MEF means the highest known terrain or obstacle elevation is 420 feet ASL; the waypoints are 60 NM apart"
     answer: B
-    explanation: "Two parts: (1) The MEF is printed in hundreds of feet — a value of '42' means 4,200 feet MSL. It represents the highest terrain or obstacle in that 30′ grid square, plus a safety buffer. Fly above this altitude to ensure terrain and obstacle clearance. (2) The two waypoints differ by 2° of latitude (49°N to 51°N). Since 1° of latitude = 60 NM everywhere, 2° = 120 NM. Both waypoints are on the same meridian (same longitude), so the distance is purely a latitude calculation. This question connects NAV-001's MEF concept with the degree-to-NM conversion from this lesson. Source: TP 9994, TP 12880E Chapter 9."
+    explanation: "Two parts: (1) The MEF is printed in hundreds of feet — a value of '42' means 4,200 feet ASL. It represents the highest known terrain or obstacle elevation in that grid square. Plan to fly with a margin above it. (2) The two waypoints differ by 2° of latitude (49°N to 51°N). Since 1° of latitude = 60 NM everywhere, 2° = 120 NM. Both waypoints are on the same meridian (same longitude), so the distance is purely a latitude calculation. This question connects NAV-001's MEF concept with the degree-to-NM conversion from this lesson. Source: VNC Chart Legend, TP 1102 (Flight Training Manual)."
 ---
 
 # Lesson NAV-002: Latitude, Longitude, and Map Reading
@@ -64,7 +64,7 @@ questions:
 **Section:** Navigation  
 **Lesson number:** 002  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 9, TP 9994 (VFR Chart User's Guide)
+**Source:** TP 1102 (Flight Training Manual), VNC Chart Legend
 
 ---
 
@@ -102,7 +102,7 @@ Here is the most important number in this lesson:
 
 This is true everywhere on Earth. Why? Because one minute of arc on the Earth's surface (not a minute of time — a minute of arc, 1/60 of a degree) equals exactly one nautical mile by definition. So 60 minutes = 60 NM, and that's one degree. This relationship is intentional — the nautical mile was originally defined this way.
 
-Source: TP 12880E Chapter 9.
+Source: TP 1102 (Flight Training Manual).
 
 If two waypoints are 2° of latitude apart (same longitude), they are exactly **120 NM** apart.  
 If two waypoints are 30′ of latitude apart, they are **30 NM** apart.  
@@ -122,7 +122,7 @@ At 60°N (northern Canada), cos(60°) = 0.5, so 1° of longitude ≈ 30 NM.
 
 For the written exam, you won't be asked to solve a trigonometric equation. But you need to understand **why** longitude distance varies and be able to recognize that 1° of longitude is *less* than 60 NM in Canada.
 
-Source: TP 12880E Chapter 9.
+Source: TP 1102 (Flight Training Manual).
 
 ---
 
@@ -139,7 +139,7 @@ Reading a position from the chart is a counting exercise:
 
 **Example:** You are looking at an airport. The nearest printed latitude below it reads 45°. There is one grid line between the 45° label and the airport, and the airport is about halfway between that grid line and the next. That puts it at approximately 45° + 30′ + 15′ = **45°45′N**.
 
-Source: TP 9994.
+Source: VNC Chart Legend.
 
 ---
 
@@ -159,11 +159,11 @@ This tells ATC you are at 45 degrees 30 minutes North, 75 degrees 45 minutes Wes
 
 **MEF and the 30-Minute Grid**
 
-You learned about the Maximum Elevation Figure (MEF) in NAV-001. The MEF is directly tied to the 30′ × 30′ grid. Each grid square has one MEF value — the highest terrain or obstacle in that square, plus a buffer, expressed in hundreds of feet MSL. The bold number you see in each grid square corresponds to exactly the 30′ grid spacing you just learned.
+You learned about the Maximum Elevation Figure (MEF) in NAV-001. The MEF is directly tied to the 30′ × 30′ grid. Each grid square has one MEF value — the highest known terrain or obstacle elevation in that square, expressed in hundreds of feet ASL. The bold number you see in each grid square corresponds to exactly the 30′ grid spacing you just learned.
 
-When planning a route, check every MEF in every 30′ grid square your track crosses. Your planned cruise altitude should clear all those MEF values.
+When planning a route, check every MEF in every 30′ grid square your track crosses. Your planned cruise altitude should clear all those MEF values with a margin.
 
-Source: TP 9994, TP 12880E Chapter 9.
+Source: VNC Chart Legend, TP 1102 (Flight Training Manual).
 
 ---
 

@@ -9,7 +9,7 @@ status: complete
 audio: https://media.suprun.workers.dev/ppl/lessons/general-knowledge/004-fuel-system.m4a
 visual: /visuals/gk004-fuel-system.html
 sources:
-  - TP 12880E Chapter 5
+  - TC AIM AIR 1.3
   - CARs 602.88
   - POH (aircraft-specific)
 questions:
@@ -21,7 +21,7 @@ questions:
       C: "Mogas, which is purple"
       D: "Aviation turbine fuel, which is green"
     answer: A
-    explanation: "100LL (100 Low Lead) avgas is dyed blue. Jet-A turbine fuel is colourless or straw/yellow. The colour coding helps prevent misfuelling. Using Jet-A in a piston aircraft engine will cause engine failure. Using avgas in a turbine engine can cause significant damage. Source: TP 12880E Chapter 5."
+    explanation: "100LL (100 Low Lead) avgas is dyed blue. Aviation turbine fuels are straw-coloured or undyed. The colour coding helps prevent misfuelling. Jet fuel in a piston engine can cause engine failure; avgas in a turbine engine can cause significant damage. Source: TC AIM AIR 1.3.1."
   - id: q2
     prompt: "Before flight, fuel should be drained from the fuel sumps primarily to:"
     choices:
@@ -30,16 +30,16 @@ questions:
       C: "Verify the fuel level in the tanks"
       D: "Ensure the vent lines are clear"
     answer: B
-    explanation: "Water is denser than avgas and sinks to the lowest point in the fuel system. Sump checks drain a small amount of fuel from the lowest points in each tank and the fuel strainer, allowing the pilot to check for water (appears as distinct drops or a separate layer) and sediment. Fuel colour is also checked. Source: TP 12880E Chapter 5."
+    explanation: "Water is denser than avgas and sinks to the lowest point in the fuel system. Sump checks drain a small amount of fuel from the lowest points in each tank and the fuel strainer, allowing the pilot to check for water (appears as distinct drops or a separate layer) and sediment. Fuel colour is also checked. Source: TP 1102 (Flight Training Manual)."
   - id: q3
-    prompt: "Under CARs 602.88, the minimum fuel reserve for a VFR flight during the day is:"
+    prompt: "Under CARs 602.88, the minimum fuel reserve for an aeroplane in VFR flight during the day is:"
     choices:
-      A: "20 minutes at normal cruise power"
-      B: "30 minutes at normal cruise power"
-      C: "45 minutes at normal cruise power"
-      D: "1 hour at normal cruise power"
+      A: "20 minutes at normal cruising speed"
+      B: "30 minutes at normal cruising speed"
+      C: "45 minutes at normal cruising speed"
+      D: "1 hour at normal cruising speed"
     answer: B
-    explanation: "CARs 602.88 requires that a VFR aircraft have enough fuel to fly to the destination, to the alternate if required, and then for an additional 30 minutes at normal cruise power during the day. Night VFR requires 45 minutes. Source: CARs 602.88."
+    explanation: "CARs 602.88(3) requires an aeroplane in VFR flight to carry enough fuel to fly to the destination aerodrome and then for an additional 30 minutes at normal cruising speed by day, or 45 minutes at night. Source: CARs 602.88(3)."
   - id: q4
     prompt: "Most high-wing aircraft use gravity-fed fuel systems. A key pre-flight check specific to this system is:"
     choices:
@@ -48,7 +48,7 @@ questions:
       C: "Verifying the fuel selector is on the correct tank and fuel flows under gravity with the engine off"
       D: "Confirming the fuel pump bypass valve is closed"
     answer: C
-    explanation: "Gravity-fed systems (typical of high-wing aircraft like the Cessna 172) rely on fuel flowing from the tank to the carburetor under gravity — no fuel pump is required. Checking the selector position and confirming gravity flow is a critical pre-flight item. Low-wing aircraft require an engine-driven fuel pump and typically have a backup electric pump. Source: TP 12880E Chapter 5, POH."
+    explanation: "Gravity-fed systems (typical of high-wing aircraft like the Cessna 172) rely on fuel flowing from the tank to the carburetor under gravity — no fuel pump is required. Checking the selector position and confirming gravity flow is a critical pre-flight item. Low-wing aircraft require an engine-driven fuel pump and typically have a backup electric pump. Source: TP 1102 (Flight Training Manual), POH."
   - id: q5
     prompt: "Vapour lock in a fuel system is most likely to occur when:"
     choices:
@@ -57,7 +57,7 @@ questions:
       C: "The fuel selector is switched to an empty tank"
       D: "The carburetor is iced and restricts fuel flow"
     answer: B
-    explanation: "Vapour lock occurs when fuel vaporizes in the fuel lines, creating bubbles that block the flow of liquid fuel to the carburetor or fuel injectors. It is most likely on hot days, after engine shutdown with a hot engine (hot soak), or in high-altitude operations with low fuel pressure. Fuel-injected engines are more susceptible to vapour lock than carbureted engines. Source: TP 12880E Chapter 5."
+    explanation: "Vapour lock occurs when fuel vaporizes in the fuel lines, creating bubbles that block the flow of liquid fuel to the carburetor or fuel injectors. It is most likely on hot days, after engine shutdown with a hot engine (hot soak), or in high-altitude operations with low fuel pressure. Follow the POH hot-start and boost-pump procedures. Source: TP 1102 (Flight Training Manual), POH."
 ---
 
 # Lesson GK-004: Fuel System
@@ -65,7 +65,7 @@ questions:
 **Section:** General Knowledge  
 **Lesson number:** 004  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 5, CARs 602.88, POH (aircraft-specific)
+**Source:** TC AIM AIR 1.3, CARs 602.88, POH (aircraft-specific)
 
 ---
 
@@ -81,15 +81,19 @@ Fuel management is one of the most basic pilot responsibilities — yet fuel exh
 
 - **100LL (100 Low Lead)**: the standard avgas in Canada and most of the world. Dyed **blue**. The "100" refers to the octane rating. "LL" means low lead — still contains some tetraethyl lead as a detonation inhibitor, but less than older grades.
 - **80/87**: an older, lower-octane grade. Dyed **red**. Rarely found today.
-- **100 (not LL)**: dyed **green**. Higher lead content, less common.
+- **100/130**: dyed **green**. Higher lead content, less common.
+
+(Colours from TC AIM AIR 1.3.1, Table 1.1.) Using a fuel other than the one specified for the aircraft is contrary to a condition of the Certificate of Airworthiness (TC AIM AIR 1.3.1). Transport Canada approves automotive gasoline (MOGAS) only for certain aircraft types under specific conditions.
 
 **Jet Fuel (Aviation Turbine Fuel)** — used in turbine (jet and turboprop) engines:
 
-- **Jet-A**: the most common turbine fuel. Clear to straw-coloured.
-- **Jet-A1**: similar to Jet-A with a lower freezing point.
-- **Jet B**: wide-cut fuel used in cold climates. Dyed red-orange.
+- **Jet A**: the most common turbine fuel.
+- **Jet A-1**: similar to Jet A with a lower freezing point.
+- **Jet B**: wide-cut fuel used in cold climates.
 
-**Misfuelling danger**: Jet fuel in a piston engine will not ignite properly — engine failure will result. Avgas in a turbine engine causes combustion chamber and turbine damage. Fuel nozzle sizes and shapes are designed to prevent misfuelling, but always verify fuel type before accepting fuel.
+Aviation turbine fuels are **straw-coloured or undyed** (TC AIM AIR 1.3.1).
+
+**Misfuelling danger**: Jet fuel in a piston engine can cause severe detonation and engine failure. Avgas in a turbine engine causes combustion chamber and turbine damage. Fuel nozzle sizes and shapes are designed to prevent misfuelling, but always verify fuel type before accepting fuel.
 
 ---
 
@@ -101,7 +105,7 @@ A typical light aircraft fuel system includes:
 2. **Fuel vents**: allow air to replace fuel as it is consumed; prevent vacuum lock. Vent blockage (ice, insects) can stop fuel flow.
 3. **Fuel selector valve**: allows the pilot to select which tank feeds the engine. Common positions: LEFT, RIGHT, BOTH, OFF.
 4. **Fuel strainer (gascolator)**: a filter at the lowest point of the system that traps sediment and water. Must be drained during pre-flight.
-5. **Fuel gauge**: indicates fuel quantity. Gauges are only required to be accurate at empty — always visually check fuel level during pre-flight.
+5. **Fuel gauge**: indicates fuel quantity. Light-aircraft fuel gauges can be inaccurate — always visually check fuel level during pre-flight.
 6. **Primer**: injects fuel directly into the intake manifold for cold starts.
 
 ---
@@ -118,8 +122,8 @@ A typical light aircraft fuel system includes:
 
 Before every flight:
 
-1. **Visually inspect tanks**: physically check (by looking into the tank filler neck) to verify quantity. Gauges are unreliable when not at zero.
-2. **Sump drains**: drain fuel from each tank sump and the fuel strainer. Check for:
+1. **Visually inspect tanks**: physically check (by looking into the tank filler neck, or with a dipstick) to verify quantity. Don't rely on the gauges alone.
+2. **Sump drains**: drain a generous quantity of fuel from each tank sump and the fuel strainer into a clear container (TC AIM AIR 1.3). Check for:
    - **Water**: appears as separate drops (water is clear, heavier than blue avgas) or a distinct layer at the bottom of the sample cup.
    - **Sediment**: particles in the fuel sample.
    - **Correct colour**: blue for 100LL.
@@ -130,12 +134,13 @@ Before every flight:
 
 **Fuel Reserve Requirements — CARs 602.88**
 
-Under Canadian regulations, a pilot must carry enough fuel to:
+Under CARs 602.88(3), an aeroplane in VFR flight must carry enough fuel to:
 
-1. Fly to the destination
-2. Fly to an alternate aerodrome, if an alternate is required
-3. **Plus a reserve of 30 minutes at normal cruise power (VFR day)**
-4. **Plus a reserve of 45 minutes at normal cruise power (VFR night)**
+1. Fly to the destination aerodrome
+2. **Then fly for 30 minutes at normal cruising speed (VFR day)**
+3. **Or 45 minutes at normal cruising speed (VFR night)**
+
+CARs 602.88(5) adds fuel for taxi and foreseeable delays, the weather, expected routings, and any other foreseeable delay to the landing.
 
 These are minimums — conservative pilots carry more. Running low on fuel forces decisions that compromise safety; running out of fuel is always a pilot error.
 
@@ -159,12 +164,12 @@ At high temperatures, avgas can vaporize in the fuel lines. Bubbles of vapour bl
 
 ## Key Points
 
-- **100LL avgas**: blue, used in piston engines; Jet-A is clear/straw, used in turbines
+- **100LL avgas**: blue, used in piston engines; turbine fuels are straw-coloured or undyed (TC AIM AIR 1.3.1)
 - **Misfuelling**: jet fuel in piston engine = engine failure; avgas in turbine = damage
 - **Sump drains**: check for water (separate drops), sediment, and correct colour
-- **Fuel gauges** are only required accurate at empty — always visually check tanks
-- **VFR day reserve**: 30 minutes at normal cruise power (CARs 602.88)
-- **VFR night reserve**: 45 minutes at normal cruise power (CARs 602.88)
+- **Fuel gauges** can be inaccurate — always visually check tanks
+- **VFR day reserve**: 30 minutes at normal cruising speed (CARs 602.88(3), aeroplanes)
+- **VFR night reserve**: 45 minutes at normal cruising speed (CARs 602.88(3), aeroplanes)
 - **Gravity feed** (high-wing): simpler, no pump needed; **pump feed** (low-wing): electric boost pump critical on takeoff and landing
 - Vapour lock: fuel vaporizes in hot lines; boost pump prevents it
 

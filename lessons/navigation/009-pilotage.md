@@ -19,7 +19,7 @@ questions:
       C: "Using radio navigation aids such as VOR to determine position"
       D: "A technique for flying in cloud using the attitude indicator"
     answer: B
-    explanation: "Pilotage is the technique of navigating by visually identifying landmarks on the ground (towns, rivers, lakes, roads, railways, terrain features) and cross-referencing them with symbols on the aeronautical chart. It is the most fundamental VFR navigation method. Source: TP 12880E Chapter 9."
+    explanation: "Pilotage is the technique of navigating by visually identifying landmarks on the ground (towns, rivers, lakes, roads, railways, terrain features) and cross-referencing them with symbols on the aeronautical chart. It is the most fundamental VFR navigation method. Source: TP 1102 (Flight Training Manual)."
   - id: q2
     prompt: "Which of the following is the best type of checkpoint for pilotage in flat, featureless terrain?"
     choices:
@@ -28,7 +28,7 @@ questions:
       C: "A forested area of average size"
       D: "A town that is 5 NM off your planned track"
     answer: B
-    explanation: "A railway line running perpendicular (at 90°) to your track is an excellent checkpoint because it acts as a 'line feature' — when you cross it, you know your position along-track. It is also easily identifiable from the air (straight, dark line with periodic stations). A small road is harder to identify; a forest is ambiguous; a town 5 NM off-track is too far. Source: TP 12880E Chapter 9."
+    explanation: "A railway line running perpendicular (at 90°) to your track is an excellent checkpoint because it acts as a 'line feature' — when you cross it, you know your position along-track. It is also easily identifiable from the air (straight, dark line with periodic stations). A small road is harder to identify; a forest is ambiguous; a town 5 NM off-track is too far. Source: TP 1102 (Flight Training Manual)."
   - id: q3
     prompt: "Using the 1-in-60 rule, if an aircraft has drifted 5 NM off track after flying 60 NM, what track correction angle is required to return to track?"
     choices:
@@ -37,7 +37,7 @@ questions:
       C: "10°"
       D: "12°"
     answer: C
-    explanation: "The 1-in-60 rule states that 1 NM of displacement at 60 NM equals 1° of angular error. With 5 NM off track at 60 NM, the angular error is 5°. To return to track and intercept the original track line at a later point, you double the correction: 5° × 2 = 10° turn toward track. This brings you back to the original track by the destination. Source: TP 12880E Chapter 9."
+    explanation: "The 1-in-60 rule states that 1 NM of displacement at 60 NM equals 1° of angular error. With 5 NM off track at 60 NM, the angular error is 5°. To return to track and intercept the original track line at a later point, you double the correction: 5° × 2 = 10° turn toward track. This brings you back onto the original track after flying about the same distance again (another 60 NM). Source: TP 1102 (Flight Training Manual)."
   - id: q4
     prompt: "What is a major limitation of pilotage as a primary navigation method?"
     choices:
@@ -46,7 +46,7 @@ questions:
       C: "It only works at night when ground lights are visible"
       D: "It requires a second pilot to read the chart"
     answer: B
-    explanation: "Pilotage depends on being able to see and identify ground features. In featureless terrain (large flat areas of farmland, tundra, ocean, or dense boreal forest), landmarks may be absent or indistinguishable. In reduced visibility (haze, rain, smoke), even identifiable features may not be visible. In these conditions, pilotage must be supplemented by dead reckoning and radio aids. Source: TP 12880E Chapter 9."
+    explanation: "Pilotage depends on being able to see and identify ground features. In featureless terrain (large flat areas of farmland, tundra, ocean, or dense boreal forest), landmarks may be absent or indistinguishable. In reduced visibility (haze, rain, smoke), even identifiable features may not be visible. In these conditions, pilotage must be supplemented by dead reckoning and radio aids. Source: TP 1102 (Flight Training Manual)."
   - id: q5
     prompt: "A pilot's dead reckoning estimate places the aircraft over a lake, but the pilot identifies what appears to be a different lake 5 NM to the left. What is the recommended action?"
     choices:
@@ -55,7 +55,7 @@ questions:
       C: "Climb to a higher altitude so more landmarks become visible for a better fix"
       D: "Declare uncertainty on 121.5 MHz and request radar vectors to the nearest airport"
     answer: B
-    explanation: "When DR and pilotage disagree, the recommended action is to investigate: verify the heading was correctly flown, check whether ground speed matched the forecast, and critically re-examine whether the landmark was positively identified. Abandoning the DR plan to follow an ambiguous or unconfirmed landmark is a common cause of becoming lost. Maintain the DR heading as primary until a positive identification is made. Source: TP 12880E Chapter 9."
+    explanation: "When DR and pilotage disagree, the recommended action is to investigate: verify the heading was correctly flown, check whether ground speed matched the forecast, and critically re-examine whether the landmark was positively identified. Abandoning the DR plan to follow an ambiguous or unconfirmed landmark is a common cause of becoming lost. Maintain the DR heading as primary until a positive identification is made. Source: TP 1102 (Flight Training Manual)."
 ---
 
 # Lesson NAV-009: Pilotage — Navigating by Ground Reference
@@ -63,7 +63,7 @@ questions:
 **Section:** Navigation  
 **Lesson number:** 009  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 9
+**Source:** TP 1102 (Flight Training Manual)
 
 ---
 
@@ -167,7 +167,7 @@ For the PPL exam, a simplified version is often used: if you're off track, doubl
 
 Pilotage breaks down in several situations:
 
-**Low visibility** — haze, smoke, rain, or fog reduces the visibility of ground features. Even at legal VFR minimums (3 SM), pilotage can be difficult if the horizon is hazy and features are washed out. In those conditions, dead reckoning and radio aids become more important.
+**Low visibility** — haze, smoke, rain, or fog reduces the visibility of ground features. Even at the legal VFR minimum visibilities (CARs 602.114 and 602.115), pilotage can be difficult if the horizon is hazy and features are washed out. In those conditions, dead reckoning and radio aids become more important.
 
 **Featureless terrain** — large areas of flat prairie, tundra, boreal forest, or open water offer few distinctive landmarks. Individual fields look the same; boreal lakes may be numerous and similar in shape. Checkpoints may be 50–80 NM apart. Dead reckoning accuracy becomes critical.
 

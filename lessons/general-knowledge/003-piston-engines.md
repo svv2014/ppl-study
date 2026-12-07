@@ -9,8 +9,7 @@ status: complete
 audio: https://media.suprun.workers.dev/ppl/lessons/general-knowledge/003-piston-engines.m4a
 visual: /visuals/gk003-piston-engines.html
 sources:
-  - TP 12880E Chapter 5
-  - TP 12880E Chapter 6
+  - TP 1102 (Flight Training Manual)
 questions:
   - id: q1
     prompt: "The four strokes of a four-stroke aircraft engine in the correct order are:"
@@ -20,25 +19,25 @@ questions:
       C: "Intake, power, compression, exhaust"
       D: "Compression, power, intake, exhaust"
     answer: B
-    explanation: "The four strokes are: Intake (fuel-air mixture drawn in), Compression (mixture compressed by piston), Power (spark plug fires, combustion drives piston down), Exhaust (burned gases expelled). A common memory aid is 'Suck, Squeeze, Bang, Blow.' Source: TP 12880E Chapter 5."
+    explanation: "The four strokes are: Intake (fuel-air mixture drawn in), Compression (mixture compressed by piston), Power (spark plug fires, combustion drives piston down), Exhaust (burned gases expelled). A common memory aid is 'Suck, Squeeze, Bang, Blow.' Source: TP 1102 (Flight Training Manual)."
   - id: q2
-    prompt: "A carburetor-equipped aircraft engine is most susceptible to carburetor ice when:"
+    prompt: "Which statement about carburetor icing is correct?"
     choices:
-      A: "Outside air temperature is well below freezing and humidity is low"
-      B: "Outside air temperature is between approximately -10°C and +25°C with high humidity"
-      C: "The mixture control is set to full rich"
-      D: "Power is at maximum continuous setting"
+      A: "It can only form when the outside air temperature is below freezing"
+      B: "It can form at outside air temperatures well above freezing when the air is humid, in cruise as well as in reduced-power descents"
+      C: "It only forms with the mixture set to full rich"
+      D: "It only forms at full power during takeoff"
     answer: B
-    explanation: "Carburetor ice forms when fuel vaporization and the pressure drop through the venturi cause a temperature drop of up to 20–30°C. This can cause ice even when ambient temperatures are above freezing. The highest risk is between about -10°C and +25°C with visible moisture or high humidity. Carburetor heat should be applied if ice is suspected. Source: TP 12880E Chapter 5."
+    explanation: "Fuel vaporization and the pressure drop in the venturi cool the air in the carburetor, so ice can form even when the outside air is well above freezing, especially in humid air. The TC AIM notes that most carburetor-icing engine failures happen during normal cruise, and that icing also occurs during descents at reduced power. It also warns that MOGAS is even more prone to carburetor icing than avgas. Source: TC AIM AIR 2.3."
   - id: q3
     prompt: "What is the effect of applying carburetor heat?"
     choices:
-      A: "It enriches the fuel-air mixture and increases engine power"
-      B: "It leans the mixture and may cause a temporary drop in RPM before RPM rises if ice was present"
-      C: "It has no effect on mixture ratio"
+      A: "It leans the fuel-air mixture and increases engine power"
+      B: "It enriches the mixture and causes an RPM drop; if ice was present, RPM then rises as the ice melts"
+      C: "It has no effect on the mixture ratio"
       D: "It prevents detonation by cooling the intake charge"
     answer: B
-    explanation: "Carburetor heat introduces unfiltered warm air, which leans the mixture (hot air is less dense). This typically causes an initial RPM drop. If carburetor ice was present, the ice melts, and RPM rises back toward normal — confirming ice was the problem. If no ice, RPM stays slightly low due to the leaner, less dense charge. Source: TP 12880E Chapter 5."
+    explanation: "Carburetor heat brings in warm, less dense air. The same amount of fuel now mixes with less air, so the mixture becomes richer and power drops — you see an RPM drop. If ice was present, the engine may run rough for a minute or so as the ice melts and is ingested, then RPM recovers. If there was no ice, RPM simply stays a little lower. Source: TC AIM AIR 2.3, TP 1102 (Flight Training Manual)."
   - id: q4
     prompt: "Propeller torque effect tends to:"
     choices:
@@ -47,7 +46,7 @@ questions:
       C: "Yaw the aircraft to the right on takeoff"
       D: "Pitch the aircraft nose-up at high power settings"
     answer: B
-    explanation: "By Newton's third law, if the engine turns the propeller clockwise (viewed from behind on most North American aircraft), a reaction torque rolls the aircraft counterclockwise — i.e., tends to roll the aircraft to the left. This is called torque effect. Left rudder may be needed to compensate. Source: TP 12880E Chapter 6."
+    explanation: "By Newton's third law, if the engine turns the propeller clockwise (viewed from behind on most North American aircraft), a reaction torque rolls the aircraft counterclockwise — i.e., tends to roll the aircraft to the left. This is called torque effect. It is countered by design (such as rigging) and by right aileron and right rudder as needed. Source: TP 1102 (Flight Training Manual)."
   - id: q5
     prompt: "The mixture control on a piston aircraft engine is used to:"
     choices:
@@ -56,7 +55,7 @@ questions:
       C: "Control the propeller pitch to maintain constant RPM"
       D: "Regulate the magneto timing to prevent detonation"
     answer: B
-    explanation: "As altitude increases, air density decreases, but fuel flow remains roughly constant — the mixture becomes too rich. The mixture control reduces fuel flow to maintain the correct fuel-to-air ratio. At cruise altitude, leaning the mixture improves efficiency and reduces fuel consumption. Source: TP 12880E Chapter 5."
+    explanation: "As altitude increases, air density decreases, but fuel flow remains roughly constant — the mixture becomes too rich. The mixture control reduces fuel flow to maintain the correct fuel-to-air ratio. At cruise altitude, leaning the mixture improves efficiency and reduces fuel consumption. Source: TP 1102 (Flight Training Manual)."
 ---
 
 # Lesson GK-003: Piston Engines
@@ -64,7 +63,7 @@ questions:
 **Section:** General Knowledge  
 **Lesson number:** 003  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapters 5–6
+**Source:** TP 1102 (Flight Training Manual)
 
 ---
 
@@ -82,7 +81,7 @@ Most aircraft piston engines are four-stroke, spark-ignition engines. Each cylin
 
 2. **Compression** — The intake valve closes. The piston moves up, compressing the mixture. This raises its temperature and pressure, making combustion more efficient.
 
-3. **Power** — At or near top dead centre (TDC), the spark plug fires, igniting the compressed mixture. The expanding gases drive the piston down, producing power. The timing of ignition (typically 20–30 degrees before TDC) is fixed by the magneto ignition system.
+3. **Power** — Just before top dead centre (TDC), the spark plugs fire, igniting the compressed mixture. The expanding gases drive the piston down, producing power. Ignition timing is set by the magneto ignition system.
 
 4. **Exhaust** — The exhaust valve opens. The piston moves up, pushing burned gases out. Then the cycle repeats.
 
@@ -92,7 +91,7 @@ Memory aid: **Suck, Squeeze, Bang, Blow.**
 
 **The Ignition System**
 
-Aircraft use **magnetos** — self-contained electrical generators that produce high-voltage spark independent of the aircraft battery. Most aircraft have two magneto systems, each firing its own set of spark plugs. Dual ignition provides redundancy and improves combustion efficiency (each cylinder has two spark plugs). The magneto switch positions are LEFT, RIGHT, BOTH, and OFF. Checking each magneto individually during run-up verifies both systems work — a normal drop of 25–75 RPM when switching to one magneto is acceptable.
+Aircraft use **magnetos** — self-contained electrical generators that produce high-voltage spark independent of the aircraft battery. Most aircraft have two magneto systems, each firing its own set of spark plugs. Dual ignition provides redundancy and improves combustion efficiency (each cylinder has two spark plugs). The magneto switch positions are LEFT, RIGHT, BOTH, and OFF. Checking each magneto individually during run-up verifies both systems work. A small RPM drop on each magneto is normal; the POH gives the maximum drop allowed and the maximum difference between the two.
 
 ---
 
@@ -100,9 +99,9 @@ Aircraft use **magnetos** — self-contained electrical generators that produce 
 
 The carburetor mixes fuel and air in the correct proportion before the mixture enters the cylinders. It works on the venturi principle: as air accelerates through a narrow throat, its pressure drops, drawing fuel from a float bowl.
 
-**Carburetor ice** is a significant hazard. As fuel vaporizes and air pressure drops through the venturi, the temperature can drop 15–25°C, enough to freeze water vapour even when outside air temperature is well above 0°C. Carburetor ice is most likely between -10°C and +25°C with high humidity. It reduces power and, if severe, can stop the engine. **Carburetor heat** — a control in the cockpit — routes exhaust-heated air around the carburetor to melt or prevent ice. Applying carb heat introduces unfiltered, warm (less dense) air, which leans the mixture and typically causes a slight RPM drop.
+**Carburetor ice** is a significant hazard — the TC AIM calls it a common cause of general aviation accidents (AIR 2.3). As fuel vaporizes and air pressure drops through the venturi, the air cools enough to freeze water vapour even when the outside air temperature is well above 0°C, especially when it is humid. Most carburetor-icing engine failures happen during normal cruise, and icing also occurs during reduced-power descents. Ice reduces power and, if severe, can stop the engine. **Carburetor heat** — a control in the cockpit — brings in air warmed around the exhaust to melt or prevent ice. That warm air is less dense and unfiltered, so the mixture becomes richer and RPM drops. Expect the engine to run rough for a minute or so as melting ice is ingested (TC AIM AIR 2.3).
 
-Many modern training aircraft use fuel injection instead of carburetors. Fuel-injected engines are not susceptible to carburetor ice, but can experience vapour lock in hot conditions.
+Many modern training aircraft use fuel injection instead of carburetors. Fuel-injected engines have very few induction icing accidents (TC AIM AIR 2.3), but can experience vapour lock in hot conditions.
 
 ---
 
@@ -138,8 +137,8 @@ The propeller converts engine torque into thrust. Each blade is an aerofoil — 
 
 - **Four strokes**: Intake → Compression → Power → Exhaust
 - **Dual magnetos**: independent, battery-not-needed; run-up checks each side
-- **Carburetor ice**: most likely between -10°C and +25°C with moisture; apply carb heat
-- **Carb heat effect**: warms intake air, leans mixture, initial RPM drop; RPM rise confirms ice was present
+- **Carburetor ice**: can form well above 0°C in humid air, in cruise and in reduced-power descents; apply carb heat (TC AIM AIR 2.3)
+- **Carb heat effect**: warms intake air, richens mixture, RPM drop; RPM rise afterwards confirms ice was present
 - **Mixture**: lean with altitude to maintain correct fuel-air ratio
 - **Fixed pitch vs. constant speed**: fixed = throttle only; constant speed = separate prop and throttle controls
 - **Torque**: propeller clockwise → aircraft tends to roll left

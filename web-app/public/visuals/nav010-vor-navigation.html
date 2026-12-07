@@ -23,7 +23,7 @@ body { max-width: 860px; margin: auto; }
 .container{padding-top:56px!important;}@media(max-width:480px){.container{padding-top:60px!important;}}
 </style>
 <h1>NAV-010 — VOR Navigation</h1>
-<p class="subtitle">Transport Canada · TP 12880E Ch.9 · AIM RAC 1.5 · PPL Written Exam</p>
+<p class="subtitle">Transport Canada · TC AIM COM 4.5 · TP 1102 · PPL Written Exam</p>
 
 <div class="section-label">VOR Station · Radials · CDI Instrument Faces</div>
 <div class="grid-wrap">
@@ -99,19 +99,19 @@ body { max-width: 860px; margin: auto; }
     <!-- assessment-state: #80c880 = on-course (green), #e07070 = off-course (red) — do not replace with tokens -->
 
     <!-- Aircraft on 045° radial (correct position, CDI centred) -->
-    <g transform="translate(342,87) rotate(225)">
+    <g transform="translate(342,87) rotate(45)">
       <polygon points="0,-10 -5,8 0,4 5,8" fill="#80c880" stroke="#30a030" stroke-width="1"/>
       <line x1="-8" y1="0" x2="8" y2="0" stroke="#80c880" stroke-width="1.5"/>
     </g>
     <text x="362" y="76"  fill="#80c880" font-size="10">On R-045 · CDI centred</text>
 
-    <!-- Aircraft south of 045° radial (off course → CDI deflects right) -->
-    <g transform="translate(336,130) rotate(225)">
+    <!-- Aircraft south-east of 045° radial, heading 045 (off course → CDI deflects left) -->
+    <g transform="translate(336,130) rotate(45)">
       <polygon points="0,-10 -5,8 0,4 5,8" fill="#e07070" stroke="#a02020" stroke-width="1"/>
       <line x1="-8" y1="0" x2="8" y2="0" stroke="#e07070" stroke-width="1.5"/>
     </g>
-    <text x="356" y="124" fill="#e07070" font-size="10">Off course (south)</text>
-    <text x="356" y="136" fill="#e07070" font-size="10">CDI deflects right</text>
+    <text x="356" y="124" fill="#e07070" font-size="10">Off course (south-east)</text>
+    <text x="356" y="136" fill="#e07070" font-size="10">CDI deflects left</text>
 
     <!-- Panel title -->
     <text x="260" y="20" text-anchor="middle" fill="#5a8ab5" font-size="10" font-weight="700">VOR STATION — RADIALS &amp; AIRCRAFT POSITIONS</text>
@@ -168,7 +168,7 @@ body { max-width: 860px; margin: auto; }
     <text x="530" y="285" text-anchor="middle" fill="#7a9ab5" font-size="9">needle centred · FROM flag</text>
 
     <!-- Bottom arrow label -->
-    <text x="530" y="302" text-anchor="middle" fill="#7a9ab5" font-size="9">Aircraft heading 225° (inbound)</text>
+    <text x="530" y="302" text-anchor="middle" fill="#7a9ab5" font-size="9">Aircraft heading 045°</text>
     <text x="530" y="315" text-anchor="middle" fill="#7a9ab5" font-size="9">flying outbound on R-045</text>
 
     <!-- CDI #1 label title -->
@@ -198,9 +198,9 @@ body { max-width: 860px; margin: auto; }
     <circle cx="744" cy="190" r="3.5" fill="#3a5a7a"/>
     <circle cx="752" cy="190" r="3.5" fill="#3a5a7a"/>
 
-    <!-- CDI Needle DEFLECTED RIGHT — assessment-state: #e07070 = off course -->
-    <!-- shifted +24px (3 dots right ≈ 6° off radial) -->
-    <rect x="741" y="145" width="6" height="90" fill="#e07070" rx="3"/>
+    <!-- CDI Needle DEFLECTED LEFT — assessment-state: #e07070 = off course -->
+    <!-- shifted -24px (3 dots left ≈ 6° off radial) -->
+    <rect x="693" y="145" width="6" height="90" fill="#e07070" rx="3"/>
 
     <!-- TO/FROM flag (green = FROM) -->
     <rect x="707" y="152" width="26" height="15" fill="#1a3a1a" rx="3" stroke="#2d5a2d"/>
@@ -211,16 +211,16 @@ body { max-width: 860px; margin: auto; }
     <line x1="786" y1="190" x2="792" y2="190" stroke="#3a5a7a" stroke-width="1.5"/>
 
     <!-- Instrument label below -->
-    <text x="720" y="272" text-anchor="middle" fill="#e07070" font-size="11" font-weight="700">FLY RIGHT</text>
-    <text x="720" y="285" text-anchor="middle" fill="#7a9ab5" font-size="9">needle right → turn right</text>
+    <text x="720" y="272" text-anchor="middle" fill="#e07070" font-size="11" font-weight="700">FLY LEFT</text>
+    <text x="720" y="285" text-anchor="middle" fill="#7a9ab5" font-size="9">needle left → turn left</text>
 
     <!-- Annotation arrow -->
-    <line x1="744" y1="155" x2="760" y2="143" stroke="#e07070" stroke-width="1.2" stroke-dasharray="3,2"/>
-    <text x="762" y="140" fill="#e07070" font-size="9">~6° off radial</text>
+    <line x1="696" y1="155" x2="680" y2="143" stroke="#e07070" stroke-width="1.2" stroke-dasharray="3,2"/>
+    <text x="678" y="140" text-anchor="end" fill="#e07070" font-size="9">~6° off radial</text>
 
     <!-- Fly toward needle reminder -->
-    <text x="720" y="302" text-anchor="middle" fill="#7a9ab5" font-size="9">Aircraft is SOUTH of R-045</text>
-    <text x="720" y="315" text-anchor="middle" fill="#7a9ab5" font-size="9">turn right to intercept radial</text>
+    <text x="720" y="302" text-anchor="middle" fill="#7a9ab5" font-size="9">Heading 045°, aircraft SE of R-045</text>
+    <text x="720" y="315" text-anchor="middle" fill="#7a9ab5" font-size="9">course is left — turn left to intercept</text>
 
     <!-- CDI #2 label -->
     <text x="720" y="345" text-anchor="middle" fill="#5a8ab5" font-size="10" font-weight="700">CDI #2</text>
@@ -267,7 +267,7 @@ body { max-width: 860px; margin: auto; }
       <li>Keep corrections small — max 20° WCA in light winds</li>
       <li>OBS setting does NOT change — only aircraft heading changes</li>
       <li>Recheck station ident every 10–15 min en route</li>
-      <li>Station passage: flag flips FROM→TO, CDI swings</li>
+      <li>Station passage: flag flips TO→FROM, CDI swings</li>
     </ul>
   </div>
 </div>

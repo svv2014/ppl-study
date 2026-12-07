@@ -10,7 +10,7 @@ audio: https://media.suprun.workers.dev/ppl/lessons/navigation/013-density-altit
 visual: /visuals/nav013-density-altitude.html
 sources:
   - TP 12880E
-  - AIM AIR 2.0
+  - POH (aircraft-specific)
 questions:
   - id: q1
     prompt: "On a hot summer day, an airport at 3,000 feet ASL has an outside air temperature of 35°C. Standard temperature at 3,000 feet is 9°C. What effect does this have on aircraft performance?"
@@ -20,7 +20,7 @@ questions:
       C: "Performance degrades — high density altitude reduces engine power and lift"
       D: "Performance improves because hot air provides more lift"
     answer: C
-    explanation: "At 35°C versus the standard 9°C at 3,000 feet, the air is much less dense. High density altitude means the engine produces less power (less oxygen), the propeller is less efficient, and wings generate less lift. Takeoff roll increases significantly and climb rate decreases. Source: TP 12880E Chapter 3."
+    explanation: "At 35°C versus the standard 9°C at 3,000 feet, the air is much less dense. High density altitude means the engine produces less power (less oxygen), the propeller is less efficient, and wings generate less lift. Takeoff roll increases significantly and climb rate decreases. Source: TP 1102 (Flight Training Manual)."
   - id: q2
     prompt: "Density Altitude is defined as:"
     choices:
@@ -29,16 +29,16 @@ questions:
       C: "True altitude corrected for altimeter setting error"
       D: "The altitude shown on a GPS receiver"
     answer: B
-    explanation: "Density Altitude is pressure altitude corrected for non-standard temperature. It indicates the altitude in the standard atmosphere at which air density would equal current density. High temperature raises density altitude; low temperature decreases it. Source: TP 12880E Chapter 3."
+    explanation: "Density Altitude is pressure altitude corrected for non-standard temperature. It indicates the altitude in the standard atmosphere at which air density would equal current density. High temperature raises density altitude; low temperature decreases it. Source: TP 1102 (Flight Training Manual)."
   - id: q3
-    prompt: "An airport is at 2,000 feet ASL. The altimeter setting is 29.42 in Hg (standard is 29.92) and OAT is 30°C (standard at 2,000 feet is 11°C). Pressure altitude is approximately 2,500 feet. What is the approximate density altitude?"
+    prompt: "An airport is at 2,000 feet ASL. The altimeter setting is 29.42 in Hg, so pressure altitude is about 2,500 feet, where ISA temperature is 10°C. The OAT is 30°C. Using 120 feet per degree, what is the approximate density altitude?"
     choices:
       A: "2,000 feet"
       B: "2,500 feet"
-      C: "4,800 feet"
+      C: "4,900 feet"
       D: "6,200 feet"
     answer: C
-    explanation: "Density altitude = Pressure altitude + [120 × (OAT − ISA temperature)]. ISA at 2,500 ft PA ≈ 10°C. DA = 2,500 + [120 × (30 − 10)] = 2,500 + 2,400 = 4,900 feet ≈ 4,800 feet. The aircraft performs as if it were at nearly 5,000 feet even though it's departing from an airport at 2,000 feet ASL. Source: TP 12880E Chapter 3."
+    explanation: "Density altitude = Pressure altitude + [120 × (OAT − ISA temperature)]. ISA at 2,500 ft is 15 − (2 × 2.5) = 10°C. DA = 2,500 + [120 × (30 − 10)] = 2,500 + 2,400 = 4,900 feet. The aircraft performs as if it were at nearly 5,000 feet even though it's departing from an airport at 2,000 feet ASL. Source: TP 1102 (Flight Training Manual)."
   - id: q4
     prompt: "Which combination of conditions produces the highest density altitude?"
     choices:
@@ -47,7 +47,7 @@ questions:
       C: "Low elevation, hot temperature, high pressure"
       D: "High elevation, cold temperature, high pressure"
     answer: B
-    explanation: "Density altitude increases with: higher elevation (lower pressure), higher temperature, lower atmospheric pressure, and higher humidity. The worst combination — most dangerous for performance — is high elevation + high temperature + low pressure (+ high humidity). This is common at inland airports during summer heat waves. Source: TP 12880E Chapter 3."
+    explanation: "Density altitude increases with: higher elevation (lower pressure), higher temperature, lower atmospheric pressure, and higher humidity. The worst combination — most dangerous for performance — is high elevation + high temperature + low pressure (+ high humidity). This is common at inland airports during summer heat waves. Source: TP 1102 (Flight Training Manual)."
   - id: q5
     prompt: "How does high humidity affect density altitude and aircraft performance?"
     choices:
@@ -56,7 +56,7 @@ questions:
       C: "High humidity increases density altitude because water vapour is lighter than dry air, reducing density"
       D: "High humidity only affects reciprocating engines, not the airframe"
     answer: C
-    explanation: "Water vapour (H₂O, molecular weight 18) is lighter than the nitrogen (28) and oxygen (32) it displaces in humid air. This makes humid air less dense than dry air at the same temperature and pressure, raising density altitude. The effect is smaller than temperature or altitude, but adds to the total degradation. Source: TP 12880E Chapter 3."
+    explanation: "Water vapour (H₂O, molecular weight 18) is lighter than the nitrogen (28) and oxygen (32) it displaces in humid air. This makes humid air less dense than dry air at the same temperature and pressure, raising density altitude. The effect is smaller than temperature or altitude, but adds to the total degradation. Source: TP 1102 (Flight Training Manual)."
 ---
 
 # Lesson NAV-013: Density Altitude
@@ -64,7 +64,7 @@ questions:
 **Section:** Navigation  
 **Lesson number:** 013  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 3, AIM AIR 2.0
+**Source:** TP 1102 (Flight Training Manual), POH (aircraft-specific)
 
 ---
 
@@ -150,16 +150,16 @@ In practice, density altitude is calculated using the aircraft's Pilot Operating
 
 **Performance Effects**
 
-The POH lists performance data for various density altitude conditions. Typical effects when density altitude increases by 1,000 feet:
+The POH lists performance data for various pressure altitudes and temperatures. As density altitude increases:
 
-| Performance Parameter | Approximate Change |
+| Performance Parameter | Effect |
 |----------------------|-------------------|
-| Takeoff distance | +10 to +15% |
-| Climb rate | −100 to −200 fpm |
-| Engine power output | −3 to −4% |
-| Maximum altitude (service ceiling) | Decreases |
+| Takeoff distance | Longer |
+| Climb rate | Lower |
+| Engine power output (normally aspirated) | Lower |
+| Service ceiling | Effectively reached sooner |
 
-At density altitudes above 5,000–6,000 feet, a normally aspirated aircraft may be unable to maintain a positive climb gradient fully loaded. Runway length becomes a critical consideration.
+On a hot day at a high aerodrome, a fully loaded normally aspirated aircraft may climb very poorly. Runway length and obstacles beyond the runway become critical — the POH charts tell you how much.
 
 ---
 
@@ -170,7 +170,7 @@ At density altitudes above 5,000–6,000 feet, a normally aspirated aircraft may
 3. **Low atmospheric pressure** — abnormally low QNH (e.g., weather systems)
 4. **High humidity** — water vapour displaces denser nitrogen and oxygen
 
-The worst combination in Canadian aviation: an inland airport during a summer heat wave with high pressure altitude (mountains in BC), temperature over 30°C, and high humidity. In these conditions, performance can be equivalent to an airport at 6,000–8,000 feet even at moderate elevation.
+The worst combination in Canadian aviation: a mountain or high prairie aerodrome during a summer heat wave, with low pressure and high humidity. In these conditions, a moderate-elevation aerodrome can perform like a much higher one — work out the density altitude and check the POH every time.
 
 ---
 

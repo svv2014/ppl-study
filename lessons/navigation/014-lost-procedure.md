@@ -10,8 +10,8 @@ audio: https://media.suprun.workers.dev/ppl/lessons/navigation/014-lost-procedur
 visual: /visuals/nav014-lost-procedure.html
 sources:
   - TP 12880E
-  - AIM RAC 3.0
-  - CARs 602.31
+  - TC AIM COM 1.4.2
+  - TC AIM COM 8.4
 questions:
   - id: q1
     prompt: "A VFR pilot becomes uncertain of position during a cross-country flight. Which is the recommended first action?"
@@ -21,7 +21,7 @@ questions:
       C: "Maintain current heading and altitude; attempt to identify position using chart and ground features"
       D: "Land immediately in the nearest field"
     answer: C
-    explanation: "The first step when uncertain of position is to maintain controlled flight and try to identify your position. Maintain your heading to avoid further disorientation, and systematically compare ground features to the chart. Only escalate to emergency declaration (7700) if attempts to re-establish position fail and fuel is becoming a concern. Source: TP 12880E Chapter 9."
+    explanation: "The first step when uncertain of position is to maintain controlled flight and try to identify your position. Maintain your heading to avoid further disorientation, and systematically compare ground features to the chart. Only escalate to emergency declaration (7700) if attempts to re-establish position fail and fuel is becoming a concern. Source: TP 1102 (Flight Training Manual)."
   - id: q2
     prompt: "A pilot is lost and cannot identify position. After attempting to re-establish position by chart and visual reference, the next recommended action is:"
     choices:
@@ -30,16 +30,16 @@ questions:
       C: "Perform a 180° turn and return to the departure airport"
       D: "Climb to 10,000 feet to increase radio range"
     answer: A
-    explanation: "After attempting to self-navigate, a lost pilot should contact ATC, an FSS, or use 121.5 MHz (the emergency/guard frequency) to request assistance. ATC can use radar to determine your position and provide vectors to a suitable aerodrome. A 180° turn may be appropriate if you know your position relative to the departure airport, but ATC assistance is the next logical step when genuinely lost. Source: TP 12880E Chapter 9, AIM RAC 3.0."
+    explanation: "After attempting to self-navigate, a lost pilot should contact ATC or an FSS on the frequency in use, or call on 121.5 MHz, to request assistance. ATC can use radar to determine your position and provide vectors to a suitable aerodrome. A 180° turn may be appropriate if you know your position relative to the departure airport, but ATC assistance is the next logical step when genuinely lost. Source: TC AIM COM 1.4.2."
   - id: q3
     prompt: "The emergency transponder code for a pilot who is lost and in distress is:"
     choices:
       A: "7500"
       B: "7600"
       C: "7700"
-      D: "7000"
+      D: "1200"
     answer: C
-    explanation: "Squawk 7700 is the emergency transponder code for any in-flight emergency, including being lost and low on fuel. 7500 is the hijack code; 7600 is the radio failure code; 7000 is the VFR standby code in Canada. When genuinely unable to navigate safely, squawk 7700 and contact 121.5 MHz. Source: CARs 602.31, AIM COM 4.0."
+    explanation: "Squawk 7700 is the emergency transponder code for any in-flight emergency, including being lost and low on fuel. 7500 is the unlawful interference (hijack) code and 7600 is the communication failure code. 1200 is the normal Canadian VFR code at or below 12,500 feet ASL (1400 above 12,500 feet ASL). When genuinely unable to navigate safely, squawk 7700 and call for help. Source: TC AIM COM 8.4."
   - id: q4
     prompt: "During a planned cross-country, weather deteriorates ahead and the pilot decides to divert to an alternate aerodrome. Which information is most important to determine first?"
     choices:
@@ -48,16 +48,16 @@ questions:
       C: "Whether the alternate has a control tower"
       D: "The runway length at the alternate"
     answer: B
-    explanation: "When diverting, the critical immediate information is the track (heading) to fly and the estimated time enroute to the alternate — to confirm there is sufficient fuel. Runway length and tower status are important but secondary to confirming you can reach the alternate. Estimate the track visually on the chart first, then refine with E6B or GPS if time permits. Source: TP 12880E Chapter 9."
+    explanation: "When diverting, the critical immediate information is the track (heading) to fly and the estimated time enroute to the alternate — to confirm there is sufficient fuel. Runway length and tower status are important but secondary to confirming you can reach the alternate. Estimate the track visually on the chart first, then refine with E6B or GPS if time permits. Source: TP 1102 (Flight Training Manual)."
   - id: q5
-    prompt: "The 5 Cs of being lost (as described in TP 12880E) are:"
+    prompt: "A lost pilot is out of radio range of any ATS facility, late at night when the nearest FSS is closed. According to the TC AIM, on which frequency or frequencies should the pilot broadcast for assistance from other pilots?"
     choices:
-      A: "Climb, Communicate, Confess, Comply, Conserve"
-      B: "Circle, Chart, Calculate, Call, Continue"
-      C: "Climb, Circle, Confess, Communicate, Comply"
-      D: "Check, Communicate, Circle, Conserve, Continue"
-    answer: C
-    explanation: "The 5 Cs for a lost pilot are: Climb (gain altitude for better radio range and wider view), Circle (stay in one place to avoid further disorientation), Confess (admit you are lost and need help), Communicate (call on 121.5 or appropriate ATC frequency), and Comply (follow ATC instructions). Source: TP 12880E Chapter 9."
+      A: "121.5 MHz or 126.7 MHz, or both"
+      B: "122.75 MHz only"
+      C: "123.2 MHz only"
+      D: "The ATIS frequency of the nearest aerodrome"
+    answer: A
+    explanation: "When beyond radio reception of an ATS facility, or outside its hours of operation, the TC AIM says to broadcast on 121.5 MHz or 126.7 MHz, or both, for assistance from other pilots who may be monitoring. Remember that only control towers and FSSs have 121.5 MHz, and only during their hours of operation. Source: TC AIM COM 1.4.2."
 ---
 
 # Lesson NAV-014: Lost Procedure and Diversion
@@ -65,7 +65,7 @@ questions:
 **Section:** Navigation  
 **Lesson number:** 014  
 **Estimated time:** 20 minutes  
-**Source:** TP 12880E Chapter 9, AIM RAC 3.0, CARs 602.31
+**Source:** TC AIM COM 1.4.2, TC AIM COM 8.4, TP 1102 (Flight Training Manual)
 
 ---
 
@@ -98,7 +98,7 @@ If you are diligently timing checkpoints and verifying ground features, you will
 
 **The 5 Cs — What to Do When Lost**
 
-Transport Canada teaches the **5 Cs** for lost pilots:
+A common memory aid for lost pilots is the **5 Cs** (some versions drop Circle or add Conserve fuel — the ideas are the same):
 
 **1. Climb**
 
@@ -117,7 +117,7 @@ Admit you are lost — to yourself and to ATC. The instinct to keep flying forwa
 
 **4. Communicate**
 
-Contact ATC, an FSS (Flight Service Station), or use **121.5 MHz** — the international emergency and guard frequency, monitored continuously by ATC and military facilities. State your situation, and if known, your last confirmed position and fuel remaining.
+Contact ATC or an FSS (Flight Service Station) on the frequency in use, or call on **121.5 MHz**, the emergency frequency. Know its limits: in Canada only control towers and FSSs have 121.5 MHz, and only during their hours of operation — remote communication outlets (PAL, RCOs) do not. Out of range of any ATS facility, broadcast on 121.5 MHz or 126.7 MHz, or both, for help from other pilots; at low level, a cell phone may work (TC AIM COM 1.4.2). State your situation and, if known, your last confirmed position and fuel remaining.
 
 ATC can use radar to identify your transponder return and provide your position, then vector you to a suitable airport.
 
@@ -133,10 +133,12 @@ When lost and becoming an emergency:
 
 | Code | Meaning |
 |------|---------|
-| 7000 | Canadian VFR standby (no assigned code) |
+| 1200 | Normal Canadian VFR code at or below 12,500 ft ASL (1400 above) |
 | 7700 | Emergency (includes being lost and in distress) |
-| 7600 | Radio failure |
-| 7500 | Hijack (never use accidentally) |
+| 7600 | Communication failure |
+| 7500 | Unlawful interference — hijack (never use accidentally) |
+
+(TC AIM COM 8.4 and the transponder section of COM 8.) When changing codes, avoid passing through 7500, 7600 or 7700 by accident.
 
 Squawk 7700 alerts ATC immediately and increases the urgency of response. Do not hesitate to use it if you are genuinely unable to navigate safely.
 
@@ -182,7 +184,7 @@ Open your VNC and find an aerodrome within comfortable range given remaining fue
 - Paved runway (unless you have field landing capability)
 - Runway long enough for your aircraft
 - Weather conditions at the alternate better than at your original destination
-- Fuel available (check CAP for fuel availability)
+- Fuel available (check the Canada Flight Supplement — CFS)
 
 **2. Estimate the track**
 
@@ -190,11 +192,11 @@ Place your thumb at your present position and rotate the chart to estimate the a
 
 **3. Calculate fuel**
 
-Quick mental estimate: remaining fuel ÷ burn rate = endurance remaining (hours). Time to alternate = distance ÷ GS. Ensure endurance exceeds time to alternate plus 30-minute reserve.
+Quick mental estimate: remaining fuel ÷ burn rate = endurance remaining (hours). Time to alternate = distance ÷ GS. Ensure endurance exceeds time to alternate plus the required reserve — CARs 602.88(2) applies the fuel rule whenever you change destination in flight.
 
 **4. Notify ATC or FSS**
 
-Inform ATC of your diversion intention if you have an active flight plan or are in communication with ATC. If you filed a flight plan for the original destination, close it and open a new one for the alternate (or update ATC). This prevents unnecessary SAR activation.
+Inform ATC of your diversion intention if you are in communication with ATC. If you filed a flight plan or itinerary for the original destination, tell ATS about the new destination so it can be amended. This prevents unnecessary SAR activation.
 
 **5. Fly to the alternate**
 
@@ -206,7 +208,7 @@ Maintain altitude and fly the estimated track. Update your heading as you refine
 
 The most common reason for diversion is weather ahead. When you encounter deteriorating weather:
 
-- **Do not continue into IMC (Instrument Meteorological Conditions)** if you are VFR-only. This is the leading cause of VFR into IMC accidents.
+- **Do not continue into IMC (Instrument Meteorological Conditions)** if you are VFR-only. Pressing on into worsening weather is how most VFR-into-IMC accidents begin.
 - Make the decision to divert **early** — the time between "this looks marginal" and "I cannot turn back" can be very short.
 - A 180° turn while you still have good VMC behind you is almost always available. Once in IMC, it is not.
 
@@ -215,9 +217,9 @@ The most common reason for diversion is weather ahead. When you encounter deteri
 **Exam Tips**
 
 The PPL written exam tests:
-- The 5 Cs in order (Climb, Circle, Confess, Communicate, Comply)
-- Transponder codes (7700 = emergency, 7600 = radio failure, 7500 = hijack)
-- Frequency 121.5 MHz as the guard/emergency frequency
+- The lost procedure (the 5 Cs memory aid: Climb, Circle, Confess, Communicate, Comply)
+- Transponder codes (7700 = emergency, 7600 = communication failure, 7500 = unlawful interference, 1200 = VFR)
+- Frequency 121.5 MHz as the emergency frequency, and who actually monitors it
 - Decision-making in diversion scenarios
 
 ---
@@ -228,10 +230,11 @@ The PPL written exam tests:
 
 **Transponder codes:**
 - 7700: Emergency
-- 7600: Radio failure
-- 7500: Hijack
+- 7600: Communication failure
+- 7500: Unlawful interference
+- 1200: VFR at or below 12,500 ft ASL (1400 above)
 
-**Emergency frequency:** 121.5 MHz (guard frequency, monitored at all times)
+**Emergency frequency:** 121.5 MHz — monitored by towers and FSSs during their hours; out of range, broadcast on 121.5 and/or 126.7 MHz (TC AIM COM 1.4.2)
 
 **Diversion steps:**
 1. Identify suitable alternate on chart
