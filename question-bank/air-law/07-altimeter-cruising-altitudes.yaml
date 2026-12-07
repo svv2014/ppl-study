@@ -1,0 +1,242 @@
+subject: air-law
+questions:
+  - id: ALQ-0136
+    area: "Altimeter setting and cruising altitudes"
+    lesson: AL-004
+    prompt: "Immediately before take-off from an aerodrome in the altimeter setting region, no altimeter setting can be obtained. What should the altimeter be set to?"
+    choices:
+      A: "29.92 in. Hg"
+      B: "The setting from the last flight"
+      C: "The elevation of the aerodrome"
+      D: "The setting of the destination aerodrome"
+    answer: C
+    explanation: "Before take-off the pilot sets the aerodrome altimeter setting or, if it cannot be obtained, sets the altimeter to read the aerodrome elevation."
+    source: "CAR 602.35(a)"
+  - id: ALQ-0137
+    area: "Altimeter setting and cruising altitudes"
+    lesson: AL-004
+    prompt: "En route in the altimeter setting region, which altimeter setting should be used?"
+    choices:
+      A: "That of the nearest station along the route, or of a station near the route if stations along it are more than 150 NM apart"
+      B: "That of the departure aerodrome until descent"
+      C: "That of the destination aerodrome from top of climb"
+      D: "29.92 in. Hg above 3,000 ft AGL"
+    answer: A
+    explanation: "CAR 602.35(b) requires the setting of the nearest station along the route; where those stations are more than 150 NM apart, a station near the route is used."
+    source: "CAR 602.35(b)"
+  - id: ALQ-0138
+    area: "Altimeter setting and cruising altitudes"
+    lesson: AL-004
+    prompt: "What is the standard pressure region?"
+    choices:
+      A: "All airspace above 12,500 ft ASL"
+      B: "All of Canadian Domestic Airspace not within the altimeter setting region, including all airspace at or above 18,000 ft ASL"
+      C: "Only the Northern Domestic Airspace"
+      D: "All uncontrolled airspace"
+    answer: B
+    explanation: "The standard pressure region is all CDA outside the altimeter setting region. The ASR lies below 18,000 ft, so everything at or above 18,000 ft ASL is in the SPR, along with low-level airspace outside the ASR's lateral limits."
+    source: "CAR 101.01(1) 'standard pressure region'; TC AIM RAC 2.10, 2.11"
+  - id: ALQ-0139
+    area: "Altimeter setting and cruising altitudes"
+    lesson: AL-004
+    prompt: "Departing an aerodrome located in the standard pressure region for a cruise at FL 080, when should the altimeter be set to 29.92 in. Hg?"
+    choices:
+      A: "Before take-off"
+      B: "On passing 3,000 ft AGL"
+      C: "On passing 18,000 ft ASL"
+      D: "Before reaching the flight level at which the flight is to be conducted"
+    answer: D
+    explanation: "In the SPR the aerodrome setting (or elevation) is used for take-off, and 29.92 in. Hg (1013.2 mb) is set before reaching the cruising flight level."
+    source: "CAR 602.36(1)(a), (b)"
+  - id: ALQ-0140
+    area: "Altimeter setting and cruising altitudes"
+    lesson: AL-004
+    prompt: "A flight climbs out of the altimeter setting region into the standard pressure region. When must the pilot set 29.92 in. Hg (unless ATC authorizes otherwise)?"
+    choices:
+      A: "Only when cruising above 18,000 ft"
+      B: "Immediately before entering the standard pressure region"
+      C: "At top of climb"
+      D: "Immediately after entering the standard pressure region"
+    answer: D
+    explanation: "Going from the ASR into the SPR, 29.92 is set immediately after entry. Going the other way, the station setting is set immediately before entry into the ASR, so the change always happens in the SPR."
+    source: "CAR 602.37(a); TC AIM RAC 2.11(d)"
+  - id: ALQ-0141
+    area: "Altimeter setting and cruising altitudes"
+    lesson: AL-004
+    prompt: "A flight is descending from the standard pressure region into the altimeter setting region. When must the altimeter be reset to a local station setting?"
+    choices:
+      A: "Immediately after entering the altimeter setting region"
+      B: "Immediately before entering the altimeter setting region"
+      C: "Only on final approach"
+      D: "When passing 10,000 ft ASL"
+    answer: B
+    explanation: "CAR 602.37(b) requires setting the nearest station's altimeter setting immediately before entering the altimeter setting region."
+    source: "CAR 602.37(b)"
+  - id: ALQ-0142
+    area: "Altimeter setting and cruising altitudes"
+    lesson: AL-004
+    prompt: "What is 1,013.2 millibars equal to in inches of mercury?"
+    choices:
+      A: "30.12"
+      B: "29.82"
+      C: "29.92"
+      D: "31.00"
+    answer: C
+    explanation: "Standard pressure is 29.92 in. Hg or 1,013.2 mb, the setting used in the standard pressure region."
+    source: "CAR 602.36(1)(b)"
+  - id: ALQ-0143
+    area: "Altimeter setting and cruising altitudes"
+    lesson: AL-004
+    prompt: "An aircraft in the standard pressure region has 29.92 set and the altimeter reads 9,500 ft. How is its height expressed?"
+    choices:
+      A: "9,500 feet ASL"
+      B: "Flight level 9.5"
+      C: "Altitude 95"
+      D: "Flight level 95"
+    answer: D
+    explanation: "With standard pressure set in the SPR, height is expressed as a flight level in hundreds of feet: 9,500 ft indicated is FL 95, just as FL 50 means 5,000 ft indicated."
+    source: "TC AIM RAC 2.11, Note"
+  - id: ALQ-0144
+    area: "Altimeter setting and cruising altitudes"
+    lesson: AL-004
+    prompt: "In Southern Domestic Airspace, a VFR aircraft in level cruising flight well above 3,000 ft AGL is on a magnetic track of 090. Which of these altitudes is appropriate?"
+    choices:
+      A: "7,500 ft ASL"
+      B: "8,500 ft ASL"
+      C: "7,000 ft ASL"
+      D: "8,000 ft ASL"
+    answer: A
+    explanation: "On magnetic tracks 000 to 179, VFR uses odd thousands plus 500 ft (3,500, 5,500, 7,500 ...). Even thousands plus 500 are for 180 to 359, and whole thousands are for IFR."
+    source: "CAR 602.34(2) and table"
+  - id: ALQ-0145
+    area: "Altimeter setting and cruising altitudes"
+    lesson: AL-004
+    prompt: "In Southern Domestic Airspace, a VFR pilot plans a true track of 172 degrees. Magnetic variation is 15 degrees W. The flight will be well above 3,000 ft AGL. Which cruising altitude is appropriate?"
+    choices:
+      A: "5,500 ft ASL"
+      B: "6,500 ft ASL"
+      C: "7,500 ft ASL"
+      D: "6,000 ft ASL"
+    answer: B
+    explanation: "Magnetic track = 172 + 15 (west variation is added) = 187 degrees, which falls in 180 to 359, so VFR uses even thousands plus 500 ft. Using the true track would wrongly give an odd altitude."
+    source: "CAR 602.34(1)(a), (2) and table"
+  - id: ALQ-0146
+    area: "Altimeter setting and cruising altitudes"
+    lesson: AL-004
+    prompt: "A VFR pilot cruises at 5,500 ft ASL over terrain with an elevation of 3,000 ft ASL. Does the VFR cruising altitude rule of CAR 602.34 apply?"
+    choices:
+      A: "Yes, it applies at all altitudes"
+      B: "Yes, because the aircraft is above 5,000 ft ASL"
+      C: "No, because the aircraft is only 2,500 ft AGL"
+      D: "No, because the rule applies only in controlled airspace"
+    answer: C
+    explanation: "The rule applies to VFR aircraft in level cruising flight more than 3,000 ft AGL. 5,500 - 3,000 = 2,500 ft AGL, so it does not yet apply."
+    source: "CAR 602.34(2)(a)"
+  - id: ALQ-0147
+    area: "Altimeter setting and cruising altitudes"
+    lesson: AL-004
+    prompt: "In Northern Domestic Airspace, a VFR pilot is on a true track of 200 degrees, and the local variation is 30 degrees E, which makes the magnetic track 170 degrees. Which altitude is appropriate above 3,000 ft AGL?"
+    choices:
+      A: "4,500 ft"
+      B: "5,500 ft"
+      C: "4,000 ft"
+      D: "3,500 ft"
+    answer: A
+    explanation: "In the NDA, true track is used. A true track of 200 is in the 180 to 359 group, so VFR uses even thousands plus 500 ft, such as 4,500 ft. Using the magnetic track would wrongly give an odd altitude."
+    source: "CAR 602.34(1)(b), (2) and table"
+  - id: ALQ-0148
+    area: "Altimeter setting and cruising altitudes"
+    lesson: AL-004
+    prompt: "A pilot has 30.12 in. Hg set on the altimeter, but the correct local setting is 29.82. The altimeter reads 4,500 ft. Approximately what is the aircraft's actual altitude?"
+    choices:
+      A: "4,800 ft"
+      B: "4,500 ft"
+      C: "4,470 ft"
+      D: "4,200 ft"
+    answer: D
+    explanation: "The error is about 1,000 ft per inch of mercury. The setting is 0.30 in. too high, so the altimeter over-reads by about 300 ft: 4,500 - 300 = 4,200 ft. A too-high subscale setting gives a too-high reading."
+    source: "TC AIM AIR 1.5.3"
+  - id: ALQ-0149
+    area: "Altimeter setting and cruising altitudes"
+    lesson: AL-004
+    prompt: "A pilot departs with 29.80 in. Hg set and flies toward an area where the setting is 29.20, without resetting. If the altimeter shows 6,000 ft, about what is the aircraft's actual altitude (ignoring temperature)?"
+    choices:
+      A: "6,600 ft"
+      B: "5,400 ft"
+      C: "6,000 ft"
+      D: "5,940 ft"
+    answer: B
+    explanation: "The subscale is 0.60 in. too high, so the altimeter reads about 600 ft high: 6,000 - 600 = 5,400 ft. This is the TC AIM's own example of how a missed reset eats into terrain clearance."
+    source: "TC AIM AIR 1.5.3"
+  - id: ALQ-0150
+    area: "Altimeter setting and cruising altitudes"
+    lesson: AL-004
+    prompt: "On a very cold winter day, with the correct local altimeter setting applied, how does the aircraft's true altitude in flight usually compare with the indicated altitude?"
+    choices:
+      A: "It is lower than indicated, because the altimeter over-reads in air colder than standard"
+      B: "It is higher than indicated"
+      C: "It is the same, because the altimeter setting corrects for temperature"
+      D: "It is the same above 3,000 ft AGL only"
+    answer: A
+    explanation: "The altimeter setting corrects only for pressure. In air colder than standard the altimeter over-reads, so the aircraft is lower than indicated, which matters most over terrain."
+    source: "TC AIM AIR 1.5.4"
+  - id: ALQ-0151
+    area: "Altimeter setting and cruising altitudes"
+    lesson: AL-004
+    prompt: "With the current aerodrome altimeter setting set, when can a pilot be certain the altimeter shows the true altitude?"
+    choices:
+      A: "At any altitude below 3,000 ft AGL"
+      B: "Whenever the OAT is above 0 degrees C"
+      C: "Only when the aircraft is on the ground at that aerodrome"
+      D: "Whenever the aircraft is in the altimeter setting region"
+    answer: C
+    explanation: "The AIM notes the only time the indication is certain to be true altitude is on the ground at the aerodrome whose setting is applied; in flight, temperature always introduces some error."
+    source: "TC AIM AIR 1.5.4"
+  - id: ALQ-0152
+    area: "Altimeter setting and cruising altitudes"
+    lesson: AL-004
+    prompt: "Which of the following describes the ICAO Standard Atmosphere used to calibrate altimeters?"
+    choices:
+      A: "Sea level pressure 30.00 in. Hg, temperature 20 degrees C"
+      B: "Sea level pressure 29.92 in. Hg, temperature 15 degrees C, lapse rate about 1.98 degrees C per 1,000 ft"
+      C: "Sea level pressure 1,000 mb, temperature 0 degrees C"
+      D: "Sea level pressure 29.92 in. Hg, temperature 15 degrees C, lapse rate 3 degrees C per 1,000 ft"
+    answer: B
+    explanation: "ISA is dry air, 29.92 in. Hg and 15 degrees C at sea level, decreasing about 1.98 degrees C per 1,000 ft up to -56.5 degrees C. 3 degrees C per 1,000 ft is the dry adiabatic rate."
+    source: "TC AIM AIR 1.5.2"
+  - id: ALQ-0153
+    area: "Altimeter setting and cruising altitudes"
+    lesson: AL-004
+    prompt: "An aircraft is holding before landing at an aerodrome in the standard pressure region. When should the altimeter be set to the aerodrome setting?"
+    choices:
+      A: "On entering the hold"
+      B: "At the start of the approach briefing"
+      C: "Before commencing any descent"
+      D: "Immediately before descending below the lowest flight level at which the holding procedure is conducted"
+    answer: D
+    explanation: "In the SPR, the aerodrome setting is normally set before starting descent to land, but if a hold is flown it is set immediately before descending below the lowest holding flight level."
+    source: "CAR 602.36(2)"
+  - id: ALQ-0154
+    area: "Altimeter setting and cruising altitudes"
+    lesson: AL-004
+    prompt: "A VFR pilot is in level cruise above 3,000 ft AGL and ATC assigns 5,000 ft on a magnetic track of 060. What should the pilot do?"
+    choices:
+      A: "Fly the assigned 5,000 ft, because the cruising altitude rule does not apply when ATC assigns another altitude"
+      B: "Climb to 5,500 ft, because VFR must always fly thousands plus 500"
+      C: "Refuse the altitude"
+      D: "Descend below 3,000 ft AGL"
+    answer: A
+    explanation: "CAR 602.34(2) applies unless the pilot-in-command is assigned another altitude by an ATC unit. Assigned altitudes are common for VFR in Class B or C airspace."
+    source: "CAR 602.34(2)"
+  - id: ALQ-0155
+    area: "Altimeter setting and cruising altitudes"
+    lesson: AL-004
+    prompt: "Before starting a descent to land at an aerodrome in the altimeter setting region, what should the pilot set on the altimeter?"
+    choices:
+      A: "29.92 in. Hg"
+      B: "The setting of the departure aerodrome"
+      C: "The altimeter setting of the landing aerodrome, if obtainable"
+      D: "The aerodrome elevation"
+    answer: C
+    explanation: "CAR 602.35(c) requires the aerodrome's altimeter setting, if obtainable, immediately before commencing the descent to land."
+    source: "CAR 602.35(c)"

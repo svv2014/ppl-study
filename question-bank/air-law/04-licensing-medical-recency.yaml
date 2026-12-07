@@ -1,0 +1,409 @@
+subject: air-law
+questions:
+  - id: ALQ-0051
+    area: "Licensing, medical and recency"
+    lesson: AL-012
+    prompt: "A student pilot permit holder (not in an integrated course) wants to fly solo. Which flight would be within the permit's privileges?"
+    choices:
+      A: "A solo cross-country flight in Canada, by day, under VFR, under the direction and supervision of an instructor"
+      B: "A solo night circuit flight, supervised by an instructor on the radio"
+      C: "A day VFR flight with a licensed pilot friend as passenger"
+      D: "A day VFR solo flight across the border to a nearby US airport"
+    answer: A
+    explanation: "A student permit allows PIC flight only for training, in Canada, under day VFR, under supervision of a qualified instructor and with no passengers. Night is allowed only for students in an integrated course."
+    source: "CAR 401.19(1), (2)"
+  - id: ALQ-0052
+    area: "Licensing, medical and recency"
+    lesson: AL-012
+    prompt: "What is the minimum age to be issued a student pilot permit in Canada?"
+    choices:
+      A: "12"
+      B: "16"
+      C: "17"
+      D: "14"
+    answer: D
+    explanation: "Standard 421.19 sets a minimum age of 14 for student pilot permits in all categories. The recreational permit requires 16 and the private pilot licence 17."
+    source: "Standard 421.19(2)(b)"
+  - id: ALQ-0053
+    area: "Licensing, medical and recency"
+    lesson: AL-012
+    prompt: "What is the minimum age to be issued a private pilot licence — aeroplane?"
+    choices:
+      A: "16"
+      B: "17"
+      C: "18"
+      D: "19"
+    answer: B
+    explanation: "Standard 421.26 sets 17 as the minimum age for a PPL — aeroplane. Sixteen is the minimum for the recreational pilot permit — aeroplane."
+    source: "Standard 421.26(1); Standard 421.22(1)"
+  - id: ALQ-0054
+    area: "Licensing, medical and recency"
+    lesson: AL-012
+    prompt: "The holder of a pilot permit — recreational — aeroplane wants to take two friends on a day VFR sightseeing flight in a four-seat, single-engine, non-high-performance aeroplane for which the permit is rated. Is this allowed?"
+    choices:
+      A: "Yes, because the aeroplane has four seats"
+      B: "Yes, if the flight stays within 25 NM of the departure aerodrome"
+      C: "No; a recreational permit holder may carry no more than one passenger"
+      D: "No; a recreational permit holder may not carry any passengers"
+    answer: C
+    explanation: "The recreational permit allows day VFR PIC flight in a single-engine, non-high-performance aeroplane designed for a maximum of four persons, with no more than one passenger on board."
+    source: "CAR 401.22(a)"
+  - id: ALQ-0055
+    area: "Licensing, medical and recency"
+    lesson: AL-012
+    prompt: "A newly licensed PPL — aeroplane holder without any additional ratings wants to fly a passenger home after a dinner that ends well after evening civil twilight. What is required before they can legally do so?"
+    choices:
+      A: "Nothing; the PPL includes night privileges"
+      B: "A VFR OTT rating"
+      C: "Five night take-offs and landings in the last six months, without any rating"
+      D: "A night rating endorsed on the licence"
+    answer: D
+    explanation: "Only a permit or licence endorsed with a night rating may be used by night. Carrying the passenger at night also requires five night take-offs and five night landings in the preceding six months, but that does not replace the rating."
+    source: "CAR 401.42, 401.43; CAR 401.05(2)(b)(i)(B)"
+  - id: ALQ-0056
+    area: "Licensing, medical and recency"
+    lesson: AL-012
+    prompt: "A PPL — aeroplane holder with a night rating but no other ratings wants to cruise on top of a solid cloud layer by day, under VFR. Which additional qualification is required?"
+    choices:
+      A: "None, if the aircraft has an attitude indicator"
+      B: "A VFR OTT rating"
+      C: "An instrument rating; VFR OTT is not available to private pilots"
+      D: "A Class 4 flight instructor rating"
+    answer: B
+    explanation: "VFR OTT privileges come with a VFR OTT rating endorsed on the PPL (or with an instrument rating). A night rating alone gives no VFR OTT privileges."
+    source: "CAR 401.44, 401.45, 401.47(b)"
+  - id: ALQ-0057
+    area: "Licensing, medical and recency"
+    lesson: AL-012
+    prompt: "To exercise the privileges of a PPL, a pilot must have acted as pilot-in-command or co-pilot of an aircraft within the preceding:"
+    choices:
+      A: "5 years"
+      B: "2 years"
+      C: "12 months"
+      D: "6 months"
+    answer: A
+    explanation: "The five-year requirement is the first recency test. The 24-month figure is for recurrent training and the six-month figure is for carrying passengers."
+    source: "CAR 401.05(1)(a)"
+  - id: ALQ-0058
+    area: "Licensing, medical and recency"
+    lesson: AL-012
+    prompt: "A PPL holder last acted as pilot-in-command seven years ago and wants to fly again. Besides a valid medical, what must be completed within the 12 months before the flight?"
+    choices:
+      A: "A self-paced study program from the Aviation Safety Newsletter only"
+      B: "Five take-offs and landings with an instructor on board"
+      C: "A flight review with a flight instructor who certifies it in the personal log, and the written examination specified in the standards (PSTAR)"
+      D: "A new PPL flight test and the full PPAER written exam"
+    answer: C
+    explanation: "When the five-year PIC test is not met, the pilot needs a flight review certified in the personal log by an instructor plus the specified written exam (PSTAR) within the preceding 12 months."
+    source: "CAR 401.05(1)(b); Standard 421.05(1)"
+  - id: ALQ-0059
+    area: "Licensing, medical and recency"
+    lesson: AL-012
+    prompt: "How often must a PPL holder complete a recurrent training program to continue exercising the licence privileges?"
+    choices:
+      A: "Every 12 months"
+      B: "Every 24 months"
+      C: "Every 5 years"
+      D: "Only when the medical certificate is renewed"
+    answer: B
+    explanation: "CAR 401.05(2)(a) requires a recurrent training program in accordance with the licensing standards within the 24 months preceding the flight."
+    source: "CAR 401.05(2)(a)"
+  - id: ALQ-0060
+    area: "Licensing, medical and recency"
+    lesson: AL-012
+    prompt: "Which of the following satisfies the 24-month recurrent training requirement for a private pilot?"
+    choices:
+      A: "Logging 10 hours of solo flight time"
+      B: "Renewing the medical certificate"
+      C: "Making five take-offs and landings in the last six months"
+      D: "Completing the current self-paced study program published annually by Transport Canada"
+    answer: D
+    explanation: "Accepted programs include a flight review, a TC safety seminar, an approved recurrent program, the annual self-paced study program, and completing a rating or written exam. Hours flown and passenger currency do not count."
+    source: "Standard 421.05(2)"
+  - id: ALQ-0061
+    area: "Licensing, medical and recency"
+    lesson: AL-012
+    prompt: "A PPL holder wants to take a passenger on a day VFR flight in a Cessna 172. What take-off and landing recency is needed?"
+    choices:
+      A: "At least five take-offs and five landings, by day or night, in the same category and class of aircraft within the preceding six months"
+      B: "At least three take-offs and three landings within the preceding 90 days"
+      C: "At least five take-offs and landings within the preceding 12 months"
+      D: "One full-stop landing within the preceding 30 days"
+    answer: A
+    explanation: "For a day flight with a passenger, the pilot needs five take-offs and five landings (day or night) in the same category and class within six months. Three in 90 days is the US rule."
+    source: "CAR 401.05(2)(b)(i)(A)"
+  - id: ALQ-0062
+    area: "Licensing, medical and recency"
+    lesson: AL-012
+    prompt: "In the last six months a night-rated PPL holder has made eight day take-offs and landings and two night take-offs and landings in single-engine landplanes. Which flight with a passenger is allowed?"
+    choices:
+      A: "Both day and night flights, because the total is ten take-offs and landings"
+      B: "A flight conducted wholly by day only"
+      C: "A night flight only, because night landings count double"
+      D: "Neither, because the night requirement applies to all flights"
+    answer: B
+    explanation: "Day passenger flights need five take-offs and landings by day or night, which is met. Flights wholly or partly at night need five night take-offs and five night landings, and only two were made."
+    source: "CAR 401.05(2)(b)(i)"
+  - id: ALQ-0063
+    area: "Licensing, medical and recency"
+    lesson: AL-012
+    prompt: "A PPL holder's recent take-offs and landings were all made in a Robinson R44 helicopter under a separate helicopter licence. Do they count toward carrying a passenger in an aeroplane?"
+    choices:
+      A: "Yes, any aircraft counts"
+      B: "Yes, if the helicopter time was logged as pilot-in-command"
+      C: "No; the take-offs and landings must be in the same category and class as the aircraft flown (or an approved simulator of that category and class)"
+      D: "No, because helicopter landings are only valid for 90 days"
+    answer: C
+    explanation: "Passenger recency must be in the same category and class as the aircraft, or in a Level B, C or D full-flight simulator of that category and class. A helicopter is a different category from an aeroplane."
+    source: "CAR 401.05(2)(b)(i)"
+  - id: ALQ-0064
+    area: "Licensing, medical and recency"
+    lesson: AL-012
+    prompt: "A 35-year-old private pilot completes a Category 3 medical examination. For how long is the medical certificate valid for PPL privileges?"
+    choices:
+      A: "12 months"
+      B: "24 months"
+      C: "36 months"
+      D: "60 months"
+    answer: D
+    explanation: "For a PPL the validity is 60 months if the holder is under 40 and 24 months if 40 or older."
+    source: "CAR 404.04(6), table item 1"
+  - id: ALQ-0065
+    area: "Licensing, medical and recency"
+    lesson: AL-012
+    prompt: "A 52-year-old private pilot renews their Category 3 medical. For how long is it valid for PPL privileges?"
+    choices:
+      A: "24 months"
+      B: "12 months"
+      C: "6 months"
+      D: "60 months"
+    answer: A
+    explanation: "A PPL holder aged 40 or older gets 24 months. The 12- and 6-month periods apply to commercial and airline pilots flying for hire."
+    source: "CAR 404.04(6), (6.1), (6.2)"
+  - id: ALQ-0066
+    area: "Licensing, medical and recency"
+    lesson: AL-012
+    prompt: "A private pilot's medical examination is done on 14 March 2026. From what date is the end of the validity period calculated?"
+    choices:
+      A: "14 March 2026"
+      B: "1 March 2026"
+      C: "1 April 2026"
+      D: "The date the certificate is mailed out"
+    answer: C
+    explanation: "The validity runs from the day of the exam, but its end is calculated from the first day of the month following the examination, giving the pilot the rest of March as a bonus."
+    source: "CAR 404.04(5), (7)"
+  - id: ALQ-0067
+    area: "Licensing, medical and recency"
+    prompt: "A 45-year-old holds a student pilot permit — aeroplane. How long is the medical certificate valid for the student permit?"
+    choices:
+      A: "24 months"
+      B: "12 months"
+      C: "60 months"
+      D: "36 months"
+    answer: C
+    explanation: "The table to CAR 404.04(6) gives the student pilot permit 60 months for both age groups. The 24-month figure for those 40 and over applies to the PPL and the recreational permit."
+    source: "CAR 404.04(6), table item 12"
+  - id: ALQ-0068
+    area: "Licensing, medical and recency"
+    lesson: AL-012
+    prompt: "What is the lowest category of medical certificate that supports a private pilot licence — aeroplane?"
+    choices:
+      A: "Category 4"
+      B: "Category 3"
+      C: "Category 2"
+      D: "Category 1 only"
+    answer: B
+    explanation: "A PPL needs a Category 1 or 3 medical. Category 4 (a medical declaration) is enough for a student pilot permit — aeroplane or the recreational permit, and Category 2 is for air traffic controllers."
+    source: "CAR 404.10(3)(c), (4)"
+  - id: ALQ-0069
+    area: "Licensing, medical and recency"
+    prompt: "A private pilot with a valid medical has a heavy cold and is taking an antihistamine that makes them drowsy. What does CAR 404.06 say?"
+    choices:
+      A: "They may fly, because the medical certificate is still valid"
+      B: "They may fly only with an instructor on board"
+      C: "They must surrender the medical certificate to Transport Canada"
+      D: "They must not exercise their licence privileges while the illness or drug could impair their ability to do so safely"
+    answer: D
+    explanation: "A valid medical does not override fitness on the day. CAR 404.06 bars exercising privileges while an illness, drug or medical treatment could impair safe operation."
+    source: "CAR 404.06(1)(a)"
+  - id: ALQ-0070
+    area: "Licensing, medical and recency"
+    prompt: "A private pilot is pregnant. Under CAR 404.06, when must she stop exercising her licence privileges?"
+    choices:
+      A: "On entering the 30th week of pregnancy"
+      B: "On entering the 20th week of pregnancy"
+      C: "As soon as the pregnancy is confirmed"
+      D: "At the onset of labour"
+    answer: A
+    explanation: "A pilot may not exercise privileges once she has entered the 30th week of pregnancy, nor within six weeks after giving birth; to return she needs a medical examination with the examiner indicating fitness on the certificate. Working until the onset of labour applies only to air traffic controller medicals."
+    source: "CAR 404.06(1)(c), (d), (2)"
+  - id: ALQ-0071
+    area: "Licensing, medical and recency"
+    lesson: AL-012
+    prompt: "Which item is NOT required by CAR 401.08 to be recorded in a pilot's personal log for each aeroplane flight?"
+    choices:
+      A: "The type of aircraft and its registration mark"
+      B: "The flight conditions with respect to day, night, VFR and IFR"
+      C: "The fuel on board at departure"
+      D: "All intermediate take-offs and landings"
+    answer: C
+    explanation: "The personal log records date, aircraft type and registration, crew position, day/night/VFR/IFR conditions, departure and arrival points, intermediate take-offs and landings, and flight time. Fuel is not on the list."
+    source: "CAR 401.08(2)"
+  - id: ALQ-0072
+    area: "Licensing, medical and recency"
+    lesson: AL-012
+    prompt: "Who may make an entry in a pilot's personal log?"
+    choices:
+      A: "Only a flight instructor"
+      B: "The holder of the log, or a person the holder has authorized"
+      C: "Only the holder of the log"
+      D: "Any Transport Canada inspector or AME"
+    answer: B
+    explanation: "CAR 401.08(3) limits entries to the log holder or someone the holder has authorized to make them."
+    source: "CAR 401.08(3)"
+  - id: ALQ-0073
+    area: "Licensing, medical and recency"
+    lesson: AL-013
+    prompt: "Under CAR 103.02, a pilot-in-command must produce their licence and the aircraft documents for inspection on demand from which of the following?"
+    choices:
+      A: "A peace officer, an immigration officer or the Minister"
+      B: "Only a Transport Canada inspector"
+      C: "Any airport employee"
+      D: "Only an RCMP officer with a warrant"
+    answer: A
+    explanation: "CAR 103.02(2) requires production of Canadian aviation documents, technical records and other documents on demand of a peace officer, an immigration officer or the Minister."
+    source: "CAR 103.02(2)"
+  - id: ALQ-0074
+    area: "Licensing, medical and recency"
+    lesson: AL-012
+    prompt: "A private pilot leaves their aviation document booklet at home and flies a solo local flight. Which requirement have they failed to meet?"
+    choices:
+      A: "None, since documents need only be produced within 7 days"
+      B: "None, as long as a photocopy is in the aircraft"
+      C: "They must be able to produce the licence and medical certificate when exercising the privileges"
+      D: "None, because carrying the licence is only required on cross-country flights"
+    answer: C
+    explanation: "CAR 401.03(1)(d) requires the pilot to be able to produce the permit or licence and the medical certificate when exercising its privileges, on every flight."
+    source: "CAR 401.03(1)(d)"
+  - id: ALQ-0075
+    area: "Licensing, medical and recency"
+    prompt: "A licence issued as a booklet label is valid only if:"
+    choices:
+      A: "it has been stamped by a flight training unit"
+      B: "it is affixed in an aviation document booklet whose number matches the label, and the booklet is signed by the holder"
+      C: "a copy is filed with the nearest FIC"
+      D: "the holder's photograph is on the label itself"
+    answer: B
+    explanation: "CAR 401.12(1) makes a booklet-label licence valid only when the label is affixed in the booklet, the booklet number matches, and the holder has signed the booklet."
+    source: "CAR 401.12(1)"
+  - id: ALQ-0076
+    area: "Licensing, medical and recency"
+    prompt: "A friend asks to borrow your pilot licence to show at a flying club as 'proof' they can fly. Under the CARs:"
+    choices:
+      A: "this is allowed if the friend does not actually fly"
+      B: "this is allowed between members of the same club"
+      C: "this is allowed if the friend holds a student permit"
+      D: "lending a Canadian aviation document to a person not entitled to it is prohibited"
+    answer: D
+    explanation: "CAR 103.02(3) prohibits lending a Canadian aviation document to anyone not entitled to it, or letting them use it, as well as altering or mutilating it."
+    source: "CAR 103.02(3)"
+  - id: ALQ-0077
+    area: "Licensing, medical and recency"
+    prompt: "Transport Canada suspends a pilot's licence. When must the pilot return the document?"
+    choices:
+      A: "Immediately after the effective date of the suspension"
+      B: "Within 30 days"
+      C: "Only after the Tribunal review is concluded"
+      D: "Never; suspended licences stay with the holder"
+    answer: A
+    explanation: "CAR 103.03 requires a suspended or cancelled document to be returned to the Minister immediately after the effective date."
+    source: "CAR 103.03"
+  - id: ALQ-0078
+    area: "Licensing, medical and recency"
+    lesson: AL-012
+    prompt: "A PPL holder who owns their aeroplane takes three friends to a lake for the weekend. What may the friends legally pay?"
+    choices:
+      A: "An hourly rate for the pilot's time"
+      B: "A share of the aircraft's insurance and annual inspection"
+      C: "Any amount, since the flight is not advertised"
+      D: "A share of the fuel, oil and fees charged against the aircraft for that flight"
+    answer: D
+    explanation: "Under CAR 401.28(2), passengers carried incidentally on a private flight may share only the costs of fuel, oil and fees charged against the aircraft for the flight."
+    source: "CAR 401.28(2)"
+  - id: ALQ-0079
+    area: "Licensing, medical and recency"
+    prompt: "A private pilot employed full time as a sales manager flies to a client meeting in a rented aeroplane. May the employer reimburse the pilot?"
+    choices:
+      A: "Yes, up to the rental costs, direct operating costs and fees charged against the aircraft for that flight"
+      B: "No; a private pilot can never be reimbursed by an employer"
+      C: "Yes, any amount, including a flying bonus"
+      D: "Only if the pilot holds a commercial pilot licence"
+    answer: A
+    explanation: "CAR 401.28(3) allows reimbursement when the pilot is employed full time for non-flying purposes, the flight is incidental to their duties, and the amount does not exceed rental, direct operating costs and fees."
+    source: "CAR 401.28(3)"
+  - id: ALQ-0080
+    area: "Licensing, medical and recency"
+    prompt: "Besides aeroplanes of a class and type for which the licence is rated, what may a PPL — aeroplane holder act as pilot-in-command of?"
+    choices:
+      A: "Any helicopter by day"
+      B: "An ultra-light aeroplane"
+      C: "A glider, without further training"
+      D: "A balloon in Class G airspace"
+    answer: B
+    explanation: "CAR 401.26 lets the PPL — aeroplane holder act as PIC of an ultra-light aeroplane as well as rated aeroplanes."
+    source: "CAR 401.26(b)"
+  - id: ALQ-0081
+    area: "Licensing, medical and recency"
+    prompt: "What minimum flight training is required for a PPL — aeroplane under Standard 421.26?"
+    choices:
+      A: "40 hours, including 20 dual and 10 solo"
+      B: "35 hours, including 15 dual and 10 solo"
+      C: "50 hours, including 20 dual and 15 solo"
+      D: "45 hours, including at least 17 dual and 12 solo"
+    answer: D
+    explanation: "The standard requires 45 hours of training with a minimum of 17 hours dual and 12 hours solo. The 40-hour figure is the minimum ground school."
+    source: "Standard 421.26(3)(a), (4)"
+  - id: ALQ-0082
+    area: "Licensing, medical and recency"
+    prompt: "The solo cross-country requirement for the PPL — aeroplane includes a flight of at least:"
+    choices:
+      A: "150 NM with two full-stop landings at points other than the point of departure"
+      B: "100 NM with one full-stop landing away from base"
+      C: "300 NM with three full-stop landings"
+      D: "50 NM with no landing required away from base"
+    answer: A
+    explanation: "Standard 421.26(4)(b)(ii) requires 5 hours solo cross-country including a flight of at least 150 NM with two full-stop landings away from the departure point."
+    source: "Standard 421.26(4)(b)(ii)"
+  - id: ALQ-0083
+    area: "Licensing, medical and recency"
+    prompt: "What minimum mark must a candidate achieve on the PPAER written exam?"
+    choices:
+      A: "70% overall"
+      B: "60% overall only"
+      C: "60% overall and 60% in each of the four mandatory subject areas"
+      D: "75% in Air Law and 60% overall"
+    answer: C
+    explanation: "The candidate needs at least 60% in each of Air Law, Navigation, Meteorology and Aeronautics — General Knowledge, and 60% overall."
+    source: "Standard 421.26(3)(b)"
+  - id: ALQ-0084
+    area: "Licensing, medical and recency"
+    prompt: "A night rating on a PPL — aeroplane requires at least 10 hours of night flight time. What else is part of the minimum experience?"
+    choices:
+      A: "5 hours of solo night cross-country"
+      B: "10 hours of dual instrument time, of which up to 5 may be instrument ground time"
+      C: "20 hours of solo night flight"
+      D: "A VFR OTT rating"
+    answer: B
+    explanation: "The night rating needs 20 hours total: 10 hours night (5 dual including 2 cross-country, 5 solo including 10 take-offs, circuits and landings) and 10 hours dual instrument time, up to 5 of which may be ground time."
+    source: "Standard 421.42(1)(a)"
+  - id: ALQ-0085
+    area: "Licensing, medical and recency"
+    prompt: "A pilot holds a commercial pilot licence but is not currently flying for hire. They are 30 and their medical was issued for the CPL. Until when may they exercise PPL privileges on that medical?"
+    choices:
+      A: "Only until the 12-month CPL validity ends"
+      B: "Only until the 6-month validity ends"
+      C: "Until the end of the 24-month period"
+      D: "Until the end of the validity period that applies to a private pilot licence"
+    answer: D
+    explanation: "A CPL or ATPL holder may exercise PPL privileges until the end of the PPL validity period in CAR 404.04(6) — 60 months for this 30-year-old."
+    source: "CAR 404.04(6.3); CAR 401.30(1)(e)"

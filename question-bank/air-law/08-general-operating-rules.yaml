@@ -1,0 +1,289 @@
+subject: air-law
+questions:
+  - id: ALQ-0156
+    area: "General operating rules"
+    lesson: AL-005
+    prompt: "Two aeroplanes are converging at about the same altitude. Aircraft A has aircraft B on its right. Which aircraft must give way?"
+    choices:
+      A: "Aircraft B"
+      B: "Whichever is faster"
+      C: "Aircraft A"
+      D: "Whichever is higher"
+    answer: C
+    explanation: "When converging at about the same altitude, the aircraft that has the other on its right gives way. Aircraft A has B on its right, so A gives way."
+    source: "CAR 602.19(2)"
+  - id: ALQ-0157
+    area: "General operating rules"
+    lesson: AL-005
+    prompt: "A powered aeroplane is converging at the same altitude with a glider on the aeroplane's left. Who has the right of way?"
+    choices:
+      A: "The glider, because power-driven heavier-than-air aircraft give way to gliders"
+      B: "The aeroplane, because the glider is on its left"
+      C: "Whichever aircraft is lower"
+      D: "Neither; both turn right"
+    answer: A
+    explanation: "The category exceptions override the 'on your right' rule: power-driven heavier-than-air aircraft give way to airships, gliders and balloons, wherever they are."
+    source: "CAR 602.19(2)(a)"
+  - id: ALQ-0158
+    area: "General operating rules"
+    lesson: AL-005
+    prompt: "Which order of right of way, from the aircraft that must give way to all others to the one that gives way to none, is correct for converging aircraft?"
+    choices:
+      A: "Glider, airship, power-driven aeroplane, balloon"
+      B: "Power-driven aeroplane, glider, airship, balloon"
+      C: "Balloon, glider, airship, power-driven aeroplane"
+      D: "Power-driven heavier-than-air aircraft, airship, glider, balloon"
+    answer: D
+    explanation: "Power-driven heavier-than-air gives way to airships, gliders and balloons; airships give way to gliders and balloons; gliders give way to balloons."
+    source: "CAR 602.19(2)(a)-(c)"
+  - id: ALQ-0159
+    area: "General operating rules"
+    lesson: AL-005
+    prompt: "A Cessna and a Piper are converging at the same altitude. The Piper is towing a banner. Which aircraft gives way?"
+    choices:
+      A: "The Piper, because it is slower"
+      B: "The Cessna, because power-driven aircraft give way to aircraft seen to be towing objects"
+      C: "Whichever has the other on its right"
+      D: "Both turn left"
+    answer: B
+    explanation: "A power-driven aircraft gives way to an aircraft seen to be towing gliders or other objects or carrying a slung load."
+    source: "CAR 602.19(2)(d)"
+  - id: ALQ-0160
+    area: "General operating rules"
+    lesson: AL-005
+    prompt: "Two aircraft are approaching head-on with a risk of collision. What must each pilot do?"
+    choices:
+      A: "The higher aircraft climbs and the lower descends"
+      B: "Both alter heading to the left"
+      C: "The aircraft with the other on its right turns away"
+      D: "Both alter heading to the right"
+    answer: D
+    explanation: "When approaching head-on or nearly so, each pilot-in-command alters heading to the right."
+    source: "CAR 602.19(5)"
+  - id: ALQ-0161
+    area: "General operating rules"
+    lesson: AL-005
+    prompt: "You are overtaking a slower aeroplane while descending. Which rule applies?"
+    choices:
+      A: "Pass beneath it, since you are descending"
+      B: "Pass on the left, as on a highway"
+      C: "The overtaken aircraft has the right of way; pass by altering your heading to the right and keep clear until entirely past"
+      D: "The overtaken aircraft must give way because you are faster"
+    answer: C
+    explanation: "The overtaken aircraft has the right of way; the overtaking aircraft, whether climbing, descending or level, alters heading to the right and stays responsible until entirely past and clear."
+    source: "CAR 602.19(6)"
+  - id: ALQ-0162
+    area: "General operating rules"
+    lesson: AL-005
+    prompt: "Two aircraft are approaching an aerodrome to land. Which one has the right of way?"
+    choices:
+      A: "The one at the lower altitude, provided it does not cut in front of an aircraft on final"
+      B: "The faster one"
+      C: "The one at the higher altitude"
+      D: "The one that called first on the radio"
+    answer: A
+    explanation: "The higher aircraft gives way to one at a lower altitude also approaching to land, but the lower aircraft must not overtake or cut in front of a higher aircraft in the final stages of its approach."
+    source: "CAR 602.19(8), (9)"
+  - id: ALQ-0163
+    area: "General operating rules"
+    lesson: AL-017
+    prompt: "What is the minimum altitude for an aeroplane flying over a built-up area (other than during take-off, approach or landing)?"
+    choices:
+      A: "500 ft above the highest obstacle within 500 ft"
+      B: "1,000 ft above the highest obstacle within a horizontal distance of 2,000 ft"
+      C: "2,000 ft above the ground"
+      D: "1,000 ft AGL directly below the aeroplane"
+    answer: B
+    explanation: "Aeroplanes over a built-up area or open-air assembly must be at least 1,000 ft above the highest obstacle within 2,000 ft horizontally, and high enough to land without hazard after an emergency."
+    source: "CAR 602.14(2)(a)(i)"
+  - id: ALQ-0164
+    area: "General operating rules"
+    lesson: AL-017
+    prompt: "Away from built-up areas, how close may an aeroplane fly to a person, vessel, vehicle or structure (outside take-off, approach and landing)?"
+    choices:
+      A: "Not closer than 1,000 ft"
+      B: "Not closer than 200 ft"
+      C: "Not closer than 500 ft"
+      D: "There is no limit in sparsely populated areas"
+    answer: C
+    explanation: "Outside built-up areas, no aircraft may be operated at a distance less than 500 ft from any person, vessel, vehicle or structure, apart from the listed exceptions."
+    source: "CAR 602.14(2)(b)"
+  - id: ALQ-0165
+    area: "General operating rules"
+    lesson: AL-017
+    prompt: "For the purposes of the low-flying rules, an aeroplane is deemed to be over a built-up area if the area is within what horizontal distance of the aeroplane?"
+    choices:
+      A: "500 ft"
+      B: "1,000 ft"
+      C: "1 NM"
+      D: "2,000 ft"
+    answer: D
+    explanation: "An aeroplane is deemed over a built-up area or open-air assembly if it is within 2,000 ft horizontally; for helicopters and balloons the distance is 500 ft."
+    source: "CAR 602.12(1)"
+  - id: ALQ-0166
+    area: "General operating rules"
+    lesson: AL-017
+    prompt: "Which of the following flights is permitted by CAR 602.15 to operate below the 602.14 minimum altitudes and distances (without creating a hazard)?"
+    choices:
+      A: "A private pilot photographing a friend's house"
+      B: "A flight for the purpose of saving human life"
+      C: "A pilot practising forced approaches over a town"
+      D: "A sightseeing flight along a beach"
+    answer: B
+    explanation: "CAR 602.15(1) lists police operations, saving human life, fire-fighting or air ambulance, fisheries and parks administration, and flight inspection. Private sightseeing or photography is not on the list."
+    source: "CAR 602.15(1)"
+  - id: ALQ-0167
+    area: "General operating rules"
+    lesson: AL-017
+    prompt: "Unless authorized by ATC or engaged in a listed operation, how low may an aircraft overfly an aerodrome when not taking off or landing?"
+    choices:
+      A: "Not below 1,000 ft"
+      B: "Not below 500 ft above the circuit"
+      C: "Not below 1,500 ft"
+      D: "Not below 2,000 ft"
+    answer: D
+    explanation: "CAR 602.96(4) prohibits operating at less than 2,000 ft over an aerodrome except to land or take off, unless authorized by ATC or engaged in an operation listed in 602.96(5)."
+    source: "CAR 602.96(4)"
+  - id: ALQ-0168
+    area: "General operating rules"
+    prompt: "Which of the following is a condition under which aerobatic manoeuvres are prohibited?"
+    choices:
+      A: "Flight visibility less than 3 miles"
+      B: "Over water"
+      C: "Above 10,000 ft ASL"
+      D: "In Class G airspace"
+    answer: A
+    explanation: "Aerobatics are prohibited over built-up areas or assemblies, when flight visibility is under 3 miles, below 2,000 ft AGL (without an SFOC) and in certain airspace without notice or coordination."
+    source: "CAR 602.27"
+  - id: ALQ-0169
+    area: "General operating rules"
+    prompt: "What is the minimum height for aerobatic manoeuvres, unless done under a special flight operations certificate?"
+    choices:
+      A: "1,000 ft AGL"
+      B: "1,500 ft AGL"
+      C: "2,000 ft AGL"
+      D: "3,000 ft AGL"
+    answer: C
+    explanation: "CAR 602.27(d) prohibits aerobatics below 2,000 ft AGL except under an SFOC issued under 603.02 or 603.67."
+    source: "CAR 602.27(d)"
+  - id: ALQ-0170
+    area: "General operating rules"
+    prompt: "A pilot wants to do aerobatics with a passenger on board. Which experience must the pilot have?"
+    choices:
+      A: "At least 10 hours dual aerobatic instruction or 20 hours of aerobatics, plus at least 1 hour of aerobatics in the preceding 6 months"
+      B: "A commercial pilot licence"
+      C: "At least 5 hours of aerobatics in the preceding 12 months"
+      D: "An aerobatic rating endorsed on the licence"
+    answer: A
+    explanation: "CAR 602.28 sets 10 hours dual or 20 hours conducting aerobatics, and at least one hour of aerobatics in the preceding six months. There is no 'aerobatic rating' on a Canadian licence."
+    source: "CAR 602.28"
+  - id: ALQ-0171
+    area: "General operating rules"
+    prompt: "At dinner, a pilot finishes their last glass of wine at 2100. What is the earliest time they may act as a crew member the next day?"
+    choices:
+      A: "0500"
+      B: "0700"
+      C: "0900"
+      D: "Any time after a night's sleep, if they feel fine"
+    answer: C
+    explanation: "No person may act as a crew member within 12 hours after consuming an alcoholic beverage. Last drink at 2100 + 12 hours = 0900. The 8-hour figure is the FAA rule."
+    source: "CAR 602.03(a)"
+  - id: ALQ-0172
+    area: "General operating rules"
+    prompt: "Twelve hours after their last drink, a pilot still feels the effects of alcohol. May they fly?"
+    choices:
+      A: "Yes, because 12 hours have passed"
+      B: "No; a person may not act as a crew member while under the influence of alcohol, even after 12 hours"
+      C: "Yes, if a breath test reads under 0.08"
+      D: "Yes, if flying solo"
+    answer: B
+    explanation: "CAR 602.03 has separate prohibitions: within 12 hours of drinking, and while under the influence of alcohol. Meeting the time limit does not cancel the second."
+    source: "CAR 602.03(a), (b)"
+  - id: ALQ-0173
+    area: "General operating rules"
+    prompt: "Before take-off in a four-seat aeroplane, what must the pilot-in-command make sure passengers are briefed on, where applicable?"
+    choices:
+      A: "The aircraft's empty weight and centre of gravity"
+      B: "The location and operation of exits, safety belts and harnesses, seat positioning, stowage of carry-on baggage and any prohibition against smoking"
+      C: "The weather forecast for the destination"
+      D: "The pilot's total flight time"
+    answer: B
+    explanation: "CAR 602.89(1) lists exits, safety belts and harnesses, seat position and seat backs, carry-on stowage, oxygen if it may be needed, and smoking. Passengers must also be told where the first aid kit, survival equipment and ELT are."
+    source: "CAR 602.89(1), (3)"
+  - id: ALQ-0174
+    area: "General operating rules"
+    prompt: "In a small aeroplane, which of the following must passengers be told the location and use of before take-off?"
+    choices:
+      A: "The fuel selector"
+      B: "The aircraft's journey log"
+      C: "The ELT, first aid kit and survival equipment"
+      D: "The flight plan"
+    answer: C
+    explanation: "CAR 602.89(3) requires passengers to be given information on the location and use of first aid kits, survival equipment and, in a small aeroplane or helicopter, any required ELT."
+    source: "CAR 602.89(3)"
+  - id: ALQ-0175
+    area: "General operating rules"
+    prompt: "A day VFR flight in an aeroplane is planned to take 2 hours to the destination at normal cruise. What is the minimum fuel required under CAR 602.88?"
+    choices:
+      A: "Enough for 2 hours 30 minutes at normal cruising speed, plus taxi and foreseeable delays"
+      B: "Enough for 2 hours 45 minutes at normal cruising speed"
+      C: "Enough for 2 hours 20 minutes"
+      D: "Enough for 3 hours"
+    answer: A
+    explanation: "By day, a VFR aeroplane carries fuel to reach the destination plus 30 minutes at normal cruise, plus allowances for taxi, weather and delays: 2:00 + 0:30 = 2:30 of flight."
+    source: "CAR 602.88(3)(a)(i), (5)"
+  - id: ALQ-0176
+    area: "General operating rules"
+    prompt: "The same 2-hour VFR aeroplane flight will now be flown at night. How much reserve fuel at normal cruise is required beyond reaching the destination?"
+    choices:
+      A: "20 minutes"
+      B: "30 minutes"
+      C: "60 minutes"
+      D: "45 minutes"
+    answer: D
+    explanation: "At night the VFR reserve for aeroplanes is 45 minutes at normal cruising speed. 30 minutes is the day reserve, and 20 minutes applies to helicopters."
+    source: "CAR 602.88(3)(a)(ii), (b)"
+  - id: ALQ-0177
+    area: "General operating rules"
+    prompt: "What is the maximum indicated airspeed below 3,000 ft AGL within 10 NM of a controlled aerodrome, unless authorized in an ATC clearance?"
+    choices:
+      A: "250 KIAS"
+      B: "200 KIAS"
+      C: "156 KIAS"
+      D: "There is no limit"
+    answer: B
+    explanation: "CAR 602.32 limits aircraft to 200 KIAS below 3,000 ft AGL within 10 NM of a controlled aerodrome, and to 250 KIAS below 10,000 ft ASL."
+    source: "CAR 602.32(1)"
+  - id: ALQ-0178
+    area: "General operating rules"
+    prompt: "An aircraft's minimum safe airspeed for its configuration is higher than the speed limit in CAR 602.32. What does the regulation require?"
+    choices:
+      A: "The flight must not be conducted"
+      B: "The aircraft must climb above 10,000 ft ASL immediately"
+      C: "The aircraft is operated at the minimum safe airspeed"
+      D: "The pilot must obtain a special flight operations certificate"
+    answer: C
+    explanation: "Where the minimum safe airspeed exceeds the limit, the aircraft is operated at the minimum safe airspeed. The TC AIM adds that a departing pilot who must exceed 250 KIAS below 10,000 ft ASL tells the departure controller the reason on initial contact."
+    source: "CAR 602.32(3); TC AIM RAC 2.5.2"
+  - id: ALQ-0179
+    area: "General operating rules"
+    prompt: "On a cold morning, a light coating of frost covers the upper wing of a training aircraft. What does CAR 602.11 say?"
+    choices:
+      A: "Take-off is allowed if the frost can be seen through"
+      B: "Take-off is allowed if the take-off run is extended by 10%"
+      C: "Take-off is allowed if the frost is only on the upper surface"
+      D: "No person shall take off with frost, ice or snow adhering to any critical surface"
+    answer: D
+    explanation: "Wings and other critical surfaces must be clean. The only exception is frost from cold-soaked fuel handled per the manufacturer's instructions, which does not apply to an overnight frost on a trainer."
+    source: "CAR 602.11(2), (3)"
+  - id: ALQ-0180
+    area: "General operating rules"
+    prompt: "Two private pilots want to fly their aeroplanes in formation. What is required?"
+    choices:
+      A: "Pre-arrangement between the pilots-in-command and, within a control zone, with the ATC unit"
+      B: "A formation rating on each licence"
+      C: "A special flight operations certificate"
+      D: "Nothing, if both pilots hold a night rating"
+    answer: A
+    explanation: "Formation flight requires pre-arrangement between the pilots-in-command, and in a control zone also with the appropriate ATC unit."
+    source: "CAR 602.24"

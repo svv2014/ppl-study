@@ -1,0 +1,112 @@
+subject: air-law
+questions:
+  - id: ALQ-0281
+    area: "TSB occurrence reporting"
+    prompt: "What is the purpose of a TSB aviation safety investigation?"
+    choices:
+      A: "To assign blame for the occurrence"
+      B: "To determine liability for insurance purposes"
+      C: "To prevent a recurrence; it is not to determine blame or liability"
+      D: "To decide whether a pilot's licence should be suspended"
+    answer: C
+    explanation: "The TSB investigates to advance safety and prevent recurrence. Determining blame or liability is explicitly not its role."
+    source: "TC AIM GEN 3.1"
+  - id: ALQ-0282
+    area: "TSB occurrence reporting"
+    prompt: "Who is required to report a reportable aviation occurrence to the TSB?"
+    choices:
+      A: "The owner, operator, pilot-in-command, any crew member and any person providing air traffic services who has direct knowledge of it"
+      B: "Only the pilot-in-command"
+      C: "Only the aircraft owner"
+      D: "Only the nearest ATC unit"
+    answer: A
+    explanation: "The TSB Regulations place the reporting obligation on everyone in that list with direct knowledge of the occurrence."
+    source: "TC AIM GEN 3.3"
+  - id: ALQ-0283
+    area: "TSB occurrence reporting"
+    prompt: "A privately owned Cessna 172 has a hard landing. Inspection finds damage limited to a tire and the propeller tips, with no injuries. Is this a reportable accident?"
+    choices:
+      A: "Yes, any damage makes it an accident"
+      B: "Yes, because the propeller was damaged"
+      C: "Yes, if the aircraft is under 2,250 kg"
+      D: "No; damage limited to propellers, tires and similar items does not count as accident damage"
+    answer: D
+    explanation: "Accident damage must adversely affect structural strength, performance or flight characteristics and normally require major repair. Damage limited to propellers, wing tips, antennae, tires, brakes, fairings or small dents is excluded."
+    source: "TC AIM GEN 3.3.1(b)"
+  - id: ALQ-0284
+    area: "TSB occurrence reporting"
+    prompt: "Which of the following is a reportable accident regardless of aircraft weight?"
+    choices:
+      A: "A precautionary engine shutdown"
+      B: "A person on the ground suffers a serious injury from being struck by the propeller"
+      C: "A bird strike with no damage"
+      D: "A go-around due to traffic on the runway"
+    answer: B
+    explanation: "An accident includes death or serious injury from being on board, from direct contact with any part of the aircraft, or from jet blast, rotor downwash or propeller wash."
+    source: "TC AIM GEN 3.3.1(a)"
+  - id: ALQ-0285
+    area: "TSB occurrence reporting"
+    prompt: "A private Cessna 172 (MCTOW well under 2,250 kg), not operated under an air operator certificate, has a precautionary engine shutdown and lands safely. Is this a mandatory reportable incident?"
+    choices:
+      A: "No; the listed mandatory incidents apply to aircraft over 2,250 kg MCTOW or aircraft operated under an air operator certificate"
+      B: "Yes, any engine shutdown must be reported"
+      C: "Yes, but only within 30 days"
+      D: "Only if the shutdown was over a built-up area"
+    answer: A
+    explanation: "The mandatory reportable incidents in GEN 3.3.2 apply to aircraft over 2,250 kg MCTOW or operated under an AOC. A light private aircraft's incident may still be reported voluntarily."
+    source: "TC AIM GEN 3.3.2, 3.3.4"
+  - id: ALQ-0286
+    area: "TSB occurrence reporting"
+    prompt: "An aircraft is missing after a flight and cannot be located. How does the TSB classify this?"
+    choices:
+      A: "As an incident only"
+      B: "It is not reportable until wreckage is found"
+      C: "As an accident"
+      D: "As a SAR matter only, not a TSB matter"
+    answer: C
+    explanation: "The accident definition includes an aircraft that is missing or inaccessible."
+    source: "TC AIM GEN 3.3.1(c)"
+  - id: ALQ-0287
+    area: "TSB occurrence reporting"
+    prompt: "Which of the following meets the TSB definition of 'serious injury'?"
+    choices:
+      A: "A simple fracture of a finger"
+      B: "A bruise requiring first aid"
+      C: "A simple fracture of the nose"
+      D: "An injury likely to require hospitalization"
+    answer: D
+    explanation: "Serious injury includes bone fractures (except simple fractures of fingers, toes or nose), severe lacerations, internal organ injury, significant burns, exposure to infectious substances or radiation, and injuries likely to require hospitalization."
+    source: "TC AIM GEN 3.2 'serious injury'"
+  - id: ALQ-0288
+    area: "TSB occurrence reporting"
+    prompt: "After a reportable occurrence, how quickly must the information be sent to the TSB?"
+    choices:
+      A: "Within 24 hours by email only"
+      B: "Within 7 days by mail"
+      C: "As soon as possible and by the quickest means available, with the remaining information within 30 days"
+      D: "Only when the TSB requests it"
+    answer: C
+    explanation: "All information available at the time goes as soon as possible by the quickest means; the rest follows as it becomes available within 30 days."
+    source: "TC AIM GEN 3.3.3"
+  - id: ALQ-0289
+    area: "TSB occurrence reporting"
+    prompt: "After an accident, a pilot wants to move the wreckage off the runway. What is the rule on evidence?"
+    choices:
+      A: "Anyone may move wreckage as soon as the fire department leaves"
+      B: "Evidence must be kept and preserved unless the Board says otherwise, but safety measures may be taken after recording the evidence as well as possible and advising the Board"
+      C: "Wreckage must be left untouched for 7 days in all cases"
+      D: "Only the aircraft owner may decide"
+    answer: B
+    explanation: "Evidence must be preserved unless the Board provides otherwise. Measures to protect people, property or the environment are allowed, but where possible the evidence should be recorded first and the Board advised."
+    source: "TC AIM GEN 3.4"
+  - id: ALQ-0290
+    area: "TSB occurrence reporting"
+    prompt: "A pilot wants to report an unsafe practice confidentially, without it being linked to their name. Which program is designed for this?"
+    choices:
+      A: "An aviation occurrence report filed by ATC"
+      B: "The TSB SECURITAS program"
+      C: "A NOTAM request"
+      D: "A PIREP"
+    answer: B
+    explanation: "SECURITAS is the TSB's confidential, multi-modal reporting program; the reporter's identity is not released without written consent."
+    source: "TC AIM GEN 3.5"

@@ -1,0 +1,118 @@
+subject: air-law
+questions:
+  - id: ALQ-0291
+    area: "NOTAMs and aeronautical publications"
+    lesson: AL-010
+    prompt: "What is a NOTAM?"
+    choices:
+      A: "A weather warning for thunderstorms"
+      B: "A permanent amendment to the Canada Flight Supplement"
+      C: "A notice concerning the establishment, condition or change of an aeronautical facility, service, procedure or hazard, the timely knowledge of which is essential to flight operations"
+      D: "An advisory on runway friction only"
+    answer: C
+    explanation: "A NOTAM gives timely information on facilities, services, procedures or hazards, normally of a temporary or short-duration nature, or significant changes made at short notice."
+    source: "TC AIM MAP 3.1"
+  - id: ALQ-0292
+    area: "NOTAMs and aeronautical publications"
+    lesson: AL-010
+    prompt: "In the NOTAM number H0007/26, what does 'H' represent?"
+    choices:
+      A: "The NOTAM series"
+      B: "A heliport NOTAM"
+      C: "A hazard NOTAM"
+      D: "The hour of issue"
+    answer: A
+    explanation: "A NOTAM number starts with the series letter, then four digits, a stroke and the year. H0007/26 is the 7th NOTAM of 2026 in series H."
+    source: "TC AIM MAP 3.2.3.1"
+  - id: ALQ-0293
+    area: "NOTAMs and aeronautical publications"
+    lesson: AL-010
+    prompt: "A NOTAM's item C) reads '2612051800EST'. What does 'EST' mean, and what happens at that time?"
+    choices:
+      A: "Eastern Standard Time; the NOTAM ends at 1800 local"
+      B: "Estimated end time; the NOTAM will not expire by itself and must be replaced or cancelled"
+      C: "Established; the condition becomes permanent"
+      D: "The NOTAM expires automatically at 1800Z"
+    answer: B
+    explanation: "EST means the end time is estimated. Without human action the NOTAM stays in force, so it must be revised (NOTAMR) or cancelled (NOTAMC). All NOTAM times are UTC."
+    source: "TC AIM MAP 3.2.3.4"
+  - id: ALQ-0294
+    area: "NOTAMs and aeronautical publications"
+    lesson: AL-010
+    prompt: "In what time reference are all dates and times in Canadian NOTAMs expressed?"
+    choices:
+      A: "Local time of the aerodrome"
+      B: "Eastern time"
+      C: "Local standard time, ignoring daylight saving"
+      D: "UTC"
+    answer: D
+    explanation: "NOTAM items B), C) and D) always use UTC, which avoids confusion across Canada's time zones."
+    source: "TC AIM MAP 3.2.3.4, 3.2.3.5"
+  - id: ALQ-0295
+    area: "NOTAMs and aeronautical publications"
+    lesson: AL-010
+    prompt: "A NOTAM concerns an obstacle 12 NM from the nearest aerodrome. Under which location indicator will it be issued?"
+    choices:
+      A: "The nearest aerodrome's indicator"
+      B: "The departure aerodrome of the pilot reading it"
+      C: "The flight information region (FIR)"
+      D: "The nearest VOR"
+    answer: C
+    explanation: "Subjects more than 5 NM from any aerodrome, affecting airspace, or navigation warnings are issued under an FIR. That is why pilots must review both aerodrome and FIR NOTAMs."
+    source: "TC AIM MAP 3.4"
+  - id: ALQ-0296
+    area: "NOTAMs and aeronautical publications"
+    prompt: "Which VFR publication contains aerodrome directory information such as facilities, services, runway data and flight planning phone numbers?"
+    choices:
+      A: "The Canada Flight Supplement (CFS)"
+      B: "The VFR Navigation Chart (VNC)"
+      C: "The Designated Airspace Handbook"
+      D: "The Canada Air Pilot"
+    answer: A
+    explanation: "The CFS complements the visual charts with NAVAIDs, aerodrome status, facilities and services, flight planning phone numbers, procedures and aerodrome sketches. The CAP holds instrument procedures."
+    source: "TC AIM MAP 2.5.3, 2.6"
+  - id: ALQ-0297
+    area: "NOTAMs and aeronautical publications"
+    prompt: "What is the scale of a VFR Navigation Chart (VNC), and of a VFR Terminal Area Chart (VTA)?"
+    choices:
+      A: "VNC 1:250 000; VTA 1:500 000"
+      B: "VNC 1:1 000 000; VTA 1:500 000"
+      C: "Both 1:500 000"
+      D: "VNC 1:500 000; VTA 1:250 000"
+    answer: D
+    explanation: "VNCs cover all of Canada at 1:500 000. VTAs, produced for a few high-density terminals such as Vancouver, Toronto and Montréal, are at 1:250 000."
+    source: "TC AIM MAP 2.5.1, 2.5.2"
+  - id: ALQ-0298
+    area: "NOTAMs and aeronautical publications"
+    prompt: "A temporary operational change lasting four months, with extensive graphics, would normally be published as:"
+    choices:
+      A: "a NOTAM"
+      B: "an AIP Canada Supplement"
+      C: "an amendment to the TC AIM"
+      D: "an Aeronautical Information Circular"
+    answer: B
+    explanation: "Temporary changes of long duration (three months or longer), or short-duration information with extensive text or graphics, go in an AIP Canada Supplement. AICs give advance notice of major changes and explanatory information."
+    source: "TC AIM MAP 2.2, 2.3, 3.1"
+  - id: ALQ-0299
+    area: "NOTAMs and aeronautical publications"
+    prompt: "Which publication contains the official designation and dimensions of Canadian airspace, such as control zones and Class F areas?"
+    choices:
+      A: "The Designated Airspace Handbook (TP 1820)"
+      B: "The TC AIM"
+      C: "The Canada Water Aerodrome Supplement"
+      D: "The VFR Phraseology guide"
+    answer: A
+    explanation: "The official designation of all airspace is published in the DAH; charts and the CFS depict it."
+    source: "TC AIM RAC 2.1; CAR 601.01(3), (4)"
+  - id: ALQ-0300
+    area: "NOTAMs and aeronautical publications"
+    lesson: AL-010
+    prompt: "Which NOTAMs is a pilot planning a cross-country flight expected to review?"
+    choices:
+      A: "Only those for the destination aerodrome"
+      B: "Only those for the departure aerodrome"
+      C: "Only FIR NOTAMs"
+      D: "All pertinent aerodrome and FIR NOTAMs for the intended flight"
+    answer: D
+    explanation: "Pilots must review each pertinent NOTAM series and type, both aerodrome and FIR, so they are familiar with all NOTAMs that apply to the flight."
+    source: "TC AIM RAC 3.3; TC AIM MAP 3.4; CAR 602.71"

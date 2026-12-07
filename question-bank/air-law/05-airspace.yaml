@@ -1,0 +1,362 @@
+subject: air-law
+questions:
+  - id: ALQ-0086
+    area: "Airspace"
+    lesson: AL-001
+    prompt: "Which statement about Class A airspace in Canada is correct?"
+    choices:
+      A: "VFR flight is allowed with a clearance"
+      B: "It begins at 12,500 ft ASL in all areas"
+      C: "It extends from the base of high-level controlled airspace (or 700 ft AGL, if higher) up to and including FL 600, and only IFR flight is allowed"
+      D: "It is uncontrolled above FL 600"
+    answer: C
+    explanation: "Class A excludes VFR; all flights are IFR under ATC clearance. A VFR aircraft may enter only under a Ministerial authorization."
+    source: "TC AIM RAC 2.8.1; CAR 601.06"
+  - id: ALQ-0087
+    area: "Airspace"
+    lesson: AL-001
+    prompt: "In the low-level airspace, where is Class B airspace normally found?"
+    choices:
+      A: "Controlled low-level airspace above 12,500 ft ASL or the MEA, whichever is higher, up to but not including 18,000 ft ASL"
+      B: "All controlled airspace between 700 ft AGL and 12,500 ft ASL"
+      C: "Around every control zone with a tower"
+      D: "Uncontrolled airspace above 12,500 ft ASL"
+    answer: A
+    explanation: "Low-level controlled airspace above 12,500 ft ASL (or the MEA if higher) up to 18,000 ft ASL is Class B. Some control zones and TCAs are also designated Class B."
+    source: "TC AIM RAC 2.8.2"
+  - id: ALQ-0088
+    area: "Airspace"
+    lesson: AL-001
+    prompt: "A VFR pilot wants to fly through Class B airspace. Which requirement applies?"
+    choices:
+      A: "Only a radio call before entry is needed; no clearance"
+      B: "An ATC clearance (controlled VFR) is needed, with two-way radio, radio navigation equipment and a transponder with altitude reporting"
+      C: "VFR flight is never allowed in Class B"
+      D: "Only a flight itinerary needs to be filed"
+    answer: B
+    explanation: "VFR flight in Class B requires an ATC clearance (CVFR), a radio, navigation equipment able to follow the flight plan, and a transponder with automatic pressure-altitude reporting, and must stay in VMC."
+    source: "CAR 601.07(1); TC AIM RAC 2.8.2; CAR 605.14(m)"
+  - id: ALQ-0089
+    area: "Airspace"
+    lesson: AL-001
+    prompt: "What must a VFR pilot have before entering Class C airspace?"
+    choices:
+      A: "Two-way radio contact only"
+      B: "A filed flight plan only"
+      C: "Nothing, if the transponder is on 1200"
+      D: "A clearance to enter from the appropriate ATC unit"
+    answer: D
+    explanation: "Class C requires a clearance to enter for VFR aircraft. Class D requires only that two-way radio contact be established before entry."
+    source: "CAR 601.08(1); CAR 601.09(1)"
+  - id: ALQ-0090
+    area: "Airspace"
+    lesson: AL-001
+    prompt: "A VFR aircraft will operate in Class D airspace that is NOT designated as transponder airspace. What equipment and procedure are required?"
+    choices:
+      A: "Two-way radio able to communicate with the ATC unit, and a continuous listening watch on the assigned frequency"
+      B: "A transponder with Mode C and radio navigation equipment, but no radio"
+      C: "A transponder with Mode C, two-way radio and an ATC clearance"
+      D: "No equipment beyond the day VFR basics"
+    answer: A
+    explanation: "VFR flight in Class D needs two-way radio and a continuous listening watch; a transponder with altitude reporting is needed only where the Class D airspace is designated transponder airspace."
+    source: "TC AIM RAC 2.8.4; CAR 601.03(b)"
+  - id: ALQ-0091
+    area: "Airspace"
+    lesson: AL-001
+    prompt: "The tower serving a Class C control zone closes for the night. What class does the airspace become?"
+    choices:
+      A: "Class G"
+      B: "Class D"
+      C: "Class E"
+      D: "It keeps its classification, but VFR flight is prohibited"
+    answer: C
+    explanation: "Class C and Class D airspace become Class E when the ATC unit is not in operation."
+    source: "CAR 601.08(3); CAR 601.09(3)"
+  - id: ALQ-0092
+    area: "Airspace"
+    lesson: AL-001
+    prompt: "A pilot of a day VFR aircraft with no radio wants to land at an aerodrome inside Class D airspace. Is that possible?"
+    choices:
+      A: "No, never"
+      B: "Yes, during daylight in VMC, if authorization to enter is obtained from the ATC unit before entering"
+      C: "Yes, at any time, if the pilot follows light signals"
+      D: "Yes, if the pilot squawks 7600"
+    answer: B
+    explanation: "A VFR aircraft without two-way radio may enter Class C or D airspace during daylight in VMC if it receives authorization to enter from the ATC unit before entering the airspace."
+    source: "CAR 601.09(2); CAR 601.08(2)"
+  - id: ALQ-0093
+    area: "Airspace"
+    lesson: AL-002
+    prompt: "In Class E airspace, which of the following is true for a VFR flight outside an MF area?"
+    choices:
+      A: "It needs a clearance to enter"
+      B: "It must establish two-way radio contact before entering"
+      C: "ATC provides separation from IFR traffic"
+      D: "It needs neither permission nor radio contact to enter, and remains responsible for seeing and avoiding traffic"
+    answer: D
+    explanation: "Class E is controlled for IFR only; VFR aircraft need no permission and no radio contact (except in MF areas), and ATC separation is provided only between IFR aircraft."
+    source: "TC AIM RAC 2.8.5"
+  - id: ALQ-0094
+    area: "Airspace"
+    lesson: AL-015
+    prompt: "Within radar coverage, which Class E airspace is transponder airspace?"
+    choices:
+      A: "Class E airspace from 10,000 ft ASL up to and including 12,500 ft ASL"
+      B: "All Class E airspace above 3,000 ft AGL"
+      C: "Class E airspace above 12,500 ft ASL only"
+      D: "No Class E airspace is transponder airspace"
+    answer: A
+    explanation: "Transponder airspace includes all Class A, B and C, plus Class D or E designated as such, which includes Class E from 10,000 ft ASL up to and including 12,500 ft ASL within radar coverage."
+    source: "CAR 601.03; TC AIM COM 8.2"
+  - id: ALQ-0095
+    area: "Airspace"
+    lesson: AL-018
+    prompt: "A VFR chart shows an area labelled CYA521(T). What does this mean?"
+    choices:
+      A: "A restricted area in Quebec used for military testing"
+      B: "An advisory area in Ontario where flight training takes place"
+      C: "A danger area over international waters"
+      D: "An advisory area in Alberta used for parachuting"
+    answer: B
+    explanation: "CY = Canada, A = advisory, 501 to 599 = Ontario, and (T) = training. Non-participating pilots may enter at their own discretion but should keep extra watch."
+    source: "TC AIM RAC 2.8.6.1"
+  - id: ALQ-0096
+    area: "Airspace"
+    lesson: AL-018
+    prompt: "A VFR pilot plans a route through active Class F restricted airspace CYR. What is required?"
+    choices:
+      A: "Nothing, if the pilot keeps a good lookout"
+      B: "A transponder code from the nearest FSS"
+      C: "Permission from the user agency (or the controlling agency it has delegated)"
+      D: "A filed flight plan showing the restricted area"
+    answer: C
+    explanation: "No one may fly in active Class F restricted airspace unless authorized by the person specified in the DAH, normally the user agency, which may delegate approval to a controlling agency such as an ATC unit."
+    source: "CAR 601.04(2); TC AIM RAC 2.8.6.4"
+  - id: ALQ-0097
+    area: "Airspace"
+    lesson: AL-018
+    prompt: "In the identifier of a Class F advisory area, what does the letter (P) after the number mean?"
+    choices:
+      A: "Prohibited"
+      B: "Police operations"
+      C: "Pipeline patrol"
+      D: "Parachuting"
+    answer: D
+    explanation: "Activity letters are A (acrobatic), F (aircraft test), H (hang gliding), M (military), P (parachuting), S (soaring) and T (training)."
+    source: "TC AIM RAC 2.8.6.1"
+  - id: ALQ-0098
+    area: "Airspace"
+    lesson: AL-018
+    prompt: "An advisory area CYA has its floor in uncontrolled airspace and its ceiling in controlled airspace. Which VFR weather minima apply inside it?"
+    choices:
+      A: "Class F has its own special minima"
+      B: "Controlled airspace minima throughout the area"
+      C: "Uncontrolled minima in the uncontrolled portion and controlled minima in the controlled portion"
+      D: "No minima apply because the area is advisory"
+    answer: C
+    explanation: "Class F can be controlled, uncontrolled or both, and unless otherwise specified the rules of the surrounding airspace apply. The AIM uses this exact example to point out that the minima differ between the two portions."
+    source: "TC AIM RAC 2.8.6"
+  - id: ALQ-0099
+    area: "Airspace"
+    lesson: AL-002
+    prompt: "A typical civil control zone with a tower that lies inside a terminal control area normally has what radius?"
+    choices:
+      A: "7 NM"
+      B: "5 NM"
+      C: "3 NM"
+      D: "10 NM"
+    answer: A
+    explanation: "Control zones within a TCA normally have a 7 NM radius; others have 5 NM (a few 3 NM). Military control zones are usually 10 NM and capped at 6,000 ft AAE."
+    source: "TC AIM RAC 2.7.3"
+  - id: ALQ-0100
+    area: "Airspace"
+    lesson: AL-002
+    prompt: "Unless otherwise specified, what is the base of a transition area?"
+    choices:
+      A: "The surface"
+      B: "700 ft AGL"
+      C: "1,200 ft AGL"
+      D: "2,200 ft AGL"
+    answer: B
+    explanation: "Transition areas are based at 700 ft AGL, normally within about 15 NM of the aerodrome. Control area extensions and low-level airways are based at 2,200 ft AGL."
+    source: "TC AIM RAC 2.7.5"
+  - id: ALQ-0101
+    area: "Airspace"
+    lesson: AL-002
+    prompt: "What are the vertical limits of a low-level airway?"
+    choices:
+      A: "From the surface to 18,000 ft ASL"
+      B: "From 700 ft AGL to 12,500 ft ASL"
+      C: "From 2,200 ft AGL up to but not including 18,000 ft ASL"
+      D: "From 1,200 ft AGL up to and including FL 600"
+    answer: C
+    explanation: "Low-level airways are controlled from 2,200 ft AGL up to but not including 18,000 ft ASL. A low-level air route, by contrast, is uncontrolled and starts at the surface."
+    source: "TC AIM RAC 2.7.1, 2.8.7"
+  - id: ALQ-0102
+    area: "Airspace"
+    lesson: AL-002
+    prompt: "What is the basic width of a VHF/UHF low-level airway?"
+    choices:
+      A: "2 NM on each side of the centreline"
+      B: "10 NM on each side of the centreline"
+      C: "4.34 NM on each side of the centreline"
+      D: "4 NM on each side of the centreline"
+    answer: D
+    explanation: "A VHF/UHF airway is 4 NM each side of centreline, widening along 4.5-degree splay lines. An LF/MF airway is 4.34 NM each side."
+    source: "TC AIM RAC 2.7.1(a), (b)"
+  - id: ALQ-0103
+    area: "Airspace"
+    lesson: AL-002
+    prompt: "A low-level air route differs from a low-level airway in that the air route:"
+    choices:
+      A: "extends upward from the surface and is uncontrolled (Class G)"
+      B: "is Class A airspace"
+      C: "is controlled from 700 ft AGL"
+      D: "is reserved for IFR traffic"
+    answer: A
+    explanation: "Low-level air routes have the same lateral dimensions as airways but extend up from the surface and are uncontrolled; ATC separation is not provided to IFR or VFR aircraft on them."
+    source: "TC AIM RAC 2.8.7"
+  - id: ALQ-0104
+    area: "Airspace"
+    lesson: AL-002
+    prompt: "In the standard TCA design described in the TC AIM, what is the floor of the inner 12 NM circle?"
+    choices:
+      A: "700 ft AGL"
+      B: "1,200 ft AGL"
+      C: "2,200 ft AGL"
+      D: "9,500 ft AGL"
+    answer: B
+    explanation: "The model TCA has an inner circle of 12 NM based at 1,200 ft AGL, an intermediate circle of 35 NM at 2,200 ft AGL and an outer circle of 45 NM at 9,500 ft AGL. No TCA floor may be lower than 700 ft AGL."
+    source: "TC AIM RAC 2.7.6"
+  - id: ALQ-0105
+    area: "Airspace"
+    lesson: AL-002
+    prompt: "What determines the ATC services and operating rules within a terminal control area?"
+    choices:
+      A: "Its name as a terminal control area"
+      B: "The size of the airport it serves"
+      C: "Whether a tower is open at the main airport"
+      D: "The classification of the airspace within it"
+    answer: D
+    explanation: "Rules and services depend on the class of airspace, not on what the area is called. A TCA can be Class B, C or D depending on its designation."
+    source: "TC AIM RAC 2.8, 2.7.6"
+  - id: ALQ-0106
+    area: "Airspace"
+    lesson: AL-001
+    prompt: "What is high-level airspace in Canada?"
+    choices:
+      A: "All airspace at or above 12,500 ft ASL"
+      B: "All airspace at or above 18,000 ft ASL within Canadian Domestic Airspace"
+      C: "All airspace above FL 230"
+      D: "All controlled airspace above 10,000 ft ASL"
+    answer: B
+    explanation: "High-level airspace is at or above 18,000 ft ASL; low-level airspace is below 18,000 ft ASL. FL 230 is the base of the Northern Control Area."
+    source: "CAR 101.01(1) 'high level airspace', 'low level airspace'; TC AIM RAC 2.6"
+  - id: ALQ-0107
+    area: "Airspace"
+    lesson: AL-001
+    prompt: "What is the base of the Northern Control Area?"
+    choices:
+      A: "18,000 ft ASL"
+      B: "FL 270"
+      C: "FL 230"
+      D: "12,500 ft ASL"
+    answer: C
+    explanation: "The Southern Control Area starts at 18,000 ft ASL, the Northern Control Area at FL 230 and the Arctic Control Area at FL 270."
+    source: "TC AIM RAC 2.6"
+  - id: ALQ-0108
+    area: "Airspace"
+    lesson: AL-018
+    prompt: "A VFR pilot sees smoke from a forest fire ahead and no NOTAM has been issued. What is the lowest altitude at which the pilot may overfly the fire area or any area within 5 NM of it?"
+    choices:
+      A: "3,000 ft AGL"
+      B: "2,000 ft AGL"
+      C: "1,000 ft AGL"
+      D: "500 ft AGL"
+    answer: A
+    explanation: "CAR 601.15 prohibits flight below 3,000 ft AGL over a forest fire area or within 5 NM of it, whether or not a NOTAM exists. Exceptions in CAR 601.17 cover flights at the request or with the authorization of the fire control authority, flights with a written Ministerial authorization, and Transport Canada enforcement flights."
+    source: "CAR 601.15(a), 601.17(1)"
+  - id: ALQ-0109
+    area: "Airspace"
+    lesson: AL-018
+    prompt: "Under the CARs, what counts as a 'forest fire area'?"
+    choices:
+      A: "Only areas named in a NOTAM"
+      B: "Only provincial forest reserves"
+      C: "Any area of 10 square miles or more that is burning"
+      D: "An area on the surface where standing timber, grass, other vegetation or buildings are burning"
+    answer: D
+    explanation: "The definition covers burning timber, grass, other vegetation or buildings, so the 3,000 ft / 5 NM restriction applies even to a grass fire with no NOTAM."
+    source: "CAR 601.14 'forest fire area'"
+  - id: ALQ-0110
+    area: "Airspace"
+    lesson: AL-018
+    prompt: "A VFR flight departing from outside the ADIZ will enter it. Where the departure point has flight-plan filing facilities, what must the pilot do?"
+    choices:
+      A: "File a defence VFR flight plan or itinerary before take-off with the estimated time and point of ADIZ entry, and give a position report by radio as soon as possible after take-off"
+      B: "Call NORAD by phone on entering the ADIZ"
+      C: "Squawk 7700 when crossing the ADIZ boundary"
+      D: "Nothing special; ADIZ rules apply only to IFR traffic"
+    answer: A
+    explanation: "CAR 602.145(3) requires the flight plan or itinerary before take-off, showing the estimated time and point of ADIZ entry, plus a radio position report after take-off."
+    source: "CAR 602.145(3); TC AIM RAC 3.8"
+  - id: ALQ-0111
+    area: "Airspace"
+    lesson: AL-018
+    prompt: "A VFR aircraft on a defence flight plan in the ADIZ must revise its estimate and inform ATS when it does not expect to arrive at its ADIZ entry point within:"
+    choices:
+      A: "plus or minus 10 minutes, or within 10 NM"
+      B: "plus or minus 15 minutes, or within 50 NM"
+      C: "plus or minus 2 minutes, or within 5 NM"
+      D: "plus or minus 5 minutes, or within 20 NM"
+    answer: D
+    explanation: "The VFR pilot must revise and report when not expected within plus or minus five minutes of the estimate, or within 20 NM of the estimated entry point or the route centreline."
+    source: "CAR 602.145(5)"
+  - id: ALQ-0112
+    area: "Airspace"
+    lesson: AL-018
+    prompt: "How does a VFR pilot treat an active military operations area (MOA)?"
+    choices:
+      A: "Entry requires an ATC clearance"
+      B: "VFR aircraft may fly through without a clearance but should watch for military aircraft operating at various altitudes and speeds"
+      C: "MOAs are Class A airspace"
+      D: "VFR flight is prohibited while the MOA is active"
+    answer: B
+    explanation: "MOAs separate certain military activity from IFR traffic. VFR aircraft need not avoid them, but should stay alert for military traffic."
+    source: "TC AIM RAC 2.9.4"
+  - id: ALQ-0113
+    area: "Airspace"
+    lesson: AL-002
+    prompt: "In which part of Canadian Domestic Airspace is the cruising altitude for direction of flight based on true track instead of magnetic track?"
+    choices:
+      A: "Southern Domestic Airspace"
+      B: "The standard pressure region"
+      C: "Northern Domestic Airspace"
+      D: "All high-level airspace"
+    answer: C
+    explanation: "True track is used in the Northern Domestic Airspace because compasses are unreliable near the magnetic pole; magnetic track is used in the SDA."
+    source: "CAR 602.34(1); TC AIM RAC 2.2.1"
+  - id: ALQ-0114
+    area: "Airspace"
+    lesson: AL-018
+    prompt: "Can Class F restricted airspace be created by NOTAM?"
+    choices:
+      A: "No, only by amendment to the DAH"
+      B: "Yes, for a short period such as several hours or days, if the NOTAM is issued at least 24 hours before activation"
+      C: "Yes, with as little as one hour's notice"
+      D: "Only for forest fires"
+    answer: B
+    explanation: "Class F restricted airspace may be designated by NOTAM for a relatively short period, provided the NOTAM is issued at least 24 hours in advance. Forest fire restrictions under CAR 601.16 are a separate mechanism and are not Class F."
+    source: "TC AIM RAC 2.8.6.6, 2.8.7"
+  - id: ALQ-0115
+    area: "Airspace"
+    lesson: AL-002
+    prompt: "Which of the following is uncontrolled airspace?"
+    choices:
+      A: "A transition area"
+      B: "A control area extension"
+      C: "A control zone with an operating tower"
+      D: "A low-level air route"
+    answer: D
+    explanation: "Transition areas, control area extensions and control zones are types of controlled airspace. Low-level air routes are uncontrolled and lie in Class G."
+    source: "CAR 601.01(1), (2); TC AIM RAC 2.8.7"

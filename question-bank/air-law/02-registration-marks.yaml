@@ -1,0 +1,172 @@
+subject: air-law
+questions:
+  - id: ALQ-0011
+    area: "Aircraft registration and marks"
+    lesson: AL-013
+    prompt: "The registered owner of a Canadian aircraft sells it to another Canadian. What happens to the existing certificate of registration?"
+    choices:
+      A: "It stays valid until the new owner applies for a new one"
+      B: "It stays valid for 90 days after the sale"
+      C: "It is transferred to the new owner by signing the back of it"
+      D: "It is cancelled when the legal custody and control of the aircraft is transferred"
+    answer: D
+    explanation: "Transferring any part of the legal custody and control cancels the certificate of registration. The new owner may operate under a deemed interim registration if they meet the registration requirements."
+    source: "CAR 202.35(1); CAR 202.36(1)"
+  - id: ALQ-0012
+    area: "Aircraft registration and marks"
+    lesson: AL-013
+    prompt: "After transferring the legal custody and control of a Canadian aircraft, the previous registered owner must notify the Minister in writing within:"
+    choices:
+      A: "7 days"
+      B: "14 days"
+      C: "30 days"
+      D: "90 days"
+    answer: A
+    explanation: "The registered owner who transfers any part of the legal custody and control must notify the Minister in writing no later than seven days after the transfer."
+    source: "CAR 202.35(2)"
+  - id: ALQ-0013
+    area: "Aircraft registration and marks"
+    lesson: AL-013
+    prompt: "A qualified buyer takes legal custody and control of a Canadian aircraft on 10 May. Under the deemed interim registration, and assuming no further transfer and no continuing certificate yet, until when may the aircraft be operated in the new owner's name?"
+    choices:
+      A: "Until 17 May"
+      B: "Until 10 June"
+      C: "Until the last day of the three-month period following the transfer"
+      D: "Until the next annual inspection"
+    answer: C
+    explanation: "An interim registration expires on the earliest of the last day of the three-month period following the transfer, a further transfer, or the issue of a continuing certificate of registration."
+    source: "CAR 202.36(1), (3)"
+  - id: ALQ-0014
+    area: "Aircraft registration and marks"
+    prompt: "The registered owner of a Canadian aircraft moves to a new home address. What must the owner do?"
+    choices:
+      A: "Nothing until the certificate of registration expires"
+      B: "Notify the Minister in writing within seven days of the change"
+      C: "Notify the Minister within 30 days and repaint the registration marks"
+      D: "Have the new address entered in the journey log by an AME"
+    answer: B
+    explanation: "A change in the registered owner's name or address must be reported to the Minister in writing within seven days."
+    source: "CAR 202.51"
+  - id: ALQ-0015
+    area: "Aircraft registration and marks"
+    prompt: "What is the minimum age for an individual to be the registered owner of a Canadian aircraft?"
+    choices:
+      A: "14 years"
+      B: "17 years"
+      C: "18 years"
+      D: "16 years"
+    answer: D
+    explanation: "An individual must be at least 16 to be a registered owner. Fourteen is the minimum age for a student pilot permit and seventeen for a private pilot licence, which is why those numbers tempt."
+    source: "CAR 202.15(2)"
+  - id: ALQ-0016
+    area: "Aircraft registration and marks"
+    prompt: "A Canadian aircraft has been missing for 60 days and the search is still going on. What is the owner's obligation?"
+    choices:
+      A: "Notify the Minister in writing within seven days of becoming aware of it; the certificate of registration is cancelled"
+      B: "None until the search is officially terminated"
+      C: "Notify the TSB, which will cancel the registration after one year"
+      D: "Notify the insurer only; registration is unaffected"
+    answer: A
+    explanation: "An aircraft missing for 60 days or more is one of the listed events; the owner must notify the Minister within seven days of becoming aware of it, and the certificate of registration is cancelled."
+    source: "CAR 202.58(1)(d), (2)"
+  - id: ALQ-0017
+    area: "Aircraft registration and marks"
+    prompt: "Apart from aircraft under restoration and ultra-light aeroplanes, a certificate of registration is cancelled if the aircraft has not been operated in flight during the last:"
+    choices:
+      A: "12 months"
+      B: "2 years"
+      C: "5 years"
+      D: "10 years"
+    answer: C
+    explanation: "CAR 202.57(1)(e) cancels the registration of an aircraft that has not flown in the last five years, except an aircraft undergoing restoration or an ultra-light aeroplane."
+    source: "CAR 202.57(1)(e)"
+  - id: ALQ-0018
+    area: "Aircraft registration and marks"
+    lesson: AL-013
+    prompt: "What does the nationality and registration mark of a typical recently registered Canadian aircraft consist of?"
+    choices:
+      A: "The letters 'CF' followed by three letters"
+      B: "The letter 'C' followed by a combination of four letters"
+      C: "The letter 'C' followed by four numbers"
+      D: "The letters 'CA' followed by three letters"
+    answer: B
+    explanation: "The nationality mark is 'C' and the registration mark is four letters specified by the Minister. 'CF' with three letters is allowed only for aircraft registered before 1 January 1974 or vintage aircraft."
+    source: "CAR 202.03(1), (2)"
+  - id: ALQ-0019
+    area: "Aircraft registration and marks"
+    prompt: "An owner repaints an aircraft (not a vintage aircraft) that still carries the marks CF-ABC. What marks must it carry before it is flown again?"
+    choices:
+      A: "CF-ABC; existing marks are always grandfathered"
+      B: "Any new four-letter mark chosen by the owner"
+      C: "C-FABC, with the Minister notified in writing of the change"
+      D: "C-ABCF, with no notification required"
+    answer: C
+    explanation: "When a non-vintage CF-registered aircraft is repainted, the nationality mark becomes 'C' and the registration mark becomes 'F' followed by the same three letters, and the owner must notify the Minister in writing before flying."
+    source: "CAR 202.03(3), (4)"
+  - id: ALQ-0020
+    area: "Aircraft registration and marks"
+    lesson: AL-013
+    prompt: "When is a Canadian private aircraft permitted to fly in Canada without its certificate of registration on board?"
+    choices:
+      A: "When the flight will not land anywhere other than the departure aerodrome"
+      B: "When the flight is within 25 NM of the departure aerodrome"
+      C: "When a photocopy is kept in the journey log"
+      D: "Never; the certificate of registration must be carried on board"
+    answer: D
+    explanation: "CAR 202.26 has no local-flight exception for an ordinary Canadian aircraft; the certificate of registration must be on board. The 'no landing elsewhere' exception applies to the journey log, not to the certificate of registration."
+    source: "CAR 202.26; CAR 605.95(2)(a)"
+  - id: ALQ-0021
+    area: "Aircraft registration and marks"
+    prompt: "The Minister reserves a registration mark for an applicant. When does the reservation expire?"
+    choices:
+      A: "12 months after the day on which it was reserved"
+      B: "30 days after the day on which it was reserved"
+      C: "6 months after the day on which it was reserved"
+      D: "5 years after the day on which it was reserved"
+    answer: A
+    explanation: "A reservation of a registration mark expires 12 months after the day the mark was reserved; an issued mark is likewise cancelled if the aircraft is not registered in Canada within 12 months."
+    source: "CAR 202.02(2), (3)"
+  - id: ALQ-0022
+    area: "Aircraft registration and marks"
+    prompt: "Who may lawfully operate an aircraft in Canada that does not display its registration marks?"
+    choices:
+      A: "Any owner during a ferry flight to a paint shop"
+      B: "A person holding a written authorization from the Minister for an exhibition, air show, motion picture or television production, with the authorization on board"
+      C: "Any pilot flying a private aircraft in Class G airspace"
+      D: "Any pilot, provided ATC is told the registration on first contact"
+    answer: B
+    explanation: "Marks must be visible, but the Minister may issue a written authorization to operate without them for an exhibition, air show, motion picture or TV production. The authorization must be on board and its conditions followed."
+    source: "CAR 202.01(1), (2), (4)"
+  - id: ALQ-0023
+    area: "Aircraft registration and marks"
+    prompt: "An aircraft owner sells the aircraft to another person. Under the CARs, what must happen to the aircraft's technical records, such as the journey log and airframe and engine logbooks?"
+    choices:
+      A: "The seller keeps them for one year and then destroys them"
+      B: "They are sent to Transport Canada, which forwards them to the buyer"
+      C: "Only the journey log goes to the buyer; the logbooks stay with the last AME"
+      D: "They must be delivered to the buyer at the time of the transfer of title"
+    answer: D
+    explanation: "An owner who transfers title of an aircraft must, at the time of transfer, deliver to the new owner all technical records relating to it."
+    source: "CAR 605.97"
+  - id: ALQ-0024
+    area: "Aircraft registration and marks"
+    prompt: "For the purposes of aircraft registration, when does an owner have 'legal custody and control' of a Canadian aircraft?"
+    choices:
+      A: "When the owner holds the bill of sale, regardless of who operates it"
+      B: "When the owner is the pilot-in-command on most flights"
+      C: "When the owner has complete responsibility for the operation and maintenance of the aircraft"
+      D: "When the aircraft is based at an aerodrome the owner operates"
+    answer: C
+    explanation: "CAR 202.35(3) ties legal custody and control to complete responsibility for operation and maintenance, which is why a lease can move registration to the lessee."
+    source: "CAR 202.35(3)"
+  - id: ALQ-0025
+    area: "Aircraft registration and marks"
+    prompt: "Which of the following is NOT one of the categories under which the Minister registers an aircraft?"
+    choices:
+      A: "Recreational aircraft"
+      B: "State aircraft"
+      C: "Commercial aircraft"
+      D: "Private aircraft"
+    answer: A
+    explanation: "Aircraft are registered as state, commercial or private. 'Recreational' is a pilot permit name, not a registration category."
+    source: "CAR 202.17(1)"

@@ -1,0 +1,242 @@
+subject: air-law
+questions:
+  - id: ALQ-0236
+    area: "Flight plans, itineraries and SAR"
+    lesson: AL-009
+    prompt: "When may a VFR flight in Canada be flown without filing either a flight plan or a flight itinerary?"
+    choices:
+      A: "When it stays in Class G airspace"
+      B: "When it is conducted within 25 NM of the departure aerodrome"
+      C: "When it lasts less than one hour"
+      D: "When it is conducted entirely by day"
+    answer: B
+    explanation: "CAR 602.73(2) requires a VFR flight plan or itinerary except for flights conducted within 25 NM of the departure aerodrome."
+    source: "CAR 602.73(2)"
+  - id: ALQ-0237
+    area: "Flight plans, itineraries and SAR"
+    lesson: AL-009
+    prompt: "A pilot plans a VFR flight from Windsor, Ontario, to Detroit, USA. What must be filed?"
+    choices:
+      A: "A flight plan, because a flight itinerary is not acceptable between Canada and a foreign state"
+      B: "A flight itinerary with a responsible person"
+      C: "Nothing, because the flight is under 25 NM"
+      D: "A composite flight plan"
+    answer: A
+    explanation: "No flight between Canada and a foreign state may be made without a flight plan, regardless of distance. ATS will not accept itineraries, composite or CVFR flight plans for flights between Canada and the US."
+    source: "CAR 602.73(4); TC AIM RAC 3.5.3"
+  - id: ALQ-0238
+    area: "Flight plans, itineraries and SAR"
+    lesson: AL-009
+    prompt: "With whom may a VFR flight itinerary be filed?"
+    choices:
+      A: "Only an FSS"
+      B: "Only a flight information centre"
+      C: "Only a control tower"
+      D: "A responsible person, an air traffic services unit or a community aerodrome radio station"
+    answer: D
+    explanation: "A flight itinerary may be left with a responsible person, an ATS unit or a CARS. A flight plan must be filed with an ATS unit or a CARS."
+    source: "CAR 602.75(1), (2)"
+  - id: ALQ-0239
+    area: "Flight plans, itineraries and SAR"
+    lesson: AL-009
+    prompt: "Under CAR 602.75, when is a flight plan or flight itinerary considered 'filed'?"
+    choices:
+      A: "As soon as the pilot sends it"
+      B: "When the pilot sends it and receives acknowledgement that it has been received"
+      C: "When the aircraft takes off"
+      D: "When the pilot writes it in the journey log"
+    answer: B
+    explanation: "Filing means communicating the information and receiving acknowledgement that it was received."
+    source: "CAR 602.75(3)"
+  - id: ALQ-0240
+    area: "Flight plans, itineraries and SAR"
+    lesson: AL-009
+    prompt: "A VFR flight plan with no SAR time specified shows an ETA of 1430. If no arrival report is filed, when is the aircraft considered overdue?"
+    choices:
+      A: "At 1430"
+      B: "At 1500"
+      C: "At 1530"
+      D: "The next day at 1430"
+    answer: C
+    explanation: "For a flight plan with no SAR time, the aircraft is overdue one hour after the last reported ETA: 1430 + 1:00 = 1530. For a flight itinerary the default is 24 hours."
+    source: "CAR 602.70 'overdue' (a)(ii); CAR 602.77(1)(b)"
+  - id: ALQ-0241
+    area: "Flight plans, itineraries and SAR"
+    lesson: AL-009
+    prompt: "A pilot files a VFR flight itinerary with a responsible person and does not specify a SAR time. The ETA is 1600 on Saturday. By when must the arrival report be filed?"
+    choices:
+      A: "By 1700 Saturday"
+      B: "By 1600 Saturday"
+      C: "By 1600 Monday"
+      D: "By 1600 Sunday"
+    answer: D
+    explanation: "For a flight itinerary without a SAR time, the arrival report must be filed no later than 24 hours after the last reported ETA. That long delay is why pilots often specify a SAR time."
+    source: "CAR 602.77(2)(b); CAR 602.70 'overdue' (b)(ii)"
+  - id: ALQ-0242
+    area: "Flight plans, itineraries and SAR"
+    lesson: AL-009
+    prompt: "A pilot files a VFR flight plan with a SAR time of 1800Z and lands at 1720Z. By what time must the arrival report be filed?"
+    choices:
+      A: "By 1800Z, the SAR time specified in the flight plan"
+      B: "By 1820Z"
+      C: "By 1920Z"
+      D: "Within 24 hours"
+    answer: A
+    explanation: "When a SAR time is specified, the arrival report must be filed as soon as practicable after landing and no later than that SAR time."
+    source: "CAR 602.77(1)(a)"
+  - id: ALQ-0243
+    area: "Flight plans, itineraries and SAR"
+    lesson: AL-009
+    prompt: "A VFR pilot on a flight plan decides to divert to a different destination. What does CAR 602.76 require?"
+    choices:
+      A: "Nothing; the arrival report covers it"
+      B: "Notify an ATS unit, a CARS or the responsible person of the change as soon as practicable"
+      C: "File a new flight plan after landing"
+      D: "Obtain an ATC clearance before turning"
+    answer: B
+    explanation: "Changes to the route, duration or destination of a VFR flight plan or itinerary must be reported as soon as practicable. A clearance is needed only for changes to an IFR flight in controlled airspace."
+    source: "CAR 602.76(3), (4)"
+  - id: ALQ-0244
+    area: "Flight plans, itineraries and SAR"
+    lesson: AL-009
+    prompt: "Which change to a VFR flight plan does NOT have to be reported under CAR 602.76?"
+    choices:
+      A: "A change of route"
+      B: "A change in the duration of the flight"
+      C: "A change of cruising altitude"
+      D: "A change of destination"
+    answer: C
+    explanation: "For VFR flight plans and itineraries the reportable changes are route, duration and destination. Cruising altitude changes must be reported for IFR flights."
+    source: "CAR 602.76(1), (3)"
+  - id: ALQ-0245
+    area: "Flight plans, itineraries and SAR"
+    lesson: AL-009
+    prompt: "A pilot closes a VFR flight plan by radio with the FSS while still 10 NM from the destination. What is the effect?"
+    choices:
+      A: "It counts as filing an arrival report and ends SAR alerting for the flight"
+      B: "Alerting continues until the aircraft is seen landing"
+      C: "It is not permitted; flight plans may only be closed after landing"
+      D: "The flight is automatically converted to an itinerary"
+    answer: A
+    explanation: "Closing before landing is permitted and counts as an arrival report, which terminates all SAR alerting for the rest of the flight."
+    source: "CAR 602.77(4); TC AIM RAC 3.11.2"
+  - id: ALQ-0246
+    area: "Flight plans, itineraries and SAR"
+    lesson: AL-009
+    prompt: "A pilot files a VFR flight plan but never opens it with ATS, and does not cancel it. What will happen at the proposed departure time?"
+    choices:
+      A: "Nothing; an unopened flight plan is ignored"
+      B: "The FSS will phone the pilot before doing anything"
+      C: "The flight plan is cancelled automatically after one hour"
+      D: "ATS will activate it using the ETD as the actual departure time, and alerting will follow from that"
+    answer: D
+    explanation: "If no extension or cancellation is received by the proposed departure time, ATS activates the flight plan or itinerary using the ETD as the actual time of departure."
+    source: "TC AIM RAC 3.5.4"
+  - id: ALQ-0247
+    area: "Flight plans, itineraries and SAR"
+    lesson: AL-009
+    prompt: "A VFR flight plan lists two short intermediate stops for fuel. When will SAR action be initiated if no SAR time is given and no arrival report is filed?"
+    choices:
+      A: "One hour after the ETA at each stop"
+      B: "One hour after the ETA at the final destination"
+      C: "24 hours after the ETA at the final destination"
+      D: "30 minutes after the first missed stop"
+    answer: B
+    explanation: "SAR action is based on the final destination ETA (60 minutes for a flight plan). Pilots who want SAR coverage on each leg should file a separate flight plan for each stop."
+    source: "TC AIM RAC 3.9"
+  - id: ALQ-0248
+    area: "Flight plans, itineraries and SAR"
+    lesson: AL-009
+    prompt: "A VFR flight plan includes a 45-minute stop at an intermediate aerodrome. How should the estimated elapsed time (EET) be entered?"
+    choices:
+      A: "As the flying time of the first leg only"
+      B: "As the total flying time, excluding the stop"
+      C: "As the total time to the final destination, including the duration of the stop"
+      D: "As separate times in the remarks only"
+    answer: C
+    explanation: "With intermediate stops, the EET is the total time to the final destination including stop durations, with each stop shown in the route as name, duration, name (e.g., CYXU 0045 CYXU)."
+    source: "TC AIM RAC 3.9"
+  - id: ALQ-0249
+    area: "Flight plans, itineraries and SAR"
+    lesson: AL-009
+    prompt: "Which of the following is NOT listed in the TC AIM as required content of an arrival report?"
+    choices:
+      A: "The aircraft registration or call sign"
+      B: "The departure aerodrome"
+      C: "The arrival aerodrome and the date and time of arrival"
+      D: "The fuel remaining on landing"
+    answer: D
+    explanation: "An arrival report contains the registration, flight number or call sign, the type of flight plan or itinerary, the departure and arrival aerodromes and the date and time of arrival."
+    source: "CAR 602.78; TC AIM RAC 3.11.1"
+  - id: ALQ-0250
+    area: "Flight plans, itineraries and SAR"
+    lesson: AL-009
+    prompt: "A pilot lands at a destination with an operating control tower after a VFR flight plan. What happens to the flight plan?"
+    choices:
+      A: "The pilot must still make sure an arrival report is filed; ATS does not automatically close VFR flight plans"
+      B: "The tower automatically closes it on landing"
+      C: "It closes automatically at the ETA"
+      D: "It is closed when the pilot taxis to the apron"
+    answer: A
+    explanation: "The AIM warns not to assume ATS will file arrival reports for VFR flights at towered or FSS locations. Failing to close the plan will start SAR action."
+    source: "TC AIM RAC 3.11"
+  - id: ALQ-0251
+    area: "Flight plans, itineraries and SAR"
+    lesson: AL-009
+    prompt: "A friend agreed to be the responsible person for your flight itinerary. Your SAR time passes with no arrival report. What must your friend do under CAR 602.79?"
+    choices:
+      A: "Wait 24 more hours before calling anyone"
+      B: "Call your home phone number"
+      C: "Immediately notify an ATS unit, a CARS or a Rescue Co-ordination Centre by the quickest means, and give all available information"
+      D: "Contact the police only"
+    answer: C
+    explanation: "A person who has reason to believe an aircraft is overdue must immediately notify an ATS unit, a CARS or an RCC by the quickest means and provide the available information."
+    source: "CAR 602.79; CAR 602.70 'responsible person'"
+  - id: ALQ-0252
+    area: "Flight plans, itineraries and SAR"
+    lesson: AL-009
+    prompt: "When must an IFR flight plan be filed instead of an IFR flight itinerary?"
+    choices:
+      A: "Always; IFR itineraries do not exist"
+      B: "Only for flights above 18,000 ft"
+      C: "Only at night"
+      D: "Unless the flight is wholly or partly outside controlled airspace or facilities to communicate flight plan information are inadequate"
+    answer: D
+    explanation: "IFR flight requires a flight plan, but an IFR itinerary may be filed when the flight is partly or wholly outside controlled airspace or flight plan facilities are inadequate."
+    source: "CAR 602.73(1), (3)"
+  - id: ALQ-0253
+    area: "Flight plans, itineraries and SAR"
+    lesson: AL-009
+    prompt: "Before every flight, CAR 602.71 and 602.72 require the pilot-in-command to:"
+    choices:
+      A: "be familiar with the available information, including the weather information, appropriate to the intended flight"
+      B: "obtain a weather briefing from an FIC by phone"
+      C: "file a flight plan"
+      D: "obtain written permission from the aircraft owner"
+    answer: A
+    explanation: "The PIC must be familiar with all available information appropriate to the flight (602.71), including weather (602.72). How the pilot gets it is not prescribed."
+    source: "CAR 602.71; CAR 602.72"
+  - id: ALQ-0254
+    area: "Flight plans, itineraries and SAR"
+    lesson: AL-009
+    prompt: "A pilot cancels IFR in Canadian controlled airspace and continues VFR to the destination. What happens to SAR alerting?"
+    choices:
+      A: "It stops immediately"
+      B: "It stays active on the original flight plan, so the pilot must still close the plan or file an arrival report"
+      C: "It is transferred to a 24-hour itinerary"
+      D: "It continues only until the aircraft leaves controlled airspace"
+    answer: B
+    explanation: "In Canadian-controlled airspace, 'Cancelling IFR' ends IFR separation but does not close the flight plan; alerting stays active until the plan is closed or an arrival report is filed."
+    source: "TC AIM RAC 3.11.2"
+  - id: ALQ-0255
+    area: "Flight plans, itineraries and SAR"
+    lesson: AL-009
+    prompt: "Where does CAR 602.74 say the required content of a flight plan or flight itinerary is specified?"
+    choices:
+      A: "In the Canada Air Pilot"
+      B: "In the Designated Airspace Handbook"
+      C: "In the Canada Flight Supplement"
+      D: "In the journey log"
+    answer: C
+    explanation: "The Minister specifies flight plan, itinerary and arrival report content in the Canada Flight Supplement (CAR 602.74 and 602.78)."
+    source: "CAR 602.74; CAR 602.78"

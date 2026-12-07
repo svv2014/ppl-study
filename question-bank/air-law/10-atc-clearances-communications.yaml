@@ -1,0 +1,362 @@
+subject: air-law
+questions:
+  - id: ALQ-0206
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "When is a VFR pilot required by CAR 602.31 to read back the text of an ATC clearance?"
+    choices:
+      A: "Always"
+      B: "Only for take-off clearances"
+      C: "Never; VFR pilots only acknowledge"
+      D: "When requested by the ATC unit"
+    answer: D
+    explanation: "IFR pilots read back clearances (with some exceptions), but a VFR pilot must read back the text of a clearance when ATC requests it. Instructions must always be complied with and acknowledged."
+    source: "CAR 602.31(1)(b)(ii); TC AIM RAC 5.2"
+  - id: ALQ-0207
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "Ground control tells you: 'Taxi via Alpha, hold short Runway 26.' How should you respond?"
+    choices:
+      A: "Read back the hold short instruction, including the runway"
+      B: "Reply with your call sign only"
+      C: "Click the microphone twice"
+      D: "Say 'roger' and taxi"
+    answer: A
+    explanation: "To reduce runway incursions, ATS requests a readback of all HOLD and HOLD SHORT instructions. Other taxi instructions are simply acknowledged."
+    source: "TC AIM RAC 4.2.5"
+  - id: ALQ-0208
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "A pilot accepts a clearance and then realizes they cannot comply with part of it. What should they do?"
+    choices:
+      A: "Comply as best they can without telling ATC"
+      B: "Tell ATC immediately, since acknowledging a clearance is taken as accepting it"
+      C: "Wait until landing and phone the tower"
+      D: "Squawk 7600"
+    answer: B
+    explanation: "ATC treats acknowledgement as acceptance, and a pilot shall comply with an accepted clearance. If unable, the pilot must tell ATC immediately so it can be changed or cancelled."
+    source: "TC AIM RAC 1.6; CAR 602.31(1)(b)"
+  - id: ALQ-0209
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "How can a pilot normally tell an ATC clearance from an ATC instruction?"
+    choices:
+      A: "A clearance always begins with the word 'instruct'"
+      B: "Instructions are given only on ground frequency"
+      C: "A clearance contains some form of the word 'clear'"
+      D: "There is no difference; both are optional"
+    answer: C
+    explanation: "A clearance is identified by some form of the word 'clear'. Instructions are worded so they can be recognized, but rarely use the word 'instruct'; both must be complied with."
+    source: "TC AIM RAC 1.6"
+  - id: ALQ-0210
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "A VFR pilot leaves controlled airspace while still under a clearance to maintain a specific altitude. What does the TC AIM say?"
+    choices:
+      A: "The clearance remains valid until landing"
+      B: "ATC remains responsible for terrain clearance"
+      C: "The pilot must hold the altitude for 10 minutes after leaving"
+      D: "A clearance or instruction is only valid while in controlled airspace, so the pilot must pay close attention to terrain and obstacle clearance"
+    answer: D
+    explanation: "Clearances and instructions only apply in controlled airspace; crossing into uncontrolled airspace the pilot alone is responsible for terrain and obstacle clearance."
+    source: "TC AIM RAC 1.6 (Note)"
+  - id: ALQ-0211
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "A VFR aircraft in a Class D control zone loses two-way radio communication. Under CAR 602.138, what must the pilot do?"
+    choices:
+      A: "Leave the control zone by the shortest route and continue to the destination"
+      B: "Land at the aerodrome for which the control zone is established, squawk 7600 if equipped, and inform ATC as soon as possible"
+      C: "Climb to 3,000 ft above the zone and hold until radio contact is restored"
+      D: "Squawk 7700 and land at the nearest uncontrolled aerodrome"
+    answer: B
+    explanation: "In a control zone, the pilot leaves the airspace by landing at the zone's aerodrome; in other Class B, C or D airspace, by the shortest route. Squawk 7600 if transponder-equipped and inform ATC as soon as possible."
+    source: "CAR 602.138"
+  - id: ALQ-0212
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "A VFR aircraft in Class C airspace that is not a control zone suffers a radio failure. How must it leave the airspace?"
+    choices:
+      A: "By the shortest route"
+      B: "By landing at the nearest controlled airport"
+      C: "By climbing to 12,500 ft"
+      D: "By following the filed route"
+    answer: A
+    explanation: "Outside a control zone, CAR 602.138 requires leaving the Class B, C or D airspace by the shortest route, squawking 7600 if able and reporting to ATC as soon as possible."
+    source: "CAR 602.138(a)(ii)"
+  - id: ALQ-0213
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-015
+    prompt: "Which transponder code indicates a two-way radio communication failure?"
+    choices:
+      A: "7500"
+      B: "7700"
+      C: "7600"
+      D: "1200"
+    answer: C
+    explanation: "7600 is communication failure, 7700 is emergency, and 7500 is unlawful interference. 1200 is the VFR code at or below 12,500 ft ASL."
+    source: "TC AIM COM 8.6, 8.7, 8.8; CAR 602.138(b)"
+  - id: ALQ-0214
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-015
+    prompt: "A VFR pilot with no assigned code is cruising at 14,500 ft ASL. Which code should be set?"
+    choices:
+      A: "1400"
+      B: "1200"
+      C: "2000"
+      D: "1000"
+    answer: A
+    explanation: "VFR aircraft squawk 1200 at or below 12,500 ft ASL and 1400 above 12,500 ft ASL, unless ATS assigns a code. 2000 and 1000 are IFR codes."
+    source: "TC AIM COM 8.4"
+  - id: ALQ-0215
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-015
+    prompt: "A pilot is changing the transponder from 1700 to 7100. How does the TC AIM recommend doing it?"
+    choices:
+      A: "Select STANDBY, then dial 7100"
+      B: "Dial the first digit to 7 first"
+      C: "Go via 7700 to alert ATC of the change"
+      D: "Change to 1100 first, then to 7100, avoiding 7500, 7600 and 7700"
+    answer: D
+    explanation: "Pilots should avoid passing through 7500, 7600 or 7700 when changing codes, and should not select STANDBY because the target would be lost from the display."
+    source: "TC AIM COM 8.1"
+  - id: ALQ-0216
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "A NORDO aircraft on the ground sees a series of green flashes from the tower. What does it mean?"
+    choices:
+      A: "Cleared for take-off"
+      B: "Cleared to taxi"
+      C: "Return to starting point"
+      D: "Taxi clear of the landing area"
+    answer: B
+    explanation: "On the ground, a series of green flashes means cleared to taxi; a steady green means cleared for take-off."
+    source: "TC AIM RAC 4.2.11, Table 4.2"
+  - id: ALQ-0217
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "An aircraft holding at the runway threshold receives a steady red light from the tower. What should the pilot do?"
+    choices:
+      A: "Return to the starting point"
+      B: "Taxi clear of the runway"
+      C: "Stop"
+      D: "Take off with caution"
+    answer: C
+    explanation: "For aircraft on the ground, a steady red light means stop. A series of red flashes means taxi clear of the landing area in use."
+    source: "TC AIM RAC 4.2.11, Table 4.2"
+  - id: ALQ-0218
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "A taxiing aircraft without radio sees a flashing white light from the tower. What does it mean?"
+    choices:
+      A: "Cleared to cross the runway"
+      B: "Give way to other aircraft"
+      C: "Aerodrome unsafe"
+      D: "Return to starting point on the aerodrome"
+    answer: D
+    explanation: "A flashing white light means return to the starting point on the aerodrome, for both aircraft and vehicles."
+    source: "TC AIM RAC 4.2.11, Table 4.2"
+  - id: ALQ-0219
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "An aircraft in the circuit with a failed radio receives a steady red light from the tower. What does it mean?"
+    choices:
+      A: "Aerodrome unsafe, do not land"
+      B: "Give way to other aircraft and continue circling"
+      C: "Land immediately"
+      D: "Return for landing"
+    answer: B
+    explanation: "In flight, steady red means give way and continue circling; a series of red flashes means aerodrome unsafe, do not land."
+    source: "TC AIM RAC 4.4.7, Table 4.3"
+  - id: ALQ-0220
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "An aircraft in flight receives a series of green flashes from the tower. What should the pilot expect next?"
+    choices:
+      A: "Nothing more; the flashes mean cleared to land"
+      B: "A series of red flashes before landing"
+      C: "A steady green light at the proper time, after returning for landing"
+      D: "A flashing white light"
+    answer: C
+    explanation: "Green flashes in flight mean return for landing; this is followed at the proper time by a steady green light, which is the landing clearance."
+    source: "TC AIM RAC 4.4.7, Table 4.3"
+  - id: ALQ-0221
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "At night, how can a pilot in flight acknowledge a light signal from the tower?"
+    choices:
+      A: "By a single flash of the landing light"
+      B: "By rocking the wings"
+      C: "By turning the navigation lights off and on three times"
+      D: "By squawking IDENT"
+    answer: A
+    explanation: "In flight, signals are acknowledged by distinctly rocking the aircraft by day and by a single flash of the landing light at night. On the ground by day, the pilot moves the rudder or ailerons."
+    source: "TC AIM RAC 4.4.7, 4.2.10"
+  - id: ALQ-0222
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "The tower tells a VFR pilot to 'orbit the Four Stacks, anticipate a five-minute delay'. What is expected?"
+    choices:
+      A: "Hold over the checkpoint flying a standard IFR racetrack"
+      B: "Fly right-hand orbits at 3,000 ft over the checkpoint"
+      C: "Orbit within visual contact of the checkpoint, ready to proceed immediately on further clearance; left turns are recommended"
+      D: "Land at the nearest aerodrome and wait"
+    answer: C
+    explanation: "VFR holding means orbiting visually over the named point, prepared to proceed when cleared. Left turns are recommended because terrain and collision avoidance stay with the pilot."
+    source: "TC AIM RAC 4.4.2"
+  - id: ALQ-0223
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-006
+    prompt: "A VFR pilot is 'cleared to the circuit' at a controlled airport. What is normally expected?"
+    choices:
+      A: "Join the circuit on the downwind leg at circuit height; a right turn to join crosswind is allowed if it can be done safely"
+      B: "A straight-in approach to the active runway"
+      C: "Join on a right base leg"
+      D: "Overfly the airport at 2,000 ft and await landing clearance"
+    answer: A
+    explanation: "A 'cleared to the circuit' pilot is expected to join downwind at circuit height, proceeding crosswind first if needed; the phrase authorizes a right turn to join crosswind when safe."
+    source: "TC AIM RAC 4.4.1"
+  - id: ALQ-0224
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "On short final at a controlled airport, the pilot has not received a landing clearance. What should the pilot do (barring an emergency)?"
+    choices:
+      A: "Land, since the tower can see the aircraft"
+      B: "Squawk 7600 and land"
+      C: "Land and call the tower after vacating"
+      D: "Pull up and make another circuit"
+    answer: D
+    explanation: "If landing clearance is not received, the pilot should, except in an emergency, pull up and make another circuit."
+    source: "TC AIM RAC 4.4.3, 4.4.5"
+  - id: ALQ-0225
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "After landing at a controlled airport, when is the aircraft considered clear of the runway?"
+    choices:
+      A: "When its main wheels leave the runway surface"
+      B: "When all parts of the aircraft are past the taxi holding position line, or 200 ft from the runway edge where there is no line"
+      C: "When it reaches the apron"
+      D: "When the pilot reports 'clear'"
+    answer: B
+    explanation: "The aircraft is not clear until every part of it is past the holding position line or, where none exists, at least 200 ft from the runway edge."
+    source: "TC AIM RAC 4.4.4"
+  - id: ALQ-0226
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "After landing, the only nearby exit leads onto another runway. What must the pilot do?"
+    choices:
+      A: "Exit onto it, since it is the nearest exit"
+      B: "Exit onto it only if it appears unused"
+      C: "Not exit onto another runway unless instructed or authorized by ATC"
+      D: "Call ground control before touching down"
+    answer: C
+    explanation: "No aircraft may exit a runway onto another runway unless instructed or authorized by ATC; if so instructed, the pilot stays on tower frequency and obtains further taxi authorization."
+    source: "TC AIM RAC 4.4.4"
+  - id: ALQ-0227
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "A pilot accepts a take-off clearance that includes the word 'immediate'. What is expected?"
+    choices:
+      A: "Take off within five minutes"
+      B: "Line up and wait for a second clearance"
+      C: "Complete the full run-up on the runway"
+      D: "Taxi onto the runway and take off in one continuous movement"
+    answer: D
+    explanation: "On accepting an 'immediate' take-off, the pilot taxis onto the runway and takes off in one continuous movement. If that would affect safety, the pilot should refuse the clearance."
+    source: "TC AIM RAC 4.2.8"
+  - id: ALQ-0228
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "The tower offers a land and hold short (LAHSO) clearance. Which statement is correct?"
+    choices:
+      A: "The pilot must accept it, as it is an ATC instruction"
+      B: "LAHSO is allowed on wet runways if braking action is good"
+      C: "The aircraft must stop at the edge of the intersecting runway"
+      D: "The pilot-in-command has complete authority to accept or decline it, and must decline if it would compromise safety"
+    answer: D
+    explanation: "The PIC may accept LAHSO only if the aircraft can safely stop within the available landing distance. Having accepted, the pilot must stop 200 ft short of the intersecting runway's nearest edge."
+    source: "TC AIM RAC 4.4.9"
+  - id: ALQ-0229
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "Which condition would prevent ATC from authorizing LAHSO?"
+    choices:
+      A: "A 1,500-ft ceiling and 5 SM visibility"
+      B: "Precipitation is occurring or the runway is wet"
+      C: "A 10-kt crosswind"
+      D: "A light aircraft in stop group 1"
+    answer: B
+    explanation: "LAHSO needs a dry runway, at least a 1,000-ft ceiling and 3 SM visibility, crosswind no more than 25 kt and tailwind under 5 kt, and no precipitation, thunderstorms or wind shear."
+    source: "TC AIM RAC 4.4.9"
+  - id: ALQ-0230
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "According to the TC AIM glossary, what is a runway incursion?"
+    choices:
+      A: "Any landing on a closed runway"
+      B: "Any aircraft that lands long and overruns"
+      C: "Any occurrence at an aerodrome involving the incorrect presence of an aircraft, vehicle or person on the protected area of a surface designated for take-off and landing"
+      D: "Taxiing on a taxiway without a clearance"
+    answer: C
+    explanation: "A runway incursion is the incorrect presence of an aircraft, vehicle or person on the protected area of a surface designated for landing and take-off."
+    source: "TC AIM GEN 5.1 'runway incursion'"
+  - id: ALQ-0231
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "At a controlled airport, a taxiway reaches a runway but no holding position marking or sign is visible. Without a clearance to cross or take off, where should the pilot stop?"
+    choices:
+      A: "At least 200 ft from the edge of the runway"
+      B: "At least 50 ft from the runway centreline"
+      C: "At the runway edge"
+      D: "At least 500 ft from the runway edge"
+    answer: A
+    explanation: "Where holding position markings or signs are not visible or not established, aircraft should remain at least 200 ft from the edge of the runway unless cleared."
+    source: "TC AIM RAC 4.2.6, 4.2.10"
+  - id: ALQ-0232
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "A pilot advises ATC 'minimum fuel'. What does this mean?"
+    choices:
+      A: "The pilot is declaring an emergency and gets priority"
+      B: "The aircraft is below the CAR 602.88 reserve"
+      C: "The pilot requests a direct routing"
+      D: "The flight is committed to land at a specific aerodrome and no further delay can be accepted; it is not an emergency"
+    answer: D
+    explanation: "Minimum fuel is an advisory that an emergency is possible if there is undue delay; it does not give traffic priority. A fuel emergency is declared with 'MAYDAY MAYDAY MAYDAY FUEL'."
+    source: "TC AIM RAC 1.7.3"
+  - id: ALQ-0233
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-016
+    prompt: "A light aircraft will take off from an intersection behind a heavy aircraft that departed from the threshold of the same runway. What separation interval will ATC apply (without a pilot waiver, which is not permitted here)?"
+    choices:
+      A: "2 minutes"
+      B: "1 minute"
+      C: "3 minutes"
+      D: "No interval; wake turbulence advisories only"
+    answer: C
+    explanation: "ATC applies 3 minutes when the following aircraft starts its roll from an intersection or further along the runway than a heavy. Two minutes applies when both start from the threshold, and a waiver is not accepted in this intersection case."
+    source: "TC AIM RAC 4.1.1"
+  - id: ALQ-0234
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-014
+    prompt: "A pilot has a passenger with chest pain but the aircraft itself is fine and no immediate assistance is needed. Which radio call fits?"
+    choices:
+      A: "PAN PAN, said three times"
+      B: "MAYDAY, said three times"
+      C: "SECURITE, said three times"
+      D: "No special prefix; just request priority"
+    answer: A
+    explanation: "PAN PAN is the urgency signal for concern about the safety of an aircraft or a person on board when immediate assistance is not required. MAYDAY is for grave and imminent danger requiring immediate assistance."
+    source: "NAV CANADA VFR Phraseology guide, Emergency Communications"
+  - id: ALQ-0235
+    area: "ATC clearances, signals and procedures"
+    lesson: AL-008
+    prompt: "A pilot in a control zone is told by ATC 'unable to issue clearance' for landing. What does this phrase mean?"
+    choices:
+      A: "The pilot may land at their own discretion with no consequences"
+      B: "The controller is not authorized to issue a clearance; a pilot who continues without one may face regulatory action"
+      C: "The tower is closed"
+      D: "The pilot must squawk 7600"
+    answer: B
+    explanation: "'Unable to issue clearance' is used when controllers are not authorized to clear the operation; a pilot who continues may be subject to regulatory action and ATC files an occurrence report. 'At your discretion' is used for areas the tower cannot see."
+    source: "TC AIM RAC 1.6.1"

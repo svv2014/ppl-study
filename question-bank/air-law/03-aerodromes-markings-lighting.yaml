@@ -1,0 +1,277 @@
+subject: air-law
+questions:
+  - id: ALQ-0026
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "Under the Aeronautics Act definition quoted in the TC AIM, which of the following can be an aerodrome?"
+    choices:
+      A: "Only a site listed in the Canada Flight Supplement"
+      B: "Only a site with a prepared runway and a wind direction indicator"
+      C: "Any area of land, water (including its frozen surface) or other supporting surface used or set apart for the arrival, departure, movement or servicing of aircraft"
+      D: "Only a site certified by Transport Canada"
+    answer: C
+    explanation: "The definition is very broad, so a farm field or frozen lake used for landing is an aerodrome. Registration (CFS listing) and certification are extra steps that only some aerodromes take."
+    source: "TC AIM AGA 2.1"
+  - id: ALQ-0027
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "Which aerodrome is required to hold an airport certificate?"
+    choices:
+      A: "A land aerodrome used by an air operator for a scheduled passenger service"
+      B: "Any aerodrome with a paved runway longer than 1 200 m"
+      C: "Any aerodrome listed in the CFS"
+      D: "Any aerodrome with a control tower, including military aerodromes"
+    answer: A
+    explanation: "Certification applies to aerodromes in the built-up area of a city or town, land aerodromes used for scheduled passenger service, and others the Minister designates in the public interest. Military aerodromes are exempt."
+    source: "TC AIM AGA 2.3.2"
+  - id: ALQ-0028
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "An aerodrome entry in the CFS is marked PPR. What does that mean for a private pilot planning to land there?"
+    choices:
+      A: "The aerodrome is for public use but has no fuel"
+      B: "The operator must merely be notified some time before arrival"
+      C: "The aerodrome is closed to all civil aircraft"
+      D: "The aerodrome operator's permission is required before using it"
+    answer: D
+    explanation: "PPR is Prior Permission Required, a private-use aerodrome where you need the operator's permission first. PN (Prior Notice) only requires notifying the operator."
+    source: "TC AIM AGA 2.2"
+  - id: ALQ-0029
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "A taxiway sign shows a black inscription on a yellow background with an arrow. Of the choices below, which type of sign is it?"
+    choices:
+      A: "A mandatory instruction sign"
+      B: "A direction sign identifying an intersecting taxiway"
+      C: "A location sign identifying the taxiway you are on"
+      D: "A runway designation sign"
+    answer: B
+    explanation: "Direction signs are black on yellow and always carry arrows. Location signs are the reverse (yellow on black, never arrows), and mandatory instruction signs are white on red."
+    source: "TC AIM AGA 5.8.2"
+  - id: ALQ-0030
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "You are taxiing and see a sign with a yellow letter 'C' on a black background, with no arrow. What does it tell you?"
+    choices:
+      A: "You are on (or entering) taxiway C"
+      B: "Taxiway C is ahead and to the left"
+      C: "Hold short of taxiway C"
+      D: "Taxiway C is closed"
+    answer: A
+    explanation: "A location sign has a yellow inscription on a black background, never contains arrows, and identifies the taxiway the aircraft is on or entering."
+    source: "TC AIM AGA 5.8.2"
+  - id: ALQ-0031
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "At an uncontrolled aerodrome, you reach a sign with white characters '16-34' on a red background. What must you do?"
+    choices:
+      A: "Nothing; mandatory signs apply only when the tower is open"
+      B: "Continue onto the runway if the windsock is calm"
+      C: "Stop and back-taxi to the apron"
+      D: "Hold there until you have made sure there is no air traffic conflict"
+    answer: D
+    explanation: "White-on-red signs are mandatory instruction signs. At a controlled aerodrome you need a clearance to pass them; at an uncontrolled aerodrome you hold until you have ascertained there is no conflict."
+    source: "TC AIM AGA 5.8.3"
+  - id: ALQ-0032
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "What does the standard runway holding position marking painted across a taxiway look like?"
+    choices:
+      A: "A single solid white line"
+      B: "Two solid lines and two dashed lines"
+      C: "A row of yellow chevrons"
+      D: "A white 'X'"
+    answer: B
+    explanation: "The standard holding position marking consists of two solid and two dashed lines; where several markings exist on one taxiway, the one nearest the runway is always the standard presentation."
+    source: "TC AIM AGA 5.4.3"
+  - id: ALQ-0033
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "A runway has white 'X' markings painted on it at intervals. What does this indicate?"
+    choices:
+      A: "The runway is closed"
+      B: "The runway is for helicopters only"
+      C: "The area is a stopway usable for take-off roll"
+      D: "The runway has a displaced threshold"
+    answer: A
+    explanation: "Closed runways are marked with white Xs spaced no more than 300 m apart; closed taxiways use yellow Xs at each end of the closed portion."
+    source: "TC AIM AGA 5.6"
+  - id: ALQ-0034
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "A paved area before the runway threshold is marked with yellow chevrons. How may it be used?"
+    choices:
+      A: "For taxiing and the initial take-off roll only"
+      B: "For landing rollout only"
+      C: "It is not available for taxiing, the initial take-off roll or the landing rollout"
+      D: "For all operations, as it is part of the declared landing distance"
+    answer: C
+    explanation: "Yellow chevrons mark a stopway (or blast pad); the area is not available for taxiing, the start of a take-off run or a landing rollout."
+    source: "TC AIM AGA 5.4.2"
+  - id: ALQ-0035
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "Taxiway edge lights in Canada are what colour?"
+    choices:
+      A: "Green"
+      B: "Yellow"
+      C: "White"
+      D: "Blue"
+    answer: D
+    explanation: "Taxiway edge lights are blue. Taxiway centreline lights are green, and runway edge lights are white."
+    source: "TC AIM AGA 7.10.1, 7.10.2"
+  - id: ALQ-0036
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "While landing at night, you notice the runway edge lights change from white to yellow. What does this indicate?"
+    choices:
+      A: "You are within the last 600 m (or last third, if shorter) of the runway"
+      B: "You have passed the touchdown zone"
+      C: "You are crossing an intersecting runway"
+      D: "The runway is contaminated beyond that point"
+    answer: A
+    explanation: "On some runways, a 600 m section or the last third of the runway at the far end, whichever is shorter, shows yellow edge lights as a caution zone."
+    source: "TC AIM AGA 7.8.1"
+  - id: ALQ-0037
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "On final approach at night, what colour are the runway threshold lights you see ahead of you?"
+    choices:
+      A: "Red"
+      B: "Green"
+      C: "White"
+      D: "Blue"
+    answer: B
+    explanation: "Threshold and end lights share fixtures: green shows toward the approach and red shows in the direction of take-off, marking the end of the runway."
+    source: "TC AIM AGA 7.8.2"
+  - id: ALQ-0038
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "On approach with a four-light PAPI, you see three red lights and one white. You are:"
+    choices:
+      A: "on the approach slope"
+      B: "slightly above the approach slope"
+      C: "well above the approach slope"
+      D: "slightly below the approach slope"
+    answer: D
+    explanation: "Two red and two white is on slope. Three red (nearest the runway) and one white is slightly low; four red is well below; one red and three white is slightly high."
+    source: "TC AIM AGA 7.6.3"
+  - id: ALQ-0039
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "At a controlled airport in low visibility, ATC clears you onto the runway but the red stop bar in front of you stays lit. What should you do?"
+    choices:
+      A: "Cross it carefully, since the verbal clearance takes priority"
+      B: "Cross it only if the runway guard lights are off"
+      C: "Do not proceed; tell ATC the stop bar is still on and wait for further clearance"
+      D: "Cross it after a 10-second pause"
+    answer: C
+    explanation: "An illuminated stop bar must never be crossed, even with a clearance. You proceed only when ATC gives the verbal clearance and switches the stop bar off."
+    source: "TC AIM AGA 7.10.3"
+  - id: ALQ-0040
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "How does an aerodrome beacon at an aerodrome used only by helicopters differ from one used by aeroplanes?"
+    choices:
+      A: "It flashes green and white"
+      B: "It flashes the Morse letter 'H' in groups of four quick flashes"
+      C: "It is steady white rather than flashing"
+      D: "It flashes red at 20 to 30 flashes per minute"
+    answer: B
+    explanation: "Beacons at aerodromes used by aeroplanes flash white (22 to 26 fpm rotating, 20 to 30 fpm flashing). Helicopter-only sites sequence the Morse letter H, four quick flashes, three to four groups per minute."
+    source: "TC AIM AGA 7.2"
+  - id: ALQ-0041
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "You key the microphone to activate ARCAL lighting as you start a night approach. How long will the lights normally stay on after each activation?"
+    choices:
+      A: "About 5 minutes"
+      B: "About 30 minutes"
+      C: "Until the aerodrome operator turns them off"
+      D: "About 15 minutes"
+    answer: D
+    explanation: "Each ARCAL activation starts a timer of about 15 minutes. That is why you should key the sequence again when starting the approach, even if the lights are already on."
+    source: "TC AIM AGA 7.14"
+  - id: ALQ-0042
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "Within what distance of the aerodrome should a pilot normally be able to activate ARCAL lighting?"
+    choices:
+      A: "5 NM"
+      B: "15 NM"
+      C: "25 NM"
+      D: "50 NM"
+    answer: B
+    explanation: "Control of ARCAL lights should be possible within 15 NM of the aerodrome, on a frequency between 118 and 136 MHz published in the CFS."
+    source: "TC AIM AGA 7.14"
+  - id: ALQ-0043
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "CAR 301.07, as summarized in the TC AIM, sets the minimum night lighting for any aerodrome used at night. What is it?"
+    choices:
+      A: "Fixed white lights marking the runway and fixed red lights marking unserviceable areas"
+      B: "Blue taxiway lights and a rotating beacon"
+      C: "A PAPI and green threshold lights"
+      D: "Flashing white strobes at each runway end only"
+    answer: A
+    explanation: "The minimum is fixed white lights marking the runway and fixed red lights marking unserviceable areas. A beacon, PAPI or strobes are not required; blue taxiway lights are required only where a taxiway is used at night."
+    source: "TC AIM AGA 7.3; CAR 301.07(1), (5), (7)"
+  - id: ALQ-0044
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "A standard wind direction indicator at a certified airport is hanging about 5 degrees below horizontal. Roughly what is the wind speed?"
+    choices:
+      A: "6 knots"
+      B: "15 knots or more"
+      C: "10 knots"
+      D: "3 knots"
+    answer: C
+    explanation: "A dry standard windsock is horizontal at 15 kt or more, about 5 degrees below horizontal at 10 kt and about 30 degrees below at 6 kt."
+    source: "TC AIM AGA 5.9, Table 5.3"
+  - id: ALQ-0045
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "Which statement about night take-offs and landings by an aeroplane is correct?"
+    choices:
+      A: "They are allowed at any registered aerodrome with a windsock"
+      B: "They are allowed at an unlit aerodrome if the pilot holds a night rating"
+      C: "They require the aircraft landing light only; aerodrome lighting is optional"
+      D: "They may be made only at an aerodrome lighted to Part III standards, except for police operations or saving human life"
+    answer: D
+    explanation: "CAR 602.40 prohibits heavier-than-air night take-offs and landings at an aerodrome not lit to Part III requirements, with exceptions only for police operations and saving human life."
+    source: "CAR 602.40"
+  - id: ALQ-0046
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "Runway guard lights at a taxiway/runway intersection look like:"
+    choices:
+      A: "steady blue lights on each side of the taxiway"
+      B: "alternately flashing yellow lights at the holding position"
+      C: "a row of steady red lights across the taxiway"
+      D: "alternating green and yellow lights along the centreline"
+    answer: B
+    explanation: "Runway guard lights are yellow unidirectional lights that illuminate alternately to make the holding position conspicuous. A steady red row across the taxiway is a stop bar."
+    source: "TC AIM AGA 7.11, 7.10.3"
+  - id: ALQ-0047
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "You have just exited the runway onto a taxiway whose centreline lights alternate green and yellow. What does that tell you?"
+    choices:
+      A: "You have not yet passed the edge of the ILS critical/sensitive area or the runway-holding position, whichever is farther from the runway"
+      B: "You have reached the apron"
+      C: "The taxiway is closed beyond this point"
+      D: "You are on a high-speed exit cleared for 60 kt"
+    answer: A
+    explanation: "Exit taxiway centreline lights alternate green and yellow from near the runway centreline to the edge of the ILS critical area or the holding position, whichever is farther; after that they are all green."
+    source: "TC AIM AGA 7.10.2"
+  - id: ALQ-0048
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "At a registered aerodrome, the runway edges are marked at night with retroreflective markers instead of lights. What precaution does the TC AIM recommend?"
+    choices:
+      A: "Plan to arrive only after civil twilight ends"
+      B: "Request the operator to switch the markers on by radio"
+      C: "Use only the aircraft taxi light so the markers are not dazzled"
+      D: "Check that your landing lights work and plan for an alternate aerodrome with lighting"
+    answer: D
+    explanation: "Retroreflective markers only reflect the aircraft's landing lights, so a landing-light failure leaves the runway unmarked. The AIM advises checking the landing lights and planning a lit alternate."
+    source: "TC AIM AGA 7.15"
+  - id: ALQ-0049
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "A heliport is marked with a red letter 'H' inside a white cross. What kind of heliport is it?"
+    choices:
+      A: "A military heliport"
+      B: "A heliport closed to traffic"
+      C: "A hospital heliport"
+      D: "A rooftop heliport with a weight limit"
+    answer: C
+    explanation: "Hospital heliports use a red H centred within a white cross; other heliports use a white H."
+    source: "TC AIM AGA 5.5.3"
+  - id: ALQ-0050
+    area: "Aerodromes, markings, signs and lighting"
+    prompt: "At night, a pilot approaching a fibre-optic airside sign sees red characters. What kind of sign is it?"
+    choices:
+      A: "A location sign"
+      B: "A mandatory instruction sign"
+      C: "A direction sign"
+      D: "A destination sign"
+    answer: B
+    explanation: "On fibre-optic signs at night, mandatory instruction signs show red characters, location signs show yellow, and other information signs show white."
+    source: "TC AIM AGA 5.8.4"

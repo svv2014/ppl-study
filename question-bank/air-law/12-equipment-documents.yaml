@@ -1,0 +1,291 @@
+subject: air-law
+questions:
+  - id: ALQ-0256
+    area: "Aircraft equipment and documents"
+    lesson: AL-013
+    prompt: "Which document must be on board a Canadian private aeroplane on every flight under CAR 605.03?"
+    choices:
+      A: "The weight and balance report"
+      B: "The flight authority (for example, the certificate of airworthiness)"
+      C: "The engine logbook"
+      D: "The last maintenance release"
+    answer: B
+    explanation: "CAR 605.03 requires a flight authority to be in effect and carried on board, with narrow exceptions for specific-purpose flight permits and balloons."
+    source: "CAR 605.03(1)"
+  - id: ALQ-0257
+    area: "Aircraft equipment and documents"
+    lesson: AL-013
+    prompt: "A pilot plans a local flight that will take off and land at the same aerodrome with no stops elsewhere. Which document may be left on the ground?"
+    choices:
+      A: "The certificate of registration"
+      B: "The certificate of airworthiness"
+      C: "The proof of liability insurance"
+      D: "The journey log"
+    answer: D
+    explanation: "The journey log need not be carried if the aircraft will not land and shut down anywhere other than the departure point. The C of R, flight authority and proof of insurance must still be on board."
+    source: "CAR 605.95(2)(a); CAR 202.26; CAR 605.03; CAR 606.02(9)"
+  - id: ALQ-0258
+    area: "Aircraft equipment and documents"
+    lesson: AL-013
+    prompt: "How long must the owner of an aircraft keep each entry in the journey log?"
+    choices:
+      A: "At least five years"
+      B: "At least 30 days"
+      C: "At least one year"
+      D: "For the life of the aircraft"
+    answer: C
+    explanation: "CAR 605.94(3) requires journey log entries to be retained for not less than one year."
+    source: "CAR 605.94(3)"
+  - id: ALQ-0259
+    area: "Aircraft equipment and documents"
+    lesson: AL-013
+    prompt: "A private owner (not an air operator or flight school) has an aeroplane with a maximum permissible take-off weight of 1,100 kg (about 2,425 lb). What minimum public liability insurance is required?"
+    choices:
+      A: "$100,000"
+      B: "$1,000,000"
+      C: "$500,000"
+      D: "$300,000 per passenger only"
+    answer: C
+    explanation: "For private owners, the minimum is $100,000 up to 1,043 kg (2,300 lb) and $500,000 above 1,043 kg up to 2,268 kg (5,000 lb). 1,100 kg falls in the second band."
+    source: "CAR 606.02(8)(a), (b)"
+  - id: ALQ-0260
+    area: "Aircraft equipment and documents"
+    lesson: AL-013
+    prompt: "What must be carried on board to show that liability insurance is in place (for an aircraft other than a balloon)?"
+    choices:
+      A: "Nothing; insurance is checked at renewal only"
+      B: "Proof that the required liability insurance is subscribed for"
+      C: "A copy of the full policy wording"
+      D: "The insurer's phone number in the journey log"
+    answer: B
+    explanation: "CAR 606.02(9) requires proof of the required liability insurance to be carried on board; a balloon may instead keep it immediately available before and after the flight."
+    source: "CAR 606.02(9), (10)"
+  - id: ALQ-0261
+    area: "Aircraft equipment and documents"
+    lesson: AL-013
+    prompt: "For an aircraft required to have an aircraft flight manual, where must the AFM (or POH used as such) be during take-off?"
+    choices:
+      A: "Anywhere in the aircraft, including the baggage compartment"
+      B: "At the operator's base"
+      C: "Available to the flight crew members at their duty stations"
+      D: "Filed with Transport Canada"
+    answer: C
+    explanation: "CAR 605.04 requires the AFM (or operating manual) to be available to the flight crew at their stations, with all applicable amendments and supplements."
+    source: "CAR 605.04"
+  - id: ALQ-0262
+    area: "Aircraft equipment and documents"
+    prompt: "Which instrument is required for a day VFR take-off in a power-driven aeroplane that will operate in controlled airspace?"
+    choices:
+      A: "An attitude indicator"
+      B: "A heading indicator"
+      C: "A turn coordinator"
+      D: "A sensitive altimeter adjustable for barometric pressure"
+    answer: D
+    explanation: "Day VFR requires an altimeter (sensitive and adjustable in controlled airspace), airspeed indicator, magnetic compass, tachometer and engine instruments. Gyro instruments are not required for day VFR."
+    source: "CAR 605.14(a)-(h)"
+  - id: ALQ-0263
+    area: "Aircraft equipment and documents"
+    prompt: "Which of the following is required for night VFR in a power-driven aircraft but NOT for day VFR?"
+    choices:
+      A: "A turn and slip indicator or turn coordinator"
+      B: "An airspeed indicator"
+      C: "A magnetic compass"
+      D: "A tachometer"
+    answer: A
+    explanation: "Night VFR adds a turn and slip indicator or turn coordinator, instrument lighting, adequate electrical power, spare fuses, position and anti-collision lights and, with passengers, a landing light."
+    source: "CAR 605.16(1)"
+  - id: ALQ-0264
+    area: "Aircraft equipment and documents"
+    prompt: "An aeroplane equipped for night VFR has 10 installed 5-amp fuses accessible in flight. How many spare 5-amp fuses must be carried?"
+    choices:
+      A: "2"
+      B: "10"
+      C: "None, if circuit breakers are used elsewhere"
+      D: "5"
+    answer: D
+    explanation: "Spare fuses must equal at least 50% of the installed fuses of each rating accessible in flight: 50% of 10 = 5."
+    source: "CAR 605.16(1)(e)"
+  - id: ALQ-0265
+    area: "Aircraft equipment and documents"
+    prompt: "Under CAR 605.16, when is a landing light required for night VFR?"
+    choices:
+      A: "Always"
+      B: "When carrying passengers"
+      C: "Only at uncontrolled aerodromes"
+      D: "Only for take-offs at unlit aerodromes"
+    answer: B
+    explanation: "CAR 605.16(1)(j) requires a landing light for night VFR when carrying passengers."
+    source: "CAR 605.16(1)(j)"
+  - id: ALQ-0266
+    area: "Aircraft equipment and documents"
+    prompt: "When must position and anti-collision lights be on?"
+    choices:
+      A: "In the air or on the ground at night (and on water between sunset and sunrise), though anti-collision lights may be turned off if the PIC judges it safer"
+      B: "Only in flight at night"
+      C: "Only in controlled airspace"
+      D: "Only when the engine is running at night"
+    answer: A
+    explanation: "CAR 605.17 requires position and anti-collision lights on in the air or on the ground at night, and on water between sunset and sunrise. The PIC may turn off the anti-collision lights when, because of operating conditions, doing so is in the interests of aviation safety."
+    source: "CAR 605.17"
+  - id: ALQ-0267
+    area: "Aircraft equipment and documents"
+    prompt: "An unpressurized aircraft cruises at 12,000 ft ASL for 45 minutes. What does CAR 605.32 require?"
+    choices:
+      A: "All passengers use oxygen for the whole time"
+      B: "No oxygen is required below 13,000 ft"
+      C: "Each crew member must wear an oxygen mask and use supplemental oxygen, because that part of the flight lasts more than 30 minutes"
+      D: "Oxygen only above 14,000 ft"
+    answer: C
+    explanation: "Above 10,000 ft and up to 13,000 ft cabin-pressure-altitude, each crew member must wear a mask and use oxygen for any part of the flight at those altitudes that is more than 30 minutes in duration. Above 13,000 ft everyone on board must use it."
+    source: "CAR 605.32(1), (2)"
+  - id: ALQ-0268
+    area: "Aircraft equipment and documents"
+    prompt: "An unpressurized aircraft climbs to 13,500 ft ASL. Who must use supplemental oxygen?"
+    choices:
+      A: "Every person on board, for the whole time above 13,000 ft"
+      B: "Only the pilot at the controls"
+      C: "Only the crew, after 30 minutes"
+      D: "No one, if the time is under 30 minutes"
+    answer: A
+    explanation: "Above 13,000 ft cabin-pressure-altitude, each person on board must wear an oxygen mask and use oxygen for the duration of the flight at those altitudes."
+    source: "CAR 605.32(2)"
+  - id: ALQ-0269
+    area: "Aircraft equipment and documents"
+    prompt: "For flights over 30 minutes between 10,000 and 13,000 ft in an unpressurized aircraft, CAR 605.31 requires oxygen supply for:"
+    choices:
+      A: "the pilot only"
+      B: "all passengers only"
+      C: "nobody, as it is optional"
+      D: "all crew members and 10% of passengers, and in any case at least one passenger"
+    answer: D
+    explanation: "The table to CAR 605.31(1) requires supply for all crew and 10% of passengers (minimum one) for flight beyond 30 minutes between 10,000 and 13,000 ft, and for all persons above 13,000 ft."
+    source: "CAR 605.31(1) and table"
+  - id: ALQ-0270
+    area: "Aircraft equipment and documents"
+    lesson: AL-014
+    prompt: "Under the current CAR 605.38, what must the ELT in a Canadian private aeroplane flying over land transmit on?"
+    choices:
+      A: "121.5 MHz only"
+      B: "406 MHz only"
+      C: "406 MHz and 121.5 MHz simultaneously"
+      D: "243 MHz and 121.5 MHz"
+    answer: C
+    explanation: "CAR 605.38(1) requires one or more ELTs that transmit simultaneously on 406 MHz and 121.5 MHz; a 121.5-only ELT no longer meets the rule."
+    source: "CAR 605.38(1), (2)"
+  - id: ALQ-0271
+    area: "Aircraft equipment and documents"
+    lesson: AL-014
+    prompt: "Which flight may be operated without an ELT on board?"
+    choices:
+      A: "A flight training unit aeroplane on a training flight within 25 NM of the departure aerodrome"
+      B: "A private aeroplane on any local flight"
+      C: "Any aircraft flying in Class E airspace"
+      D: "Any day VFR flight with a flight plan filed"
+    answer: A
+    explanation: "Exemptions include gliders, balloons, airships, ultra-lights and gyroplanes, FTU training within 25 NM of departure, flight tests, new aircraft delivery, parachute flights within 25 NM, and the 605.39 grace rules. A private local flight is not exempt."
+    source: "CAR 605.38(3)"
+  - id: ALQ-0272
+    area: "Aircraft equipment and documents"
+    lesson: AL-014
+    prompt: "A private aeroplane's only ELT is removed for repair. How long may it be flown without a serviceable ELT?"
+    choices:
+      A: "10 days"
+      B: "30 days after the date of removal, with a cockpit placard showing the removal date"
+      C: "Not at all"
+      D: "90 days, with an entry in the journey log"
+    answer: B
+    explanation: "For aircraft not operated under Subpart 704 or 705, a required single ELT must be replaced within 30 days, and a cockpit placard must state that it was removed and when."
+    source: "CAR 605.39(1)(c), (2)(b)"
+  - id: ALQ-0273
+    area: "Aircraft equipment and documents"
+    lesson: AL-014
+    prompt: "When may a pilot test an ELT that transmits on 121.5 MHz (alone or with 406 MHz)?"
+    choices:
+      A: "At any time, for up to 30 seconds"
+      B: "Only on the ground after engine shutdown"
+      C: "During the first 15 minutes of any hour, for up to 1 minute"
+      D: "For no more than five seconds, during the first five minutes of any hour UTC, following the manufacturer's instructions"
+    answer: D
+    explanation: "CAR 605.40(2) limits tests to five seconds within the first five minutes of the hour UTC, per the manufacturer's instructions."
+    source: "CAR 605.40(2)"
+  - id: ALQ-0274
+    area: "Aircraft equipment and documents"
+    lesson: AL-014
+    prompt: "A pilot finds that the ELT was activated accidentally during a flight. What must the pilot do?"
+    choices:
+      A: "As soon as feasible, inform the nearest ATS unit or CARS and deactivate the ELT"
+      B: "Leave it on until landing so SAR can test their receivers"
+      C: "Report it to the TSB within 30 days"
+      D: "Nothing, if it was on for less than one hour"
+    answer: A
+    explanation: "CAR 605.40(3) requires informing the nearest ATS unit or CARS and deactivating the ELT as soon as feasible."
+    source: "CAR 605.40(3)"
+  - id: ALQ-0275
+    area: "Aircraft equipment and documents"
+    lesson: AL-014
+    prompt: "An owner installs a 406 MHz ELT. What registration does the CARs require?"
+    choices:
+      A: "None"
+      B: "Registration with the local flight school"
+      C: "Registration with the Canadian Beacon Registry (or the authority of the country coded in the beacon)"
+      D: "Registration with NAV CANADA's FIC"
+    answer: C
+    explanation: "Each 406 MHz ELT must be registered with the Canadian Beacon Registry or with the authority of the country identified in its coded message."
+    source: "CAR 605.38(4)"
+  - id: ALQ-0276
+    area: "Aircraft equipment and documents"
+    lesson: AL-015
+    prompt: "An aeroplane's transponder fails in flight while operating in transponder airspace, and no MEL applies. What is allowed?"
+    choices:
+      A: "The flight must land immediately at the nearest field"
+      B: "The aircraft may continue to the next aerodrome of intended landing, and afterwards, under an ATC clearance, complete a planned schedule or go to a maintenance facility"
+      C: "The aircraft may continue for 30 days"
+      D: "The aircraft may continue only below 3,000 ft AGL"
+    answer: B
+    explanation: "CAR 605.35(2)(b) allows operation to the next aerodrome of intended landing and then, under an ATC clearance, completion of a planned schedule or a flight to a maintenance facility."
+    source: "CAR 605.35(2)(b); TC AIM COM 8.1"
+  - id: ALQ-0277
+    area: "Aircraft equipment and documents"
+    lesson: AL-015
+    prompt: "A pilot wants to take off from an airport in Class C airspace in an aeroplane with no transponder. What does CAR 605.35 allow?"
+    choices:
+      A: "Nothing; the flight is never possible"
+      B: "Departure if the pilot squawks 1200 on a handheld"
+      C: "Departure in daylight without asking anyone"
+      D: "The operation, if the ATC unit received a request before the aircraft entered the airspace, authorized it, and safety is not likely to be affected"
+    answer: D
+    explanation: "CAR 605.35(3) allows operation without a serviceable transponder in transponder airspace with prior request and authorization from the ATC unit providing service there. This includes aircraft taking off from inside that airspace."
+    source: "CAR 605.35(3); TC AIM COM 8.1"
+  - id: ALQ-0278
+    area: "Aircraft equipment and documents"
+    prompt: "A private pilot flies a single-engine landplane over a large lake beyond the distance from which it could reach shore with an engine failure. What must be carried?"
+    choices:
+      A: "A life raft for each person"
+      B: "Nothing, if the flight is by day"
+      C: "A life preserver, individual flotation device or personal flotation device for each person on board"
+      D: "An ELT of Type S only"
+    answer: C
+    explanation: "Beyond gliding distance from shore, a flotation device is required for each person. Life rafts are required for single-engine aeroplanes only beyond 100 NM or 30 minutes from a suitable landing site, whichever is less."
+    source: "CAR 602.62(1); CAR 602.63(1)"
+  - id: ALQ-0279
+    area: "Aircraft equipment and documents"
+    prompt: "A private aeroplane is flying over land with a radio able to reach a ground station for the whole flight. When is it exempt from carrying survival equipment?"
+    choices:
+      A: "When it stays within 25 NM of the departure aerodrome"
+      B: "When it stays within 50 NM of any aerodrome"
+      C: "Whenever a flight plan is filed"
+      D: "Never; survival equipment is always required over land"
+    answer: A
+    explanation: "CAR 602.61(2)(b) exempts an aircraft operated within 25 NM of the departure aerodrome that has radio contact with a surface station for the whole flight. Survival equipment can also be omitted where survival is not jeopardized for the area and season."
+    source: "CAR 602.61(2)(b), (e)"
+  - id: ALQ-0280
+    area: "Aircraft equipment and documents"
+    prompt: "Which item must be carried on board a power-driven aeroplane for every take-off under CAR 602.60?"
+    choices:
+      A: "A portable GPS"
+      B: "A hand-held fire extinguisher in the cockpit, readily available to each flight crew member"
+      C: "A second radio"
+      D: "Current aeronautical charts, even on a day VFR local flight"
+    answer: B
+    explanation: "CAR 602.60 requires a checklist, a cockpit fire extinguisher, a timepiece, a first aid kit and, at night, a flashlight. Current charts are mandatory only for VFR OTT, night VFR or IFR flight."
+    source: "CAR 602.60(1)"

@@ -1,0 +1,242 @@
+subject: air-law
+questions:
+  - id: ALQ-0116
+    area: "VFR weather minima"
+    lesson: AL-003
+    prompt: "What are the minimum flight visibility and distance from cloud for VFR flight in controlled airspace outside a control zone?"
+    choices:
+      A: "1 mile, clear of cloud"
+      B: "3 miles; 500 ft vertically and 1 mile horizontally from cloud"
+      C: "3 miles; 1,000 ft vertically and 2,000 ft horizontally from cloud"
+      D: "5 miles; 1,000 ft vertically and 1 mile horizontally from cloud"
+    answer: B
+    explanation: "In controlled airspace VFR requires 3 miles flight visibility, 500 ft vertically and 1 mile horizontally from cloud. The 2,000 ft horizontal figure belongs to uncontrolled airspace at or above 1,000 ft AGL."
+    source: "CAR 602.114(b), (c)"
+  - id: ALQ-0117
+    area: "VFR weather minima"
+    lesson: AL-003
+    prompt: "A pilot wants to depart VFR from an airport in a control zone. The METAR reports visibility 2 SM in haze, while the pilot estimates the visibility from the cockpit is 4 miles. May the pilot depart VFR without special authorization?"
+    choices:
+      A: "Yes, flight visibility is what counts"
+      B: "Yes, if the pilot stays below 1,000 ft AGL"
+      C: "No; when reported, ground visibility within a control zone must be at least 3 miles, so the pilot needs a special VFR authorization"
+      D: "No; VFR departures require 5 miles"
+    answer: C
+    explanation: "In a control zone, CAR 602.114(d) requires reported ground visibility of at least 3 miles, in addition to flight visibility. With 2 SM reported, the pilot needs SVFR."
+    source: "CAR 602.114(d)(i); CAR 602.117"
+  - id: ALQ-0118
+    area: "VFR weather minima"
+    lesson: AL-003
+    prompt: "Apart from taking off and landing, what is the minimum distance from the surface for a VFR aircraft inside a control zone?"
+    choices:
+      A: "1,000 ft AGL"
+      B: "300 ft AGL"
+      C: "There is no minimum inside a control zone"
+      D: "500 ft AGL"
+    answer: D
+    explanation: "CAR 602.114(d)(ii) requires at least 500 ft above the surface within a control zone except when taking off or landing. This combines with the 500 ft below cloud rule to give a 1,000 ft minimum ceiling in practice."
+    source: "CAR 602.114(d)(ii)"
+  - id: ALQ-0119
+    area: "VFR weather minima"
+    lesson: AL-003
+    prompt: "A pilot is flying VFR by day in uncontrolled airspace at 1,500 ft AGL. What are the minimum flight visibility and cloud clearance?"
+    choices:
+      A: "1 mile; 500 ft vertically and 2,000 ft horizontally from cloud"
+      B: "2 miles; clear of cloud"
+      C: "3 miles; 500 ft vertically and 1 mile horizontally from cloud"
+      D: "1 mile; clear of cloud"
+    answer: A
+    explanation: "At or above 1,000 ft AGL in uncontrolled airspace by day, VFR requires 1 mile flight visibility and 500 ft vertical, 2,000 ft horizontal separation from cloud."
+    source: "CAR 602.115(b)"
+  - id: ALQ-0120
+    area: "VFR weather minima"
+    lesson: AL-003
+    prompt: "An aeroplane is flying VFR by day in uncontrolled airspace at 800 ft AGL. What are the minimum flight visibility and cloud clearance?"
+    choices:
+      A: "1 mile; clear of cloud"
+      B: "2 miles; clear of cloud"
+      C: "3 miles; 500 ft below cloud"
+      D: "1 mile; 500 ft below cloud"
+    answer: B
+    explanation: "Below 1,000 ft AGL in uncontrolled airspace, an aeroplane by day needs 2 miles flight visibility and must stay clear of cloud. The 1-mile figure below 1,000 ft applies to helicopters."
+    source: "CAR 602.115(c)(i), (iii)"
+  - id: ALQ-0121
+    area: "VFR weather minima"
+    lesson: AL-003
+    prompt: "What minimum flight visibility applies to an aeroplane flying VFR at night in uncontrolled airspace, at any height?"
+    choices:
+      A: "1 mile"
+      B: "2 miles"
+      C: "5 miles"
+      D: "3 miles"
+    answer: D
+    explanation: "At night in uncontrolled airspace, both above and below 1,000 ft AGL, VFR requires 3 miles flight visibility."
+    source: "CAR 602.115(b)(ii), (c)(ii)"
+  - id: ALQ-0122
+    area: "VFR weather minima"
+    lesson: AL-003
+    prompt: "Which condition is common to VFR flight in both controlled and uncontrolled airspace (other than VFR OTT)?"
+    choices:
+      A: "The aircraft must be operated with visual reference to the surface"
+      B: "Flight visibility of at least 3 miles"
+      C: "A distance of at least 1 mile horizontally from cloud"
+      D: "A ceiling of at least 1,000 ft"
+    answer: A
+    explanation: "Both CAR 602.114(a) and 602.115(a) require visual reference to the surface. VFR OTT under CAR 602.116 is the only exception."
+    source: "CAR 602.114(a); CAR 602.115(a); CAR 602.116"
+  - id: ALQ-0123
+    area: "VFR weather minima"
+    lesson: AL-003
+    prompt: "Who must initiate a request for special VFR in a control zone?"
+    choices:
+      A: "The tower, when the weather goes below VFR"
+      B: "The pilot; ATS will not initiate special VFR"
+      C: "The FSS on the pilot's behalf"
+      D: "The airport operator"
+    answer: B
+    explanation: "SVFR is issued only on request from the pilot and must be obtained before it is attempted. The pilot also stays responsible for avoiding other aircraft and weather."
+    source: "TC AIM RAC 2.7.3; CAR 602.117(1)(d)"
+  - id: ALQ-0124
+    area: "VFR weather minima"
+    lesson: AL-003
+    prompt: "What are the minimum flight visibility and cloud requirements for an aeroplane (not a helicopter) operating special VFR in a control zone?"
+    choices:
+      A: "1/2 mile; clear of cloud"
+      B: "3 miles; 500 ft below cloud"
+      C: "1 mile; clear of cloud with visual reference to the surface at all times"
+      D: "2 miles; 500 ft below cloud"
+    answer: C
+    explanation: "SVFR needs flight visibility (and ground visibility when reported) of at least 1 mile for aeroplanes, 1/2 mile for helicopters, clear of cloud and with visual reference to the surface."
+    source: "CAR 602.117(1)(b), (c), (2)(b)"
+  - id: ALQ-0125
+    area: "VFR weather minima"
+    lesson: AL-003
+    prompt: "A pilot of an aeroplane wants a special VFR authorization at night. Under what condition will ATC authorize it?"
+    choices:
+      A: "Only to allow the aircraft to land at its destination aerodrome"
+      B: "Only if the pilot holds a VFR OTT rating"
+      C: "For any purpose, as long as visibility is 1 mile"
+      D: "Never; special VFR is a daytime procedure only"
+    answer: A
+    explanation: "For aircraft other than helicopters at night, ATC authorizes SVFR only for the purpose of landing at the destination aerodrome."
+    source: "CAR 602.117(2)(d); TC AIM RAC 2.7.3"
+  - id: ALQ-0126
+    area: "VFR weather minima"
+    lesson: AL-003
+    prompt: "Which equipment must an aircraft have to be authorized special VFR in a control zone?"
+    choices:
+      A: "A transponder with Mode C"
+      B: "An attitude indicator"
+      C: "A GPS"
+      D: "Radio equipment able to communicate with the ATC unit"
+    answer: D
+    explanation: "ATC authorizes SVFR only if the aircraft has radio equipment capable of maintaining communication with the ATC unit; the SVFR conditions are issued over the radio."
+    source: "CAR 602.117(2)(c); TC AIM RAC 2.7.3, Table 2.3 Note 1"
+  - id: ALQ-0127
+    area: "VFR weather minima"
+    lesson: AL-003
+    prompt: "When may VFR OTT be flown?"
+    choices:
+      A: "By day or night, at any phase of flight"
+      B: "By day only, during the cruise portion of the flight"
+      C: "By day only, including climb and descent through cloud"
+      D: "At night only, when ground lights are visible"
+    answer: B
+    explanation: "CAR 602.116 allows VFR OTT only during the cruise portion of a flight conducted by day."
+    source: "CAR 602.116"
+  - id: ALQ-0128
+    area: "VFR weather minima"
+    lesson: AL-003
+    prompt: "While flying VFR OTT, what is the minimum vertical distance the aircraft must keep from cloud?"
+    choices:
+      A: "500 ft"
+      B: "2,000 ft"
+      C: "1,000 ft"
+      D: "5,000 ft"
+    answer: C
+    explanation: "VFR OTT requires at least 1,000 ft vertically from cloud. 5,000 ft is the minimum gap between two cloud layers when flying between them."
+    source: "CAR 602.116(a), (b)"
+  - id: ALQ-0129
+    area: "VFR weather minima"
+    lesson: AL-003
+    prompt: "A VFR OTT pilot plans to cruise between two cloud layers. What is the minimum vertical distance between the layers and the minimum flight visibility at cruise?"
+    choices:
+      A: "5,000 ft between layers; 5 miles flight visibility"
+      B: "3,000 ft between layers; 3 miles flight visibility"
+      C: "2,000 ft between layers; 5 miles flight visibility"
+      D: "5,000 ft between layers; 3 miles flight visibility"
+    answer: A
+    explanation: "Between layers, they must be at least 5,000 ft apart, and flight visibility at cruising altitude must be at least 5 miles."
+    source: "CAR 602.116(b), (c)"
+  - id: ALQ-0130
+    area: "VFR weather minima"
+    lesson: AL-003
+    prompt: "A pilot plans VFR OTT to an aerodrome with a TAF and an ETA of 1500Z. For what period must the destination forecast meet the VFR OTT conditions?"
+    choices:
+      A: "From 1300Z to 1700Z"
+      B: "From 1500Z to 1600Z only"
+      C: "From 1400Z to 1800Z"
+      D: "From 1400Z to 1700Z"
+    answer: D
+    explanation: "With a TAF, the window is from one hour before to two hours after the ETA (1400Z to 1700Z). If only a GFA were available, it would be one hour before to three hours after (1400Z to 1800Z)."
+    source: "CAR 602.116(d)(i), (ii)"
+  - id: ALQ-0131
+    area: "VFR weather minima"
+    lesson: AL-003
+    prompt: "No TAF is available for the destination of a VFR OTT flight, so the pilot uses the GFA. The ETA is 1830Z. Over what period must the forecast conditions be met?"
+    choices:
+      A: "1730Z to 2030Z"
+      B: "1730Z to 2130Z"
+      C: "1830Z to 2130Z"
+      D: "1630Z to 2030Z"
+    answer: B
+    explanation: "When the forecast is an area forecast because no TAF exists, the period is one hour before (1730Z) to three hours after the ETA (2130Z)."
+    source: "CAR 602.116(d)(ii)"
+  - id: ALQ-0132
+    area: "VFR weather minima"
+    lesson: AL-003
+    prompt: "For a VFR OTT flight, what minimum ground visibility must be forecast at the destination aerodrome?"
+    choices:
+      A: "3 miles"
+      B: "1 mile"
+      C: "5 miles, with no thunderstorms or precipitation"
+      D: "10 miles"
+    answer: C
+    explanation: "The destination forecast must show ground visibility of 5 miles or more with no thunderstorms or precipitation, during the required forecast window."
+    source: "CAR 602.116(d)"
+  - id: ALQ-0133
+    area: "VFR weather minima"
+    lesson: AL-003
+    prompt: "A VFR pilot is cleared through Class B airspace and realizes the route ahead will soon go below VMC. The pilot has no instrument rating and is not in a control zone. What should the pilot do first?"
+    choices:
+      A: "Continue on the clearance; ATC is responsible for weather avoidance"
+      B: "Request special VFR"
+      C: "Climb above the cloud and continue VFR OTT"
+      D: "Request an amended clearance that keeps the aircraft in VMC to the destination or an alternate"
+    answer: D
+    explanation: "CAR 601.07(3) requires the pilot to request an amended clearance that keeps the flight in VMC (or an IFR clearance if qualified). SVFR is the option only when the airspace is a control zone."
+    source: "CAR 601.07(3); TC AIM RAC 2.8.2"
+  - id: ALQ-0134
+    area: "VFR weather minima"
+    lesson: AL-003
+    prompt: "In a control zone, the visibility drops to 2 miles in snow while a VFR pilot is in the circuit. According to the TC AIM, good airmanship requires the pilot to:"
+    choices:
+      A: "avoid the area of reduced visibility, or remain clear of it and request special VFR"
+      B: "continue the circuit, since VFR minima apply only at take-off"
+      C: "descend below 500 ft AGL to stay in sight of the ground"
+      D: "squawk 7600 and land immediately"
+    answer: A
+    explanation: "VFR in a control zone needs 3 miles. A pilot meeting less than 3 miles should avoid the area or stay clear and request SVFR from ATC."
+    source: "TC AIM RAC 4.1; CAR 602.114(b)"
+  - id: ALQ-0135
+    area: "VFR weather minima"
+    lesson: AL-003
+    prompt: "A helicopter is flying VFR by day in uncontrolled airspace at 600 ft AGL. What minimum flight visibility applies (no special operator certificate)?"
+    choices:
+      A: "2 miles"
+      B: "1/2 mile"
+      C: "1 mile"
+      D: "3 miles"
+    answer: C
+    explanation: "Below 1,000 ft AGL in uncontrolled airspace by day, helicopters need 1 mile and must stay clear of cloud, while aeroplanes need 2 miles."
+    source: "CAR 602.115(d)(i)"

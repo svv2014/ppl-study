@@ -1,0 +1,119 @@
+subject: air-law
+questions:
+  - id: ALQ-0001
+    area: "CARs structure and definitions"
+    lesson: AL-011
+    prompt: "A pilot wants to look up the regulation that sets the medical certificate validity periods for a private pilot licence. In which Part of the CARs is it found?"
+    choices:
+      A: "Part IV — Personnel Licensing and Training"
+      B: "Part V — Airworthiness"
+      C: "Part VI — General Operating and Flight Rules"
+      D: "Part II — Aircraft Identification and Registration"
+    answer: A
+    explanation: "Medical certificates are part of personnel licensing (Subpart 404, e.g. CAR 404.04), which sits in Part IV. Part VI holds the operating and flight rules, and Part V deals with the aircraft's airworthiness."
+    source: "CARs (SOR/96-433) Part IV; CAR 404.04"
+  - id: ALQ-0002
+    area: "CARs structure and definitions"
+    lesson: AL-011
+    prompt: "The rules for registering an aircraft and displaying its nationality and registration marks are found in which Part of the CARs?"
+    choices:
+      A: "Part III"
+      B: "Part II"
+      C: "Part V"
+      D: "Part VI"
+    answer: B
+    explanation: "Part II, Aircraft Identification and Registration, contains Subpart 202 (marks, registration, transfer of custody). Part III covers aerodromes, airports and heliports."
+    source: "CARs (SOR/96-433) Part II; CAR 202.01"
+  - id: ALQ-0003
+    area: "CARs structure and definitions"
+    lesson: AL-011
+    prompt: "According to CAR 101.01, 'night' is the time between:"
+    choices:
+      A: "sunset and sunrise"
+      B: "30 minutes after sunset and 30 minutes before sunrise"
+      C: "the end of evening civil twilight and the beginning of morning civil twilight"
+      D: "one hour after sunset and one hour before sunrise"
+    answer: C
+    explanation: "Canadian night is defined by civil twilight, not by sunset or by a fixed number of minutes. Day is the time between the beginning of morning civil twilight and the end of evening civil twilight."
+    source: "CAR 101.01(1) 'night', 'day or daylight'"
+  - id: ALQ-0004
+    area: "CARs structure and definitions"
+    lesson: AL-012
+    prompt: "A pilot starts the engine at 1400, begins taxiing under the aircraft's own power at 1405, lifts off at 1412, touches down at 1530 and stops at the ramp at 1536. What flight time should be entered in the pilot's personal log?"
+    choices:
+      A: "1 hour 18 minutes"
+      B: "1 hour 36 minutes"
+      C: "1 hour 24 minutes"
+      D: "1 hour 31 minutes"
+    answer: D
+    explanation: "Flight time runs from the moment the aircraft first moves under its own power to take off (1405) until it comes to rest at the end of the flight (1536): 1 hour 31 minutes. 1 hour 18 minutes is air time (1412 to 1530), which is used for technical records, not the personal log."
+    source: "CAR 101.01(1) 'flight time' and 'air time'; CAR 401.08(2)(g)"
+  - id: ALQ-0005
+    area: "CARs structure and definitions"
+    lesson: AL-011
+    prompt: "Under CAR 101.01, which of the following would be an aerobatic manoeuvre?"
+    choices:
+      A: "A steep turn at 45 degrees of bank during flight training"
+      B: "A turn at more than 60 degrees of bank that is not incidental to normal flying"
+      C: "A slip to a landing with full rudder"
+      D: "A power-on stall entered from straight and level flight"
+    answer: B
+    explanation: "An aerobatic manoeuvre is one where a change in attitude results in a bank angle greater than 60 degrees, an abnormal attitude or an abnormal acceleration not incidental to normal flying. A 45-degree steep turn does not meet that threshold."
+    source: "CAR 101.01(1) 'aerobatic manoeuvre'"
+  - id: ALQ-0006
+    area: "CARs structure and definitions"
+    prompt: "What is the difference between the 'manoeuvring area' and the 'movement area' of an aerodrome?"
+    choices:
+      A: "The manoeuvring area excludes aprons; the movement area is the manoeuvring area plus the aprons"
+      B: "The manoeuvring area includes the aprons; the movement area is the runways only"
+      C: "They are the same area; the terms are used at controlled and uncontrolled aerodromes respectively"
+      D: "The movement area excludes taxiways; the manoeuvring area includes them"
+    answer: A
+    explanation: "The manoeuvring area is the part used for take-off, landing and associated movement, other than aprons. The movement area includes the manoeuvring area and the aprons."
+    source: "CAR 101.01(1) 'manoeuvring area', 'movement area', 'apron'"
+  - id: ALQ-0007
+    area: "CARs structure and definitions"
+    prompt: "How does the CARs define an 'airport'?"
+    choices:
+      A: "Any aerodrome that is listed in the Canada Flight Supplement"
+      B: "Any aerodrome with a control tower in operation"
+      C: "Any aerodrome with at least one hard-surfaced runway"
+      D: "An aerodrome in respect of which an airport certificate issued under Subpart 2 of Part III is in force"
+    answer: D
+    explanation: "An airport is a certified aerodrome. Being listed in the CFS makes an aerodrome registered, not certified, and an aerodrome with an operating tower is a controlled aerodrome."
+    source: "CAR 101.01(1) 'airport', 'registered aerodrome', 'controlled aerodrome'"
+  - id: ALQ-0008
+    area: "CARs structure and definitions"
+    lesson: AL-002
+    prompt: "Under CAR 101.01, a control zone extends upward from the surface to what height unless the Designated Airspace Handbook specifies otherwise?"
+    choices:
+      A: "2,000 feet AGL"
+      B: "2,200 feet AGL"
+      C: "3,000 feet AGL"
+      D: "700 feet AGL"
+    answer: C
+    explanation: "The definition gives a default ceiling of 3,000 ft AGL. 2,200 ft AGL is the usual base of low-level airways and control area extensions, and 700 ft AGL is the usual base of a transition area."
+    source: "CAR 101.01(1) 'control zone'"
+  - id: ALQ-0009
+    area: "CARs structure and definitions"
+    lesson: AL-003
+    prompt: "'Flight visibility' as defined in the CARs is:"
+    choices:
+      A: "the visibility forward from the cockpit of an aircraft in flight"
+      B: "the visibility reported in the METAR for the nearest aerodrome"
+      C: "the RVR reported for the runway in use"
+      D: "the average visibility in all directions as seen from the control tower"
+    answer: A
+    explanation: "Flight visibility is what the pilot sees forward from the cockpit. Ground visibility is the reported visibility at an aerodrome from an ATS unit, CARS or other approved observer."
+    source: "CAR 101.01(1) 'flight visibility', 'ground visibility'"
+  - id: ALQ-0010
+    area: "CARs structure and definitions"
+    prompt: "In the CARs, what does it mean for an aircraft or aircraft part to be 'serviceable'?"
+    choices:
+      A: "It has been inspected within the last 100 hours"
+      B: "It is fit and safe for flight"
+      C: "It has a valid maintenance release for the last annual inspection"
+      D: "It is listed on the minimum equipment list"
+    answer: B
+    explanation: "CAR 101.01 defines serviceable simply as fit and safe for flight. A maintenance release certifies that maintenance was done to standard, which is a different idea."
+    source: "CAR 101.01(1) 'serviceable', 'maintenance release'"

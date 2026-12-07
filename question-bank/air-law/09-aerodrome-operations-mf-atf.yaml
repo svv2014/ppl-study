@@ -1,0 +1,302 @@
+subject: air-law
+questions:
+  - id: ALQ-0181
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-006
+    prompt: "At an aerodrome with no right-hand circuit published in the CFS and no ATC instructions, which way are circuit turns made?"
+    choices:
+      A: "Toward the windsock"
+      B: "To the right"
+      C: "To the left"
+      D: "Either way, at the pilot's discretion"
+    answer: C
+    explanation: "CAR 602.96(3)(c) requires all turns in the circuit to be to the left unless right turns are specified in the CFS or authorized by ATC."
+    source: "CAR 602.96(3)(c)"
+  - id: ALQ-0182
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-006
+    prompt: "Unless a different height is published in the CFS, at what height does the TC AIM recommend propeller-driven aeroplanes fly the circuit at an uncontrolled aerodrome?"
+    choices:
+      A: "500 ft AAE"
+      B: "800 ft AAE"
+      C: "1,000 ft AAE"
+      D: "1,500 ft AAE"
+    answer: C
+    explanation: "Propeller aeroplanes fly 1,000 ft AAE; large and turbine aeroplanes 500 ft higher (usually 1,500 ft AAE); rotorcraft and slow aircraft lower."
+    source: "TC AIM RAC 4.5.2"
+  - id: ALQ-0183
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-006
+    prompt: "A pilot arriving at an uncontrolled aerodrome needs to cross over it to reach the non-active side before joining. At what height does the TC AIM recommend making the crossover?"
+    choices:
+      A: "At circuit height"
+      B: "At least 500 ft above the highest circuit altitude in use"
+      C: "At least 1,000 ft above the circuit"
+      D: "At 2,000 ft AGL exactly"
+    answer: B
+    explanation: "The crossover should be at least 500 ft above the highest circuit altitude in use, with descent made on the non-active side or well clear of the circuit."
+    source: "TC AIM RAC 4.5.2"
+  - id: ALQ-0184
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-006
+    prompt: "At an uncontrolled aerodrome not in an MF area, how does the TC AIM recommend powered aircraft join the circuit?"
+    choices:
+      A: "Straight-in to final whenever possible"
+      B: "Directly onto base leg"
+      C: "From the non-active side, or on the downwind leg once the pilot has ascertained there will be no conflict"
+      D: "By overflying the runway at circuit height and turning onto final"
+    answer: C
+    explanation: "Joining from the non-active side (or downwind when clear of conflict) is recommended; straight-in approaches are discouraged when other aircraft are in the circuit."
+    source: "TC AIM RAC 4.5.2"
+  - id: ALQ-0185
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-006
+    prompt: "A pilot departing an uncontrolled aerodrome wants to turn back over the field toward the destination. According to the TC AIM, the turn back should not start until the aircraft is at least:"
+    choices:
+      A: "at circuit altitude"
+      B: "1,000 ft AGL"
+      C: "300 ft above circuit altitude"
+      D: "500 ft above the highest circuit altitude in use"
+    answer: D
+    explanation: "Departing aircraft should climb straight ahead to circuit altitude before turning, and should not turn back toward the circuit or aerodrome until at least 500 ft above the highest circuit altitude in use."
+    source: "TC AIM RAC 4.5.2"
+  - id: ALQ-0186
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-006
+    prompt: "A pilot doing continuous circuits at an uncontrolled aerodrome should begin the crosswind turn:"
+    choices:
+      A: "beyond the departure end of the runway and within 300 ft of circuit altitude"
+      B: "at 500 ft AGL wherever the aircraft is"
+      C: "immediately after lift-off"
+      D: "only after reaching circuit altitude"
+    answer: A
+    explanation: "The AIM recommends turning crosswind beyond the departure end of the runway and within 300 ft of circuit altitude, reaching circuit altitude before joining downwind."
+    source: "TC AIM RAC 4.5.2"
+  - id: ALQ-0187
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-006
+    prompt: "What are the normal dimensions of an MF area?"
+    choices:
+      A: "10 NM radius, up to 5,000 ft AAE"
+      B: "5 NM radius, up to 3,000 ft above aerodrome elevation"
+      C: "3 NM radius, up to 2,000 ft AAE"
+      D: "The dimensions of the control zone"
+    answer: B
+    explanation: "Normally an MF area is a 5 NM circle capped at 3,000 ft AAE, but the actual dimensions for each aerodrome are published in the CFS under COMM."
+    source: "TC AIM RAC 4.5.1"
+  - id: ALQ-0188
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-006
+    prompt: "A VFR pilot is arriving at an uncontrolled aerodrome within an MF area. When should the first report be made?"
+    choices:
+      A: "When joining the circuit"
+      B: "On final approach"
+      C: "Before entering the MF area, and where circumstances permit at least five minutes before entering it"
+      D: "Ten minutes before the ETA"
+    answer: C
+    explanation: "The initial report is made before entering the MF area, at least five minutes before where possible, giving position, altitude, estimated time of landing and arrival intentions."
+    source: "CAR 602.101(a)"
+  - id: ALQ-0189
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-006
+    prompt: "Which reports must a VFR pilot make when arriving to land at an uncontrolled aerodrome within an MF area?"
+    choices:
+      A: "Before entering the MF area, on joining the circuit, on downwind if applicable, on final, and when clear of the landing surface"
+      B: "On final only"
+      C: "Before entering the MF area and on final only"
+      D: "On downwind and after shutdown"
+    answer: A
+    explanation: "CAR 602.101 lists the five arrival reports: before entering the MF area, joining the circuit, downwind (if applicable), final, and clear of the surface."
+    source: "CAR 602.101"
+  - id: ALQ-0190
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-006
+    prompt: "A pilot doing continuous circuits at an uncontrolled aerodrome in an MF area must report:"
+    choices:
+      A: "on every leg of the circuit"
+      B: "on crosswind and base only"
+      C: "only when finishing the last circuit"
+      D: "when joining downwind, on final stating intentions, and when clear of the landing surface"
+    answer: D
+    explanation: "CAR 602.102 requires reports on joining downwind, on final (stating intentions such as touch-and-go or full stop), and when clear of the surface."
+    source: "CAR 602.102"
+  - id: ALQ-0191
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-006
+    prompt: "A pilot is about to taxi out at an uncontrolled aerodrome in an MF area. Which report is required before entering the manoeuvring area?"
+    choices:
+      A: "None; reports start when lining up"
+      B: "The pilot's intentions"
+      C: "A full flight plan"
+      D: "The aircraft's fuel state"
+    answer: B
+    explanation: "CAR 602.99 requires the pilot-in-command to report intentions before entering the manoeuvring area."
+    source: "CAR 602.99"
+  - id: ALQ-0192
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-006
+    prompt: "Which reports are required for a VFR aircraft departing an uncontrolled aerodrome in an MF area?"
+    choices:
+      A: "A report when airborne and another at 10 NM"
+      B: "Only a report when clear of the MF area"
+      C: "Only a report on reaching circuit height"
+      D: "Departure intentions before moving onto the take-off surface, and a report on departing the circuit"
+    answer: D
+    explanation: "Before moving onto the take-off surface the pilot reports departure intentions, confirms by radio and by looking that there is no collision risk, and after take-off reports departing the circuit."
+    source: "CAR 602.100"
+  - id: ALQ-0193
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-006
+    prompt: "A VFR pilot will fly through an MF area without landing. What reports are required?"
+    choices:
+      A: "None, if above 2,000 ft AGL"
+      B: "A report abeam the aerodrome only"
+      C: "A report before entering (at least five minutes before, where possible) with position, altitude and intentions, and a report when clear of the area"
+      D: "A report when overhead the aerodrome and when 10 NM clear"
+    answer: C
+    explanation: "CAR 602.103 requires a report before entering the MF area (at least five minutes before when possible) and another when clear. The AIM recommends avoiding MF areas en route where practical."
+    source: "CAR 602.103; TC AIM RAC 4.5.7"
+  - id: ALQ-0194
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-006
+    prompt: "An MF area has an FSS ground station that is closed at night. At night, how should a pilot make the required MF reports?"
+    choices:
+      A: "Directly to the FSS by phone"
+      B: "As broadcasts on the mandatory frequency"
+      C: "On 121.5 MHz"
+      D: "No reports are required when the station is closed"
+    answer: B
+    explanation: "Reports go to the ground station when it exists and is operating; otherwise they are broadcast on the MF."
+    source: "CAR 602.98"
+  - id: ALQ-0195
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-006
+    prompt: "At an uncontrolled aerodrome that has no published MF or ATF, which frequency should pilots use to broadcast position and intentions?"
+    choices:
+      A: "126.7 MHz"
+      B: "121.5 MHz"
+      C: "122.8 MHz"
+      D: "123.2 MHz"
+    answer: D
+    explanation: "123.2 MHz is the common frequency at uncontrolled aerodromes without a published MF or ATF. 126.7 MHz is for VFR en route in uncontrolled airspace and 121.5 MHz is emergency."
+    source: "TC AIM RAC 4.5.1"
+  - id: ALQ-0196
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-007
+    prompt: "While flying VFR en route in uncontrolled airspace and not working an MF or ATF, which frequency should a pilot monitor?"
+    choices:
+      A: "126.7 MHz"
+      B: "123.2 MHz"
+      C: "122.75 MHz"
+      D: "The nearest tower frequency"
+    answer: A
+    explanation: "VFR pilots en route in uncontrolled airspace (or VFR on an airway) should continuously monitor 126.7 MHz and broadcast position and intentions when practicable."
+    source: "TC AIM RAC 5.1, 4.5.6"
+  - id: ALQ-0197
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-006
+    prompt: "A NORDO aircraft wants to land at an uncontrolled aerodrome within an MF area. Which condition must be met?"
+    choices:
+      A: "None; NORDO aircraft are exempt from MF rules"
+      B: "The pilot must squawk 7600"
+      C: "The flight must take place between sunrise and noon"
+      D: "A ground station must be operating at the aerodrome and prior notice must have been given to it"
+    answer: D
+    explanation: "CAR 602.97(3) allows a VFR aircraft without radio to use the aerodrome if a ground station operates there, prior notice is given, the pilot visually checks for traffic, and enters the circuit so as to fly two sides before final."
+    source: "CAR 602.97(3); TC AIM RAC 4.5.8.1"
+  - id: ALQ-0198
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-006
+    prompt: "When approaching to land at an MF aerodrome without a radio, how must the NORDO pilot enter the circuit?"
+    choices:
+      A: "From a position that requires completing at least two sides of a rectangular circuit before turning final"
+      B: "Straight-in, to minimize time in the circuit"
+      C: "On a right-hand base"
+      D: "By overflying at 2,000 ft and spiralling down"
+    answer: A
+    explanation: "CAR 602.97(3)(d) requires entering so as to complete two sides of a rectangular circuit before turning onto final, giving other traffic time to see the aircraft."
+    source: "CAR 602.97(3)(d); TC AIM RAC 4.5.8.2"
+  - id: ALQ-0199
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-007
+    prompt: "A pilot calling an FSS ground station in an MF area gets no reply to a directed call. How should the remaining reports be made?"
+    choices:
+      A: "Hold outside the area until contact is made"
+      B: "Switch to 121.5 MHz"
+      C: "In broadcast format, until the ground station establishes two-way contact"
+      D: "Stop reporting, since the station is unattended"
+    answer: C
+    explanation: "If a directed transmission is not acknowledged, reports are made as broadcasts, returning to directed calls once the station replies."
+    source: "TC AIM RAC 4.5.6"
+  - id: ALQ-0200
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-007
+    prompt: "According to the TC AIM, what is wrong with the call 'Any traffic in the area, please advise'?"
+    choices:
+      A: "Nothing; it is the standard call at uncontrolled aerodromes"
+      B: "It may only be used on 126.7 MHz"
+      C: "It must be preceded by 'PAN PAN'"
+      D: "It is not standard phraseology; traffic should reply to position reports without being prompted"
+    answer: D
+    explanation: "The AIM says this phrase is not standard and should not be used. Pilots present at the time of a report should reply without prompting."
+    source: "TC AIM RAC 4.5.2"
+  - id: ALQ-0201
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-006
+    prompt: "At an uncontrolled aerodrome, an aircraft is flying the midfield crosswind leg just before joining downwind. How should other pilots treat it under the right-of-way rules?"
+    choices:
+      A: "As an aircraft approaching to land at the aerodrome"
+      B: "As an aircraft departing the circuit"
+      C: "As an aircraft overflying with no right of way"
+      D: "As an aircraft in cruise with the right of way over landing traffic"
+    answer: A
+    explanation: "The TC AIM states that an aircraft in the circuit, including the midfield crosswind leg just before joining downwind or the 45-degree entry, is considered to be approaching to land."
+    source: "TC AIM RAC 4.5.2; CAR 602.19(7), (8)"
+  - id: ALQ-0202
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-006
+    prompt: "Before taking off from or landing at any aerodrome, what must the pilot-in-command be satisfied of under CAR 602.96(2)?"
+    choices:
+      A: "That a flight plan has been filed"
+      B: "That there is no likelihood of collision with another aircraft or vehicle and that the aerodrome is suitable for the intended operation"
+      C: "That the tower has issued a clearance"
+      D: "That the windsock shows less than 10 kt"
+    answer: B
+    explanation: "CAR 602.96(2) requires the PIC to be satisfied that there is no collision risk with aircraft or vehicles and that the aerodrome suits the operation, at both controlled and uncontrolled aerodromes."
+    source: "CAR 602.96(2)"
+  - id: ALQ-0203
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-006
+    prompt: "At an uncontrolled aerodrome, a commercial IFR aircraft calls inbound. Does it have priority over VFR traffic already in the circuit?"
+    choices:
+      A: "Yes, IFR traffic always has priority"
+      B: "Yes, if it is carrying passengers"
+      C: "No; giving way to it is only a courtesy, as such aircraft do not establish priority over VFR traffic"
+      D: "Yes, within the MF area only"
+    answer: C
+    explanation: "The AIM points out that some VFR pilots give way to commercial IFR traffic as a personal courtesy, but these aircraft do not establish any priority over VFR aircraft at the aerodrome."
+    source: "TC AIM RAC 4.5.2"
+  - id: ALQ-0204
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-006
+    prompt: "On initial contact with an FSS for an MF aerodrome, a pilot says 'have numbers'. What does that tell the specialist?"
+    choices:
+      A: "The pilot has the runway, wind and altimeter information from the previous advisory"
+      B: "The pilot has filed a flight plan"
+      C: "The pilot knows the aerodrome's phone numbers"
+      D: "The pilot has the NOTAM numbers for the aerodrome"
+    answer: A
+    explanation: "'Have numbers' signals that runway, wind and altimeter information has been received, which reduces frequency congestion."
+    source: "TC AIM RAC 4.5.6"
+  - id: ALQ-0205
+    area: "Aerodrome operations, circuits, MF and ATF"
+    lesson: AL-006
+    prompt: "Which statement about an Aerodrome Traffic Frequency (ATF) is correct?"
+    choices:
+      A: "It is mandatory for all aircraft to carry a radio within an ATF area"
+      B: "It is designated for active uncontrolled aerodromes that do not meet the criteria for an MF, and is usually the UNICOM frequency or 123.2 MHz"
+      C: "It is the tower frequency used when the tower is open"
+      D: "It is used only by IFR aircraft"
+    answer: B
+    explanation: "An ATF is designated where traffic does not justify an MF. It is normally the UNICOM frequency or 123.2 MHz, and radio-equipped aircraft should follow the same reporting procedures as in an MF area."
+    source: "TC AIM RAC 4.5.5, 4.5.7"
