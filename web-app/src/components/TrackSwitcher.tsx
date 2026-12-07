@@ -28,7 +28,17 @@ export default function TrackSwitcher() {
     <Box
       role="group"
       aria-label="Exam track"
-      sx={{ display: 'flex', flexWrap: 'wrap', gap: '6px', minWidth: 0 }}
+      sx={{
+        display: 'flex',
+        gap: '6px',
+        minWidth: 0,
+        // Phones: one row that scrolls sideways, so eight pills never push the page title
+        // under a three-row header. Wider screens wrap as before.
+        flexWrap: { xs: 'nowrap', md: 'wrap' },
+        overflowX: { xs: 'auto', md: 'visible' },
+        scrollbarWidth: 'none',
+        '&::-webkit-scrollbar': { display: 'none' },
+      }}
     >
       {EXAM_TRACKS.map((track) => {
         const isActive = track.id === activeTrack.id;
@@ -47,7 +57,7 @@ export default function TrackSwitcher() {
               placement="bottom"
             >
               {/* span wrapper required: Tooltip doesn't receive events on disabled buttons */}
-              <span style={{ display: 'inline-flex' }}>
+              <Box component="span" sx={{ display: { xs: 'none', md: 'inline-flex' } }}>
                 <Box
                   component="button"
                   disabled
@@ -62,7 +72,7 @@ export default function TrackSwitcher() {
                 >
                   {track.code}
                 </Box>
-              </span>
+              </Box>
             </Tooltip>
           );
         }

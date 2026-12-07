@@ -22,7 +22,7 @@ const TOPIC_CODES: Record<string, string> = {
   'meteorology': 'MET',
   'general-knowledge': 'GK',
   'night': 'NGT',
-  'radio': 'RROE',
+  'radio': 'ROC-A',
   'helicopter': 'HEL',
   'cpl-a': 'CPL',
 };
@@ -432,7 +432,7 @@ function PlaylistLibrary() {
       const audioCount = allLessons.filter((l) => l.topic === t && l.audio !== null).length;
       const durationMin = allLessons
         .filter((l) => l.topic === t && l.audio !== null)
-        .reduce((sum, l) => sum + (l.duration_min ?? 20), 0);
+        .reduce((sum, l) => sum + (l.audioMinutes ?? l.duration_min ?? 20), 0);
       return {
         id: t,
         name: TOPIC_LABELS[t],
