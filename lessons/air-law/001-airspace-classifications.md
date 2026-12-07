@@ -9,55 +9,56 @@ status: complete
 audio: https://media.suprun.workers.dev/ppl/lessons/air-law/001-airspace-classifications.m4a
 visual: /visuals/al001-airspace-classifications.html
 sources:
-  - CARs Part VI
+  - CARs 601.01–601.09
+  - CARs 602.114–602.115
+  - TC AIM RAC 2.6–2.8
   - TP 12880E
-  - AIM RAC 2.0
 questions:
   - id: q1
-    prompt: "You are planning a VFR flight that will pass through Class C airspace. Before entering, you must:"
+    prompt: "You are planning a VFR flight that will pass through Class C airspace in a radio-equipped aeroplane. Before entering, you must:"
     choices:
       A: "Have a filed flight plan on record"
-      B: "Obtain an ATC clearance and establish two-way radio contact"
+      B: "Obtain an ATC clearance to enter, and be in two-way radio communication with the ATC unit"
       C: "Establish two-way radio contact only — no clearance is required"
       D: "Fly at or below 700 feet AGL to remain clear of Class C"
     answer: B
-    explanation: "Class C requires both an ATC clearance and established two-way radio contact before entry. A clearance (not just contact) is the threshold requirement — this distinguishes Class C from Class D, where contact alone is sufficient. Source: CARs 601.07, TP 12880E Chapter 7."
+    explanation: "A VFR aircraft may not enter Class C airspace until it receives a clearance to enter from the appropriate ATC unit (CAR 601.08). The aircraft must also carry two-way radio and a transponder with altitude reporting, and keep a listening watch on the assigned frequency (TC AIM RAC 2.8.3). Contact alone without a clearance is the Class D rule (CAR 601.09). Sources: CAR 601.08, TC AIM RAC 2.8.3."
   - id: q2
-    prompt: "Class A airspace in Canada begins at:"
+    prompt: "In the Southern Control Area (southern Canada), Class A airspace begins at:"
     choices:
       A: "12,500 feet ASL"
       B: "14,500 feet ASL"
       C: "18,000 feet ASL"
       D: "18,000 feet AGL"
     answer: C
-    explanation: "Class A begins at 18,000 feet ASL. Note it is ASL (above sea level), not AGL. Class B occupies 12,500 to 18,000 feet ASL. Source: CARs 601.01, TP 12880E Chapter 7."
+    explanation: "Class A is designated from the base of high-level controlled airspace up to and including FL 600 (TC AIM RAC 2.8.1). In the Southern Control Area that base is 18,000 ft ASL; in the Northern Control Area it is FL 230 and in the Arctic Control Area FL 270 (TC AIM RAC 2.6). Note ASL, not AGL. Sources: TC AIM RAC 2.6, 2.8.1."
   - id: q3
-    prompt: "In Class G airspace, at and below 1,000 feet AGL during the day, the minimum VFR weather requirements are:"
+    prompt: "You are flying an aeroplane VFR in Class G airspace, below 1,000 feet AGL, during the day. The minimum VFR weather is:"
     choices:
-      A: "3 statute miles visibility, 500 below / 1,000 above / 2,000 horizontal from cloud"
-      B: "1 statute mile visibility, clear of cloud"
-      C: "2 statute miles visibility, clear of cloud"
-      D: "3 statute miles visibility, clear of cloud"
+      A: "3 statute miles flight visibility, 500 ft vertically and 1 mile horizontally from cloud"
+      B: "1 statute mile flight visibility, clear of cloud"
+      C: "2 statute miles flight visibility, clear of cloud"
+      D: "3 statute miles flight visibility, clear of cloud"
     answer: C
-    explanation: "At and below 1,000 feet AGL in Class G (day), the minimums are 2 statute miles visibility and clear of cloud. This is lower than the 3-mile / 500-1,000-2,000 minimums required in controlled airspace. Source: CARs 602.115, TP 12880E Chapter 7."
+    explanation: "In uncontrolled airspace below 1,000 ft AGL, an aeroplane by day needs at least 2 miles flight visibility and must stay clear of cloud (CAR 602.115(c)). Choice A is the controlled-airspace rule (CAR 602.114). Choice D is the Class G night value below 1,000 ft AGL. Choice B (1 mile) is the day value at or above 1,000 ft AGL in Class G, which also requires 500 ft vertical and 2,000 ft horizontal from cloud. Source: CAR 602.115."
   - id: q4
-    prompt: "Class F(A) airspace is best described as:"
+    prompt: "Class F advisory airspace (for example, a CYA area) is best described as:"
     choices:
       A: "Airspace that is permanently restricted to IFR traffic only"
-      B: "Advisory airspace that warns pilots of potential hazards; entry does not require authorization"
-      C: "Airspace requiring ATC clearance for all aircraft"
+      B: "Airspace where an activity takes place that pilots should know about; non-participating aircraft may enter at their own discretion"
+      C: "Airspace requiring an ATC clearance for all aircraft"
       D: "Restricted airspace that requires a specific permit from Transport Canada"
     answer: B
-    explanation: "Class F has two subtypes. F(R) is Restricted — you need authorization to enter. F(A) is Advisory — it alerts pilots to hazards (like a parachute drop zone) but does not require authorization to enter. Source: CARs 601.15, AIM RAC 2.8."
+    explanation: "Class F has two kinds. In Class F restricted airspace (CYR) you need permission from the user agency named in the Designated Airspace Handbook (CAR 601.04(2), TC AIM RAC 2.8.6.4). Class F advisory airspace (CYA) warns of activities such as training, parachuting or soaring. Non-participating pilots are not restricted from entering, but are encouraged to avoid it or to keep extra watch (TC AIM RAC 2.8.6.3). Sources: CAR 601.04, TC AIM RAC 2.8.6."
   - id: q5
     prompt: "Which of the following statements about Class D airspace is correct?"
     choices:
       A: "A VFR pilot must obtain an ATC clearance before entering"
       B: "VFR flight is not permitted in Class D airspace"
-      C: "A VFR pilot must establish two-way radio contact with ATC before entering"
-      D: "No radio communication is required; pilots should self-announce on CTAF"
+      C: "A VFR pilot must establish two-way radio contact with the ATC unit before entering"
+      D: "No radio communication is required; pilots simply broadcast on the aerodrome traffic frequency"
     answer: C
-    explanation: "Class D requires two-way radio contact — the controller must acknowledge your call sign by name — but does not require a formal clearance. This distinguishes Class D from Class C. Source: CARs 601.08, TP 12880E Chapter 7."
+    explanation: "No person operating a VFR aircraft shall enter Class D airspace unless two-way radio contact is established with the appropriate ATC unit before entering (CAR 601.09(1)). No clearance is required. That is the difference from Class C, where a clearance to enter is required (CAR 601.08). Source: CAR 601.09, TC AIM RAC 2.8.4."
 ---
 
 # Lesson AL-001: Canadian Airspace Classifications
@@ -65,7 +66,7 @@ questions:
 **Section:** Air Law  
 **Lesson number:** 001  
 **Estimated time:** 20 minutes  
-**Source:** CARs Part VI (Airspace), TP 12880E Chapter 7, Transport Canada AIM RAC 2.0
+**Source:** CARs Part VI (601.01–601.09, 602.114–602.115), TC AIM RAC 2.6–2.8, TP 12880E
 
 ---
 
@@ -75,45 +76,50 @@ Welcome to your first Air Law lesson. This one is foundational — airspace clas
 
 ---
 
-Canada divides its airspace into lettered classes, A through G. Each class has different rules about who needs clearances, what weather minimums apply, and who's providing services. Let's walk through each one.
+Canada divides its airspace into seven classes, A through G (CAR 601.02). Each class has different rules about who needs a clearance, who must talk to ATC, and what service ATC gives. One point to get straight from the start: in Canada the VFR weather minimums are set for controlled versus uncontrolled airspace, not class by class (TC AIM RAC 2.8). Let's walk through each class.
 
-**Class A** — Think of Class A as the high highway. In Canada, Class A airspace runs from 18,000 feet ASL — that's above sea level — up to 60,000 feet. ASL means the altitude measured from sea level, not from the ground. At these altitudes, all aircraft must be operating under Instrument Flight Rules, or IFR. You cannot fly VFR in Class A. An ATC clearance is required to enter. You won't be operating here as a PPL student, but you need to know the definition.
+**Class A** — Think of Class A as the high highway. It starts at the base of high-level controlled airspace and goes up to FL 600 (TC AIM RAC 2.8.1). In southern Canada that base is 18,000 feet ASL. Further north it is higher: FL 230 in the Northern Control Area and FL 270 in the Arctic Control Area (TC AIM RAC 2.6). Everyone in Class A flies IFR under ATC clearance, and ATC separates all aircraft. VFR is not allowed in Class A without a special authorization from the Minister (CAR 601.06).
 
-**Class B** — Class B in Canada is a specific layer: 12,500 feet ASL up to — but not including — 18,000 feet ASL. Like Class A, you need ATC clearance and must be IFR. VFR flight is not permitted. Class B separates lower traffic from the Class A high structure above it.
+**Class B** — Class B is low-level controlled airspace above 12,500 feet ASL, or at and above the minimum en route altitude, whichever is higher, up to but not including 18,000 feet ASL. Some control zones and terminal areas can also be Class B (TC AIM RAC 2.8.2). Here is the Canadian twist: VFR flight is allowed in Class B, but only with an ATC clearance (CAR 601.07). This is called controlled VFR, or CVFR. ATC separates all aircraft in Class B, and the VFR aircraft must stay in visual conditions the whole time. A CVFR aircraft needs two-way radio, navigation equipment and a transponder with altitude reporting (TC AIM RAC 2.8.1).
 
-**Class C** — Now things get more interesting for VFR pilots. Class C airspace surrounds the busiest airports — airports like Toronto Pearson, Vancouver, and Montréal-Trudeau. It typically extends from the surface or from 700 feet AGL up to a defined ceiling, often around 3,000 to 4,000 feet AGL, then expands outward in a wider ring up to higher altitudes. To enter Class C airspace, a VFR pilot needs ATC clearance and must maintain radio contact. The controller provides traffic separation between IFR aircraft, and traffic advisories to VFR aircraft. Weather minimums in Class C during the day: 3 statute miles visibility, 500 feet below clouds, 1,000 feet above clouds, and 2,000 feet horizontally from clouds. Remember that formula — it shows up on the exam.
+**Class C** — Now things get more interesting for VFR pilots. Terminal control areas and control zones around the busiest airports, like Toronto Pearson or Vancouver, are often Class C. A VFR pilot may not enter Class C without a clearance to enter from ATC (CAR 601.08). You also need a two-way radio and a transponder with altitude reporting, and you keep a listening watch on the assigned frequency (TC AIM RAC 2.8.3). ATC separates IFR aircraft from each other. Between VFR and IFR it provides conflict resolution, and everyone gets traffic information. Conflict resolution between two VFR aircraft is given on request (TC AIM RAC 2.8.3). When the ATC unit closes, Class C becomes Class E (CAR 601.08(3)).
 
-**Class D** — Class D surrounds busier airports that don't qualify for Class C — airports with control towers but lower traffic volumes. Think of mid-size airports. To enter Class D, you need to establish two-way radio contact with ATC — you don't necessarily need a clearance, but you must make contact and get a response before entering. ATC provides traffic information but does not guarantee separation from VFR traffic. Same weather minimums as Class C apply during the day.
+**Class D** — Class D is used around airports with a control tower but less traffic. To enter Class D, a VFR pilot must establish two-way radio contact with the ATC unit before entering. No clearance is needed (CAR 601.09). ATC separates IFR aircraft only. VFR aircraft get traffic information, and conflict resolution with IFR traffic when equipment and workload allow (TC AIM RAC 2.8.4). A transponder is needed in Class D only where the Designated Airspace Handbook lists it as transponder airspace (CAR 601.03). When the tower closes, Class D becomes Class E (CAR 601.09(3)).
 
-**Class E** — Class E is controlled airspace where ATC services are available for IFR aircraft, but VFR aircraft can fly without a clearance and without talking to anyone, as long as they meet the weather minimums. Class E often exists around smaller airports without towers, along airways, or in transition areas. VFR weather minimums in Class E: 3 miles visibility, 500 below / 1,000 above / 2,000 horizontal from clouds. Same as Class C and D. The pattern here: in all controlled airspace (Class C, D, and E), the VFR weather minimums are identical during the day.
+**Class E** — Class E is controlled airspace that doesn't meet the needs of A, B, C or D. Low-level airways, control area extensions, transition areas and control zones without an operating tower are often Class E (TC AIM RAC 2.8.5). VFR aircraft don't need permission to enter, and don't need to talk to anyone, unless they are in a mandatory frequency area (TC AIM RAC 2.8.5). ATC separates IFR traffic only. Because Class E is controlled airspace, the controlled-airspace VFR minimums apply: 3 miles flight visibility, and at least 500 feet vertically and 1 mile horizontally from cloud (CAR 602.114).
 
-**Class F** — Class F is special use airspace. It includes areas that are restricted or advisory in nature. Class F(R) is restricted — entry requires specific authorization. Class F(A) is advisory — you don't need a clearance but you're advised of hazards. Military operations, aerobatics, parachute drop zones — these are often Class F. NOTAMs will tell you when Class F areas are active.
+**Class F** — Class F is special use airspace. Class F restricted (CYR) needs permission from the user agency before you go in (CAR 601.04). Class F advisory (CYA) tells you about an activity such as parachuting, soaring, training or military flying. You may enter it, but you should keep extra watch, and it's best to avoid it if you can (TC AIM RAC 2.8.6.3). Class F can sit in controlled or uncontrolled airspace, and the rules of the surrounding airspace still apply inside it (TC AIM RAC 2.8.6).
 
-**Class G** — Class G is uncontrolled airspace. No ATC service, no clearance required. It's the "wild west" of airspace — VFR pilots can fly here as long as they meet the minimum weather requirements. At and below 1,000 feet AGL, the VFR minimums drop: 2 miles visibility, clear of cloud (just stay clear — no separation distances required). Above 1,000 feet AGL in Class G: 1 mile visibility and clear of clouds during the day, but during the day these minimums relax compared to controlled airspace. Know this: Class G weather minimums are lower than Class C/D/E minimums.
+**Class G** — Class G is uncontrolled airspace. ATC has no authority to control traffic here, though ATS still gives flight information and alerting service (TC AIM RAC 2.8.7). No clearance, no mandatory radio contact outside mandatory frequency areas. The uncontrolled-airspace VFR minimums apply (CAR 602.115):
+
+- At or above 1,000 feet AGL: by day 1 mile flight visibility, at night 3 miles, and always at least 500 feet vertically and 2,000 feet horizontally from cloud.
+- Below 1,000 feet AGL in an aeroplane: by day 2 miles, at night 3 miles, and clear of cloud.
 
 ---
 
-**The Memory Hook:** Classes A and B — IFR only, ATC clearance required. Class C — VFR allowed with clearance, radio contact mandatory. Class D — two-way contact required, no formal clearance needed. Class E — VFR without clearance, just meet the weather mins. Class F — special use, check NOTAMs. Class G — uncontrolled, lower weather mins apply.
+**The Memory Hook:** Class A — IFR only. Class B — VFR only with a clearance, as controlled VFR. Class C — clearance to enter. Class D — two-way radio contact before entering. Class E — controlled, but no clearance or call needed for VFR. Class F — special use: restricted needs permission, advisory is a warning. Class G — uncontrolled.
 
 ---
 
-**One more concept before we close:** The distinction between "ASL" and "AGL." ASL means Above Sea Level — a fixed reference that doesn't change with terrain. AGL means Above Ground Level — the height above whatever ground is directly below you. Class A starts at 18,000 feet ASL. That's 18,000 feet above sea level whether you're over the Prairies or over the Rockies. AGL changes depending on the terrain.
+**One more concept before we close:** The distinction between "ASL" and "AGL." ASL means Above Sea Level — a fixed reference that doesn't change with terrain. AGL means Above Ground Level — the height above whatever ground is directly below you. In southern Canada, Class A starts at 18,000 feet ASL. That's 18,000 feet above sea level whether you're over the Prairies or over the Rockies. AGL changes depending on the terrain.
 
-That's the airspace framework. Review the chart below after this lesson — visualizing the layers helps solidify the vertical structure.
+That's the airspace framework. Review the chart after this lesson — visualizing the layers helps solidify the vertical structure.
 
 ---
 
 ## Quick Reference Table
 
-| Class | Altitude Range | IFR | VFR | Clearance | Radio Contact |
-|-------|----------------|-----|-----|-----------|---------------|
-| A | 18,000 ft ASL – 60,000 ft | Yes | No | Required | Required |
-| B | 12,500 ft ASL – 18,000 ft | Yes | No | Required | Required |
-| C | Varies (busy airports) | Yes | Yes | Required | Required |
-| D | Varies (towered airports) | Yes | Yes | Not required | Required (2-way) |
-| E | Varies (airways, transitions) | Yes | Yes | Not required | Not required |
-| F | Varies (special use) | Varies | Advisory | Check NOTAM | Check NOTAM |
-| G | Below controlled airspace | Yes | Yes | Not required | Not required |
+| Class | Where | VFR allowed? | VFR clearance | VFR radio | ATC separation |
+|-------|-------|--------------|---------------|-----------|----------------|
+| A | Base of high-level controlled airspace (18,000 ft ASL in the south) to FL 600 | No (CAR 601.06) | — | — | All aircraft |
+| B | Low-level controlled airspace above 12,500 ft ASL or MEA, to below 18,000 ft | Yes, as CVFR | Required (CAR 601.07) | Required | All aircraft |
+| C | Busy terminal areas and control zones | Yes | Clearance to enter (CAR 601.08) | Required | IFR–IFR; conflict resolution VFR–IFR |
+| D | Towered terminal areas and control zones | Yes | Not required | Two-way contact before entry (CAR 601.09) | IFR–IFR only |
+| E | Airways, extensions, transition areas, untowered control zones | Yes | Not required | Not required (except MF areas) | IFR–IFR only |
+| F | Restricted (CYR) / advisory (CYA) | Restricted: with user agency permission | — | Varies | — |
+| G | All uncontrolled airspace | Yes | Not required | Not required (except MF areas) | None |
+
+Sources: CARs 601.02–601.09, TC AIM RAC 2.8.
 
 ---
 

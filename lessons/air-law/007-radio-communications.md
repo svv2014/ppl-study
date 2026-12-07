@@ -9,56 +9,58 @@ status: published
 audio: https://media.suprun.workers.dev/ppl/lessons/air-law/007-radio-communications.m4a
 visual: /visuals/al007-radio-communications.html
 sources:
+  - CARs 602.31
   - CARs 602.136
   - CARs 602.138
+  - TC AIM COM 1, RAC 4.2, 4.4.7, 4.5
+  - RIC-21 (ROC-A study guide)
   - TP 12880E
-  - AIM COM 5.0
 questions:
   - id: q1
-    prompt: "Using the ICAO phonetic alphabet, how do you correctly say the aircraft registration C-FXYZ on initial radio contact?"
+    prompt: "Using the ICAO phonetic alphabet, how are the letters of the registration C-FXYZ spoken?"
     choices:
       A: "Charlie Foxtrot X-ray Yankee Zulu"
       B: "Seefox Zulu"
       C: "See Eff Ecks Why Zee"
       D: "Charlie Fox X-ray Yankee Zero"
     answer: A
-    explanation: "The ICAO phonetic alphabet spells each letter using a standardized word: C = Charlie, F = Foxtrot, X = X-ray, Y = Yankee, Z = Zulu. On initial contact you use the full phonetic spelling of each letter. Source: AIM COM 5.0, TP 12880E."
+    explanation: "Each letter is spoken with its phonetic word: C = Charlie, F = Foxtrot, X = X-ray, Y = Yankee, Z = Zulu. Inside Canada the C nationality prefix is commonly left out — the AIM's own examples use calls like 'PIPER FOXTROT X-RAY YANKEE ZULU' (TC AIM RAC 4.5.6). Sources: RIC-21, TC AIM COM 1."
   - id: q2
-    prompt: "ATC issues you a clearance: 'Cessna Golf Bravo Romeo, cleared to land runway 27, wind 260 at 12.' You must read back:"
+    prompt: "Under CAR 602.31, the pilot of a VFR flight must read back the text of an ATC clearance:"
     choices:
-      A: "Nothing — a simple radio acknowledgement ('roger') is sufficient for landing clearances"
-      B: "The runway number and your call sign at minimum"
-      C: "The full clearance verbatim, including wind"
-      D: "Only the wind information, since you accepted the clearance"
+      A: "Every time a clearance is received"
+      B: "When the ATC unit requests a readback"
+      C: "Never — VFR flights are exempt from all readbacks"
+      D: "Only for clearances received before departure"
     answer: B
-    explanation: "CARs 602.136 requires that a pilot read back any ATC clearance to enter, land on, take off from, or hold short of a runway. The read-back must include the runway designation and the aircraft call sign. Wind is not required in the readback but the runway and call sign are mandatory. Source: CARs 602.136."
+    explanation: "CAR 602.31(1)(b)(ii): for a VFR flight, the pilot reads back the text of an ATC clearance when the ATC unit requests it. All ATC instructions must be complied with and acknowledged (602.31(1)(a)). In practice, ATS will ask for a readback of all HOLD and HOLD SHORT instructions. Reading back instructions to enter, cross, backtrack or line up on a runway is good operating practice (TC AIM RAC 4.2.5). Sources: CAR 602.31, TC AIM RAC 4.2.5, 5.2."
   - id: q3
-    prompt: "At an uncontrolled aerodrome, you are on a 3-mile final for runway 10. The correct radio call is:"
+    prompt: "You are on final for runway 10 at an uncontrolled aerodrome with no ground station operating. Which call is in the correct broadcast form?"
     choices:
-      A: "'[Aerodrome name] traffic, [aircraft type] C-[registration], 3-mile final runway 10, [aerodrome name].'"
-      B: "'Request landing clearance, [aerodrome name] tower.'"
-      C: "'[Aircraft type] C-[registration] is inbound for landing.'"
-      D: "'All stations, [registration], on final, runway 10.'"
+      A: "'[Aerodrome name] traffic, [aircraft type and call sign], final runway one zero.'"
+      B: "'[Aerodrome name] tower, request landing clearance.'"
+      C: "'[Aircraft type and call sign] is inbound for landing.'"
+      D: "'Any traffic in the area, please advise.'"
     answer: A
-    explanation: "At uncontrolled aerodromes, the standard position report format is: aerodrome name, aircraft type and call sign, position and intentions, aerodrome name again. The final word ('aerodrome name') is a safeguard so a pilot who hears only the end of the call knows which aerodrome is being discussed. Source: AIM COM 5.0."
+    explanation: "With no ground station operating, reports are broadcast in the form '[aerodrome] TRAFFIC, THIS IS [aircraft]…' (TC AIM RAC 4.5.6), and a report on final is a required call (CAR 602.101(d)). There is no tower to give a clearance. The AIM says phrases like 'any traffic in the area, please advise' are not standard and should not be used (TC AIM RAC 4.5.2). Sources: CARs 602.98, 602.101, TC AIM RAC 4.5.6."
   - id: q4
-    prompt: "ATC says 'Standby' in response to your radio call. This means:"
+    prompt: "You are in flight near a controlled aerodrome with a failed radio. The tower shows you a steady red light. This means:"
     choices:
-      A: "Your request is approved — proceed as requested"
-      B: "ATC has not heard your transmission and you must repeat it"
-      C: "ATC has acknowledged your call and will respond shortly; do not take action yet"
-      D: "ATC is unable to accommodate your request"
-    answer: C
-    explanation: "'Standby' means the controller has heard your call and will get back to you — it is an acknowledgement that does not authorize any action. Do not proceed with a request simply because ATC said standby. Wait for a full response. Source: AIM COM 5.0."
+      A: "Cleared to land"
+      B: "Give way to other aircraft and continue circling"
+      C: "Aerodrome unsafe — do not land"
+      D: "Return for landing"
+    answer: B
+    explanation: "For aircraft in flight: steady green = cleared to land; steady red = give way to other aircraft and continue circling; series of green flashes = return for landing (followed later by a steady green); series of red flashes = aerodrome unsafe, do not land. Acknowledge by rocking the wings, or at night by a single flash of the landing light. Source: TC AIM RAC 4.4.7."
   - id: q5
-    prompt: "Which of the following is the correct phraseology when you have fully understood an ATC transmission?"
+    prompt: "Which word is the standard way to say 'I have received all of your last transmission'?"
     choices:
       A: "Copy"
       B: "Roger"
       C: "Wilco"
       D: "Affirmative"
     answer: B
-    explanation: "'Roger' means 'I have received all of your last transmission' — it confirms you heard and understood the message. 'Wilco' means 'I understand and will comply' (used when given an instruction). 'Affirmative' means 'yes'. 'Copy' is informal and not standard ICAO phraseology. Use 'Roger' to confirm receipt of a message, 'Wilco' to confirm you will carry out an instruction. Source: AIM COM 5.0."
+    explanation: "'Roger' means 'I have received all of your last transmission.' 'Wilco' means 'I understand your message and will comply.' 'Affirmative' means 'yes'. 'Copy' is not part of standard phraseology. Source: RIC-21 (ROC-A study guide)."
 ---
 
 # Lesson AL-007: Radio Communications
@@ -66,21 +68,21 @@ questions:
 **Section:** Air Law  
 **Lesson number:** 007  
 **Estimated time:** 20 minutes  
-**Source:** CARs 602.136, CARs 602.138, TP 12880E, AIM COM 5.0
+**Source:** CARs 602.31, 602.136, 602.138; TC AIM COM 1, RAC 4.2, 4.4.7, 4.5; RIC-21; TP 12880E
 
 ---
 
 ## Narration Script
 
-Welcome to Lesson AL-007. Today we cover radio communications — the phonetic alphabet, standard phraseology, the readback rules, and common exam traps. Radio communication is a testable topic and a practical skill you will use on every flight.
+Welcome to Lesson AL-007. Today we cover radio communications — the phonetic alphabet, standard phraseology, the readback rules, light signals, and what to do if your radio fails. Radio communication is a testable topic and a practical skill you will use on every flight.
 
 ---
 
 **Why Standard Radio Phraseology Exists**
 
-Radio communications in aviation are standardized across the world. All pilots and controllers use the same words, the same phonetic alphabet, and the same message structure. This standardization reduces misunderstanding and errors. When a controller clears an aircraft to "runway two-seven," there is no ambiguity about what was said. When a pilot reads back a clearance, both parties confirm the message was received correctly.
+Pilots and controllers use the same words, the same phonetic alphabet, and the same message structure. This cuts down on misunderstanding. When a controller clears an aircraft to "runway two-seven," there is no doubt about what was said.
 
-Non-standard language — colloquialisms, shortened forms, non-standard words — increases the chance of a miscommunication. The exam tests your knowledge of standard phrases specifically because misusing them is a safety risk.
+To use an aircraft radio in Canada you need a Restricted Operator Certificate with Aeronautical Qualification, the ROC-A, issued by Innovation, Science and Economic Development Canada. Its study guide, RIC-21, is the full reference for Canadian radio procedure (TC AIM COM 1.2).
 
 ---
 
@@ -99,94 +101,111 @@ Aviation uses the ICAO phonetic alphabet to spell out letters that might be conf
 | G | Golf | T | Tango |
 | H | Hotel | U | Uniform |
 | I | India | V | Victor |
-| J | Juliet | W | Whiskey |
+| J | Juliett | W | Whiskey |
 | K | Kilo | X | X-ray |
 | L | Lima | Y | Yankee |
 | M | Mike | Z | Zulu |
 
-Aircraft registrations in Canada begin with the prefix C (Charlie), followed by a hyphen and four letters. On initial contact with ATC, use the full phonetic spelling of each letter. On subsequent calls in the same session, ATC may abbreviate your call sign — follow their lead.
+Canadian civil registrations are the letter C followed by four letters, such as C-FXYZ. Inside Canada, pilots usually give the aircraft type and the four letters — the AIM's own example is "Piper Foxtrot X-ray Yankee Zulu" (TC AIM RAC 4.5.6). Once a controller shortens your call sign, you may use the shortened form.
 
-Numbers are said digit-by-digit in most contexts: altitude 8,500 is "eight thousand five hundred"; heading 270 is "two seven zero"; runway 09 is "runway zero nine" or "runway niner" (note: nine is pronounced "niner" in aviation to avoid confusion with the German word for "no").
+Numbers are generally spoken digit by digit: heading 270 is "two seven zero," runway 09 is "runway zero niner." Nine is said "niner."
 
 ---
 
 **Standard Phraseology — Key Words**
 
-A handful of words carry precise meanings in aviation radio work. Misusing them is an exam error and a real-world hazard.
+A handful of words carry precise meanings (RIC-21). Misusing them is an exam error and a real-world hazard.
 
-**Roger** — "I have received all of your last transmission." Use Roger to confirm you heard and understood a message. Roger does not mean you will comply — just that you received it.
+**Roger** — "I have received all of your last transmission." It does not mean you will comply.
 
-**Wilco** — "Will comply." Use Wilco when ATC has given you an instruction and you are confirming you will carry it out. Wilco implies you also understood, so using both Roger and Wilco together is redundant — just say Wilco.
+**Wilco** — "I understand your message and will comply." Wilco already includes Roger, so don't say both.
 
-**Affirmative / Negative** — "Yes" and "No" in standard phraseology. Do not use "yeah," "yep," "no way," or other informal words.
+**Affirmative / Negative** — "Yes" and "No." Avoid "yeah," "yep," and similar.
 
-**Standby** — ATC has heard your call and will respond. Do not take action based on standby alone.
+**Standby** — wait; the station will call you back. It does not authorize anything.
 
-**Unable** — The pilot or controller is not able to comply with a request. If ATC issues an instruction you cannot safely carry out, say "Unable, [reason]."
+**Unable** — you cannot comply. Say "Unable" and give the reason.
 
-**Say Again** — You did not receive the last transmission clearly. Use "Say again" (not "Repeat" — repeat has a different military connotation).
+**Say again** — please repeat your last transmission. Use "say again," not "repeat."
 
 ---
 
-**Call Sign Format**
+**Call Format**
 
-On initial contact, identify the station you are calling, then yourself:
+On initial contact, name the station you are calling, then yourself, then your message:
 
-> "[Station name], [aircraft type] [full call sign], [position/request]."
+> "[Station], [aircraft type and call sign], [position], [request]."
 
-Example:
-> "Ottawa Radio, Cessna C-GABC, 20 miles east, request flight following."
+Example from the AIM, calling a flight service station on arrival:
 
-After two-way contact is established, you may use the abbreviated call sign if the controller has used it.
+> "Fredericton Radio, Piper Foxtrot X-ray Yankee Zulu. We have the numbers, six miles southwest at three thousand five hundred VFR. Inbound for landing." (TC AIM RAC 4.5.6)
+
+"Have the numbers" tells the station you already have the runway, wind and altimeter, which saves airtime.
 
 ---
 
 **Position Reports at Uncontrolled Aerodromes**
 
-At uncontrolled aerodromes with a Mandatory Frequency (MF) or CTAF, standard position reports follow this format:
+At uncontrolled aerodromes, Canada uses a Mandatory Frequency (MF) or an Aerodrome Traffic Frequency (ATF). If a ground station is operating, direct your reports to it — for example, "Fredericton Radio." If not, broadcast them: "Fredericton traffic, this is…" (CAR 602.98, TC AIM RAC 4.5.6).
 
-> "[Aerodrome name] traffic, [aircraft type] [call sign], [position and altitude], [intentions], [aerodrome name]."
+For an arrival in an MF area, the reports are (CAR 602.101):
 
-The aerodrome name appears at both the beginning and end of the call. This ensures a pilot who catches only the end of the transmission knows which aerodrome is involved.
+- Before entering the MF area — at least five minutes before, where possible.
+- Joining the circuit.
+- On downwind, if applicable.
+- On final.
+- Clear of the runway.
 
-Required reporting points include: 10 nautical miles inbound (if applicable), entering the circuit, turning base, on final. The exact requirements depend on whether the aerodrome has an MF or CTAF designation.
-
----
-
-**Readback Requirements — CARs 602.136**
-
-CARs 602.136 specifies what must be read back. A pilot must read back ATC instructions that include:
-
-- Runway in use (take-off, landing, crossing, holding short)
-- Clearances to hold position or enter a runway
-- Taxi routes when they include a runway crossing
-- Altimeter settings
-- Altitude and heading assignments
-
-A runway clearance readback must include the runway designation and the aircraft call sign. The controller listens to the readback to confirm receipt. If your readback is wrong, the controller will correct you. If you do not read back, the controller may prompt you.
-
-Source: CARs 602.136.
+The CFS gives each MF or ATF frequency and its area. En route outside those areas, monitor 126.7 MHz (TC AIM RAC 4.5.6). In sparsely settled areas, or over water more than 50 nautical miles from shore, you should also monitor 121.5 MHz, the emergency frequency, when you can (TC AIM COM 1.4.2).
 
 ---
 
-**Communication Failure Procedures**
+**Listening Watch and Readbacks**
 
-If your radio fails in flight:
+If your aircraft has a radio, CAR 602.136 requires you to keep a listening watch on the appropriate frequency, and to make contact with the ATS unit or community aerodrome radio station when communication is required.
 
-- Squawk 7600 on the transponder (radio failure code).
-- At a controlled aerodrome, look for light gun signals from the control tower.
-- Light gun signals: steady green = cleared to land; flashing green = cleared to approach; steady red = give way, continue circling; flashing red = aerodrome unsafe, do not land; flashing white = return to start position; alternating red and green = exercise extreme caution.
+Readbacks come from CAR 602.31. You must comply with and acknowledge every ATC instruction. For a VFR flight, you read back the text of a clearance when ATC asks you to (CAR 602.31(1)(b)(ii), TC AIM RAC 5.2).
 
-If you have radio failure en route in uncontrolled airspace, navigate, land at the nearest suitable aerodrome, and notify ATC of the failure.
+To protect runways, ATS will ask for a readback of all HOLD and HOLD SHORT instructions, so read them back (TC AIM RAC 4.2.5). Instructions to enter, cross, backtrack or line up on a runway should also be read back as good practice. Other taxi instructions are simply acknowledged.
+
+A clearance you acknowledge is taken as accepted. If you can't accept it, say so right away (TC AIM RAC 6.1).
+
+---
+
+**Communication Failure — VFR**
+
+If two-way radio fails while you're VFR in Class B, C or D airspace (CAR 602.138):
+
+- Leave the airspace. If it's a control zone, do that by landing at the aerodrome the zone is built around; otherwise leave by the shortest route.
+- If you have a transponder, squawk 7600.
+- Tell an ATC unit as soon as possible what you did.
+
+At a controlled aerodrome, watch the tower for light signals (TC AIM RAC 4.4.7). For aircraft in flight:
+
+- Steady green: cleared to land.
+- Steady red: give way to other aircraft and continue circling.
+- Series of green flashes: return for landing — a steady green will follow.
+- Series of red flashes: aerodrome unsafe, do not land.
+
+For aircraft on the ground (TC AIM RAC 4.2.11):
+
+- Series of green flashes: cleared to taxi.
+- Steady green: cleared for take-off.
+- Series of red flashes: taxi clear of the landing area or runway in use.
+- Steady red: stop.
+- Flashing white: return to your starting point on the aerodrome.
+
+Acknowledge signals in flight by rocking the wings, or at night with a single flash of the landing light (TC AIM RAC 4.4.7).
 
 ---
 
 **Common Exam Traps**
 
 - "Roger" does not mean you will comply — "Wilco" does.
-- You must read back runway clearances. A simple "Roger" is insufficient for a landing, take-off, or crossing clearance.
-- "Say again" is correct; "Repeat" is not standard in civilian aviation.
-- At uncontrolled aerodromes you are not requesting clearance — you are broadcasting your position and intentions.
+- For VFR, the CARs require a clearance readback when ATC requests it — and ATC will ask for hold and hold-short readbacks.
+- "Say again" is correct; "repeat" is not.
+- At uncontrolled aerodromes you are not requesting clearance — you are reporting your position and intentions on the MF or ATF.
+- Radio failure in a control zone: land at that aerodrome and squawk 7600.
 
 ---
 

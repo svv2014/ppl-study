@@ -54,7 +54,7 @@
 <style>.container{padding-top:56px!important;}@media(max-width:480px){.container{padding-top:60px!important;}}</style>
 
 <h1>AL-006 — Aerodrome Traffic Circuit</h1>
-<p class="subtitle">Transport Canada · CARs 602.96, 602.105, TP 12880E, AIM RAC 4.5 · PPL Written Exam</p>
+<p class="subtitle">Transport Canada · CARs 602.96–602.103 · TC AIM RAC 4.5 · PPL Written Exam</p>
 
 <!-- ═══════════════════════════════════════════════════════════
      PLAN-VIEW SVG DIAGRAM
@@ -84,7 +84,7 @@
     width="100%"
     style="max-width:760px;"
     role="img"
-    aria-label="Aerodrome traffic circuit, plan view top-down. Horizontal runway 09/27 lower-centre. Standard Canadian left-hand circuit traced counter-clockwise above the runway in amber. Five labelled legs: upwind take-off, crosswind, downwind at 1,000 ft AGL, base, and final approach into runway 09. Wind blows east-to-west.">
+    aria-label="Aerodrome traffic circuit, plan view top-down. Horizontal runway 09/27 lower-centre. Standard Canadian left-hand circuit traced counter-clockwise above the runway in amber. Five labelled legs: upwind take-off, crosswind, downwind at 1,000 ft above aerodrome elevation, base, and final approach into runway 09. Wind blows east-to-west.">
 
     <defs>
       <!-- Amber arrowhead — circuit direction -->
@@ -101,7 +101,7 @@
 
     <!-- ── Subtitle (above diagram) ──────────────────────────── -->
     <text x="48" y="50" font-size="14" font-weight="700"
-          fill="#e4ecf5" font-family="Inter,system-ui,sans-serif">Standard Canadian left-hand pattern · 1,000 ft AGL · Runway 09 in use</text>
+          fill="#e4ecf5" font-family="Inter,system-ui,sans-serif">Standard Canadian left-hand pattern · 1,000 ft AAE · Runway 09 in use</text>
 
     <!-- ── Wind indicator (top-right): blows east-to-west, runway 09 = into-wind ── -->
     <text x="1100" y="50" font-size="13" font-weight="700"
@@ -174,7 +174,7 @@
       <text x="700" y="448" font-size="20" text-anchor="middle">Upwind / Take-off</text>
       <text x="952" y="335" font-size="20" text-anchor="middle"
             transform="rotate(90 952 335)">Crosswind</text>
-      <text x="595" y="208" font-size="20" text-anchor="middle">Downwind · 1,000 ft AGL</text>
+      <text x="595" y="208" font-size="20" text-anchor="middle">Downwind · 1,000 ft AAE</text>
       <text x="238" y="360" font-size="20" text-anchor="middle"
             transform="rotate(-90 238 360)">Base</text>
       <text x="370" y="448" font-size="20" text-anchor="middle">Final</text>
@@ -182,8 +182,8 @@
 
     <!-- ═══ FOOTNOTES ═══ -->
     <g font-family="Inter,system-ui,sans-serif" fill="#7a9ab5">
-      <text x="48" y="700" font-size="13">Sources: AIM RAC 4.5 · CARs 602.96 · TP 12880E</text>
-      <text x="48" y="724" font-size="12">Recommended join: 45° entry to mid-downwind from the non-traffic (upwind) side. Right-hand circuits noted in CFS or by aerodrome markings.</text>
+      <text x="48" y="700" font-size="13">Sources: TC AIM RAC 4.5.2 · CAR 602.96</text>
+      <text x="48" y="724" font-size="12">Recommended join: from the non-active side, cross midfield at circuit altitude, join downwind. Right-hand circuits only if in the CFS or authorized by ATC.</text>
     </g>
   </svg>
 </div><!-- /.diagram-wrap -->
@@ -196,17 +196,17 @@
   <div class="std-card">
     <h3>Standard Direction</h3>
     <div class="std-value">Left-Hand</div>
-    <div class="std-note">All turns to the left unless CFS, NOTAM, or ATC specifies right-hand</div>
+    <div class="std-note">All turns to the left unless right turns are specified in the CFS or authorized by ATC (CAR 602.96(3)(c))</div>
   </div>
   <div class="std-card">
     <h3>Circuit Altitude</h3>
-    <div class="std-value">1,000 ft AGL</div>
-    <div class="std-note">Light aircraft. Some aerodromes use 1,500 ft AGL — check CFS</div>
+    <div class="std-value">1,000 ft AAE</div>
+    <div class="std-note">Recommended for propeller aeroplanes; large/turbine ~1,500 ft AAE; CFS may specify (TC AIM RAC 4.5.2)</div>
   </div>
   <div class="std-card">
     <h3>Standard Join</h3>
-    <div class="std-value">45° Mid-Downwind</div>
-    <div class="std-note">From non-traffic (upwind) side, 45° to mid-point of downwind leg</div>
+    <div class="std-value">Midfield from Non-Active Side</div>
+    <div class="std-note">Descend on the non-active side, cross the runway midfield level at circuit altitude, join downwind. Or join downwind directly if no conflict (TC AIM RAC 4.5.2)</div>
   </div>
 </div>
 
@@ -223,31 +223,31 @@
       <td><strong style="color:var(--accent);">1</strong></td>
       <td class="leg-name-col">Upwind</td>
       <td>Departure, same direction as runway heading, climbing</td>
-      <td style="font-size:12px;color:var(--text-muted);">Initial climb-out, retract flaps</td>
+      <td style="font-size:12px;color:var(--text-muted);">Circuits: turn crosswind beyond the runway end, within 300 ft of circuit altitude</td>
     </tr>
     <tr>
       <td><strong style="color:var(--accent);">2</strong></td>
       <td class="leg-name-col">Crosswind</td>
       <td>Perpendicular to runway, away from aerodrome</td>
-      <td style="font-size:12px;color:var(--text-muted);">Continue climb to 1,000 ft AGL circuit altitude</td>
+      <td style="font-size:12px;color:var(--text-muted);">Reach circuit altitude before joining downwind</td>
     </tr>
     <tr>
       <td><strong style="color:var(--accent);">3</strong></td>
       <td class="leg-name-col">Downwind</td>
-      <td>Parallel to runway, opposite direction to landing, at 1,000 ft AGL</td>
-      <td style="font-size:12px;color:var(--text-muted);">ATIS/altimeter, fuel, pre-landing checks; radio call abeam threshold</td>
+      <td>Parallel to runway, opposite direction to landing, at circuit altitude</td>
+      <td style="font-size:12px;color:var(--text-muted);">Pre-landing checks; MF report on downwind (CAR 602.101(c))</td>
     </tr>
     <tr>
       <td><strong style="color:var(--accent);">4</strong></td>
       <td class="leg-name-col">Base</td>
       <td>Perpendicular to runway, toward the runway</td>
-      <td style="font-size:12px;color:var(--text-muted);">Reduce speed, extend flaps, begin descent; radio call</td>
+      <td style="font-size:12px;color:var(--text-muted);">Reduce speed, begin descent (no MF report required)</td>
     </tr>
     <tr>
       <td><strong style="color:var(--accent);">5</strong></td>
       <td class="leg-name-col">Final</td>
       <td>Aligned with runway, into wind, descending to land</td>
-      <td style="font-size:12px;color:var(--text-muted);">Manage descent rate, airspeed, alignment; radio call</td>
+      <td style="font-size:12px;color:var(--text-muted);">Manage descent rate, airspeed, alignment; MF report on final (CAR 602.101(d))</td>
     </tr>
   </tbody>
 </table>
@@ -259,11 +259,11 @@
   <h2>Key Facts for the Exam</h2>
   <div class="hook-row">
     <span class="hook-badge">Direction</span>
-    <span class="hook-text"><strong>Left-hand turns</strong> are the Canadian standard. Right-hand only when published in CFS, NOTAM, or directed by ATC.</span>
+    <span class="hook-text"><strong>Left-hand turns</strong> are the Canadian standard. Right-hand only when specified in the CFS or authorized by ATC (CAR 602.96(3)(c)).</span>
   </div>
   <div class="hook-row">
     <span class="hook-badge">Altitude</span>
-    <span class="hook-text">Standard altitude is <strong>1,000 ft AGL</strong> for light aircraft. Always check the CFS for aerodrome-specific info.</span>
+    <span class="hook-text">Recommended height is <strong>1,000 ft above aerodrome elevation</strong> for propeller aeroplanes, unless the CFS says otherwise. Not below 2,000 ft over an aerodrome except to land or take off, unless ATC authorizes (CAR 602.96(4)); cross overhead at least 500 ft above the highest circuit altitude.</span>
   </div>
   <div class="hook-row">
     <span class="hook-badge">Downwind</span>
@@ -271,11 +271,11 @@
   </div>
   <div class="hook-row">
     <span class="hook-badge">Joining</span>
-    <span class="hook-text">Recommended join: <strong>45° to mid-downwind from the non-traffic (upwind) side</strong> of the runway.</span>
+    <span class="hook-text">Recommended join: <strong>from the non-active side, crossing midfield at circuit altitude</strong>, then downwind. Straight-ins discouraged when there is circuit traffic (TC AIM RAC 4.5.2).</span>
   </div>
   <div class="hook-row">
     <span class="hook-badge">Radio</span>
-    <span class="hook-text">Three call positions at controlled aerodromes: <strong>downwind abeam the threshold, turning base, and established on final</strong> (AIM RAC 4.5).</span>
+    <span class="hook-text">MF arrival reports (uncontrolled aerodrome): <strong>before entering the MF area (≥5 min), joining the circuit, downwind, final, clear of the runway</strong> (CAR 602.101). At a controlled aerodrome, follow ATC.</span>
   </div>
 </div>
 

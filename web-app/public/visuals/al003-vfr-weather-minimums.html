@@ -126,7 +126,7 @@
   <style>.container{padding-top:56px!important;}@media(max-width:480px){.container{padding-top:60px!important;}}</style>
 
 <h1>AL-003 — VFR Weather Minimums</h1>
-<p class="subtitle">Transport Canada · CARs 602.114–602.117 · Classes B–G · PPL Written Exam</p>
+<p class="subtitle">Transport Canada · CARs 602.114–602.117 · TC AIM RAC 2.7.3 · PPL Written Exam</p>
 
 <!-- Summary Table -->
 <div class="table-section">
@@ -137,49 +137,56 @@
         <th>Airspace</th>
         <th>Condition</th>
         <th>Visibility</th>
-        <th>Below Cloud</th>
-        <th>Above Cloud</th>
-        <th>Horizontal</th>
+        <th>Vertical from cloud</th>
+        <th>Horizontal from cloud</th>
+        <th>CAR</th>
       </tr>
     </thead>
     <tbody>
       <tr class="ctrl">
         <td><span class="badge-sm bg-b">B</span><span class="badge-sm bg-c">C</span><span class="badge-sm bg-d">D</span><span class="badge-sm bg-e">E</span></td>
-        <td>Day</td>
+        <td>Day or night</td>
         <td class="vis">3 SM</td>
         <td class="cloud">500 ft</td>
-        <td class="cloud">1,000 ft</td>
-        <td class="cloud">2,000 ft</td>
+        <td class="cloud">1 mile</td>
+        <td>602.114</td>
       </tr>
-      <tr class="ctrl night">
-        <td><span class="badge-sm bg-b">B</span><span class="badge-sm bg-c">C</span><span class="badge-sm bg-d">D</span><span class="badge-sm bg-e">E</span></td>
-        <td>Night 🌙</td>
-        <td class="vis">5 SM</td>
-        <td class="cloud">500 ft</td>
-        <td class="cloud">1,000 ft</td>
-        <td class="cloud">2,000 ft</td>
-      </tr>
-      <tr class="unctrl">
-        <td><span class="badge-sm bg-g">G</span> ≤1,000 AGL</td>
-        <td>Day</td>
-        <td class="vis">2 SM</td>
-        <td class="cloud" colspan="3" style="text-align:center">Clear of Cloud</td>
+      <tr class="ctrl">
+        <td><span class="badge-sm bg-b">B</span><span class="badge-sm bg-c">C</span><span class="badge-sm bg-d">D</span><span class="badge-sm bg-e">E</span> control zone</td>
+        <td>Extra</td>
+        <td class="vis">Ground vis 3 SM (when reported)</td>
+        <td class="cloud" colspan="2" style="text-align:center">500 ft above surface except take-off/landing</td>
+        <td>602.114(d)</td>
       </tr>
       <tr class="unctrl">
-        <td><span class="badge-sm bg-g">G</span> &gt;1,000 AGL</td>
+        <td><span class="badge-sm bg-g">G</span> ≥1,000 AGL</td>
         <td>Day</td>
         <td class="vis">1 SM ⚠️</td>
         <td class="cloud">500 ft</td>
-        <td class="cloud">1,000 ft</td>
         <td class="cloud">2,000 ft</td>
+        <td>602.115(b)</td>
       </tr>
       <tr class="unctrl night">
-        <td><span class="badge-sm bg-g">G</span></td>
+        <td><span class="badge-sm bg-g">G</span> ≥1,000 AGL</td>
         <td>Night 🌙</td>
         <td class="vis">3 SM</td>
         <td class="cloud">500 ft</td>
-        <td class="cloud">1,000 ft</td>
         <td class="cloud">2,000 ft</td>
+        <td>602.115(b)</td>
+      </tr>
+      <tr class="unctrl">
+        <td><span class="badge-sm bg-g">G</span> &lt;1,000 AGL (aeroplane)</td>
+        <td>Day</td>
+        <td class="vis">2 SM</td>
+        <td class="cloud" colspan="2" style="text-align:center">Clear of cloud</td>
+        <td>602.115(c)</td>
+      </tr>
+      <tr class="unctrl night">
+        <td><span class="badge-sm bg-g">G</span> &lt;1,000 AGL (aeroplane)</td>
+        <td>Night 🌙</td>
+        <td class="vis">3 SM</td>
+        <td class="cloud" colspan="2" style="text-align:center">Clear of cloud</td>
+        <td>602.115(c)</td>
       </tr>
     </tbody>
   </table>
@@ -187,45 +194,53 @@
 
 <!-- Memory tiers -->
 <div class="memory-card">
-  <h2>5-Tier Memory Framework</h2>
+  <h2>4-Line Memory Framework</h2>
   <div class="tier">
     <div class="tier-num">1</div>
-    <div class="tier-text"><strong>Controlled Day (B/C/D/E):</strong> 3 SM · 500 below · 1,000 above · 2,000 horizontal — the baseline</div>
+    <div class="tier-text"><strong>Controlled (B/C/D/E), day or night:</strong> 3 SM · 500 ft vertical · 1 mile horizontal — no night change</div>
   </div>
   <div class="tier">
     <div class="tier-num">2</div>
-    <div class="tier-text"><strong>Controlled Night (B/C/D/E):</strong> 5 SM · same cloud clearance — only visibility goes up</div>
+    <div class="tier-text"><strong>Control zone extras:</strong> ground visibility 3 SM when reported · stay 500 ft above the surface except take-off and landing</div>
   </div>
   <div class="tier">
     <div class="tier-num">3</div>
-    <div class="tier-text"><strong>Class G below 1,000 AGL — Day:</strong> 2 SM · clear of cloud — simple and loose</div>
+    <div class="tier-text"><strong>Class G at or above 1,000 AGL:</strong> 1 SM day / 3 SM night · 500 ft vertical · 2,000 ft horizontal ⚠️</div>
   </div>
   <div class="tier">
     <div class="tier-num">4</div>
-    <div class="tier-text"><strong>Class G above 1,000 AGL — Day:</strong> 1 SM · 500-1,000-2,000 — lowest visibility in the regs ⚠️</div>
-  </div>
-  <div class="tier">
-    <div class="tier-num">5</div>
-    <div class="tier-text"><strong>Class G Night:</strong> 3 SM · 500-1,000-2,000 — same as controlled day visibility</div>
+    <div class="tier-text"><strong>Class G below 1,000 AGL (aeroplane):</strong> 2 SM day / 3 SM night · clear of cloud</div>
   </div>
 </div>
 
 <!-- Special VFR — CARs 602.117 -->
 <div class="svfr-box">
   <h2>Special VFR (SVFR) — CARs 602.117</h2>
-  <p>An ATC clearance that permits VFR flight in Class C or D airspace when weather is below standard VFR minimums. Not available on demand — ATC must authorize it.</p>
+  <p>An ATC authorization that permits VFR flight <strong>inside a control zone</strong> when weather is below the 3 SM visibility minimum. The pilot must request it — ATC will not initiate it (TC AIM RAC 2.7.3).</p>
   <ul>
-    <li>Minimum flight visibility: <strong>1 SM</strong></li>
-    <li>Cloud clearance: <strong>clear of cloud</strong> (no separation distances)</li>
-    <li>Available in <strong>Class C and D</strong> airspace only</li>
-    <li>Requires ATC clearance — cannot be self-authorized</li>
+    <li>Flight visibility: <strong>at least 1 SM</strong> (aeroplane); ground visibility at least 1 SM when reported</li>
+    <li>Cloud: <strong>clear of cloud</strong>, with visual reference to the surface at all times</li>
+    <li>Available in <strong>control zones only</strong> — of any class</li>
+    <li>Radio able to communicate with the ATC unit</li>
+    <li>At night, aeroplanes only to land at the destination aerodrome</li>
+  </ul>
+</div>
+
+<!-- VFR OTT — CARs 602.116 -->
+<div class="svfr-box">
+  <h2>VFR Over-the-Top — CARs 602.116</h2>
+  <ul>
+    <li>Day only, cruise portion of the flight</li>
+    <li>At least <strong>1,000 ft</strong> vertically from cloud; layers at least <strong>5,000 ft</strong> apart if between layers</li>
+    <li>Flight visibility at cruising altitude at least <strong>5 SM</strong></li>
+    <li>Destination forecast: no BKN/OVC/obscured layer below 3,000 ft above planned altitude, ground visibility 5 SM or more, no thunderstorms or precipitation</li>
   </ul>
 </div>
 
 <!-- Exam trap -->
 <div class="trap-box">
-  <h2>⚠️ Common Exam Trap</h2>
-  <p>Class G <em>above</em> 1,000 ft AGL during the day only requires <strong style="color:var(--accent)">1 SM visibility</strong> — lower than controlled airspace. Students expect higher altitude = stricter rules, but Class G above 1,000 ft is the exception. The cloud clearance distances are the same as controlled airspace, but visibility is just 1 SM.</p>
+  <h2>⚠️ Common Exam Traps</h2>
+  <p>Class G <em>at or above</em> 1,000 ft AGL by day only requires <strong style="color:var(--accent)">1 SM visibility</strong> — less than the 2 SM needed below 1,000 ft AGL. In return you must keep 500 ft vertically and 2,000 ft horizontally from cloud. And watch for US numbers: "1,000 ft above cloud" or "5 SM at night" are not Canadian VFR minimums.</p>
 </div>
 
 </body>

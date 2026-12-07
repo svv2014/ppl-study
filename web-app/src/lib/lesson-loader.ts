@@ -36,7 +36,10 @@ const RERECORD_NOTE =
  * Lessons whose text was corrected after their narration was recorded: the old audio states a
  * rule that is wrong, so it is withheld until re-recorded (docs/EXAM-READINESS-REVIEW-2026-12.md).
  */
-const AUDIO_OUTDATED: string[] = [];
+const AUDIO_OUTDATED: string[] = [
+  // Air Law: FAA rules and wrong CAR figures corrected 2026-12-06.
+  'AL-001', 'AL-002', 'AL-003', 'AL-004', 'AL-005', 'AL-006', 'AL-007', 'AL-008', 'AL-009',
+];
 
 export function audioWithheldNote(id: string): string | undefined {
   if (AUDIO_WITHHELD[id]) return AUDIO_WITHHELD[id];

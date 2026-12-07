@@ -71,51 +71,51 @@
   <style>.container{padding-top:56px!important;}@media(max-width:480px){.container{padding-top:60px!important;}}</style>
 
 <h1>AL-001 — Canadian Airspace Classifications</h1>
-<p class="subtitle">Transport Canada · CARs Part VI §601.01–601.07, TP 12880E Ch.1 · PPL Written Exam</p>
+<p class="subtitle">Transport Canada · CARs 601.02–601.09 · TC AIM RAC 2.6–2.8 · PPL Written Exam</p>
 
 <!-- Vertical altitude stack — high to low -->
 <div class="section-label">Airspace Layers — High to Low</div>
 <div class="stack">
 
-  <!-- Class A: CAR 601.02 — 18,000 ft ASL to FL600, IFR only -->
+  <!-- Class A: TC AIM RAC 2.8.1 — base of high-level controlled airspace to FL600 -->
   <div class="layer a">
     <div style="display:flex;align-items:center;gap:10px;">
       <span class="class-badge badge-a">A</span>
-      <div class="alt-range">18,000 ft ASL<br>to FL600 (60,000 ft)</div>
+      <div class="alt-range">18,000 ft ASL (south)*<br>to FL600</div>
     </div>
     <div><span class="rule-tag ifr-tag">IFR only</span></div>
     <div class="req">
       ATC clearance required
-      <small>VFR flight not permitted (CAR 601.02)</small>
+      <small>VFR not permitted without Minister's authorization (CAR 601.06)</small>
     </div>
     <div class="req">
-      IFR rating + radio + Mode C transponder
-      <small>Separation: IFR/IFR by ATC</small>
+      Transponder with altitude reporting
+      <small>ATC separates all aircraft (RAC 2.8.1)</small>
     </div>
   </div>
 
-  <!-- Class B: CAR 601.03 — 12,500 ft ASL to 17,999 ft ASL.
+  <!-- Class B: CAR 601.07 — above 12,500 ft ASL or MEA (higher) to below 18,000 ft ASL.
        VFR IS permitted in Canada's Class B with ATC clearance.
        This differs from US Class B — clearance ≠ IFR-only. -->
   <div class="layer b">
     <div style="display:flex;align-items:center;gap:10px;">
       <span class="class-badge badge-b">B</span>
-      <div class="alt-range">12,500 ft ASL<br>to 17,999 ft ASL</div>
+      <div class="alt-range">Above 12,500 ft ASL or MEA<br>to below 18,000 ft ASL</div>
     </div>
     <div>
       <span class="rule-tag vfr-clr-tag">VFR ✓ (clearance)</span>
     </div>
     <div class="req">
       ATC clearance required for all aircraft
-      <small>VFR permitted — clearance does not make it IFR-only (CAR 601.03)</small>
+      <small>VFR permitted as controlled VFR (CVFR) with a clearance (CAR 601.07)</small>
     </div>
     <div class="req">
-      Radio + Mode C transponder
-      <small>IFR/IFR and IFR/VFR separation; VFR/VFR = pilot responsibility</small>
+      Radio + transponder with altitude reporting
+      <small>ATC separates all aircraft (RAC 2.8.2)</small>
     </div>
   </div>
 
-  <!-- Class C: CAR 601.04 — Terminal Control Areas (TCAs) around major airports
+  <!-- Class C: CAR 601.08 — Terminal Control Areas (TCAs) around major airports
        e.g. CYVR (Vancouver), CYYZ (Toronto), CYYC (Calgary), CYEG (Edmonton) -->
   <div class="layer c">
     <div style="display:flex;align-items:center;gap:10px;">
@@ -124,52 +124,52 @@
     </div>
     <div><span class="rule-tag vfr-clr-tag">VFR ✓ (clearance)</span></div>
     <div class="req">
-      ATC clearance + 2-way radio
-      <small>Covers CYVR, CYYZ, CYYC, CYEG, etc. (CAR 601.04)</small>
+      Clearance to enter + 2-way radio
+      <small>Busy terminal areas and control zones (CAR 601.08, RAC 2.8.3)</small>
     </div>
     <div class="req">
-      Mode C transponder
-      <small>IFR/IFR and IFR/VFR separation; VFR/VFR = pilot responsibility</small>
+      Transponder with altitude reporting
+      <small>IFR/IFR separation; VFR/IFR conflict resolution; traffic info to all</small>
     </div>
   </div>
 
-  <!-- Class D: CAR 601.05 — Control Zones (CTR) around towered airports,
-       typically surface to ~3,000 ft AGL within 7 nm of aerodrome -->
+  <!-- Class D: CAR 601.09 — towered terminal areas / control zones.
+       Control zones: normally 7 NM (civil tower in a TCA) or 5 NM, to 3,000 ft AAE (RAC 2.7.3) -->
   <div class="layer d">
     <div style="display:flex;align-items:center;gap:10px;">
       <span class="class-badge badge-d">D</span>
-      <div class="alt-range">Control Zones<br>surface to ~3,000 ft AGL</div>
+      <div class="alt-range">Towered control zones / TCAs<br>(zones usually to 3,000 ft AAE)</div>
     </div>
     <div><span class="rule-tag vfr-tag">VFR ✓</span></div>
     <div class="req">
       2-way radio contact required (no ATC clearance for VFR)
-      <small>Towered airports — establish contact before entry (CAR 601.05)</small>
+      <small>Towered airports — establish contact before entry (CAR 601.09)</small>
     </div>
     <div class="req">
-      Transponder recommended; no Mode C mandate for VFR
-      <small>IFR/IFR separation; traffic info to VFR</small>
+      Transponder only where listed as transponder airspace
+      <small>IFR/IFR separation; traffic info to VFR (CAR 601.03, RAC 2.8.4)</small>
     </div>
   </div>
 
-  <!-- Class E: CAR 601.06 — Low-level airways (1,200 ft AGL and above),
-       transition areas (700 ft AGL and above in southern Canada) -->
+  <!-- Class E: TC AIM RAC 2.7, 2.8.5 — low-level airways and control area extensions from 2,200 ft AGL,
+       transition areas from 700 ft AGL, untowered control zones -->
   <div class="layer e">
     <div style="display:flex;align-items:center;gap:10px;">
       <span class="class-badge badge-e">E</span>
-      <div class="alt-range">Airways from 1,200 ft AGL;<br>transition areas from 700 ft AGL</div>
+      <div class="alt-range">Airways from 2,200 ft AGL;<br>transition areas from 700 ft AGL</div>
     </div>
     <div><span class="rule-tag vfr-tag">VFR ✓</span></div>
     <div class="req">
       No radio or clearance required for VFR
-      <small>IFR aircraft operate on ATC clearance (CAR 601.06)</small>
+      <small>Except in MF areas (RAC 2.8.5); IFR on ATC clearance (CAR 601.05)</small>
     </div>
     <div class="req">
-      No specific equipment for VFR
+      Transponder only where listed as transponder airspace
       <small>IFR separation only; VFR = see and avoid</small>
     </div>
   </div>
 
-  <!-- Class F: CAR 601.07 — Special use airspace.
+  <!-- Class F: CAR 601.04 — Special use airspace.
        F(R) = Restricted (authorization required); F(A) = Advisory (hazard warning) -->
   <div class="layer f">
     <div style="display:flex;align-items:center;gap:10px;">
@@ -179,27 +179,26 @@
     <div><span class="rule-tag special-tag">F(R)/F(A)</span></div>
     <div class="req">
       F(R) — authorization required to enter
-      <small>F(A) — advisory only; hazard warning (CAR 601.07)</small>
+      <small>Permission from the user agency (CAR 601.04); F(A) — advisory only (RAC 2.8.6)</small>
     </div>
     <div class="req">
-      Check NOTAM and CFS
-      <small>No blanket radio/transponder rule — varies by designation</small>
+      Check VFR chart, DAH and NOTAM
+      <small>Rules of the surrounding airspace still apply (RAC 2.8.6)</small>
     </div>
   </div>
 
   <!-- Class G: Uncontrolled airspace — everything below Class E/D/C/B.
-       In southern Canada (transition areas): ceiling is 700 ft AGL.
-       In most other areas: ceiling is 1,200 ft AGL.
-       In high-latitude remote areas: surface to FL600. -->
+       Extends up to the base of the overlying controlled airspace
+       (700 ft AGL under transition areas, 2,200 ft AGL under airways — RAC 2.7). -->
   <div class="layer g">
     <div style="display:flex;align-items:center;gap:10px;">
       <span class="class-badge badge-g">G</span>
-      <div class="alt-range">Below Class E<br>(700 ft AGL in southern transition areas;<br>1,200 ft AGL elsewhere)</div>
+      <div class="alt-range">Up to the base of controlled airspace<br>(700 ft AGL under transition areas;<br>2,200 ft AGL under airways)</div>
     </div>
     <div><span class="rule-tag vfr-tag">VFR ✓</span></div>
     <div class="req">
-      No clearance, no radio required
-      <small>No ATC service — see and avoid</small>
+      No clearance; radio only in MF areas
+      <small>No ATC control; flight info + alerting (RAC 2.8.7)</small>
     </div>
     <div class="req">
       No equipment requirements
@@ -230,7 +229,7 @@
         <td class="yes">Required</td>
         <td class="yes">Required</td>
         <td class="yes">Required</td>
-        <td>IFR/IFR</td>
+        <td>All (IFR only)</td>
       </tr>
       <tr>
         <td><strong>B</strong></td>
@@ -238,7 +237,7 @@
         <td class="yes">Required</td>
         <td class="yes">Required</td>
         <td class="yes">Required</td>
-        <td>IFR/IFR, IFR/VFR</td>
+        <td>All aircraft</td>
       </tr>
       <tr>
         <td><strong>C</strong></td>
@@ -246,28 +245,28 @@
         <td class="yes">Required</td>
         <td class="yes">Required</td>
         <td class="yes">Required</td>
-        <td>IFR/IFR, IFR/VFR</td>
+        <td>IFR/IFR; VFR/IFR conflict resolution</td>
       </tr>
       <tr>
         <td><strong>D</strong></td>
         <td class="yes">Yes</td>
         <td class="no">Not required (VFR)</td>
         <td class="yes">Required (contact)</td>
-        <td class="no">Not required (VFR)</td>
+        <td>Only if specified</td>
         <td>IFR/IFR only</td>
       </tr>
       <tr>
         <td><strong>E</strong></td>
         <td class="yes">Yes</td>
         <td class="no">Not required (VFR)</td>
-        <td class="no">Not required (VFR)</td>
-        <td class="no">Not required (VFR)</td>
+        <td class="no">Not required (except MF areas)</td>
+        <td>Only if specified</td>
         <td>IFR/IFR only</td>
       </tr>
       <tr>
         <td><strong>F(R)</strong></td>
-        <td style="color:var(--accent);font-weight:700;">Authorization needed</td>
-        <td class="yes">Required (entry auth)</td>
+        <td style="color:var(--accent);font-weight:700;">With user agency permission</td>
+        <td class="yes">User agency permission</td>
         <td>Varies</td>
         <td>Varies</td>
         <td>N/A</td>
@@ -276,25 +275,25 @@
         <td><strong>G</strong></td>
         <td class="yes">Yes</td>
         <td class="no">None</td>
-        <td class="no">None</td>
+        <td class="no">Only in MF areas</td>
         <td class="no">None</td>
         <td>None</td>
       </tr>
     </tbody>
   </table>
 </div>
-<p class="ref-note">Source: CARs Part VI §601.01–601.07, TP 12880E Ch.1. Class B note: in Canada VFR is permitted in Class B airspace with an ATC clearance — it is not IFR-only. Class G ceiling: 700 ft AGL in southern Canada transition areas; 1,200 ft AGL in most other areas (per CARs 601.01).</p>
+<p class="ref-note">Source: CARs 601.03–601.09, 605.35; TC AIM RAC 2.6–2.8. *Class A starts at the base of high-level controlled airspace: 18,000 ft ASL in the Southern, FL230 in the Northern and FL270 in the Arctic Control Area (RAC 2.6). Class B note: in Canada VFR is permitted in Class B with an ATC clearance (CVFR) — it is not IFR-only. Transponder airspace = all Class A, B, C plus Class D/E listed in the Designated Airspace Handbook (CAR 601.03).</p>
 
 <!-- Memory hook -->
 <div class="hook-box">
   <h2>Memory Hook — Classes at a Glance</h2>
-  <div class="hook-row"><span class="hook-badge">A</span><span class="hook-text"><strong>IFR only</strong> — 18,000 ft and up. VFR not permitted. IFR rating required.</span></div>
-  <div class="hook-row"><span class="hook-badge">B</span><span class="hook-text"><strong>Clearance required for everyone</strong> — 12,500–17,999 ft ASL. VFR <em>is</em> permitted with clearance. Not IFR-only (unlike US). Mode C required.</span></div>
-  <div class="hook-row"><span class="hook-badge">C</span><span class="hook-text"><strong>Clearance + radio</strong> — TCAs around major airports. ATC separates IFR from VFR, not VFR from VFR.</span></div>
+  <div class="hook-row"><span class="hook-badge">A</span><span class="hook-text"><strong>IFR only</strong> — 18,000 ft ASL and up in the south (FL230 Northern, FL270 Arctic Control Area). VFR not permitted.</span></div>
+  <div class="hook-row"><span class="hook-badge">B</span><span class="hook-text"><strong>Clearance required for everyone</strong> — above 12,500 ft ASL (or MEA) to below 18,000 ft. VFR <em>is</em> permitted as controlled VFR with a clearance. ATC separates all aircraft.</span></div>
+  <div class="hook-row"><span class="hook-badge">C</span><span class="hook-text"><strong>Clearance to enter</strong> — busy terminal areas. ATC separates IFR from IFR, resolves VFR/IFR conflicts, VFR/VFR on request.</span></div>
   <div class="hook-row"><span class="hook-badge">D</span><span class="hook-text"><strong>Radio contact only</strong> — control zones at towered airports. Must establish 2-way before entry; no clearance needed for VFR.</span></div>
   <div class="hook-row"><span class="hook-badge">E</span><span class="hook-text"><strong>No requirements for VFR</strong> — but it's still controlled airspace. IFR aircraft are on ATC clearance; you're on your own (see and avoid).</span></div>
-  <div class="hook-row"><span class="hook-badge">F</span><span class="hook-text"><strong>Special use</strong> — F(R) restricted (need authorization); F(A) advisory (hazard warning). Always check NOTAM and CFS.</span></div>
-  <div class="hook-row"><span class="hook-badge">G</span><span class="hook-text"><strong>Uncontrolled</strong> — no ATC. Ceiling is 700 ft AGL in southern transition areas, 1,200 ft AGL elsewhere. No requirements; lower weather minima.</span></div>
+  <div class="hook-row"><span class="hook-badge">F</span><span class="hook-text"><strong>Special use</strong> — F(R) restricted (need authorization); F(A) advisory (hazard warning). Check the VFR chart, DAH and NOTAM.</span></div>
+  <div class="hook-row"><span class="hook-badge">G</span><span class="hook-text"><strong>Uncontrolled</strong> — no ATC control. Up to the base of controlled airspace. Radio only in MF areas; uncontrolled-airspace weather minima (CAR 602.115).</span></div>
 </div>
 
 </body>

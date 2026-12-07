@@ -48,7 +48,7 @@
   <style>.container{padding-top:56px!important;}@media(max-width:480px){.container{padding-top:60px!important;}}</style>
 
 <h1>AL-007 — Radio Communications</h1>
-<p class="subtitle">Transport Canada · CARs 602.136, 602.138, TP 12880E, AIM COM 5.1 · PPL Written Exam</p>
+<p class="subtitle">Transport Canada · CARs 602.31, 602.136, 602.138 · TC AIM COM 1, RAC 4.2, 4.4.7, 4.5 · RIC-21 · PPL Written Exam</p>
 
 <!-- ICAO phonetic alphabet -->
 <div class="section-label">ICAO Phonetic Alphabet</div>
@@ -71,7 +71,7 @@
   <div class="alpha-row"><span class="alpha-letter">U</span><span class="alpha-word">Uniform</span></div>
   <div class="alpha-row"><span class="alpha-letter">I</span><span class="alpha-word">India</span></div>
   <div class="alpha-row"><span class="alpha-letter">V</span><span class="alpha-word">Victor</span></div>
-  <div class="alpha-row"><span class="alpha-letter">J</span><span class="alpha-word">Juliet</span></div>
+  <div class="alpha-row"><span class="alpha-letter">J</span><span class="alpha-word">Juliett</span></div>
   <div class="alpha-row"><span class="alpha-letter">W</span><span class="alpha-word">Whiskey</span></div>
   <div class="alpha-row"><span class="alpha-letter">K</span><span class="alpha-word">Kilo</span></div>
   <div class="alpha-row"><span class="alpha-letter">X</span><span class="alpha-word">X-ray</span></div>
@@ -82,7 +82,7 @@
 </div>
 
 <!-- VHF Frequencies -->
-<div class="section-label">Key VHF Frequencies — AIM COM 5.1</div>
+<div class="section-label">Key VHF Frequencies — TC AIM COM 1.4.2, RAC 4.5</div>
 <table>
   <thead>
     <tr><th>Frequency</th><th>Purpose</th><th>Notes</th></tr>
@@ -91,18 +91,23 @@
     <tr>
       <td class="freq-col">121.5 MHz</td>
       <td>Emergency / Distress</td>
-      <td>International emergency frequency — ELT transmissions, Mayday/Pan-Pan calls; all aircraft monitor when not on a working frequency</td>
+      <td>Emergency frequency. Monitor it when flying in sparsely settled areas or over water more than 50 NM from shore, when practical (COM 1.4.2)</td>
     </tr>
     <tr>
-      <td class="freq-col">122.8 MHz</td>
-      <td>UNICOM / MF (Mandatory Frequency)</td>
-      <td>Common frequency at uncontrolled aerodromes; pilots broadcast position and intentions — no ATC clearance is issued</td>
+      <td class="freq-col">126.7 MHz</td>
+      <td>En route</td>
+      <td>Monitor when VFR en route in uncontrolled airspace or on an airway, when not on an MF or ATF (RAC 4.5.6)</td>
+    </tr>
+    <tr>
+      <td class="freq-col">MF / ATF</td>
+      <td>Uncontrolled aerodromes</td>
+      <td>Frequency and area published in the CFS. ATF = UNICOM frequency, or 123.2 MHz where none (RAC 4.5.5). Reports, not clearance requests</td>
     </tr>
   </tbody>
 </table>
 
 <!-- Standard radio call format -->
-<div class="section-label">Standard Initial Call Format — AIM COM 5.1</div>
+<div class="section-label">Standard Initial Call Format — RIC-21</div>
 <table>
   <thead>
     <tr><th>#</th><th>Element</th><th>Example</th></tr>
@@ -150,7 +155,7 @@
     </tr>
     <tr>
       <td class="word-col">Wilco</td>
-      <td class="meaning-col">Understood and will comply</td>
+      <td class="meaning-col">I understand your message and will comply</td>
       <td class="trap-col">Implies Roger — don't say both</td>
     </tr>
     <tr>
@@ -165,8 +170,8 @@
     </tr>
     <tr>
       <td class="word-col">Standby</td>
-      <td class="meaning-col">ATC has heard your call — wait for a response</td>
-      <td class="trap-col">Does NOT authorize any action — wait for full clearance</td>
+      <td class="meaning-col">Wait — the station will call you back</td>
+      <td class="trap-col">Does NOT authorize any action</td>
     </tr>
     <tr>
       <td class="word-col">Unable</td>
@@ -182,29 +187,29 @@
 </table>
 
 <!-- Readback requirement -->
-<div class="section-label">Runway Clearance Readback — CARs 602.136</div>
+<div class="section-label">Readbacks — CAR 602.31, TC AIM RAC 4.2.5</div>
 <table>
   <thead>
-    <tr><th>Clearance Type</th><th>Mandatory Readback Elements</th></tr>
+    <tr><th>Item</th><th>Readback</th></tr>
   </thead>
   <tbody>
     <tr>
-      <td style="font-weight:600;">Take-off / Landing / Crossing / Hold-short clearance</td>
-      <td><strong>Runway designation + Aircraft call sign</strong> + any hold-short instruction</td>
+      <td style="font-weight:600;">ATC clearance (VFR flight)</td>
+      <td>Read back the text <strong>when ATC requests it</strong> (CAR 602.31(1)(b)(ii)); all instructions must be acknowledged</td>
     </tr>
     <tr>
-      <td style="font-weight:600;">Taxi route including runway crossing</td>
-      <td>Full taxi route including the runway(s) to be crossed</td>
+      <td style="font-weight:600;">HOLD / HOLD SHORT instructions</td>
+      <td><strong>Read back</strong> — ATS will request it if you don't (RAC 4.2.5)</td>
     </tr>
     <tr>
-      <td style="font-weight:600;">Altitude/heading assignment, altimeter setting</td>
-      <td>The assigned value + call sign</td>
+      <td style="font-weight:600;">Enter, cross, backtrack or line up on a runway</td>
+      <td>Read back as good operating practice; other taxi instructions are simply acknowledged (RAC 4.2.5)</td>
     </tr>
   </tbody>
 </table>
 
 <!-- Light gun signals -->
-<div class="section-label">Light Gun Signals (Radio Failure — Squawk 7600)</div>
+<div class="section-label">Light Signals from the Tower — TC AIM RAC 4.4.7, 4.2.11</div>
 <table class="gun-table">
   <thead>
     <tr><th>Signal</th><th>For Aircraft in Flight</th><th>For Aircraft on Ground</th></tr>
@@ -216,8 +221,8 @@
       <td>Cleared for take-off</td>
     </tr>
     <tr>
-      <td class="gun-green">Flashing Green</td>
-      <td>Cleared to approach</td>
+      <td class="gun-green">Series of Green Flashes</td>
+      <td>Return for landing (steady green follows)</td>
       <td>Cleared to taxi</td>
     </tr>
     <tr>
@@ -226,18 +231,18 @@
       <td>Stop</td>
     </tr>
     <tr>
-      <td class="gun-red">Flashing Red</td>
+      <td class="gun-red">Series of Red Flashes</td>
       <td>Aerodrome unsafe — do not land</td>
-      <td>Taxi clear of runway in use</td>
+      <td>Taxi clear of landing area or runway in use</td>
     </tr>
     <tr>
       <td class="gun-white">Flashing White</td>
-      <td>Return to start position</td>
+      <td>—</td>
       <td>Return to starting point on aerodrome</td>
     </tr>
     <tr>
-      <td class="gun-alt">Alternating Red &amp; Green</td>
-      <td colspan="2">Exercise extreme caution</td>
+      <td class="gun-alt">Red Pyrotechnic (military towers)</td>
+      <td colspan="2">Notwithstanding previous instructions, do not land for the time being. Acknowledge in flight by rocking wings; at night, a single flash of the landing light</td>
     </tr>
   </tbody>
 </table>
@@ -245,11 +250,11 @@
 <!-- Exam traps -->
 <div class="hook-box">
   <h2>Common Exam Traps</h2>
-  <div class="hook-row"><span class="hook-badge">Roger ≠ Comply</span><span class="hook-text">"Roger" confirms you received the message. <strong>"Wilco"</strong> means you will comply. A landing clearance requires a full readback — not just "Roger".</span></div>
-  <div class="hook-row"><span class="hook-badge">Say Again</span><span class="hook-text">Use <strong>"Say Again"</strong> — not "Repeat". "Repeat" has a specific military meaning (fire again) and is non-standard in civilian aviation.</span></div>
-  <div class="hook-row"><span class="hook-badge">121.5 MHz</span><span class="hook-text">The emergency frequency is <strong>121.5 MHz</strong> — all aircraft should monitor it when not on another working frequency. It is the frequency for Mayday and Pan-Pan calls.</span></div>
-  <div class="hook-row"><span class="hook-badge">Uncontrolled</span><span class="hook-text">At uncontrolled aerodromes you are <strong>broadcasting position and intentions</strong> on 122.8 MHz MF, not requesting clearance. No ATC present.</span></div>
-  <div class="hook-row"><span class="hook-badge">Niner</span><span class="hook-text">The digit 9 is pronounced <strong>"niner"</strong> in aviation to avoid confusion with the German word for "no" (nein).</span></div>
+  <div class="hook-row"><span class="hook-badge">Roger ≠ Comply</span><span class="hook-text">"Roger" confirms you received the message. <strong>"Wilco"</strong> means you will comply. For VFR, read back a clearance when ATC asks, and always read back hold-short instructions.</span></div>
+  <div class="hook-row"><span class="hook-badge">Say Again</span><span class="hook-text">Use <strong>"Say Again"</strong> — not "Repeat", which is not standard phraseology.</span></div>
+  <div class="hook-row"><span class="hook-badge">Radio Failure</span><span class="hook-text">VFR in Class B, C or D: <strong>leave the airspace</strong> (in a control zone, land at that aerodrome), <strong>squawk 7600</strong>, and tell ATC as soon as possible (CAR 602.138).</span></div>
+  <div class="hook-row"><span class="hook-badge">Uncontrolled</span><span class="hook-text">At uncontrolled aerodromes you are <strong>broadcasting position and intentions</strong> on the MF or ATF, not requesting clearance. MF arrival: first report at least 5 min before entering the MF area (CAR 602.101).</span></div>
+  <div class="hook-row"><span class="hook-badge">Niner</span><span class="hook-text">The digit 9 is pronounced <strong>"niner"</strong> on the radio.</span></div>
 </div>
 
 </body>

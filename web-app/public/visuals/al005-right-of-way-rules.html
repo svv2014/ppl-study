@@ -42,7 +42,7 @@
   <style>.container{padding-top:56px!important;}@media(max-width:480px){.container{padding-top:60px!important;}}</style>
 
 <h1>AL-005 — Right-of-Way Rules</h1>
-<p class="subtitle">Transport Canada · CARs 602.19–602.21, TP 12880E · PPL Written Exam</p>
+<p class="subtitle">Transport Canada · CARs 602.19–602.21 · TC AIM RAC 4.5.2 · PPL Written Exam</p>
 
 <!-- Aircraft category hierarchy -->
 <div class="section-label">Aircraft Category Hierarchy — Higher = More Right-of-Way</div>
@@ -56,23 +56,23 @@
   <div class="hier-row priority-2">
     <span class="hier-num">2</span>
     <span class="hier-label">Gliders</span>
-    <span class="right-of-way-tag">Over Airships, Tow, Powered</span>
-    <span class="hier-note">No engine — limited manoeuvring</span>
+    <span class="right-of-way-tag">Gives way only to balloons</span>
+    <span class="hier-note">No engine — limited manoeuvring (602.19(2)(c))</span>
   </div>
   <div class="hier-row priority-3">
     <span class="hier-num">3</span>
     <span class="hier-label">Airships</span>
-    <span class="hier-note">Over towing aircraft and powered aircraft</span>
+    <span class="hier-note">Gives way to gliders and balloons (602.19(2)(b))</span>
   </div>
   <div class="hier-row priority-4">
     <span class="hier-num">4</span>
-    <span class="hier-label">Aircraft towing other aircraft or objects</span>
-    <span class="hier-note">Over powered aircraft only</span>
+    <span class="hier-label">Power-driven heavier-than-air (aeroplanes, helicopters)</span>
+    <span class="hier-note">Gives way to airships, gliders and balloons (602.19(2)(a))</span>
   </div>
   <div class="hier-row priority-5">
-    <span class="hier-num">5</span>
-    <span class="hier-label">Powered Aircraft</span>
-    <span class="gives-way-tag">Lowest Priority — Yields to All Above</span>
+    <span class="hier-num">+</span>
+    <span class="hier-label">Aircraft seen towing gliders or objects, or carrying a slung load</span>
+    <span class="gives-way-tag">Power-driven aircraft give way to them (602.19(2)(d))</span>
   </div>
 </div>
 
@@ -90,37 +90,42 @@
     <tr>
       <td class="scenario-col">Powered aircraft vs. glider (converging)</td>
       <td class="gives-way-col">Powered aircraft</td>
-      <td class="rule-col">Category hierarchy — CARs 602.19(1)</td>
+      <td class="rule-col">Category exception — CAR 602.19(2)(a)</td>
     </tr>
     <tr>
       <td class="scenario-col">Two powered aircraft converging at same altitude</td>
       <td class="gives-way-col">Aircraft that has the other on its right</td>
-      <td class="rule-col">Give way to traffic on your right — CARs 602.19(2)</td>
+      <td class="rule-col">The aircraft on the right has the right of way — CAR 602.19(2)</td>
     </tr>
     <tr>
       <td class="scenario-col">Head-on approach (collision risk)</td>
-      <td class="gives-way-col">Both aircraft turn right</td>
-      <td class="rule-col">Both turn simultaneously — CARs 602.20</td>
+      <td class="gives-way-col">Both aircraft alter heading to the right</td>
+      <td class="rule-col">CAR 602.19(5)</td>
     </tr>
     <tr>
-      <td class="scenario-col">Overtaking (from behind, within 70° of tail)</td>
-      <td class="gives-way-col">Overtaking aircraft — passes to the right, yields</td>
-      <td class="rule-col">Being-overtaken aircraft holds course — CARs 602.21</td>
+      <td class="scenario-col">Overtaking</td>
+      <td class="gives-way-col">Overtaking aircraft — alters heading to the right, stays clear until entirely past</td>
+      <td class="rule-col">Aircraft being overtaken has the right of way — CAR 602.19(6)</td>
     </tr>
     <tr>
-      <td class="scenario-col">Aircraft on final approach / landing</td>
-      <td class="gives-way-col">All other aircraft yield to the landing aircraft</td>
-      <td class="rule-col">Lower on approach = higher priority — CARs 602.19(3)</td>
+      <td class="scenario-col">Aircraft landing or about to land</td>
+      <td class="gives-way-col">Aircraft in flight or manoeuvring on the surface give way</td>
+      <td class="rule-col">CAR 602.19(7)</td>
     </tr>
     <tr>
       <td class="scenario-col">Two aircraft on approach at different altitudes</td>
-      <td class="gives-way-col">Higher aircraft yields to the lower aircraft</td>
-      <td class="rule-col">CARs 602.19(3)</td>
+      <td class="gives-way-col">Higher aircraft gives way to the lower aircraft</td>
+      <td class="rule-col">CAR 602.19(8); lower must not cut in front of a higher aircraft on final — 602.19(9)</td>
     </tr>
     <tr>
-      <td class="scenario-col">Aircraft in distress (MAYDAY)</td>
-      <td class="gives-way-col">All other aircraft yield — absolute priority</td>
-      <td class="rule-col">Distress overrides all other right-of-way rules — CARs 602.19</td>
+      <td class="scenario-col">Aircraft known to be in an emergency</td>
+      <td class="gives-way-col">All other aircraft give way</td>
+      <td class="rule-col">CAR 602.19(1)(b)</td>
+    </tr>
+    <tr>
+      <td class="scenario-col">Two balloons at different altitudes</td>
+      <td class="gives-way-col">Higher balloon gives way to the lower</td>
+      <td class="rule-col">CAR 602.19(3)</td>
     </tr>
   </tbody>
 </table>
@@ -128,12 +133,12 @@
 <!-- Exam decision flow -->
 <div class="hook-box">
   <h2>Exam Decision Flow — Work Through in Order</h2>
-  <div class="hook-row"><span class="hook-badge">Step 0</span><span class="hook-text">Is any aircraft in <strong>distress (MAYDAY)</strong>? That aircraft has absolute priority — overrides every rule below.</span></div>
-  <div class="hook-row"><span class="hook-badge">Step 1</span><span class="hook-text">Different aircraft categories? Apply <strong>category hierarchy</strong> — powered aircraft yields to glider, balloon, etc.</span></div>
-  <div class="hook-row"><span class="hook-badge">Step 2</span><span class="hook-text">Is one aircraft on <strong>approach to land</strong>? Landing aircraft has priority over all others.</span></div>
-  <div class="hook-row"><span class="hook-badge">Step 3</span><span class="hook-text">Same category, <strong>converging</strong>? The aircraft that has the other on its RIGHT gives way.</span></div>
-  <div class="hook-row"><span class="hook-badge">Step 4</span><span class="hook-text"><strong>Head-on</strong>? Both aircraft turn right — simultaneously.</span></div>
-  <div class="hook-row"><span class="hook-badge">Step 5</span><span class="hook-text"><strong>Overtaking</strong>? Overtaking aircraft passes to the right and yields. Being-overtaken holds course.</span></div>
+  <div class="hook-row"><span class="hook-badge">Step 0</span><span class="hook-text">Is any aircraft in an <strong>emergency</strong>? Give way to it (602.19(1)(b)). The right-of-way aircraft must still act if a collision is likely (602.19(1)(a)).</span></div>
+  <div class="hook-row"><span class="hook-badge">Step 1</span><span class="hook-text">Different aircraft categories? Apply the <strong>category exceptions</strong> — balloons, then gliders, then airships, then power-driven heavier-than-air.</span></div>
+  <div class="hook-row"><span class="hook-badge">Step 2</span><span class="hook-text">Is one aircraft on <strong>approach to land</strong>? Give way to it. Two on approach: higher gives way to lower.</span></div>
+  <div class="hook-row"><span class="hook-badge">Step 3</span><span class="hook-text">Same category, <strong>converging</strong>? The aircraft that has the other on its RIGHT gives way — the aircraft on the right has the right of way.</span></div>
+  <div class="hook-row"><span class="hook-badge">Step 4</span><span class="hook-text"><strong>Head-on</strong>? Each aircraft alters heading to the right.</span></div>
+  <div class="hook-row"><span class="hook-badge">Step 5</span><span class="hook-text"><strong>Overtaking</strong>? Overtaking aircraft alters heading to the right and stays clear until entirely past.</span></div>
 </div>
 
 </body>

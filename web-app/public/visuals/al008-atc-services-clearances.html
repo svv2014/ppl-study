@@ -83,28 +83,28 @@
   <style>.container{padding-top:56px!important;}@media(max-width:480px){.container{padding-top:60px!important;}}</style>
 
 <h1>AL-008 — ATC Services and Clearances</h1>
-<p class="subtitle">Transport Canada · CARs 602.31, 602.32, 602.136 · AIM GEN 3.3, RAC 4.2 · TP 12880E · PPL Written Exam</p>
+<p class="subtitle">Transport Canada · CARs 601.05–601.09, 602.31, 602.32 · TC AIM RAC 1.1, 1.6, 4.2.5, 6.1 · PPL Written Exam</p>
 
-<!-- ATC Service Types (AIM GEN 3.3) -->
-<div class="section-label">ATC Service Types — AIM GEN 3.3</div>
+<!-- ATS Service Types (TC AIM RAC 1.1) -->
+<div class="section-label">Service Types — TC AIM RAC 1.1</div>
 <div class="service-grid">
   <div class="service-card ctrl">
     <div class="service-type">Air Traffic Control</div>
-    <div class="service-aim">AIM GEN 3.3 — Type 1</div>
-    <div class="service-desc">Prevents collisions between aircraft and between aircraft and obstructions on the manoeuvring area; expedites and maintains an orderly flow of air traffic.</div>
-    <div class="service-who">Provided by: TWR, TCU/APP, ACC</div>
+    <div class="service-aim">TC AIM RAC 1.1.1</div>
+    <div class="service-desc">Established primarily for the prevention of collisions and the expediting of traffic. Takes precedence over flight information service.</div>
+    <div class="service-who">Provided by: towers (airport control), ACCs (area and terminal control)</div>
   </div>
   <div class="service-card fis">
     <div class="service-type">Flight Information</div>
-    <div class="service-aim">AIM GEN 3.3 — Type 2</div>
-    <div class="service-desc">Provides advice and information useful for the safe and efficient conduct of flights. Includes weather, NOTAMs, airspace activity, and other operational information.</div>
-    <div class="service-who">Provided by: ACC, FSS (all ATC units)</div>
+    <div class="service-aim">TC AIM RAC 1.1.1, 1.1.2</div>
+    <div class="service-desc">Information useful for the safe conduct of flight: severe weather, navaid serviceability, airport conditions and more. Given whenever practicable.</div>
+    <div class="service-who">Provided by: ATC units, FICs and FSSs</div>
   </div>
   <div class="service-card alrt">
     <div class="service-type">Alerting</div>
-    <div class="service-aim">AIM GEN 3.3 — Type 3</div>
-    <div class="service-desc">Notifies appropriate organizations when aircraft are in need of search and rescue assistance, and assists those organizations as required.</div>
-    <div class="service-who">Provided by: All ATC units + FSS</div>
+    <div class="service-aim">TC AIM RAC 1.1.1, 1.1.2.1</div>
+    <div class="service-desc">Notifies appropriate organizations about aircraft in need of search and rescue. For overdue VFR flight plans and itineraries, the FIC does a communications search and notifies the RCC.</div>
+    <div class="service-who">Provided by: ATC units and FICs</div>
   </div>
 </div>
 
@@ -114,27 +114,27 @@
   <div class="unit-card twr">
     <div class="unit-abbr">TWR</div>
     <div class="unit-name">Aerodrome Control Tower</div>
-    <div class="unit-role">Controls runways, taxiways, and the immediate aerodrome environment</div>
+    <div class="unit-role">Airport control service: aircraft and vehicles on the manoeuvring area, and aircraft in the vicinity of the airport (RAC 1.1.1)</div>
     <div class="unit-detail">Issues taxi instructions, take-off &amp; landing clearances, circuit control. Sub-positions: Ground, Local, Clearance Delivery.</div>
   </div>
   <div class="unit-card tcu">
     <div class="unit-abbr">TCU / APP</div>
     <div class="unit-name">Terminal Control Unit / Approach Control</div>
-    <div class="unit-role">Controls the terminal area surrounding a major airport (typically Class C airspace)</div>
-    <div class="unit-detail">Handles departures after tower handoff; manages arrivals during approach. VFR in Class C contacts TCU.</div>
+    <div class="unit-role">Terminal control service to IFR and CVFR flights in terminal areas</div>
+    <div class="unit-detail">Also provides terminal control service to VFR aircraft in Class C airspace (RAC 1.1.1).</div>
   </div>
   <div class="unit-card acc">
     <div class="unit-abbr">ACC</div>
     <div class="unit-name">Area Control Centre</div>
-    <div class="unit-role">Controls en route aircraft in controlled airspace</div>
-    <div class="unit-detail">Canada has ACCs in Toronto, Montréal, Edmonton, Vancouver, Gander, Moncton. Handles IFR (and VFR on request) between terminal areas.</div>
+    <div class="unit-role">Area control service to IFR and CVFR flights in control areas</div>
+    <div class="unit-detail">Also provides surveillance traffic information to VFR aircraft on request, workload permitting (RAC 1.1.1, 5.7).</div>
   </div>
   <div class="unit-card fss">
-    <div class="unit-abbr">FSS</div>
-    <div class="unit-name">Flight Service Station</div>
-    <span class="not-atc">NOT an ATC unit</span>
-    <div class="unit-role">Weather briefings, flight plan filing, MF advisory at uncontrolled aerodromes, SAR alerting</div>
-    <div class="unit-detail">Does not issue clearances. Provides traffic advisories at MF aerodromes.</div>
+    <div class="unit-abbr">FIC / FSS</div>
+    <div class="unit-name">Flight Information Centre / Flight Service Station</div>
+    <span class="not-atc">NOT ATC units</span>
+    <div class="unit-role">FIC: pilot briefings, flight plans, en-route flight information, VFR alerting. FSS: airport advisory service on the MF</div>
+    <div class="unit-detail">Do not issue their own clearances; can relay IFR clearances and SVFR authorizations from ATC (RAC 1.1.2).</div>
   </div>
 </div>
 
@@ -187,7 +187,7 @@
 </div>
 
 <!-- IFR Clearance Components -->
-<div class="section-label">IFR Clearance Components — CRAFT + Context</div>
+<div class="section-label">IFR Clearance Components — CRAFT Memory Aid (not a regulation)</div>
 <table>
   <thead>
     <tr><th>#</th><th>Component</th><th>Example</th></tr>
@@ -233,13 +233,14 @@
 
 <!-- Key rules -->
 <div class="hook-box">
-  <h2>Readback Requirements — AIM RAC 4.2 &amp; CARs 602.31, 602.136</h2>
-  <div class="hook-row"><span class="hook-badge">IFR Clearance</span><span class="hook-text">Read back the <strong>entire IFR route clearance</strong> (all CRAFT elements) plus your call sign. Partial readback is not acceptable for full route clearances.</span></div>
-  <div class="hook-row"><span class="hook-badge">Runway</span><span class="hook-text">All runway assignments and take-off / landing clearances: read back <strong>runway designation + call sign</strong> + any hold-short instruction. "Roger" alone is not sufficient. (AIM RAC 4.2)</span></div>
-  <div class="hook-row"><span class="hook-badge">Altimeter</span><span class="hook-text">Altimeter settings (QNH): read back the <strong>altimeter value + call sign</strong>. Required when ATC provides a setting. (AIM RAC 4.2)</span></div>
-  <div class="hook-row"><span class="hook-badge">Holds</span><span class="hook-text">Holding instructions: read back the <strong>complete holding clearance</strong> including fix, inbound course, turn direction, and EFC time. (AIM RAC 4.2)</span></div>
-  <div class="hook-row"><span class="hook-badge">Unable</span><span class="hook-text">If a clearance would compromise safety, respond <strong>"Unable, [reason]"</strong>. ATC will issue an amended clearance. Safety always overrides ATC compliance. (CARs 602.32)</span></div>
+  <h2>Readbacks and Clearances — CAR 602.31, TC AIM RAC 4.2.5, 5.2, 6.1</h2>
+  <div class="hook-row"><span class="hook-badge">IFR Clearance</span><span class="hook-text">IFR: read back the <strong>text of the clearance</strong> (CAR 602.31(1)(b)(i)). Exception: a clearance received on the ground with a published SID needs only call sign + squawk code unless ATC asks (602.31(2)).</span></div>
+  <div class="hook-row"><span class="hook-badge">VFR</span><span class="hook-text">VFR: read back the text of a clearance <strong>when ATC requests it</strong> (CAR 602.31(1)(b)(ii), RAC 5.2). All instructions must be complied with and acknowledged.</span></div>
+  <div class="hook-row"><span class="hook-badge">Runway</span><span class="hook-text">Enter, cross, backtrack or line up on a runway: read back as <strong>good operating practice</strong>. Other taxi instructions are simply acknowledged. (RAC 4.2.5)</span></div>
+  <div class="hook-row"><span class="hook-badge">Hold Short</span><span class="hook-text">ATS will request a readback of all <strong>HOLD and HOLD SHORT</strong> instructions — read them back. (RAC 4.2.5)</span></div>
+  <div class="hook-row"><span class="hook-badge">Unable</span><span class="hook-text">If a clearance would compromise safety, respond <strong>"Unable, [reason]"</strong> immediately — acknowledging is taken as acceptance. Deviate only in an emergency or for an ACAS/TCAS RA or terrain warning, then tell ATC. (RAC 6.1, CAR 602.31(3)–(4))</span></div>
   <div class="hook-row"><span class="hook-badge">Responsibility</span><span class="hook-text">A correct readback confirms the instruction was received — it does <strong>not</strong> transfer responsibility. The pilot-in-command is always ultimately responsible.</span></div>
+  <div class="hook-row"><span class="hook-badge">Speed</span><span class="hook-text">Max <strong>250 kt IAS below 10,000 ft ASL</strong>; max <strong>200 kt IAS below 3,000 ft AGL within 10 NM of a controlled aerodrome</strong> unless ATC authorizes (CAR 602.32).</span></div>
 </div>
 
 </body>

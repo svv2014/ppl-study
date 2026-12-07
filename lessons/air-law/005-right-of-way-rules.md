@@ -12,53 +12,54 @@ sources:
   - CARs 602.19
   - CARs 602.20
   - CARs 602.21
+  - TC AIM RAC 1.8, 4.5.2
   - TP 12880E
 questions:
   - id: q1
-    prompt: "Two powered aircraft are converging at the same altitude. Aircraft A is to the left of Aircraft B, and they are on a collision course. Who must give way?"
+    prompt: "Two power-driven aeroplanes are converging at approximately the same altitude. Aircraft A is to the left of Aircraft B, and they are on a collision course. Who must give way?"
     choices:
-      A: "Aircraft A, because it is on the left"
-      B: "Aircraft B, because it is on the right"
+      A: "Aircraft A, because Aircraft B is on its right"
+      B: "Aircraft B, because Aircraft A is on its left"
       C: "The faster aircraft"
       D: "The aircraft in controlled airspace"
     answer: A
-    explanation: "When two aircraft are converging at the same altitude, the aircraft that has the other on its right must give way. Aircraft A sees Aircraft B on its right — Aircraft A is the give-way aircraft. Aircraft B sees Aircraft A on its left and holds course. Source: CARs 602.19(2)."
+    explanation: "When two aircraft are converging at approximately the same altitude, the aircraft that has the other on its right gives way. Aircraft A has Aircraft B on its right, so A gives way and B has the right of way. B must still act if a collision becomes likely (CAR 602.19(1)(a)). Source: CAR 602.19(2)."
   - id: q2
-    prompt: "A glider and a powered aircraft are both approaching an aerodrome to land. Which aircraft has the right of way?"
+    prompt: "A glider and a power-driven aeroplane are converging at approximately the same altitude. Which aircraft must give way?"
     choices:
-      A: "The powered aircraft, because it has an engine and can manoeuvre more quickly"
-      B: "The glider, because unpowered aircraft take priority over powered aircraft"
-      C: "Whichever aircraft is lower"
-      D: "Whichever aircraft called in first on CTAF"
+      A: "The glider, because it cannot climb as well"
+      B: "The power-driven aeroplane — power-driven, heavier-than-air aircraft give way to gliders"
+      C: "Whichever aircraft has the other on its right"
+      D: "Whichever aircraft called first on the aerodrome traffic frequency"
     answer: B
-    explanation: "Unpowered aircraft — gliders, balloons, and airships — take priority over powered aircraft in the right-of-way hierarchy. The pilot of the powered aircraft must give way to the glider. Source: CARs 602.19(1), TP 12880E."
+    explanation: "The 'give way to the right' rule has exceptions by category. A power-driven, heavier-than-air aircraft gives way to airships, gliders and balloons. An airship gives way to gliders and balloons, and a glider gives way to balloons (CAR 602.19(2)(a)–(c)). The AIM repeats this for circuits: power-driven aircraft must give way to gliders (TC AIM RAC 4.5.2). Source: CAR 602.19(2)."
   - id: q3
-    prompt: "You are overtaking another aircraft from behind. Which direction should you pass, and who yields?"
+    prompt: "You are overtaking another aircraft from behind. What must you do?"
     choices:
-      A: "Pass to the left; the aircraft being overtaken yields"
-      B: "Pass to the right; you as the overtaking aircraft yield"
-      C: "Pass to the left; you as the overtaking aircraft yield"
-      D: "Pass either side; both aircraft yield equally"
+      A: "Hold your heading; the aircraft being overtaken must move aside"
+      B: "Give way by altering your heading to the right, and stay clear until you have entirely passed"
+      C: "Alter your heading to the left and climb"
+      D: "Either aircraft may give way; there is no rule"
     answer: B
-    explanation: "An overtaking aircraft must pass to the right of the aircraft being overtaken, and the overtaking aircraft has the obligation to keep clear. The aircraft being overtaken has right of way and should maintain its heading and speed. Source: CARs 602.21, TP 12880E."
+    explanation: "An aircraft that is being overtaken has the right of way. The overtaking aircraft — whether climbing, descending or level — gives way by altering its heading to the right, and stays responsible until it has entirely passed and is clear of the other aircraft. Source: CAR 602.19(6)."
   - id: q4
-    prompt: "Two aircraft are approaching head-on and a collision risk exists. Both pilots should:"
+    prompt: "Two aircraft are approaching head-on, or approximately so, and there is a risk of collision. Each pilot must:"
     choices:
-      A: "The higher aircraft climbs; the lower aircraft descends"
-      B: "Both aircraft turn right"
+      A: "Climb if higher, descend if lower"
+      B: "Alter heading to the right"
       C: "The aircraft on the right turns right; the aircraft on the left turns left"
-      D: "Both aircraft slow down and wait for ATC instructions"
+      D: "Slow down and wait for ATC instructions"
     answer: B
-    explanation: "When aircraft are approaching head-on and there is a risk of collision, both pilots must turn right. This ensures both aircraft turn away from each other in the same direction, creating separation. Source: CARs 602.20, TP 12880E."
+    explanation: "Where two aircraft are approaching head-on or approximately so and there is a risk of collision, the pilot-in-command of each aircraft alters heading to the right. Source: CAR 602.19(5)."
   - id: q5
-    prompt: "An aircraft is on final approach to land at an aerodrome. A second aircraft is taxiing on the runway. Who has the right of way?"
+    prompt: "An aircraft is landing at an aerodrome while a second aircraft is manoeuvring on the surface near the runway. Who must give way?"
     choices:
-      A: "The taxiing aircraft, because it is already on the aerodrome surface"
-      B: "The landing aircraft, because aircraft on approach have priority over aircraft on the ground"
+      A: "The landing aircraft, because the other aircraft is already on the aerodrome"
+      B: "The aircraft on the surface — aircraft in flight or manoeuvring on the surface give way to an aircraft that is landing or about to land"
       C: "Neither — both must hold position until ATC resolves the conflict"
-      D: "The aircraft with the higher gross weight"
+      D: "The aircraft with the lower gross weight"
     answer: B
-    explanation: "An aircraft on approach to land, or in the process of landing, has the right of way over all other aircraft in flight or on the ground. The taxiing aircraft must yield. An aircraft that is lower on approach also has priority over a higher aircraft. Source: CARs 602.19(3), TP 12880E."
+    explanation: "An aircraft in flight or manoeuvring on the surface shall give way to an aircraft that is landing or about to land (CAR 602.19(7)). Between two aircraft approaching to land, the higher one gives way to the lower one (602.19(8)). The lower one must not overtake or cut in front of a higher aircraft in the final stages of its approach (602.19(9)). Source: CAR 602.19(7)–(9)."
 ---
 
 # Lesson AL-005: Right-of-Way Rules
@@ -66,116 +67,127 @@ questions:
 **Section:** Air Law  
 **Lesson number:** 005  
 **Estimated time:** 20 minutes  
-**Source:** CARs 602.19–602.21, TP 12880E
+**Source:** CARs 602.19–602.21, TC AIM RAC 1.8 and 4.5.2, TP 12880E
 
 ---
 
 ## Narration Script
 
-Welcome to Lesson AL-005. Today we cover the right-of-way rules — how pilots determine who yields to whom when aircraft are on conflicting paths. These rules appear on the PPL exam in scenario questions, so understanding the hierarchy and each specific case is essential.
+Welcome to Lesson AL-005. Today we cover the right-of-way rules — how pilots determine who gives way when aircraft are on conflicting paths. These rules appear on the PPL exam in scenario questions, so understanding the hierarchy and each specific case is essential.
 
 ---
 
 **Why Right-of-Way Rules Exist**
 
-Pilots are ultimately responsible for seeing and avoiding other aircraft. In uncontrolled airspace, there is no ATC issuing separation. Even in controlled airspace, ATC may not catch every conflict. The right-of-way rules provide a clear, universally known framework: when two aircraft are on a collision course, one must give way, and both pilots need to know in advance which one that is.
+Pilots are ultimately responsible for seeing and avoiding other aircraft. In uncontrolled airspace, there is no ATC providing separation. Even in controlled airspace, ATC may not catch every conflict. The right-of-way rules give a clear framework: when two aircraft are on a collision course, one must give way, and both pilots need to know in advance which one that is.
 
-The CARs establish these rules in sections 602.19 through 602.21. Let's walk through the key scenarios.
-
----
-
-**The Aircraft Category Hierarchy**
-
-The first principle in CARs 602.19 is a hierarchy based on aircraft type. In a conflict between different categories of aircraft, the lower category on this list must give way to the higher one:
-
-1. Balloons (highest priority — give way to nothing)
-2. Gliders
-3. Airships
-4. Aircraft towing other aircraft or objects
-5. Powered aircraft (lowest in the hierarchy)
-
-So if you are flying a powered airplane and you see a glider on a converging course, you must give way to the glider. The glider does not manoeuvre for you. This hierarchy exists because some aircraft have much less ability to manoeuvre — a balloon cannot turn on demand, and a glider cannot add thrust.
+Almost all of them sit in one section, CAR 602.19. CAR 602.20 covers aircraft on the water, and CAR 602.21 is the general rule against flying close enough to another aircraft to create a risk of collision.
 
 ---
 
-**Converging Aircraft — Same Category**
+**Converging Aircraft — The Basic Rule**
 
-When two aircraft of the same category are converging at approximately the same altitude, the aircraft that has the other on its right must give way. This is the standard right-of-way rule for converging aircraft.
+When two aircraft are converging at approximately the same altitude, the aircraft that has the other on its right gives way (CAR 602.19(2)).
 
-Think of it this way: if you look to your right and see an aircraft that might collide with you, you are the give-way aircraft. The other pilot, who sees you on their left, has the right of way and should hold their course.
+Think of it this way: if you look to your right and see an aircraft that might collide with you, you are the give-way aircraft. The other pilot sees you on their left and has the right of way.
 
-This is analogous to maritime rules and road rules in many countries: give way to traffic on your right.
+---
 
-Source: CARs 602.19(2).
+**The Category Exceptions**
+
+That basic rule has exceptions based on the kind of aircraft (CAR 602.19(2)(a)–(d)):
+
+- A power-driven, heavier-than-air aircraft — an aeroplane or helicopter — gives way to airships, gliders and balloons.
+- An airship gives way to gliders and balloons.
+- A glider gives way to balloons.
+- A power-driven aircraft gives way to aircraft that are seen to be towing gliders or other objects, or carrying a slung load.
+
+So, from most right of way to least: balloons, then gliders, then airships, then power-driven heavier-than-air aircraft. Watch the last rule: an airship is itself power-driven, so an airship must also give way to an aircraft towing a glider.
+
+The logic is manoeuvrability. A balloon can't turn on demand. A glider can't add power. A tow plane is tied to its glider.
+
+And between two balloons at different altitudes, the higher balloon gives way to the lower one (CAR 602.19(3)).
+
+---
+
+**How to Give Way**
+
+If you must give way, you must not pass over, under or ahead of the other aircraft unless you do it far enough away that there's no risk of collision (CAR 602.19(4)).
 
 ---
 
 **Head-On Approach**
 
-When two aircraft are approaching head-on and a collision risk exists, both aircraft must alter course to the right. Both turn right simultaneously. This creates a natural separation — each aircraft moves away from the other's path in the same direction.
-
-This rule applies when aircraft are approaching directly toward each other. Source: CARs 602.20.
+When two aircraft are approaching head-on, or approximately so, and there is a risk of collision, each pilot alters heading to the right (CAR 602.19(5)). Both turn right, so they move away from each other.
 
 ---
 
 **Overtaking**
 
-An aircraft that is overtaking another — approaching from behind, within 70 degrees of the other aircraft's tail — must pass to the right of the aircraft being overtaken. The overtaking aircraft yields; the aircraft being overtaken holds its course and speed.
-
-The critical point: the overtaking aircraft has the obligation to keep clear until it is well clear of the other aircraft. The aircraft being overtaken should not alter its course or speed unless it detects a conflict developing. Source: CARs 602.21.
+An aircraft being overtaken has the right of way. The overtaking aircraft — whether climbing, descending or level — gives way by altering its heading to the right. It stays responsible until it has entirely passed and is clear of the other aircraft, no matter how the two positions change along the way (CAR 602.19(6)).
 
 ---
 
 **Landing Aircraft Priority**
 
-An aircraft that is on final approach to land or in the process of landing has the right of way over all other aircraft. This includes:
+An aircraft in flight or manoeuvring on the surface must give way to an aircraft that is landing or about to land (CAR 602.19(7)).
 
-- Aircraft taxiing on the aerodrome surface
-- Aircraft in flight at higher altitude
-- Aircraft that called in on CTAF before the landing aircraft
+When two aircraft are approaching an aerodrome to land, the higher one gives way to the lower one (CAR 602.19(8)).
 
-An aircraft at a lower point on final approach has priority over an aircraft at a higher point. If two aircraft are both on approach at different altitudes, the lower aircraft has right of way. The higher aircraft must not attempt to overtake or cut off the lower one.
+But the lower aircraft can't abuse that. It must not overtake or cut in front of a higher aircraft that is in the final stages of an approach to land (CAR 602.19(9)).
 
-Source: CARs 602.19(3).
+And nobody takes off or lands until there is no apparent risk of collision with any aircraft, person, vessel, vehicle or structure in the take-off or landing path (CAR 602.19(10)).
+
+At an uncontrolled aerodrome, an aircraft in the circuit — including one on the midfield crosswind just before joining downwind, or on a 45 degree entry to downwind — counts as approaching to land (TC AIM RAC 4.5.2).
 
 ---
 
 **Emergency Aircraft**
 
-An aircraft declaring an emergency — distress (MAYDAY) or urgency (PAN-PAN) — has absolute priority over all other aircraft. All other pilots must yield and cooperate with ATC instructions to clear the way.
+If you know another aircraft is in an emergency, you must give way to it (CAR 602.19(1)(b)).
 
 ---
 
 **The Duty to See and Avoid**
 
-Right-of-way rules determine who yields, but they do not remove the obligation of the right-of-way aircraft to avoid a collision if one is imminent. If the give-way aircraft is not manoeuvring in time, the right-of-way aircraft must take action. The goal of the rules is to avoid collisions — if following the rule results in a collision, both pilots failed.
+Right-of-way rules decide who gives way, but they do not let the other pilot sit back. The pilot who has the right of way must still take whatever action is needed to avoid a collision if there is a risk (CAR 602.19(1)(a)). And no one may fly so close to another aircraft that it creates a risk of collision (CAR 602.21).
 
-CARs 602.19 states that no person shall operate an aircraft in such proximity to another aircraft as to create a collision hazard. Right-of-way rules refine who must manoeuvre first; they do not excuse passive collision.
+---
+
+**On the Water**
+
+Floatplane pilots get their own rules in CAR 602.20. On the water, an aircraft with another aircraft or a vessel on its right gives way. Head-on, each alters heading to the right. An aircraft overtaking another aircraft or vessel keeps well clear.
 
 ---
 
 **Exam Pattern**
 
-On the exam, right-of-way questions usually present a scenario: two aircraft types, a specific geometry (converging, head-on, overtaking), and ask who yields. Work through each scenario in order:
+On the exam, right-of-way questions usually present a scenario: two aircraft types, a geometry, and a question about who gives way. Work through it in order:
 
-1. Are the aircraft in different categories? Apply the category hierarchy.
-2. Is one on approach to land? Landing aircraft has priority.
-3. Are they converging? Right-of-way goes to the aircraft on the left (the other aircraft is on its right, so it yields).
-4. Head-on? Both turn right.
-5. Overtaking? Overtaking aircraft passes right, yields.
+1. Is one aircraft in an emergency? Give way to it.
+2. Is one landing or about to land? Give way to it. Two on approach: the higher gives way to the lower.
+3. Are they different categories? Apply the category exceptions.
+4. Same category and converging? The aircraft that has the other on its right gives way — so the aircraft on the right has the right of way.
+5. Head-on? Both turn right.
+6. Overtaking? The overtaking aircraft turns right and stays clear.
 
 ---
 
 ## Quick Reference Table
 
-| Scenario | Who Gives Way |
-|----------|--------------|
-| Powered aircraft vs. glider (converging) | Powered aircraft |
-| Two powered aircraft converging | Aircraft with the other on its right gives way |
-| Head-on approach | Both turn right |
-| Overtaking | Overtaking aircraft passes right, yields |
-| Aircraft on approach to land | All others yield to the landing aircraft |
-| Emergency aircraft | All aircraft yield |
+| Scenario | Who gives way | Source |
+|----------|---------------|--------|
+| Two aircraft converging, same category | The one that has the other on its right | CAR 602.19(2) |
+| Power-driven heavier-than-air vs airship, glider or balloon | Power-driven heavier-than-air | CAR 602.19(2)(a) |
+| Airship vs glider or balloon | Airship | CAR 602.19(2)(b) |
+| Glider vs balloon | Glider | CAR 602.19(2)(c) |
+| Power-driven vs aircraft towing or carrying slung load | Power-driven | CAR 602.19(2)(d) |
+| Two balloons, different altitudes | Higher balloon | CAR 602.19(3) |
+| Head-on | Both alter heading right | CAR 602.19(5) |
+| Overtaking | Overtaking aircraft, alters heading right | CAR 602.19(6) |
+| Aircraft landing or about to land | All others in flight or on the surface | CAR 602.19(7) |
+| Two aircraft approaching to land | Higher gives way to lower; lower must not cut in front | CAR 602.19(8)–(9) |
+| Aircraft in an emergency | All others | CAR 602.19(1)(b) |
 
 ---
 
