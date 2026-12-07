@@ -6,7 +6,7 @@ slug: emergency-comms
 title: "Emergency Communications"
 duration_min: 20
 status: complete
-audio: https://media.suprun.workers.dev/ppl/lessons/radio/006-emergency-comms.m4a
+audio: https://media.suprun.workers.dev/ppl/lessons/radio/006-emergency-comms.m4a?v=2
 visual: '/visuals/roc006-emergency-comms.html'
 sources:
   - ISED RIC-21 §6–7

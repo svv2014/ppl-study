@@ -6,7 +6,7 @@ slug: phonetic-alphabet-numbers
 title: "Phonetic Alphabet and Number Pronunciation"
 duration_min: 20
 status: complete
-audio: https://media.suprun.workers.dev/ppl/lessons/radio/001-phonetic-alphabet-numbers.m4a
+audio: https://media.suprun.workers.dev/ppl/lessons/radio/001-phonetic-alphabet-numbers.m4a?v=2
 visual: '/visuals/roc001-phonetic-alphabet-numbers.html'
 sources:
   - ISED RIC-21 §5.3–5.6

@@ -25,8 +25,9 @@ const TOPIC_ORDER: Record<string, number> = {
  * audio, so players and playlists skip them. Remove an id once its narration is re-recorded.
  */
 const AUDIO_WITHHELD: Record<string, string> = {
-  // 17-second file for a full lesson: the narration was cut off when it was made.
-  'AL-013': 'The narration for this lesson is being re-recorded. Read the lesson below.',
+  // Empty. (AL-013's truncated file was replaced on 2026-12-07: its script used '##' section
+  // headings, so the narration extractor stopped after the intro. Keep script sub-sections at
+  // '###' or bold.)
 };
 
 const RERECORD_NOTE =
@@ -37,10 +38,7 @@ const RERECORD_NOTE =
  * rule that is wrong, so it is withheld until re-recorded (docs/EXAM-READINESS-REVIEW-2026-12.md).
  */
 const AUDIO_OUTDATED: string[] = [
-  // Re-recording in progress after the 2026-12-06 corrections; remove ids as each new file
-  // is published (docs/audio-standards.md, "Re-recording after a content correction").
-  'ROC-001', 'ROC-002', 'ROC-003', 'ROC-004', 'ROC-005', 'ROC-006', 'ROC-007', 'ROC-008',
-  'ROC-009',
+  // Empty: the 60 narrations withheld on 2026-12-06 were all re-recorded on 2026-12-07.
 ];
 
 export function audioWithheldNote(id: string): string | undefined {

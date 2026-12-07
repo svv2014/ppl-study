@@ -6,7 +6,7 @@ slug: aircraft-documents
 title: "Aircraft Documents"
 duration_min: 20
 status: complete
-audio: https://media.suprun.workers.dev/ppl/lessons/air-law/013-aircraft-documents.m4a
+audio: https://media.suprun.workers.dev/ppl/lessons/air-law/013-aircraft-documents.m4a?v=2
 visual: null
 sources:
   - CAR 202.26
@@ -82,7 +82,7 @@ Welcome to Lesson AL-013. Today we cover aircraft documents — which documents 
 
 ---
 
-## What Must Be On Board — and Where the Rule Comes From
+### What Must Be On Board — and Where the Rule Comes From
 
 For a typical private flight in a Canadian-registered aeroplane, the CARs require the following:
 
@@ -102,7 +102,7 @@ Let's look at each item.
 
 ---
 
-## 1. Flight Authority — Certificate of Airworthiness
+### 1. Flight Authority — Certificate of Airworthiness
 
 **What it is:** A flight authority is the document that allows an aircraft to fly. For most certified aircraft it's the certificate of airworthiness, or C of A. Other aircraft, such as amateur-built ones, fly under a special certificate of airworthiness or a flight permit.
 
@@ -112,7 +112,7 @@ Let's look at each item.
 
 ---
 
-## 2. Certificate of Registration (C of R)
+### 2. Certificate of Registration (C of R)
 
 **What it is:** The C of R identifies the aircraft and its registered owner, and links the aircraft's registration marks — for example C-GABC — to that owner.
 
@@ -125,7 +125,7 @@ Let's look at each item.
 
 ---
 
-## 3. Journey Log
+### 3. Journey Log
 
 **What it is:** The journey log is the aircraft's operational record — air time, defects, and maintenance entries.
 
@@ -144,7 +144,7 @@ The owner must keep every journey log entry for at least one year (CAR 605.94(3)
 
 ---
 
-## 4. Defects — Writing Them Down
+### 4. Defects — Writing Them Down
 
 If you notice an unusual noise, an instrument acting up, an oil leak, or anything else that could affect airworthiness, Schedule I says you write it in the journey log — as soon as practicable, and before the next flight.
 
@@ -154,7 +154,7 @@ It isn't enough to mention it to someone. The written entry is how the next pilo
 
 ---
 
-## 5. Maintenance Release
+### 5. Maintenance Release
 
 **What it is:** A maintenance release is the signed certification that maintenance was performed properly. It's signed under CAR 571.10 by a person authorized to do so — usually an aircraft maintenance engineer.
 
@@ -164,7 +164,7 @@ It isn't enough to mention it to someone. The written entry is how the next pilo
 
 ---
 
-## 6. Aircraft Flight Manual / Pilot's Operating Handbook
+### 6. Aircraft Flight Manual / Pilot's Operating Handbook
 
 **What it is:** The aircraft flight manual — or for many light aircraft, the pilot's operating handbook — is the manufacturer's document for the aircraft type. It contains the limitations, normal and emergency procedures, performance charts, and weight and balance information.
 
@@ -174,7 +174,7 @@ It isn't enough to mention it to someone. The written entry is how the next pilo
 
 ---
 
-## 7. Proof of Liability Insurance
+### 7. Proof of Liability Insurance
 
 **The rule:** CAR 606.02(9) says no owner or operator shall operate an aircraft unless proof that the required liability insurance is in place is carried on board.
 
@@ -182,13 +182,13 @@ It isn't enough to mention it to someone. The written entry is how the next pilo
 
 ---
 
-## 8. Your Licence and Medical
+### 8. Your Licence and Medical
 
 CAR 401.03(1) says you may not act as a flight crew member unless you hold the appropriate permit or licence, it's valid, you hold the appropriate medical certificate, and you can produce the permit or licence and the medical certificate when exercising your privileges. In practice: carry them.
 
 ---
 
-## What About the Radio Licence?
+### What About the Radio Licence?
 
 Older study material lists a "radio station licence" for the aircraft. Under section 15.1(2) of the Radiocommunication Regulations, radio equipment operated on board an aircraft in the aeronautical service is exempt from the radio licence requirement while the aircraft is in Canada, outside the territory of any country, or in a country that has a reciprocal agreement with Canada. So for a private aircraft flying in Canada, an aircraft radio station licence is not needed.
 

@@ -6,7 +6,7 @@ slug: vfr-ifr-comms-overview
 title: "VFR and IFR Communications Overview"
 duration_min: 20
 status: complete
-audio: https://media.suprun.workers.dev/ppl/lessons/radio/005-vfr-ifr-comms-overview.m4a
+audio: https://media.suprun.workers.dev/ppl/lessons/radio/005-vfr-ifr-comms-overview.m4a?v=2
 visual: '/visuals/roc005-vfr-ifr-comms-overview.html'
 sources:
   - NAV CANADA VFR Phraseology Guide

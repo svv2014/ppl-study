@@ -6,7 +6,7 @@ slug: regulatory-framework
 title: "Radio Regulatory Framework — Radiocommunication Act and ROC-A"
 duration_min: 20
 status: complete
-audio: https://media.suprun.workers.dev/ppl/lessons/radio/008-regulatory-framework.m4a
+audio: https://media.suprun.workers.dev/ppl/lessons/radio/008-regulatory-framework.m4a?v=2
 visual: '/visuals/roc008-regulatory-framework.html'
 sources:
   - Radiocommunication Act R.S.C. 1985 c. R-2

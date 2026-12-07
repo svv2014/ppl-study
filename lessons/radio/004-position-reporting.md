@@ -6,7 +6,7 @@ slug: position-reporting
 title: "Position Reporting — MF and ATF Procedures"
 duration_min: 20
 status: complete
-audio: https://media.suprun.workers.dev/ppl/lessons/radio/004-position-reporting.m4a
+audio: https://media.suprun.workers.dev/ppl/lessons/radio/004-position-reporting.m4a?v=2
 visual: '/visuals/roc004-position-reporting.html'
 sources:
   - CARs 602.96–602.103

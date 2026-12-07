@@ -6,7 +6,7 @@ slug: light-signals
 title: "Light Gun Signals"
 duration_min: 20
 status: complete
-audio: https://media.suprun.workers.dev/ppl/lessons/radio/007-light-signals.m4a
+audio: https://media.suprun.workers.dev/ppl/lessons/radio/007-light-signals.m4a?v=2
 visual: '/visuals/roc007-light-signals.html'
 sources:
   - TC AIM RAC 4.2.11, 4.4.7

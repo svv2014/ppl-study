@@ -6,7 +6,7 @@ slug: radio-etiquette
 title: "Radio Etiquette and Professional Practice"
 duration_min: 20
 status: complete
-audio: https://media.suprun.workers.dev/ppl/lessons/radio/009-radio-etiquette.m4a
+audio: https://media.suprun.workers.dev/ppl/lessons/radio/009-radio-etiquette.m4a?v=2
 visual: '/visuals/roc009-radio-etiquette.html'
 sources:
   - ISED RIC-21
